@@ -1,0 +1,138 @@
+{
+  "head": "66c595f22cd7aac7feebc5a1ee086033a170c999",
+  "files": {
+    "Main_Control/route_navigation/evidence/development_route.json": "1fc194b62dce6f65e93d858ee29b6174e1ad4f682bf955ad69ddea4b01b38b15",
+    "Scene_Capture/captures/20261109_165408/capture.json": "ebf76b1281fc12cff82b77ee455b0e3439fd38aadd43a6c40292052a17f4289e",
+    "Main_Control/route_navigation/navigation.py": "88b98871a2e1979b0dbda86997a2c7398fa21913fa52ca973db161114a0ef431",
+    "Main_Control/integration/route_rejoin.py": "5e71467ce51abe2776a6f52acf85c26e73c0fd74170673fceaadc28e84fc8896",
+    "A_Eyes_Online/Main_Control/short_route/__init__.py": "acdc9766f2f156968d95997d565c2f66c1e02957c50891037006bedf132fff89",
+    "A_Eyes_Online/Main_Control/short_route/replay.py": "87cab5803d93933c52902997a451ce304d6312553c069ac7fe6d0f5041b95d65",
+    "A_Eyes_Online/联网链路测试/短路线导航/第二轮/verify.py": "66b1e25a7fe14db5e8e7b21647c615a8f271aa239750b60e806ec5299e4ca8a0",
+    "A_Eyes_Online/Main_Control/short_route/checked.py": "fe935f41f8f87c4ddb0a6fbc7b0c6fa6358706433ac1e462ca77c8ff266be78f",
+    "A_Eyes_Online/Main_Control/corridor/route_evidence.py": "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096",
+    "Scene_Capture/captures/20261109_165408/rgb/f00069.png": "47f681fee929f4ad948a298200396a039e751c699d1ff3908d8b9f28e5917a83",
+    "Scene_Capture/captures/20261109_165408/depth/f00069.png": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+    "Scene_Capture/captures/20261109_165408/rgb/f00070.png": "ad04a4a446becde1ee6875881accd5e1ef9a03a057b9736114c0b2604e3d1d28",
+    "Scene_Capture/captures/20261109_165408/depth/f00070.png": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0",
+    "Scene_Capture/captures/20261109_165408/rgb/f00071.png": "18c429c9e83e95772a6583e47ae5c7cfb1fe4c4dc7004de490e1003a6c742ffb",
+    "Scene_Capture/captures/20261109_165408/depth/f00071.png": "ba39aad68515aa2177507889cc04bd56e138c12af5ed13a4d3559454616bf89c",
+    "Scene_Capture/captures/20261109_165408/rgb/f00072.png": "9432260f9e2b122692459c583157a566ddacf1239400b5809eaa68efacd67940",
+    "Scene_Capture/captures/20261109_165408/depth/f00072.png": "f45ba8610d6a159c6f7f692556935f8d7d1e0e7d2186ad28ff0705543ef87248",
+    "A_Eyes_Online/联网链路测试/整机联调/本机回放结果.json": "a38453c0dcdc8971df2c08a1966c85e1aa1615620188fc6c84f3ffbfbd5d998a",
+    "A_Eyes_Online/联网链路测试/短路线导航/20261215_本机回放_v2.json": "838e1d10eb96f42639effffaae4b52f14349462010d160d886bacebe4fb2e735",
+    "A_Eyes_Online/联网链路测试/短路线导航/第二轮/验证输出_v4.json": "038f55a3433e560fb2d8efa0db04e13e1241c8ed11da9b5184bd7ae5fa5ef0c4",
+    "Main_Control/integration/replay_route_rejoin.py": "e9153977f79d616b8b052addf6df11c1462dfc434c1b2ad45e078fbd80a71576",
+    "A_Eyes_Online/Main_Control/wearable_session/run.py": "fd14164ffc24bc9be65c58a0b90ea97617bafdae0accb036d6291080badef801",
+    "A_Eyes_Online/Main_Control/wearable_session/joint.py": "b1737f8d5eee2d4e708c663eaf41779ff44cb9ac8b8f0675ba9d0f0bb7105300",
+    "A_Eyes_Online/Main_Control/a_eyes_online/intent.py": "115a1821884d9850af140e3d1b74538cc627945ac457099fa2d1f1ffc1ab9cb3",
+    "A_Eyes_Online/Main_Control/corridor/space.py": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60",
+    "A_Eyes_Online/联网链路测试/受控走廊/scenes.py": "cd97fb12a3c74b21310e5ca8a2fea9b06b9534731628c73a2308941fcb00d0a1",
+    "Main_Control/spatial_check/engine.py": "60e7a3cb9ce6a95a89f0b8fb3c3cf19f722b0426b875680985948cb42abe1969",
+    "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json": "487ceaa16d17607257b1b97ba140229a301fa1be12ca9d055c8c11367b46b42f",
+    "Big_idea/验证记录/整机联调/B②/验证结果.md": "ea62d771f53b2145f4e3710effafb86536a0803922161b7409836a0bc7b74764",
+    "Big_idea/验证记录/整机联调/B③/验证结果.md": "ae4066b44ddeb1ed216d3bd0e327247ff05445042e98aec68a306224b0775f04",
+    "Big_idea/验证记录/整机联调/B③/第二轮/验证结果.md": "1e9c7f47ac8f6ddfd66ad618467e91fb309e71cbb0dd6c0c5a0bede1e0629514",
+    "Big_idea/验证记录/整机联调/B②/第二轮/验证结果.md": "99ec6e40badd2aa93c6380a00eb2d8cfe48142c0f31997fc027a743e659e078d",
+    "A_Eyes_Online/联网链路测试/整机联调/第二轮/联跑原始结果.json": "ef3d1c69d7237e57b3133151dbc964125ccbc79e8e8424c7e1f1b896fc266035",
+    "A_Eyes_Online/联网链路测试/整机联调/第二轮/联跑固定结果_v1.json": "de05918ff0f1a0630c6fd4d8a2fb657c2d985771b9a54fe337b07135b71ec95c",
+    "A_Eyes_Online/联网链路测试/整机联调/第二轮/联跑当前版_v2.json": "c0b8a4f246e0d82acc60335933bc43c57ba3c7f951b7ce63d926fe10185da5da",
+    "Big_idea/AI眼镜校园导航、行走引导与避障主方案.md": "2e77b30dc1a60a60b62b3b8e1266d4017708ad3cf167bd21b92e253b57210028",
+    "Big_idea/验证记录/受控走廊摆障/S1.3/终验/原入口终验/C02_right.jsonl": "5c4c44a79c57f625ca2fa9c094e3717e94607b8ff3ed171aadd6186d5be39221",
+    "Big_idea/验证记录/受控走廊摆障/S1.3/终验/原回归/C02_right_drop.jsonl": "b99c7b6c13b042ed20133fd581b70b64991c07618efa34d8960c68d3e772c6c1",
+    "Big_idea/验证记录/受控走廊摆障/S1.3/终验/原入口终验/C07_lost.jsonl": "bef23c82b76262ab2776db2c105d4cee4b5c1e93acff2e9b7b47a6eda740deee"
+  },
+  "comparison": {
+    "20261215_本机回放_v2.json": {
+      "matched": [
+        "route",
+        "capture_manifest",
+        "navigation_source",
+        "route_task_source",
+        "wrapper_source",
+        "replay_source",
+        "rgb_69",
+        "depth_69",
+        "rgb_70",
+        "depth_70",
+        "rgb_71",
+        "depth_71",
+        "rgb_72",
+        "depth_72"
+      ],
+      "changed": {}
+    },
+    "验证输出_v4.json": {
+      "matched": [
+        "verify",
+        "checked",
+        "task",
+        "navigation",
+        "route",
+        "capture_manifest",
+        "rgb_69",
+        "depth_69",
+        "rgb_70",
+        "depth_70"
+      ],
+      "changed": {
+        "builder": [
+          "595c732bfdb3549ae6dddd4d1f8742ee58b39639b62f9045dd910fdb3a5159df",
+          "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096"
+        ]
+      }
+    },
+    "联跑原始结果.json": {
+      "matched": [
+        "route_check",
+        "short_route",
+        "route_task",
+        "navigation",
+        "synthetic_control",
+        "capture_manifest",
+        "route_package"
+      ],
+      "changed": {
+        "joint": [
+          "c84fddda7de51c0773b0e2dfd40d693082a56a687c95a8348eab9083ac55e6f8",
+          "b1737f8d5eee2d4e708c663eaf41779ff44cb9ac8b8f0675ba9d0f0bb7105300"
+        ],
+        "corridor_receipts": [
+          "595c732bfdb3549ae6dddd4d1f8742ee58b39639b62f9045dd910fdb3a5159df",
+          "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096"
+        ]
+      }
+    },
+    "联跑固定结果_v1.json": {
+      "matched": [
+        "joint",
+        "route_check",
+        "short_route",
+        "route_task",
+        "navigation",
+        "synthetic_control",
+        "capture_manifest",
+        "route_package"
+      ],
+      "changed": {
+        "corridor_receipts": [
+          "595c732bfdb3549ae6dddd4d1f8742ee58b39639b62f9045dd910fdb3a5159df",
+          "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096"
+        ]
+      }
+    },
+    "联跑当前版_v2.json": {
+      "matched": [
+        "joint",
+        "corridor_receipts",
+        "route_check",
+        "short_route",
+        "route_task",
+        "navigation",
+        "synthetic_control",
+        "capture_manifest",
+        "route_package"
+      ],
+      "changed": {}
+    }
+  }
+}

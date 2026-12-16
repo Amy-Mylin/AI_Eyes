@@ -1,0 +1,58 @@
+{
+  "local_start": "2026-12-15T22:15:37.774+08:00",
+  "local_end": "2026-12-15T22:15:38.983+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "directory": "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749",
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "sha256": "1819b55746a8be984cc25eaf3b2af354c05191604696114c78b2aa357e35b3ad",
+    "rc": 0,
+    "result": {
+      "ready": false,
+      "prepare_ok": true,
+      "needs_acl": true,
+      "allowed": {
+        "fuser": true,
+        "grant": true,
+        "restore": true
+      },
+      "static": {
+        "checks": {
+          "host": true,
+          "private": true,
+          "locks": true,
+          "original_sdk": true,
+          "executable": true,
+          "unused": true,
+          "camera_node": false
+        },
+        "target": {
+          "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+          "port": "2-1",
+          "bus": 2,
+          "address": 2,
+          "port_inode": 38258,
+          "node": "/dev/bus/usb/002/002",
+          "node_inode": 174,
+          "rdev": 48513,
+          "uid": 0,
+          "gid": 0,
+          "mode": 436
+        },
+        "error": null,
+        "static_ok": false,
+        "sdk_loaded": false,
+        "streams_started": 0
+      },
+      "streams_started": 0,
+      "same_enumeration": true,
+      "new_enumeration": false,
+      "applied_acl": false
+    },
+    "stderr": "",
+    "run_exists": false,
+    "baseline_sha256": "16c2395df32842555670419030b6497a45e1f99e9b47d2374768a13541b3c60d",
+    "binary_sha256": "152d06eeb3bec05a435f2a4514c528240c1633eb2df0ae4498e9c003ce82d01f"
+  },
+  "stderr": ""
+}

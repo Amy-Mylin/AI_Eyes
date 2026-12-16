@@ -1,0 +1,18 @@
+{
+  "path": "data\\videos\\dev_stability_playlist.mp4",
+  "sessions": [
+    "-5OCPnbrwJdu3jH70ieU7pUiFsOJQoeG",
+    "-PqSDmiEe2pXjmYHgxh4YEBsj0T5LU10",
+    "0xCqEk5hjEvrygxu26MZkieSv45D_gaJ",
+    "1rL8RTbI4jPqRkavZxrQbbM26iRfSLAH"
+  ],
+  "fps": 15,
+  "frames": 240,
+  "duration_seconds": 16,
+  "hard_cuts_seconds": [
+    4,
+    8,
+    12
+  ],
+  "scope": "4 independent real outdoor clips; repeated only for pipeline stability, not one continuous walk"
+}

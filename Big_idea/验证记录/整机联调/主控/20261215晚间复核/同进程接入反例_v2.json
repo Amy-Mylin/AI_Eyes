@@ -1,0 +1,19 @@
+{
+  "camera_started": false,
+  "mock_only": true,
+  "package": "eed0ebf3b0b631066e5ff69dbb5e70087554569339643cf4ba0656c8f9da13f0",
+  "entry": "290b04c8c1c82c0b91878aa017c2ea9c38aab8faaf67950a9f77b0e2c5d6dcca",
+  "shadow": "8b5c71a9343abc83c15966667b4c67834c3026b29203291711a3ccd1f6d74aad",
+  "spawn_transport": "PicklingError import of module 'b1_observe' failed",
+  "fake_completion_accepted": true,
+  "pushes_before_any_clear_after_complete": [
+    [
+      "shadow_old",
+      48480
+    ],
+    [
+      "shadow_new",
+      48480
+    ]
+  ]
+}

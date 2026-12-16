@@ -1,0 +1,22 @@
+{
+  "b1": "440dc792dce13afa4f80edb0afd956a45e27a330fce910d507e71b5b77367316",
+  "b2": "d6654ee52a8a775a041859020675f68522bbe3fe32c4dce9ecc0e2789457e326",
+  "sha_checked": true,
+  "isolated_preflight": "preflight_only",
+  "worker": "passed_spawn_no_device",
+  "simulated_failure_cases": {
+    "status": "passed",
+    "withdraw_push_before": 2,
+    "withdraw_push_after": 2,
+    "poll_enter_ns": 1433000000,
+    "poll_return_ns": 1488000000,
+    "poll_completion_accepted": false,
+    "b1_failed_status": "device_numeric_observation_failed",
+    "b1_summary_preserved": true,
+    "hardware_state": null,
+    "output_authorized": false,
+    "live_actionable": false,
+    "movement_permission": false
+  },
+  "real_hardware": false
+}

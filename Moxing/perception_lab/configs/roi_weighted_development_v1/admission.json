@@ -1,0 +1,707 @@
+{
+  "purpose": "development_pilot",
+  "taxonomy": {
+    "version": "pilot-v0.2",
+    "ignore_id": 255,
+    "allowed_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      255
+    ],
+    "classes": [
+      {
+        "id": 0,
+        "name": "步行硬质表面候选",
+        "rgb": [
+          244,
+          190,
+          70
+        ]
+      },
+      {
+        "id": 1,
+        "name": "车行道路",
+        "rgb": [
+          128,
+          100,
+          160
+        ]
+      },
+      {
+        "id": 2,
+        "name": "自然地面",
+        "rgb": [
+          155,
+          120,
+          70
+        ]
+      },
+      {
+        "id": 3,
+        "name": "台阶结构",
+        "rgb": [
+          240,
+          100,
+          50
+        ]
+      },
+      {
+        "id": 4,
+        "name": "路沿或地面突变边缘候选",
+        "rgb": [
+          250,
+          220,
+          20
+        ]
+      },
+      {
+        "id": 5,
+        "name": "静态实体",
+        "rgb": [
+          50,
+          155,
+          215
+        ]
+      },
+      {
+        "id": 6,
+        "name": "人",
+        "rgb": [
+          225,
+          65,
+          90
+        ]
+      },
+      {
+        "id": 7,
+        "name": "车辆",
+        "rgb": [
+          70,
+          80,
+          190
+        ]
+      },
+      {
+        "id": 8,
+        "name": "植被物体",
+        "rgb": [
+          70,
+          155,
+          80
+        ]
+      },
+      {
+        "id": 9,
+        "name": "其他明确背景",
+        "rgb": [
+          145,
+          195,
+          220
+        ]
+      }
+    ]
+  },
+  "initialization": {
+    "path": "models/yolo26n-sem.pt",
+    "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+    "license": "AGPL-3.0",
+    "license_version": "3.0",
+    "scope": "本地研究与工程链路检查；未核产品分发许可边界"
+  },
+  "items": [
+    {
+      "id": "X01",
+      "split": "val",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X01.png",
+      "source": "data\\xiamen_extra\\images\\01_binlang_road_sidewalk.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X01.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X01.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e",
+        "mask": "ac36c20ecb985a8c08cdb02f012423df25e801cfbdb056e4a46685fa56fdf425",
+        "annotation": "61131069e35a3c8de56b380fc344af13ada622e676ec250d5ce86cf8ccc59283",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "abd42de7d82c1c87ac79648940b27c60b4656721651bb227a05846ba7f393e82",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X08",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X08.png",
+      "source": "data\\xiamen_extra\\images\\08_railway_culture_park_walkway.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X08.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X08.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "8d1cbf5ce4f04c678da1902473e85cb32e06cb29d00fe2b901cc2a579bbde356",
+        "mask": "622a12952bb9b2d88e5e015fbe3a56f086c7654e6470d697b91edb3de9ad7aab",
+        "annotation": "1f63abdd279ecd9e17d65c12c654176b3d54caff5107c10df285f8450de60b89",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "6df12b35840d8165b9c43d22e836d59623db232b1a3a90e26f2f96e084b10892",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X17",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X17.png",
+      "source": "data\\xiamen_screening_v1\\images\\C008_official2560.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X17.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X17.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "9e51b88b605d1199f2ffcd9a8bfe9c8489fbc90333f3cc8d5951bc4487d6e2ee",
+        "mask": "6de562166648c37bde8a551d2228876a8f734b2e3bb14bacf69e9afeeb15aab8",
+        "annotation": "58dc5311125cd3bb549b5e0ccced2229120453961eb90c938d6675170ffb4c85",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "88c49dfc62395e031af6294e70f7f479b8b7d59c4df104b669cc68b91449c807",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X22",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X22.png",
+      "source": "data\\xiamen_screening_v1\\images\\C029_official2560.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X22.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X22.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "ec46a7c2d3e63bfd6245d9b76fdc7a7598482d50b479ebd470ce56aad2d5378a",
+        "mask": "e3e578b9081f238f9c76fcd4f1ae4f995c77e9184e425845f0e921a0987f3060",
+        "annotation": "351f6176afe4eab51e1c7749e6c49d814d1f9c4f23b06213a761f934e6bea031",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "ec1850b41438688754de5453ee3a29825fa584886e04c85e68fa3a66c84d4937",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X04",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X04.png",
+      "source": "data\\xiamen_extra\\images\\04_wutong_street_parked_cars.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X04.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X04.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "8e0fd839ce160ba7f8c73f6d66bc6c308bfd9ce87a4d42d193318eb3e41d82f7",
+        "mask": "4eeb72041069a13cd00a5d3de64a4bdfdc364d0527343c611c614576a9adaa15",
+        "annotation": "cdcb42440698753be91071b5a6befa736e3c40dc2712d0654cef73e235108622",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "59901e3ab9e2f58848b45ee51a8b95d26973ef7376d3ea1b7e060a68cb769206",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X05",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X05.png",
+      "source": "data\\xiamen_extra\\images\\05_longtou_road_storefront_glass.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X05.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X05.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "fa8ac7c5cd0c76d7eddd170fc4ebff1a63daf69898c89b44dc4a499b48f43e9d",
+        "mask": "6aaeb1fff3ac1ddf01065de224a00c97dd0afe4ae106dca61f338eea62981a1d",
+        "annotation": "c720ee70046684075a84527ed481adc0bfdf14e3bea9f97d99b2b33ae3bcc5d0",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "2f52062e2e390c8dfcfcea457993865f925762125ed63bcd0dbbc46fc4a8fe18",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X06",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X06.png",
+      "source": "data\\xiamen_extra\\images\\06_zhongshan_road_pedestrian_day.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X06.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X06.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "ae9863424b0fd23896064dda4f56044d3d0be8c96c8d6d76651f641d3858564a",
+        "mask": "9b2d4684e6032504c6378ac499888dec1a8f4ad9a38cc1f3e5f3da1ab4a5dab1",
+        "annotation": "8c1f5d3438da958b0f6a9c9b5ac9944512c73eb250643d4486fd20d654cf238e",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "9e74a751a9127e6e38553d871a0bb63a18cfd10a4ba694cf53a9859498b33668",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X07",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X07.png",
+      "source": "data\\xiamen_extra\\images\\07_gulangyu_east_crowd.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X07.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X07.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "1474369fd09efb51f36d776331d2d97d9e645c839f91f83406c1deca4369016c",
+        "mask": "0e82769d35021b5a6b60c4682e21ff710356f873a1778b9a679a079c72517015",
+        "annotation": "8f36283188ba29b67d0838dc51665bfa860482aafa082a27135c11122aad29de",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "28109a8a41ccded0e949aebd38fdba60cfa25e3509229a842f53e089ced667ed",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X13",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X13.png",
+      "source": "data\\xiamen_extra\\images\\13_xiahe_road_under_brt.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X13.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X13.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "426ceaefe4ecb41cca71f8796a1a64f2a3083a604a46f982deb1ecb9f22b4f67",
+        "mask": "524552226cb2c0a88487807aeeed51dc46fd8419154c63f9c8905893b088a60d",
+        "annotation": "f3ee40b58cbeef40771e9959161e3d5df7c5c4f3b2eb8c850e54f077fabeb58c",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "dc12d5138371ab1f3b8f32087f47fa18d1ee9fea6e6eb31cfc5ce22586211628",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "X14",
+      "split": "val",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X14.png",
+      "source": "data\\xiamen_extra\\images\\14_lujiang_road_promenade.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X14.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X14.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f",
+        "mask": "a69b786a12a56c78b38ec1d2456dbedb0fcc89e18a7a2f57f445bd9eeee111a0",
+        "annotation": "20df120670179e0adf0cd9a00d24c94b2467ad22605bcd1073843b814b1cf1fa",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "3be2d5d91eea5558bdcd3c467f1d4d2a8692f55b57b388d68d3c2844a93b80a9",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C01",
+      "candidate_id": "C01O_V004_f000754",
+      "split": "train",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C01.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V004_f000754.png",
+      "mask": "data/campus_annotation_pilot_v1/masks/C01.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C01.json",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "approval_record_sha256": "dccab245683565e975536de4ec20fc2becaac547a9500095eb1e7f7b69251b88",
+      "binding": {
+        "image": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "mask": "78e006948ee9f9b787ffa499c1cde00d8097ba1d4d5b1480cadb1b9db83d9d9d",
+        "annotation": "d48183489610f412dfae59f7d80c1a4388967dd2c5f43fabb2ed34fa3deadfc5",
+        "schema": "dbd57eefc2ab0a073143a24f52d7e5d93cadf27aee5933742da1cb9d7c8d13d6",
+        "source": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C02",
+      "candidate_id": "C01O_V006_f001576",
+      "split": "train",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C02.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V006_f001576.png",
+      "mask": "data/campus_annotation_pilot_v1/masks/C02.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C02.json",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "approval_record_sha256": "dccab245683565e975536de4ec20fc2becaac547a9500095eb1e7f7b69251b88",
+      "binding": {
+        "image": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "mask": "fa5c0111380408f4eb575d3bbb68234760775ff4b1219dd6d8b328f85598826a",
+        "annotation": "6c1af3cd8e00dc7af49780103393ca2ac932a82ccb2f67626b0f1736e70019b4",
+        "schema": "dbd57eefc2ab0a073143a24f52d7e5d93cadf27aee5933742da1cb9d7c8d13d6",
+        "source": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C03",
+      "candidate_id": "C01O_V001_f001696",
+      "split": "train",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C03.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V001_f001696.png",
+      "mask": "data/campus_annotation_pilot_v1/masks/C03.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C03.json",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "approval_record_sha256": "dccab245683565e975536de4ec20fc2becaac547a9500095eb1e7f7b69251b88",
+      "binding": {
+        "image": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "mask": "349f8082a487614222fbacd7d91a6a504531ef1eae5dfaac99b1d9ee0bd7d68c",
+        "annotation": "aaad507b7400b5571d4be364090cefc6170be8950d38d691ec81173981b2b8a2",
+        "schema": "dbd57eefc2ab0a073143a24f52d7e5d93cadf27aee5933742da1cb9d7c8d13d6",
+        "source": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C04",
+      "candidate_id": "C01O_V009_cvf000006",
+      "split": "train",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C04.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V009_cvf000006.png",
+      "mask": "data/campus_annotation_pilot_v1/masks/C04.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C04.json",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "approval_record_sha256": "dccab245683565e975536de4ec20fc2becaac547a9500095eb1e7f7b69251b88",
+      "binding": {
+        "image": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "mask": "7654994deba17d5fd62ce416f7ac83e372a88b5653e00ab8f852c7e436599c0f",
+        "annotation": "4d3e4897ac60f261e5319b412d4c6d8ace3e1fcf87c2e38b727725405c675e58",
+        "schema": "dbd57eefc2ab0a073143a24f52d7e5d93cadf27aee5933742da1cb9d7c8d13d6",
+        "source": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C05",
+      "candidate_id": "C01O_V002_f001050",
+      "split": "train",
+      "image": "data/campus_annotation_batch2_v1/working_images/C05.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V002_f001050.png",
+      "mask": "data/campus_annotation_batch2_v1/masks/C05.png",
+      "annotation": "data/campus_annotation_batch2_v1/annotations/C05.json",
+      "schema": "data/campus_annotation_batch2_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053",
+        "mask": "5037a5533a911dd8233155139cd6797779778b46a4a50eb402b245929e1c76cd",
+        "annotation": "3b1c483a7646265ecad573672fb44704c262e0974592ac76f0c73bc0d0d1e2e4",
+        "schema": "9eb09b9b8a4633f3cb5f944912c5e2d55d0f50ea91994072ea99b29b48bf7d45",
+        "source": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C06",
+      "candidate_id": "C01O_V003_f000978",
+      "split": "train",
+      "image": "data/campus_annotation_batch2_v1/working_images/C06.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V003_f000978.png",
+      "mask": "data/campus_annotation_batch2_v1/masks/C06.png",
+      "annotation": "data/campus_annotation_batch2_v1/annotations/C06.json",
+      "schema": "data/campus_annotation_batch2_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "8e9092593589df3dfae1100b0afe74246105e9df15cfa68475a323ac7710b69d",
+        "mask": "6d3d07a803aa879d7630f092cb86804091fc5189e91e3019422c47b03a69132c",
+        "annotation": "53512709db24502aedf62d9790e05d438be3af72f1348b2439ab04ea5ecedfbe",
+        "schema": "9eb09b9b8a4633f3cb5f944912c5e2d55d0f50ea91994072ea99b29b48bf7d45",
+        "source": "8e9092593589df3dfae1100b0afe74246105e9df15cfa68475a323ac7710b69d",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C07",
+      "candidate_id": "C01O_V005_f000437",
+      "split": "train",
+      "image": "data/campus_annotation_batch2_v1/working_images/C07.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V005_f000437.png",
+      "mask": "data/campus_annotation_batch2_v1/masks/C07.png",
+      "annotation": "data/campus_annotation_batch2_v1/annotations/C07.json",
+      "schema": "data/campus_annotation_batch2_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "ba36180db8705f90004d6c9b647fe2daf15e8e64663655b3fd84fcfd3cc436b6",
+        "mask": "8b05665e48f21de2fc4923295539ca2284570fe02da8d98cf0033ddbe957153d",
+        "annotation": "3b1ac75a4bc9b448f2be1a035101c604a7714a53c1110d48c495ecadadf32059",
+        "schema": "9eb09b9b8a4633f3cb5f944912c5e2d55d0f50ea91994072ea99b29b48bf7d45",
+        "source": "ba36180db8705f90004d6c9b647fe2daf15e8e64663655b3fd84fcfd3cc436b6",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C10",
+      "candidate_id": "C01O_V010_cvf000006",
+      "split": "train",
+      "image": "data/campus_annotation_batch2_v1/working_images/C10.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V010_cvf000006.png",
+      "mask": "data/campus_annotation_batch2_v1/masks/C10.png",
+      "annotation": "data/campus_annotation_batch2_v1/annotations/C10.json",
+      "schema": "data/campus_annotation_batch2_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "994b3965f2d9984563738398fd3d96236db7bb30f55cfb1e5a1eb856623e4acb",
+        "mask": "12e60a93c3ddf2de671b6528dae2d8b182cdef93a6bfd49bd1d74a04f0c34d42",
+        "annotation": "b729bc3fe1363e995ca45f4532ef792d13889abf744b54fefd678ff04331bdb4",
+        "schema": "9eb09b9b8a4633f3cb5f944912c5e2d55d0f50ea91994072ea99b29b48bf7d45",
+        "source": "994b3965f2d9984563738398fd3d96236db7bb30f55cfb1e5a1eb856623e4acb",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C11",
+      "candidate_id": "C01O_V003_f001950",
+      "split": "train",
+      "image": "data/campus_annotation_batch3_v1/working_images/C11.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V003_f001950.png",
+      "mask": "data/campus_annotation_batch3_v1/masks/C11.png",
+      "annotation": "data/campus_annotation_batch3_v1/annotations/C11.json",
+      "schema": "data/campus_annotation_batch3_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "2279a2e2e116c480640efe7d906d1e2d2fff3c87029321f937601656f34f272f",
+        "mask": "1497858d84d1104e50e53239237e49dad3acebea32e621cb227284023534ef4e",
+        "annotation": "cf5e785a88b5e128e16eaead274daa8210389b351a0f45f8090bf77c41d07463",
+        "schema": "19304d79d03dee6788a8d69528f68f1cb4f4bcc2b4eed8686290e671a78ae354",
+        "source": "2279a2e2e116c480640efe7d906d1e2d2fff3c87029321f937601656f34f272f",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C12",
+      "candidate_id": "C01O_V001_f002541",
+      "split": "train",
+      "image": "data/campus_annotation_batch3_v1/working_images/C12.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V001_f002541.png",
+      "mask": "data/campus_annotation_batch3_v1/masks/C12.png",
+      "annotation": "data/campus_annotation_batch3_v1/annotations/C12.json",
+      "schema": "data/campus_annotation_batch3_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "63064162a023eeb88098c1f8329b3c6b293e66d75388e2712c394f3e7d9c4fe9",
+        "mask": "880c2194be1614b54b50cf3a178c5b85d5381313ef29e1c1936b2f9f70bd7b7d",
+        "annotation": "edf1793020a13d981f1076459bc5ac78c0c7fd9185aa3443f56f12dd723bfe93",
+        "schema": "19304d79d03dee6788a8d69528f68f1cb4f4bcc2b4eed8686290e671a78ae354",
+        "source": "63064162a023eeb88098c1f8329b3c6b293e66d75388e2712c394f3e7d9c4fe9",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C13",
+      "candidate_id": "C01O_V005_f000651",
+      "split": "train",
+      "image": "data/campus_annotation_batch3_v1/working_images/C13.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V005_f000651.png",
+      "mask": "data/campus_annotation_batch3_v1/masks/C13.png",
+      "annotation": "data/campus_annotation_batch3_v1/annotations/C13.json",
+      "schema": "data/campus_annotation_batch3_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "239a05ce0a5dd0d32d8b4a0f2e92fddfd0e381bcd01099fa3316757b8070c6ea",
+        "mask": "ccf63e943beed6cf84478c5ac46ab8e4c82e1ac840e3ba26fc519353c8561314",
+        "annotation": "8b6eda882fc8062650c448ccf9619045997c9136d90b1317e8ba5db24939013f",
+        "schema": "19304d79d03dee6788a8d69528f68f1cb4f4bcc2b4eed8686290e671a78ae354",
+        "source": "239a05ce0a5dd0d32d8b4a0f2e92fddfd0e381bcd01099fa3316757b8070c6ea",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C14",
+      "candidate_id": "C01O_V006_f001841",
+      "split": "train",
+      "image": "data/campus_annotation_batch3_v1/working_images/C14.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V006_f001841.png",
+      "mask": "data/campus_annotation_batch3_v1/masks/C14.png",
+      "annotation": "data/campus_annotation_batch3_v1/annotations/C14.json",
+      "schema": "data/campus_annotation_batch3_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "da48a24d612cf6ac4fa11ccd7e3e9c092983d7b3976a69e63ec502547670f814",
+        "mask": "c7216590e582ff30ded011ad778ec19012d05f133d50742656c357d55de2a09b",
+        "annotation": "27f2abcc832e51eebc697d31543b9354a18428fb26be4fbc6071ce6425bf8534",
+        "schema": "19304d79d03dee6788a8d69528f68f1cb4f4bcc2b4eed8686290e671a78ae354",
+        "source": "da48a24d612cf6ac4fa11ccd7e3e9c092983d7b3976a69e63ec502547670f814",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C15",
+      "candidate_id": "C01O_V001_f001273",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C15.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V001_f001273.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C15.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C15.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "5f0d29a45ef4bcd9a79ae09a3c5a0a05687d98977420626bd5569606b906cbc9",
+        "mask": "722e2fb2490487ee6b01c5032f889265b9594716ecc62fc195c3985cc03cc244",
+        "annotation": "b8e77fc31e570188c317ff2057c7e99783f0d0ee46835c74dc9b900629aad114",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "5f0d29a45ef4bcd9a79ae09a3c5a0a05687d98977420626bd5569606b906cbc9",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C16",
+      "candidate_id": "C01O_V001_f003386",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C16.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V001_f003386.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C16.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C16.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "676c827d3b5d5ae44146e47ca3c80911031145e3707fb75b60316de541cf8069",
+        "mask": "32d9d0d6e8241ea6b95cafc2e04a70d93eddfd88a87007f95764f5e8c6d3b4c5",
+        "annotation": "aa8e739e7aee4d3727cecee11825bc689116774a2435edd68ae15e7b98c9d907",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "676c827d3b5d5ae44146e47ca3c80911031145e3707fb75b60316de541cf8069",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C17",
+      "candidate_id": "C01O_V002_f000006",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C17.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V002_f000006.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C17.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C17.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210",
+        "mask": "856ba9603efde19a45317467330759169035b623e5faf0dfff5c28e2ace27c44",
+        "annotation": "9dfa095b2721d29772f1863479536aa7e31b7030fd85009980688c5ef4d9eb52",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C18",
+      "candidate_id": "C01O_V006_f000006",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C18.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V006_f000006.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C18.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C18.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "2fedec7223360e2f59beda8f8910ae833fae7d66d4aecbb68265864775396d09",
+        "mask": "1cc7d5ec9db2f69b598243a3f11a95b2e85cbfc7596aca821a3b6b84d7d069b3",
+        "annotation": "3655a4273a8c0e166a3182fa9fd0e6af3567fa2206dbf49d5234013296971506",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "2fedec7223360e2f59beda8f8910ae833fae7d66d4aecbb68265864775396d09",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C19",
+      "candidate_id": "C01O_V005_f001727",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C19.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V005_f001727.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C19.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C19.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "bb9a1fe5900d4afda75aa4aebe9af56048b18d8a9a454470b8b1ef7156cff5bb",
+        "mask": "25986d1e77396f10f5b97c9820195af4aa78c36d18588f21b702c121282a2775",
+        "annotation": "b029da4b28fe29dda3680f3dd5d093cd5f5598c0097f243cb664696c4e216ef8",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "bb9a1fe5900d4afda75aa4aebe9af56048b18d8a9a454470b8b1ef7156cff5bb",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    },
+    {
+      "id": "C20",
+      "candidate_id": "C01O_V008_cvf000006",
+      "split": "train",
+      "image": "data/campus_annotation_batch4_v1/working_images/C20.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V008_cvf000006.png",
+      "mask": "data/campus_annotation_batch4_v1/masks/C20.png",
+      "annotation": "data/campus_annotation_batch4_v1/annotations/C20.json",
+      "schema": "data/campus_annotation_batch4_v1/label_schema_draft.json",
+      "provenance": "configs/development_pilot_v1/source_groups.json",
+      "approval_record": "results/campus_annotation_review_v1/human_review_primary14_20261102.json",
+      "approval_record_sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd",
+      "binding": {
+        "image": "e130ffc0707df78abccdcd18f9fe4815bbb2408240342697125b1716cb368603",
+        "mask": "32c521f9a095c90676f81c1f20a24127f41c982ca6c9db2c9cad0501f18695a9",
+        "annotation": "909e4129d54f2e50b757b8a7aa1aa8304388424cfd4c9c4dd9c710e0dfe19281",
+        "schema": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60",
+        "source": "e130ffc0707df78abccdcd18f9fe4815bbb2408240342697125b1716cb368603",
+        "provenance": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+      }
+    }
+  ],
+  "training_contract": {
+    "path": "configs\\development_pilot_v1\\contract.json",
+    "sha256": "d818a4850b82f7d87e410e3c17f57ada5a14426690aecdbec6db365444a806f5"
+  },
+  "representative_coverage_verified": false,
+  "new_independent_test": false,
+  "scope": "26train + 原X01/X14 seen开发留出2，finaltest0"
+}

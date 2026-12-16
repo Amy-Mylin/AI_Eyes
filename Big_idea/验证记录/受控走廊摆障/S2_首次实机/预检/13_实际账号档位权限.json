@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:19:57.529+08:00",
+  "end": "2026-12-15T16:20:00.233+08:00",
+  "returncode": 1,
+  "stdout": "sdk 2.58.1 /home/mylin/Desktop/Eyes/corridor/s2_20261215_04d06ba10cf6/sdk/pyrealsense2.so\n",
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 8, in <module>\nRuntimeError: failed to set power state\n"
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "software_candidates_against_existing_side_timecode",
+  "input_sha256": "6f7ffa89b83e97ea46ba58239be5f83479e1297dd4c05dd145407609362fa9a3",
+  "hardware_heard": null,
+  "events": [
+    {
+      "leg": "mark_c->mark_b",
+      "side_phase_sensor_ns": 1795835864306020608,
+      "side_phase_kind": "turn",
+      "solo_preview_lead": 1.499,
+      "concurrent_preview_lead": 1.435911142,
+      "concurrent_confirm_after": 1.5165127
+    },
+    {
+      "leg": "mark_b->mark_a",
+      "side_phase_sensor_ns": 1795835871956020608,
+      "side_phase_kind": "turn",
+      "solo_preview_lead": 0.616,
+      "concurrent_preview_lead": 0.53298686,
+      "concurrent_confirm_after": 3.227899216
+    },
+    {
+      "leg": "mark_a->mark_b",
+      "side_phase_sensor_ns": 1795835881206020608,
+      "side_phase_kind": "still",
+      "solo_preview_lead": 1.111,
+      "concurrent_preview_lead": 1.039861677,
+      "concurrent_confirm_after": 1.805216561
+    }
+  ]
+}

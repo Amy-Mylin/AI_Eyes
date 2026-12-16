@@ -1,0 +1,46 @@
+{
+  "local_start": "2026-12-15T22:09:23.790+08:00",
+  "local_end": "2026-12-15T22:09:35.704+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "directory": "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749",
+    "compile_rc": 0,
+    "warning_or_error": "2.58.1/include/librealsense2/hpp/rs_device.hpp:1106:48: note: remove 'std::move' call\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:1106:48: warning: implicitly-declared 'rs2::device::device(const rs2::device&)' is deprecated [-Wdeprecated-copy]\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:150:17: note: because 'rs2::device' has user-provided 'rs2::device& rs2::device::operator=(const rs2::device&)'\n  150 |         device& operator=(const device& dev)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp: In member function 'rs2::device rs2::device_list::back() const':\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:1109:29: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]\n 1109 |             return std::move((*this)[size() - 1]);\n      |                    ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:1109:29: note: remove 'std::move' call\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:1109:29: warning: implicitly-declared 'rs2::device::device(const rs2::device&)' is deprecated [-Wdeprecated-copy]\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:150:17: note: because 'rs2::device' has user-provided 'rs2::device& rs2::device::operator=(const rs2::device&)'\n  150 |         device& operator=(const device& dev)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp: In function 'J options(rs2::device)':\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:159:39: warning: implicitly-declared 'rs2::sensor::sensor(const rs2::sensor&)' is deprecated [-Wdeprecated-copy]\n  159 |     for(auto sensor:dev.query_sensors()){\n      |                                       ^\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_sensor.hpp:342:17: note: because 'rs2::sensor' has user-provided 'rs2::sensor& rs2::sensor::operator=(const rs2::sensor&)'\n  342 |         sensor& operator=(const sensor& other)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp: In function 'int main(int, char**)':\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:195:38: warning: implicitly-declared 'rs2::sensor::sensor(const rs2::sensor&)' is deprecated [-Wdeprecated-copy]\n  195 |         for(auto s:dev.query_sensors()){\n      |                                      ^\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_sensor.hpp:342:17: note: because 'rs2::sensor' has user-provided 'rs2::sensor& rs2::sensor::operator=(const rs2::sensor&)'\n  342 |         sensor& operator=(const sensor& other)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:209:33: warning: implicitly-declared 'rs2::device::device(const rs2::device&)' is deprecated [-Wdeprecated-copy]\n  209 |         result[\"before\"]=options(dev);\n      |                          ~~~~~~~^~~~~\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:150:17: note: because 'rs2::device' has user-provided 'rs2::device& rs2::device::operator=(const rs2::device&)'\n  150 |         device& operator=(const device& dev)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:157:30: note:   initializing argument 1 of 'J options(rs2::device)'\n  157 | static J options(rs2::device dev){\n      |                  ~~~~~~~~~~~~^~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:273:63: warning: implicitly-declared 'rs2::device::device(const rs2::device&)' is deprecated [-Wdeprecated-copy]\n  273 |         if(result[\"same_device\"]==true)result[\"after\"]=options(dev);\n      |                                                        ~~~~~~~^~~~~\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include/librealsense2/hpp/rs_device.hpp:150:17: note: because 'rs2::device' has user-provided 'rs2::device& rs2::device::operator=(const rs2::device&)'\n  150 |         device& operator=(const device& dev)\n      |                 ^~~~~~~~\n/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp:157:30: note:   initializing argument 1 of 'J options(rs2::device)'\n  157 | static J options(rs2::device dev){\n      |                  ~~~~~~~~~~~~^~~\n",
+    "source": {
+      "imu_once.cpp": "966c6dc9e2dd397e603921973d8ed063e97fce69b042b79f66075455fbdac199",
+      "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6"
+    },
+    "original_lib": "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1",
+    "library_sha256": "7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd",
+    "compiler": "13.3.0",
+    "command": [
+      "/usr/bin/g++",
+      "-std=c++17",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include",
+      "-I",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/third-party/json/include",
+      "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once.cpp",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1",
+      "-Wl,-rpath,/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release",
+      "-ldl",
+      "-pthread",
+      "-o",
+      "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/imu_once"
+    ],
+    "binary_sha256": "152d06eeb3bec05a435f2a4514c528240c1633eb2df0ae4498e9c003ce82d01f",
+    "bytes": 345632,
+    "elf_machine": [],
+    "linked_sdk": "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58",
+    "resolved_sdk": "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1",
+    "dynamic": [
+      "0x0000000000000001 (NEEDED)             共享库：[librealsense2.so.2.58]",
+      "0x000000000000001d (RUNPATH)            Library runpath: [/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release]"
+    ],
+    "run_dir_exists": false
+  },
+  "stderr": ""
+}

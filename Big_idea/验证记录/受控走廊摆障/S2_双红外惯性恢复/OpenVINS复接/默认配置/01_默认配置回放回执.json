@@ -1,0 +1,22 @@
+{
+  "local_start": "2026-12-15T22:48:24.262+08:00",
+  "local_end": "2026-12-15T22:48:25.144+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "code": 1,
+    "elapsed_s": 0.078632753,
+    "source_sha256": "984644635577241915a5276518f598ecf9d9e57c62ae148e6a946dc2ce8991b3",
+    "launch": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_replay_default.py",
+      "--output",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2_default"
+    ],
+    "stdout": "{\"scope\": \"archived_B2_Orin_paced_replay\", \"config_mode\": \"current_device_config_make_default\", \"hardware_started\": false, \"failure\": \"RuntimeError: existing_replay_fingerprint\", \"elapsed_s\": 0.001486781}\n",
+    "stderr": "",
+    "output": "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2_default"
+  },
+  "stderr": ""
+}

@@ -1,0 +1,2568 @@
+{
+  "mode": "offline_native_fixture",
+  "actual_sdk_loaded": false,
+  "static": {
+    "checks": {
+      "host": false,
+      "private": false,
+      "locks": false,
+      "original_sdk": false,
+      "executable": false,
+      "unused": true,
+      "camera_node": false
+    },
+    "target": null,
+    "error": null,
+    "static_ok": false,
+    "sdk_loaded": false,
+    "streams_started": 0
+  },
+  "cases": {
+    "normal": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": true,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": true,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "zero": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        },
+        "accel": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        }
+      },
+      "anomalies": {
+        "accel_no_callback": 1500000000,
+        "accel_no_global_sample": 1500000000,
+        "gyro_no_callback": 1500000000,
+        "gyro_no_global_sample": 1500000000
+      },
+      "application_entries": 0,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": false,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "single": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        },
+        "accel": {
+          "application_entries": 1,
+          "rows": 1,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "source_hz": null,
+              "max_gap_ms": null,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": 9980.0,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        }
+      },
+      "anomalies": {
+        "accel_callback_gap": 1041000000,
+        "accel_global_gap": 1041000000,
+        "gyro_no_callback": 1500000000,
+        "gyro_no_global_sample": 1500000000
+      },
+      "application_entries": 1,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": false,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "single_stream": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "gyro_no_callback": 1500000000,
+        "gyro_no_global_sample": 1500000000
+      },
+      "application_entries": 2495,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": false,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "short_burst": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 60,
+          "rows": 60,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 60,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                1315000000,
+                64,
+                1315.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            1315000000,
+            64,
+            1315.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 9685.0,
+          "post_start_span_ns": 295000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 75,
+          "rows": 75,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 75,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                1316000000,
+                80,
+                1316.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            1316000000,
+            80,
+            1316.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 9684.0,
+          "post_start_span_ns": 296000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_callback_gap": 1337000000,
+        "accel_global_gap": 1337000000,
+        "gyro_callback_gap": 1336000000,
+        "gyro_global_gap": 1336000000
+      },
+      "application_entries": 135,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "delayed": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1870,
+          "rows": 1870,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1650000000,
+              "frame": 131,
+              "sensor_ms": 1650.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1870,
+              "first": [
+                1650000000,
+                131,
+                1650.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 650000000,
+          "first_global_delay_ns": 650000000,
+          "startup_ok": false,
+          "first": [
+            1650000000,
+            131,
+            1650.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9345000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2337,
+          "rows": 2337,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1652000000,
+              "frame": 164,
+              "sensor_ms": 1652.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2337,
+              "first": [
+                1652000000,
+                164,
+                1652.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 652000000,
+          "first_global_delay_ns": 652000000,
+          "startup_ok": false,
+          "first": [
+            1652000000,
+            164,
+            1652.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9344000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_no_callback": 1500000000,
+        "accel_no_global_sample": 1500000000,
+        "gyro_no_callback": 1500000000,
+        "gyro_no_global_sample": 1500000000
+      },
+      "application_entries": 4207,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "startup_boundary": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1900,
+          "rows": 1900,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1500000000,
+              "frame": 101,
+              "sensor_ms": 1500.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1900,
+              "first": [
+                1500000000,
+                101,
+                1500.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 500000000,
+          "first_global_delay_ns": 500000000,
+          "startup_ok": false,
+          "first": [
+            1500000000,
+            101,
+            1500.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9495000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2375,
+          "rows": 2375,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1500000000,
+              "frame": 126,
+              "sensor_ms": 1500.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2375,
+              "first": [
+                1500000000,
+                126,
+                1500.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 500000000,
+          "first_global_delay_ns": 500000000,
+          "startup_ok": false,
+          "first": [
+            1500000000,
+            126,
+            1500.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9496000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_no_callback": 1500000000,
+        "accel_no_global_sample": 1500000000,
+        "gyro_no_callback": 1500000000,
+        "gyro_no_global_sample": 1500000000
+      },
+      "application_entries": 4275,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "clock_switch": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time",
+        "Hardware Clock"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time",
+            "Hardware Clock"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Hardware Clock"
+            },
+            {
+              "host_ns": 1650000000,
+              "frame": 131,
+              "sensor_ms": 1650.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Hardware Clock",
+              "count": 126,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Hardware Clock"
+              ],
+              "last": [
+                1645000000,
+                130,
+                1645.0,
+                "Hardware Clock"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            },
+            {
+              "domain": "Global Time",
+              "count": 1870,
+              "first": [
+                1650000000,
+                131,
+                1650.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 650000000,
+          "startup_ok": false,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Hardware Clock"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": null,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time",
+            "Hardware Clock"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Hardware Clock"
+            },
+            {
+              "host_ns": 1652000000,
+              "frame": 164,
+              "sensor_ms": 1652.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Hardware Clock",
+              "count": 158,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Hardware Clock"
+              ],
+              "last": [
+                1648000000,
+                163,
+                1648.0,
+                "Hardware Clock"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            },
+            {
+              "domain": "Global Time",
+              "count": 2337,
+              "first": [
+                1652000000,
+                164,
+                1652.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 652000000,
+          "startup_ok": false,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Hardware Clock"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": null,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_no_global_sample": 1500000000,
+        "accel_non_global": 1021000000,
+        "gyro_no_global_sample": 1500000000,
+        "gyro_non_global": 1021000000
+      },
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "hardware_only": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Hardware Clock"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Hardware Clock"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Hardware Clock"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Hardware Clock",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Hardware Clock"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Hardware Clock"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Hardware Clock"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Hardware Clock"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Hardware Clock"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Hardware Clock"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Hardware Clock",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Hardware Clock"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Hardware Clock"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Hardware Clock"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Hardware Clock"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_no_global_sample": 1500000000,
+        "accel_non_global": 1021000000,
+        "gyro_no_global_sample": 1500000000,
+        "gyro_non_global": 1021000000
+      },
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "gap_recovery": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1836,
+          "rows": 1836,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1836,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 183.95989974937342,
+              "max_gap_ms": 805.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 183.95989974937342,
+          "host_hz": 183.95989974937342,
+          "max_sensor_gap_ms": 805.0,
+          "max_host_gap_ms": 805.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": true,
+          "frame_missing": 160,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2295,
+          "rows": 2295,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2295,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 229.95188452285484,
+              "max_gap_ms": 804.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 229.95188452285484,
+          "host_hz": 229.95188452285484,
+          "max_sensor_gap_ms": 804.0,
+          "max_host_gap_ms": 804.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 200,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {
+        "accel_callback_gap": 4017000000,
+        "accel_global_gap": 4017000000,
+        "gyro_callback_gap": 4016000000,
+        "gyro_global_gap": 4016000000
+      },
+      "application_entries": 4131,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "clock_reverse": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": null,
+              "max_gap_ms": 25.0,
+              "monotonic": false
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": null,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 25.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": null,
+              "max_gap_ms": 24.0,
+              "monotonic": false
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": null,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 24.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "early_stop": {
+      "reason": "interrupted",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 3026000000,
+        "close_return_ns": 3066000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 3001000000,
+        "stop_return_ns": 3026000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 397,
+          "rows": 397,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 397,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                3000000000,
+                401,
+                3000.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            3000000000,
+            401,
+            3000.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 8000.0,
+          "post_start_span_ns": 1980000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 496,
+          "rows": 496,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 496,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                3000000000,
+                501,
+                3000.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            3000000000,
+            501,
+            3000.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 8000.0,
+          "post_start_span_ns": 1980000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 893,
+      "full_window": false,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "replaced": {
+      "reason": "target_changed",
+      "restored": false,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 3025000000,
+        "close_return_ns": 3065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 3000000000,
+        "stop_return_ns": 3025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 396,
+          "rows": 396,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 396,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                2995000000,
+                400,
+                2995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            2995000000,
+            400,
+            2995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 8005.0,
+          "post_start_span_ns": 1975000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 495,
+          "rows": 495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                2996000000,
+                500,
+                2996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            2996000000,
+            500,
+            2996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 8004.0,
+          "post_start_span_ns": 1976000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 891,
+      "full_window": false,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "startup_sample": {
+      "reason": "limit",
+      "restored": true,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2496,
+          "rows": 2496,
+          "during_start": 1,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1000000000,
+              "frame": 0,
+              "sensor_ms": 1000.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2496,
+              "first": [
+                1000000000,
+                0,
+                1000.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 249.5998399359744,
+              "max_gap_ms": 20.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 0,
+          "first_global_delay_ns": 0,
+          "startup_ok": true,
+          "first": [
+            1000000000,
+            0,
+            1000.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 249.5998399359744,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 20.0,
+          "max_host_gap_ms": 20.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 5,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 4492,
+      "full_window": true,
+      "continuous_pair": true,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": true,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "option_change": {
+      "reason": "limit",
+      "restored": false,
+      "returncode": 0,
+      "errors": [],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "start_error": {
+      "reason": "setup_failed",
+      "restored": false,
+      "returncode": 1,
+      "errors": [
+        "start"
+      ],
+      "original_clock_domains": [],
+      "timings": {
+        "close_request_ns": 1025000000,
+        "close_return_ns": 1065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "stop_request_ns": 1000000000,
+        "stop_return_ns": 1025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        },
+        "accel": {
+          "application_entries": 0,
+          "rows": 0,
+          "during_start": 0,
+          "domains": [],
+          "domain_transitions": [],
+          "clock_segments": [],
+          "first_delay_ns": null,
+          "first_global_delay_ns": null,
+          "startup_ok": false,
+          "first": null,
+          "last": null,
+          "source_hz": null,
+          "host_hz": null,
+          "max_sensor_gap_ms": null,
+          "max_host_gap_ms": null,
+          "tail_ms": null,
+          "post_start_span_ns": 0,
+          "clock_ok": false,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": false,
+          "norm_ok": false
+        }
+      },
+      "anomalies": {},
+      "application_entries": 0,
+      "full_window": false,
+      "continuous_pair": false,
+      "stationary_norms_ok": false,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    },
+    "stop_error": {
+      "reason": "limit",
+      "restored": false,
+      "returncode": 1,
+      "errors": [
+        "stop"
+      ],
+      "original_clock_domains": [
+        "Global Time"
+      ],
+      "timings": {
+        "close_request_ns": 11025000000,
+        "close_return_ns": 11065000000,
+        "open_attempt_ns": 1000000000,
+        "open_return_ns": 1000000000,
+        "start_ns": 1000000000,
+        "start_return_ns": 1020000000,
+        "stop_request_ns": 11000000000,
+        "stop_return_ns": 11025000000
+      },
+      "streams": {
+        "gyro": {
+          "application_entries": 1996,
+          "rows": 1996,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 5,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 1996,
+              "first": [
+                1020000000,
+                5,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10995000000,
+                2000,
+                10995.0,
+                "Global Time"
+              ],
+              "source_hz": 200.0,
+              "max_gap_ms": 5.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            5,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10995000000,
+            2000,
+            10995.0,
+            "Global Time"
+          ],
+          "source_hz": 200.0,
+          "host_hz": 200.0,
+          "max_sensor_gap_ms": 5.0,
+          "max_host_gap_ms": 5.0,
+          "tail_ms": 5.0,
+          "post_start_span_ns": 9975000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        },
+        "accel": {
+          "application_entries": 2495,
+          "rows": 2495,
+          "during_start": 0,
+          "domains": [
+            "Global Time"
+          ],
+          "domain_transitions": [
+            {
+              "host_ns": 1020000000,
+              "frame": 6,
+              "sensor_ms": 1020.0,
+              "domain": "Global Time"
+            }
+          ],
+          "clock_segments": [
+            {
+              "domain": "Global Time",
+              "count": 2495,
+              "first": [
+                1020000000,
+                6,
+                1020.0,
+                "Global Time"
+              ],
+              "last": [
+                10996000000,
+                2500,
+                10996.0,
+                "Global Time"
+              ],
+              "source_hz": 250.0,
+              "max_gap_ms": 4.0,
+              "monotonic": true
+            }
+          ],
+          "first_delay_ns": 20000000,
+          "first_global_delay_ns": 20000000,
+          "startup_ok": true,
+          "first": [
+            1020000000,
+            6,
+            1020.0,
+            "Global Time"
+          ],
+          "last": [
+            10996000000,
+            2500,
+            10996.0,
+            "Global Time"
+          ],
+          "source_hz": 250.0,
+          "host_hz": 250.0,
+          "max_sensor_gap_ms": 4.0,
+          "max_host_gap_ms": 4.0,
+          "tail_ms": 4.0,
+          "post_start_span_ns": 9976000000,
+          "clock_ok": true,
+          "frame_missing": 0,
+          "frames_ordered": true,
+          "continuous": true,
+          "norm_ok": true
+        }
+      },
+      "anomalies": {},
+      "application_entries": 4491,
+      "full_window": true,
+      "continuous_pair": false,
+      "stationary_norms_ok": true,
+      "cold_diagnostic_pass": false,
+      "usb_transport_observed": false,
+      "hid_status_observed": false
+    }
+  },
+  "address": {
+    "old": 8,
+    "new": 12,
+    "node_changed": true,
+    "mid_snapshot_rejected": true
+  },
+  "watchdog": {
+    "setup_hung": {
+      "returncode": -9,
+      "exit_checked_ns": 10000000001,
+      "stop_signal_ns": 6100000001,
+      "forced_ns": 10000000001,
+      "supervisor_reason": "setup_timeout"
+    },
+    "start_hung": {
+      "returncode": -9,
+      "exit_checked_ns": 14000000001,
+      "stop_signal_ns": 10100000001,
+      "forced_ns": 14000000001,
+      "supervisor_reason": "watchdog"
+    },
+    "replaced": {
+      "returncode": 0,
+      "exit_checked_ns": 1020000001,
+      "stop_signal_ns": 1000000001,
+      "forced_ns": null,
+      "supervisor_reason": "target_changed"
+    },
+    "user_stop": {
+      "returncode": 0,
+      "exit_checked_ns": 1020000001,
+      "stop_signal_ns": 1000000001,
+      "forced_ns": null,
+      "supervisor_reason": "user_stop"
+    },
+    "exit_delay": {
+      "returncode": -9,
+      "exit_checked_ns": 14000000001,
+      "stop_signal_ns": null,
+      "forced_ns": 14000000001,
+      "supervisor_reason": null
+    }
+  },
+  "compiler": "b11cab522199420e2053f099df944514ba8b5b0acd9a469a41cdee5eed298194",
+  "source": {
+    "imu_once.cpp": "966c6dc9e2dd397e603921973d8ed063e97fce69b042b79f66075455fbdac199",
+    "fixture.hpp": "669b3f4013a78457d1853307f90ac8fcadc2cb38ffac7c6ff32ed17a45370047",
+    "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+    "check_local.py": "9424175648de0b6bc4d0813a526e82f3287b770913b183ef3d7340506eddb017"
+  }
+}

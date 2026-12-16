@@ -1,0 +1,291 @@
+{
+  "evidence": "recordings_separate",
+  "combined": false,
+  "depth_session": "classroom_live_20261115T064209Z_62d5",
+  "motion_session": "V_4ddc13df",
+  "depth": [
+    {
+      "seq": 3430,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3429,
+      "color_frame": 3432
+    },
+    {
+      "seq": 3431,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3430,
+      "color_frame": 3433
+    },
+    {
+      "seq": 3432,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3431,
+      "color_frame": 3434
+    },
+    {
+      "seq": 3433,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3432,
+      "color_frame": 3435
+    },
+    {
+      "seq": 3434,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3433,
+      "color_frame": 3436
+    },
+    {
+      "seq": 3435,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3434,
+      "color_frame": 3437
+    },
+    {
+      "seq": 3436,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3435,
+      "color_frame": 3438
+    },
+    {
+      "seq": 3437,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3436,
+      "color_frame": 3439
+    },
+    {
+      "seq": 3438,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3437,
+      "color_frame": 3440
+    },
+    {
+      "seq": 3439,
+      "status": "blocked",
+      "metres": 1.1760000558570027,
+      "depth_frame": 3438,
+      "color_frame": 3441
+    },
+    {
+      "seq": 3440,
+      "status": "blocked",
+      "metres": 1.1560000549070537,
+      "depth_frame": 3439,
+      "color_frame": 3442
+    },
+    {
+      "seq": 3441,
+      "status": "blocked",
+      "metres": 1.1600000550970435,
+      "depth_frame": 3440,
+      "color_frame": 3443
+    },
+    {
+      "seq": 3442,
+      "status": "blocked",
+      "metres": 1.1540000548120588,
+      "depth_frame": 3441,
+      "color_frame": 3444
+    },
+    {
+      "seq": 3443,
+      "status": "blocked",
+      "metres": 1.1600000550970435,
+      "depth_frame": 3442,
+      "color_frame": 3445
+    },
+    {
+      "seq": 3444,
+      "status": "blocked",
+      "metres": 1.1600000550970435,
+      "depth_frame": 3443,
+      "color_frame": 3446
+    },
+    {
+      "seq": 3445,
+      "status": "blocked",
+      "metres": 1.1430000542895868,
+      "depth_frame": 3444,
+      "color_frame": 3447
+    },
+    {
+      "seq": 3446,
+      "status": "blocked",
+      "metres": 1.152000054717064,
+      "depth_frame": 3445,
+      "color_frame": 3448
+    },
+    {
+      "seq": 3447,
+      "status": "blocked",
+      "metres": 1.139000054099597,
+      "depth_frame": 3446,
+      "color_frame": 3449
+    },
+    {
+      "seq": 3448,
+      "status": "unknown",
+      "metres": null,
+      "depth_frame": 3447,
+      "color_frame": 3450
+    },
+    {
+      "seq": 3449,
+      "status": "blocked",
+      "metres": 1.1470000544795766,
+      "depth_frame": 3448,
+      "color_frame": 3451
+    },
+    {
+      "seq": 3450,
+      "status": "blocked",
+      "metres": 1.1430000542895868,
+      "depth_frame": 3449,
+      "color_frame": 3452
+    },
+    {
+      "seq": 3451,
+      "status": "blocked",
+      "metres": 1.152000054717064,
+      "depth_frame": 3450,
+      "color_frame": 3453
+    },
+    {
+      "seq": 3452,
+      "status": "blocked",
+      "metres": 1.1430000542895868,
+      "depth_frame": 3451,
+      "color_frame": 3454
+    },
+    {
+      "seq": 3453,
+      "status": "blocked",
+      "metres": 1.1560000549070537,
+      "depth_frame": 3452,
+      "color_frame": 3455
+    },
+    {
+      "seq": 3454,
+      "status": "blocked",
+      "metres": 1.1540000548120588,
+      "depth_frame": 3453,
+      "color_frame": 3456
+    },
+    {
+      "seq": 3455,
+      "status": "blocked",
+      "metres": 1.1490000545745715,
+      "depth_frame": 3454,
+      "color_frame": 3457
+    }
+  ],
+  "ir_roundtrip": [
+    "cam0\\0_0.pgm",
+    "cam0\\932_932.pgm",
+    "cam0\\1864_1864.pgm",
+    "cam1\\0_0.pgm",
+    "cam1\\932_932.pgm",
+    "cam1\\1864_1864.pgm"
+  ],
+  "ir_images": 3730,
+  "motion": {
+    "source": "D435i 045322072127",
+    "domain": "Global Time",
+    "startup_skipped": {
+      "cam0": 0,
+      "cam1": 0,
+      "gyro": 0,
+      "accel": 0
+    },
+    "stale_imu_prefix_skipped": {},
+    "arrival_minus_sensor_ms": {
+      "cam0": [
+        -1795848268647.613,
+        -1795848268645.476,
+        -1795848268644.366
+      ],
+      "cam1": [
+        -1795848268646.98,
+        -1795848268644.878,
+        -1795848268643.789
+      ],
+      "gyro": [
+        -1795848268708.541,
+        -1795848268706.402,
+        -1795848268705.26
+      ],
+      "accel": [
+        -1795848268708.536,
+        -1795848268706.404,
+        -1795848268705.264
+      ]
+    },
+    "global_sample_to_callback_ms": {
+      "cam0": [
+        58.704,
+        60.842,
+        61.951
+      ],
+      "cam1": [
+        59.337,
+        61.44,
+        62.529
+      ],
+      "gyro": [
+        -2.224,
+        -0.085,
+        1.057
+      ],
+      "accel": [
+        -2.218,
+        -0.086,
+        1.053
+      ]
+    },
+    "within_channel_offset_drift_ms": {
+      "cam0": 1.588,
+      "cam1": 1.624,
+      "gyro": 1.724,
+      "accel": 1.038
+    },
+    "physical_camera_imu_offset": "requires dynamic validation",
+    "accel_interpolation": "bracketed linear in gyro axes",
+    "timing": "paced replay excludes unmeasured USB transport",
+    "raw_counts": {
+      "cam0": 1865,
+      "cam1": 1865,
+      "gyro": 24911,
+      "accel": 31522
+    },
+    "overwritten_image_rows": {
+      "cam0": 0,
+      "cam1": 0
+    },
+    "input_counts": {
+      "cam0": 1865,
+      "cam1": 1865,
+      "gyro": 24911,
+      "accel": 31522
+    },
+    "left_evaluated": 1865,
+    "stereo_pairs": 1865,
+    "unusable": 0,
+    "pair_skew_p95_ms": 0.0
+  },
+  "blocked": 16,
+  "first": {
+    "seq": 3439,
+    "status": "blocked",
+    "metres": 1.1760000558570027,
+    "depth_frame": 3438,
+    "color_frame": 3441
+  }
+}

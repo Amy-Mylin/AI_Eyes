@@ -1,0 +1,9 @@
+{
+  "frames": 400,
+  "states": {
+    "unknown": 31,
+    "blocked": 369
+  },
+  "longest_continuous_obstacle_s": 14.811014655,
+  "episodes": 4
+}

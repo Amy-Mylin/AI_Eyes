@@ -1,0 +1,714 @@
+{
+  "C02_right_15": {
+    "case": "C02_right",
+    "profile": "15",
+    "mirror": false,
+    "active": 151,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      199
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      199
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_15_mirror": {
+    "case": "C02_right",
+    "profile": "15",
+    "mirror": true,
+    "active": 151,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      199
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      199
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_30": {
+    "case": "C02_right",
+    "profile": "30",
+    "mirror": false,
+    "active": 301,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      397
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      397
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_30_mirror": {
+    "case": "C02_right",
+    "profile": "30",
+    "mirror": true,
+    "active": 301,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      397
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      397
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_2.5": {
+    "case": "C02_right",
+    "profile": "2.5",
+    "mirror": false,
+    "active": 26,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      34
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      34
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_2.5_mirror": {
+    "case": "C02_right",
+    "profile": "2.5",
+    "mirror": true,
+    "active": 26,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      34
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      34
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_irregular": {
+    "case": "C02_right",
+    "profile": "irregular",
+    "mirror": false,
+    "active": 151,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      199
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      199
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_irregular_mirror": {
+    "case": "C02_right",
+    "profile": "irregular",
+    "mirror": true,
+    "active": 151,
+    "first_rejected": null,
+    "rejects": 0,
+    "runs": [],
+    "joined": [
+      199
+    ],
+    "conflicts": [],
+    "slow_joined": [
+      199
+    ],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": true,
+      "join": true,
+      "wall": true,
+      "slow": true
+    }
+  },
+  "C02_right_drop": {
+    "case": "C02_right",
+    "profile": "drop",
+    "mirror": false,
+    "active": 121,
+    "first_rejected": 67,
+    "rejects": 90,
+    "runs": [
+      {
+        "first": 67,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.27999821642639194,
+            2.8300001764660796
+          ],
+          "end": [
+            1.0175438055910493,
+            3.3414029080815437
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=35 col=34",
+          "cells": 83,
+          "hit": [
+            35,
+            34,
+            1
+          ],
+          "frame": 31
+        },
+        "last": 77,
+        "resumed": 78,
+        "basis": "到点"
+      },
+      {
+        "first": 82,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.5299979170632901,
+            3.305000334025486
+          ],
+          "end": [
+            -0.11331438850539477,
+            3.930824213007347
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=49 col=14",
+          "cells": 189,
+          "hit": [
+            49,
+            14,
+            1
+          ],
+          "frame": 67
+        },
+        "last": 92,
+        "resumed": 93,
+        "basis": "到点"
+      },
+      {
+        "first": 97,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.6899976177002062,
+            3.7800004348634726
+          ],
+          "end": [
+            -0.19526165210373703,
+            3.927724079640431
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=49 col=13",
+          "cells": 171,
+          "hit": [
+            49,
+            13,
+            1
+          ],
+          "frame": 67
+        },
+        "last": 107,
+        "resumed": 108,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 112,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.787497334093085,
+            4.230000496311588
+          ],
+          "end": [
+            -0.11000266590691499,
+            4.230000496311588
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=49 col=14",
+          "cells": 91,
+          "hit": [
+            49,
+            14,
+            1
+          ],
+          "frame": 67
+        },
+        "last": 122,
+        "resumed": 123,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 127,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.7999970378812203,
+            4.70000050418947
+          ],
+          "end": [
+            -0.09750296211877962,
+            4.70000050418947
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=49 col=14",
+          "cells": 20,
+          "hit": [
+            49,
+            14,
+            1
+          ],
+          "frame": 67
+        },
+        "last": 137,
+        "resumed": 138,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 142,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.7999967227622181,
+            5.20000050418937
+          ],
+          "end": [
+            -0.09750327723778185,
+            5.20000050418937
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=53 col=14",
+          "cells": 1,
+          "hit": [
+            53,
+            14,
+            9
+          ],
+          "frame": 86
+        },
+        "last": 152,
+        "resumed": 153,
+        "basis": "斜回及接续已核实"
+      },
+      {
+        "first": 157,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.799996407643216,
+            5.700000504189271
+          ],
+          "end": [
+            1.0203196323520833,
+            6.5700372428698195
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=66 col=34",
+          "cells": 96,
+          "hit": [
+            66,
+            34,
+            1
+          ],
+          "frame": 121
+        },
+        "last": 167,
+        "resumed": 168,
+        "basis": "斜回及接续已核实"
+      },
+      {
+        "first": 172,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            0.39999613979214355,
+            6.125000252093985
+          ],
+          "end": [
+            1.0078563503262463,
+            6.78531246192312
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=69 col=34",
+          "cells": 91,
+          "hit": [
+            69,
+            34,
+            1
+          ],
+          "frame": 130
+        },
+        "last": 182,
+        "resumed": 183,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 187,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -4.1280589289556145e-06,
+            6.549999999998698
+          ],
+          "end": [
+            -0.8975041280589289,
+            6.549999999998698
+          ],
+          "status": "未知",
+          "reason": "身体扫掠经过未知网格",
+          "cells": 171,
+          "weakest": [
+            67,
+            6,
+            0
+          ],
+          "frame": -1
+        },
+        "last": 197,
+        "resumed": 198,
+        "basis": "当前侧可继续"
+      }
+    ],
+    "joined": [],
+    "conflicts": [],
+    "slow_joined": [],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": false,
+      "join": false,
+      "wall": true,
+      "slow": false
+    }
+  },
+  "C02_right_drop_mirror": {
+    "case": "C02_right",
+    "profile": "drop",
+    "mirror": true,
+    "active": 121,
+    "first_rejected": 67,
+    "rejects": 90,
+    "runs": [
+      {
+        "first": 67,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.28000178357349687,
+            2.829999823532797
+          ],
+          "end": [
+            -1.1775017835734969,
+            2.829999823532797
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=30 col=4",
+          "cells": 1,
+          "hit": [
+            30,
+            4,
+            1
+          ],
+          "frame": 19
+        },
+        "last": 77,
+        "resumed": 78,
+        "basis": "到点"
+      },
+      {
+        "first": 82,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.5300020829364994,
+            3.3049996659732015
+          ],
+          "end": [
+            -1.4275020829364995,
+            3.3049996659732015
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=35 col=4",
+          "cells": 4,
+          "hit": [
+            35,
+            4,
+            1
+          ],
+          "frame": 31
+        },
+        "last": 92,
+        "resumed": 93,
+        "basis": "到点"
+      },
+      {
+        "first": 97,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.6900023822995197,
+            3.7799995651350264
+          ],
+          "end": [
+            -1.5875023822995198,
+            3.7799995651350264
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=39 col=4",
+          "cells": 5,
+          "hit": [
+            39,
+            4,
+            1
+          ],
+          "frame": 40
+        },
+        "last": 107,
+        "resumed": 108,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 112,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.7875026659066023,
+            4.229999503686731
+          ],
+          "end": [
+            -1.5768303576144262,
+            4.657162288937505
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=45 col=4",
+          "cells": 12,
+          "hit": [
+            45,
+            4,
+            1
+          ],
+          "frame": 54
+        },
+        "last": 122,
+        "resumed": 123,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 127,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.800002962118462,
+            4.699999495808663
+          ],
+          "end": [
+            -1.589330653826286,
+            5.127162281059436
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=50 col=4",
+          "cells": 22,
+          "hit": [
+            50,
+            4,
+            1
+          ],
+          "frame": 70
+        },
+        "last": 137,
+        "resumed": 138,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 142,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.8000032772374642,
+            5.199999495808564
+          ],
+          "end": [
+            -1.5893309689452881,
+            5.627162281059338
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=55 col=4",
+          "cells": 22,
+          "hit": [
+            55,
+            4,
+            1
+          ],
+          "frame": 84
+        },
+        "last": 152,
+        "resumed": 153,
+        "basis": "斜回及接续已核实"
+      },
+      {
+        "first": 157,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.8000035923564663,
+            5.6999994958084645
+          ],
+          "end": [
+            -1.5893312840642904,
+            6.127162281059238
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=60 col=4",
+          "cells": 22,
+          "hit": [
+            60,
+            4,
+            1
+          ],
+          "frame": 101
+        },
+        "last": 167,
+        "resumed": 168,
+        "basis": "斜回及接续已核实"
+      },
+      {
+        "first": 172,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -0.4000038602076976,
+            6.124999747903581
+          ],
+          "end": [
+            -1.2975038602076976,
+            6.124999747903581
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=63 col=4",
+          "cells": 3,
+          "hit": [
+            63,
+            4,
+            1
+          ],
+          "frame": 109
+        },
+        "last": 182,
+        "resumed": 183,
+        "basis": "当前侧可继续"
+      },
+      {
+        "first": 187,
+        "reason": "观测中断，不能排除末端转向或停步空间不足",
+        "first_stop": {
+          "start": [
+            -4.1280589289556145e-06,
+            6.549999999998698
+          ],
+          "end": [
+            0.8852551417450143,
+            6.697723644775657
+          ],
+          "status": "未知",
+          "reason": "身体扫掠经过未知网格",
+          "cells": 181,
+          "weakest": [
+            68,
+            31,
+            0
+          ],
+          "frame": -1
+        },
+        "last": 197,
+        "resumed": 198,
+        "basis": "当前侧可继续"
+      }
+    ],
+    "joined": [],
+    "conflicts": [],
+    "slow_joined": [],
+    "checks": {
+      "first_side": true,
+      "no_conflicts": true,
+      "no_permission": true,
+      "no_stop": false,
+      "join": false,
+      "wall": true,
+      "slow": false
+    }
+  }
+}

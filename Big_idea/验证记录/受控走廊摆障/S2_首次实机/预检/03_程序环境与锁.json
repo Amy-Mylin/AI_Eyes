@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:12:00.538+08:00",
+  "end": "2026-12-15T16:12:02.390+08:00",
+  "returncode": 0,
+  "stdout": "drwx------ 10 mylin mylin 4096 Dec  8 17:48 online_realtime/motion_estimation/field_batches\n-rw------- 1 mylin mylin 0 Nov 28 11:14 online_realtime/motion_estimation/field_batches/device.lock\na-eyes-online-realtime.service                                    linked    enabled\n__pycache__\napp.js\naudio-worklet.js\nbox_window.py\ncamera_source.py\nchair_distance.py\ncloud_voice.py\nconfig.py\nconversation.py\nfloor_obstacle.py\nfront_surface.py\nguidance_priority.py\nindex.html\ninput_audio.py\nintent.py\nlocal_speech.py\nmedia.py\nmic_check.py\nmotion\nmotion-develop.html\nmotion-style.css\nmotion-ui.js\nmotion-verify.html\nmotion-verify.js\nmotion.html\n/sys/bus/pci/devices/0004:01:00.0/aer_dev_correctable\nTOTAL_ERR_COR 0\n/sys/bus/pci/devices/0004:01:00.0/aer_dev_fatal\nTOTAL_ERR_FATAL 0\n/sys/bus/pci/devices/0004:01:00.0/aer_dev_nonfatal\nTOTAL_ERR_NONFATAL 0\n0\nnumpy 1.26.4\nsdk /home/mylin/Desktop/Eyes/d435i/vendor/artifacts/pyrealsense2-2.58.1.10581/pyrealsense2/__init__.py None\nclock wall,monotonic,span 1797322323113590216 97440792129723 namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09)\ndrwxrwxr-x 3 mylin mylin 4096 Nov  9 12:15 d435i/vendor/artifacts/pyrealsense2-2.58.1.10581/pyrealsense2\ncrw-rw-r-- root:root /dev/bus/usb/002/002\ncrw------- root:root /dev/hidraw0\nusb_write=false\nhid_read=false\n",
+  "stderr": ""
+}

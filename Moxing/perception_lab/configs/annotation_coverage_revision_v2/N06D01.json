@@ -1,0 +1,125 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D01.png",
+  "objects": [
+    {
+      "id": "left_shrub",
+      "class_id": 8,
+      "bbox": [
+        101,
+        144,
+        366,
+        375
+      ]
+    },
+    {
+      "id": "back_shrub1",
+      "class_id": 8,
+      "bbox": [
+        542,
+        174,
+        611,
+        264
+      ]
+    },
+    {
+      "id": "back_shrub2",
+      "class_id": 8,
+      "bbox": [
+        644,
+        172,
+        722,
+        252
+      ]
+    },
+    {
+      "id": "back_shrub3",
+      "class_id": 8,
+      "bbox": [
+        746,
+        163,
+        850,
+        239
+      ]
+    },
+    {
+      "id": "back_shrub4",
+      "class_id": 8,
+      "bbox": [
+        861,
+        149,
+        968,
+        229
+      ]
+    },
+    {
+      "id": "right_shrub",
+      "class_id": 8,
+      "bbox": [
+        1018,
+        149,
+        1237,
+        284
+      ]
+    },
+    {
+      "id": "main_tree",
+      "class_id": 12,
+      "bbox": [
+        264,
+        0,
+        839,
+        273
+      ]
+    },
+    {
+      "id": "palm_back",
+      "class_id": 12,
+      "bbox": [
+        884,
+        0,
+        1046,
+        236
+      ]
+    },
+    {
+      "id": "tree_right",
+      "class_id": 12,
+      "bbox": [
+        1096,
+        0,
+        1279,
+        178
+      ]
+    },
+    {
+      "id": "left_stone",
+      "class_id": 5,
+      "bbox": [
+        411,
+        304,
+        529,
+        423
+      ]
+    },
+    {
+      "id": "back_stone",
+      "class_id": 5,
+      "bbox": [
+        733,
+        219,
+        871,
+        250
+      ]
+    },
+    {
+      "id": "right_stone",
+      "class_id": 5,
+      "bbox": [
+        1019,
+        255,
+        1073,
+        289
+      ]
+    }
+  ]
+}

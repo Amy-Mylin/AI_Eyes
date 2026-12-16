@@ -1,0 +1,158 @@
+{
+  "simulation_only": true,
+  "hardware": false,
+  "same_boundary_receipt_and_csv": true,
+  "same_normal": true,
+  "normal": {
+    "depth": 17,
+    "color": 17,
+    "cam0": 17,
+    "cam1": 17,
+    "gyro": 226,
+    "accel": 282
+  },
+  "normal_usable": true,
+  "boundary": {
+    "cap": {
+      "counts": {
+        "depth": 7,
+        "color": 0,
+        "cam0": 6,
+        "cam1": 6,
+        "gyro": 0,
+        "accel": 1
+      },
+      "gaps": [
+        {
+          "channel": "depth",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        },
+        {
+          "channel": "cam0",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        },
+        {
+          "channel": "cam1",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        }
+      ],
+      "ready_ns": null,
+      "completed": false,
+      "finished_by": "failed",
+      "queue_peak": 5,
+      "errors": [
+        "TimeoutError(\"六路未共同就绪 {'color': {'count': 0, 'domain': None}, 'gyro': {'count': 0, 'domain': None}, 'accel': {'count': 1, 'domain': 'Global Time'}}\")"
+      ],
+      "max_writer_lag_ns": 0,
+      "stop_requested_ns": 35001000000,
+      "closed_ns": 35001000000,
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ]
+    },
+    "csv": {
+      "depth": "c3e3ff4a5ede672c0689989f23cfb113bc879c6950df594e52cf1fa87b49a9e8",
+      "color": "17081d9c7fa25377fa8b031712f74961910c1d86d18607c34d6df1c6b4245790",
+      "cam0": "7657f530322e3ba03f7ba26134862e889f8dcb3b1ecf45cc7563738794ff6eb0",
+      "cam1": "f6e3d24c7431e695f6f07421806baa7327353fa098b1b1301c4c7ba7dffca9d9",
+      "gyro": "5b0171ca110415280cb024fb655880ef2d90a0d91e91b6eea6fa45fb35cc6d9b",
+      "accel": "aa5c99a0383dc708473c4cce3c8c297c6b4351f04b08f3ec2af56e356d0f7bbf"
+    },
+    "usable": false
+  },
+  "overflow": [
+    "RuntimeError('写盘队列溢出')",
+    "写盘队列溢出"
+  ],
+  "partial_start_cleanup": [
+    [
+      "depth+cam0+cam1",
+      "stop"
+    ],
+    [
+      "gyro+accel",
+      "stop"
+    ],
+    [
+      "color",
+      "close"
+    ],
+    [
+      "depth+cam0+cam1",
+      "close"
+    ],
+    [
+      "gyro+accel",
+      "close"
+    ]
+  ],
+  "inputs_unchanged": 19,
+  "scripts": {
+    "check.py": "7b89960cfb3751408b826988bfe66235957c28d0d15e35c1128e7f85ef1be58b",
+    "queue_trace.py": "10370d4813aa5509752511f1fd064477354df43feb3cb23349dc2de7a4f61acd"
+  },
+  "outputs": {
+    "旧四路核对": "716f71413d0899ec3ba7a30a63c7aa9d96b59b25b9d925759691a28a6533bfd0",
+    "未到达": "6246c135830c703c53d1fa63f5ee1e3fa00c37cb010ccf9de761d05650b19c97",
+    "尾部待写": "c7ce7b7d58571ac1f25e57fa99af1c0c8d954763177b62e27344b76abdf0755a",
+    "正常六路": "f72388c06882a886775034cc7943e5f57555d888b79d0bbf4910efe418ed9a40",
+    "队列溢出": "c05019fc03a79bac210df25cefc016e7622dd7d5a62b5bedb5d8325f5c0e4993",
+    "彩色启动异常": "0980b37b88e654dad56a3ad5df85e4c76ed824dd4aabefa4947afee72f9ef1ef"
+  }
+}

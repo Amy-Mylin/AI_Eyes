@@ -1,0 +1,46 @@
+{
+  "kind": "minimal_wrapper_recovery_before_scored_results",
+  "date": "2026-11-09",
+  "original_contract": {
+    "path": "configs\\yoloe_object_frontend_v1\\contract.json",
+    "sha256": "8a767ad6174f89999fbd3f0150918bea26191267ef189cd45df2b3b11b6f806c"
+  },
+  "implementation": {
+    "path": "app\\yoloe_pf_fixed_eval_v1.py",
+    "sha256": "fa572fa2c6d8ea55587ca6d4715985d3b0c3cad888f506e3cf130adaf8874b43"
+  },
+  "previous_attempt": {
+    "path": "results\\yoloe_object_frontend_v1\\failure_attempt_01\\result.json",
+    "sha256": "e2ade1b10601ac25b7c8e00a498481cdf9b935560bd2e64e18333b2bfa6a81cd"
+  },
+  "previous_traceback": {
+    "path": "results\\yoloe_object_frontend_v1\\failure_attempt_01\\traceback.txt",
+    "sha256": "260127284457f2731c1131b6dc9efc106446ede3f596a25835c67c676135d3d2"
+  },
+  "setup_differences": {
+    "path": "results\\yoloe_object_frontend_v1\\failure_attempt_01\\setup_key_differences.json",
+    "sha256": "0e756100abcb99dd29b967961104128bcc59da9615f19fc3a77f9af8991010e8"
+  },
+  "root_cause": "weights data override differs from configured predictor data=None; Model.predict replaced Recorder, losing no-warmup and raw-saving hooks",
+  "prior_BaseModel_forward_calls": 2,
+  "prior_call_attribution": "not instrumented separately; do not equate with two quality images or claim zero prior model execution",
+  "prior_scored_frames": 0,
+  "change": "call already configured Recorder directly; explicit agnostic_nms=True preserves YOLOE.predict default; input transform assertion and disabled warmup now stay attached",
+  "unchanged": "same three sources, weight, class filtering, FP32, conf, iou, max_det, masks, matching, semantic scoring",
+  "authorization": "controller engineering recovery within existing user-authorized comparison",
+  "new_scored_image_budget": 3,
+  "training_allowed": false,
+  "scoped_evaluation_allowed": true,
+  "frozen_before_recovered_quality_results": true,
+  "executor": "GPT-6.1 Sol root; existing Sol executor preparation and Astra critical review",
+  "previous_recovery": {
+    "path": "configs\\yoloe_object_frontend_v1\\recovery_01.json",
+    "sha256": "b25275ca41f3c0534af9c4b3be877c20a0adde97ea1f5c45d1f84278a952f3c2"
+  },
+  "zero_forward_float_check_attempt": {
+    "path": "results\\yoloe_object_frontend_v1\\recovered_fixed\\result.json",
+    "sha256": "489518d21f21b558dee565839ab0fd88f7761c4fc957b44d949d07c899ca4c82"
+  },
+  "normalization_repair": "first compare rounded uint8 content and float32 epsilon; feed existing pair array unchanged to GPU, keeping exact baseline FP32 input",
+  "second_attempt_model_forwards": 0
+}

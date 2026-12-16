@@ -1,0 +1,13 @@
+{
+  "pc": {
+    "InterfaceAlias": "WLAN",
+    "local": "192.168.2.8",
+    "gateway": "192.168.2.1"
+  },
+  "resolved": [],
+  "tried": [
+    "192.168.2.72"
+  ],
+  "connected": null,
+  "error": "ssh: connect to host 192.168.2.72 port 22: Connection timed out\r\n"
+}

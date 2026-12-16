@@ -1,0 +1,475 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN">
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC电源 &mdash; 隐溪科技 C1201 1.00928 文档</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
+
+  
+      <script src="../_static/jquery.js"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+      <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+      <script src="../_static/doctools.js"></script>
+      <script src="../_static/sphinx_highlight.js"></script>
+      <script src="../_static/clipboard.min.js"></script>
+      <script src="../_static/copybutton.js"></script>
+      <script src="../_static/translations.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../genindex.html" />
+    <link rel="search" title="搜索" href="../search.html" />
+    <link rel="next" title="AI模组" href="aimodule.html" />
+    <link rel="prev" title="jtop" href="../02-Tool/jtop.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            隐溪科技 C1201
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">前言</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../00-Preface/version.html">修订记录</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../00-Preface/preface.html">版权声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../00-Preface/preface.html#id2">免责条款</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../00-Preface/preface.html#id3">服务支持</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../00-Preface/preface.html#id4">技术支持</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../00-Preface/preface.html#id5">售后服务</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../00-Preface/preface.html#id6">安全警示</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../00-Preface/preface.html#id7">安全说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../00-Preface/preface.html#id8">注意事项</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">产品规格</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html">产品介绍</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id2">产品外观</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/specs.html#id3">前视图</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/specs.html#id4">后视图</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id5">技术规格</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id6">整机尺寸</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id7">配套壳体</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/specs.html#id8">主动风扇散热壳体</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/specs.html#id9">被动散热壳体</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id10">使用場景</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/specs.html#id11">采购咨询</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/skus.html">配置清单</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../01-Specification/powerled.html">开机启动</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/powerled.html#id2">自动开机</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/powerled.html#id3">按键开机</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../01-Specification/powerled.html#id4">常见问题</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../01-Specification/powerled.html#q1">Q1 设备接入电源适配器后，电源指示灯不亮</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../01-Specification/powerled.html#q2">Q2 系统默认的用户名和密码</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">固件升级</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../02-Firmware/index.html">刷机说明</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/index.html#id2">刷机步骤</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/index.html#jetpack-os">刷写Jetpack OS（操作系统）</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/index.html#jetpack-sdk">安装Jetpack SDK（软件开发工具包）</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/index.html#id3">刷机工具</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/index.html#sdk-manager">SDK Manager的刷机主机</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/index.html#id4">我司镜像命令行刷写主机</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/index.html#id5">禁用系统的自动版本升级</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../02-Firmware/reflash.html">版本查询</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#ssh">设备开机后SSH登录系统</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#id2">通过设备树查询当前版本信息</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../02-Firmware/reflash.html#id3">镜像刷写</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#rec">设备进入Rec模式</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#id4">裸载板</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#id5">整机</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#sdkm">SDKM刷写英伟达官方镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#id6">命令行方式刷写我司镜像</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#jetpack6-x">Jetpack6.x版本刷机</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/reflash.html#id7">常见问题</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#q1-rec">Q1 设备无法进入REC模式</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#q2-lsusbnvidia">Q2 刷机主机上lsusb无法找到nvidia的模组</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/reflash.html#q3-might-be-timeout-in-usb-write">Q3 刷机过程中出现“might be timeout in USB write”</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../02-Firmware/jetpack.html">Jetpack SDK安装</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/jetpack.html#sdk-manager">SDK Manager的下载和安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/jetpack.html#aibox">AIBOX设备连接互联网</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/jetpack.html#id1">安装Jetpack SDK指定版本</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Firmware/jetpack.html#id2">常见问题</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/jetpack.html#q1-sdk-managersshaibox">Q1 SDK Manager主机无法通过SSH连接到AIBOX</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/jetpack.html#q2-jetpac-sdknvcc">Q2 安装Jetpac SDK后nvcc无命令</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../02-Firmware/jetpack.html#q3-jetapck">Q3 Jetapck 容器组件失败</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具软件</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../02-Tool/index.html">工具说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../02-Tool/jtop.html">jtop</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../02-Tool/jtop.html#id1">功能介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Tool/jtop.html#id2">安装步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../02-Tool/jtop.html#id3">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../02-Tool/jtop.html#q1-jtop">Q1 安装后无法启动Jtop</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">接口使用</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">DC电源</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">配置步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id5">常见说明</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="aimodule.html">AI模组</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="aimodule.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="aimodule.html#id2">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="aimodule.html#id3">电气特性</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#id4">载板供电能力</a></li>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#id5">核心模组电气说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="aimodule.html#c1201-aimodule">模组功能兼容性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="aimodule.html#id7">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#q1">Q1 如何获取模组的序列号</a></li>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#q2-super">Q2 Super模式的启用</a></li>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#q3">Q3 电流告警</a></li>
+<li class="toctree-l3"><a class="reference internal" href="aimodule.html#q4">Q4 关闭过热和过流弹窗告警</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="hdmi.html">HDMI</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="hdmi.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hdmi.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hdmi.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hdmi.html#id4">配置步骤</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hdmi.html#jp6-2-2hdmi">JP6.2.2官方镜像刷机后HDMI显示分辨率测试</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="hdmi.html#hz">分辨率 1920*1080 60Hz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="hdmi.html#id5">分辨率 2048*1080 60Hz</a></li>
+<li class="toctree-l4"><a class="reference internal" href="hdmi.html#id6">通过命令行刷机原生支持HDMI模式的高分辨率显示器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hdmi.html#id7">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hdmi.html#q1">Q1 查看当前显示器的分辨率设置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hdmi.html#q2-hdmi">Q2 HDMI显示器的热拔插支持</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hdmi.html#q3-hdmi">Q3 HDMI显示器支持的最高分辨率</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="gbe.html">GbE</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="gbe.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gbe.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gbe.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gbe.html#id4">配置步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gbe.html#id5">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="gbe.html#q1-ethmac">Q1 设置eth接口的mac地址</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gbe.html#q2-ethmtu">Q2 设置eth接口的MTU值</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usb.html">USB</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="usb.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="usb.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="usb.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="usb.html#usb3-0">前面板USB3.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="usb.html#id4">常见说明</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="ssd.html">SSD</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="ssd.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ssd.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ssd.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ssd.html#id4">配置步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ssd.html#id5">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="ssd.html#q1-nvme-ssdi2c">Q1 部分NVME SSD硬盘的I2C引脚信号浮空</a></li>
+<li class="toctree-l3"><a class="reference internal" href="ssd.html#q2-m-2-key-mssd">Q2 板载的M.2 Key M插槽支持什么类型的SSD</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="wifi.html">WIFI</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="wifi.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="wifi.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="wifi.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="wifi.html#id4">配置步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="wifi.html#id5">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="wifi.html#q1-wifi">Q1 部分型号WIFI安装后无驱动</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="csi.html">CSI</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="csi.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="csi.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="csi.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="csi.html#id4">配置步骤</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="csi.html#cam0-j20">CAM0/J20</a></li>
+<li class="toctree-l3"><a class="reference internal" href="csi.html#cam1-j21">CAM1/J21</a></li>
+<li class="toctree-l3"><a class="reference internal" href="csi.html#id5">CSI摄像头使用</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="csi.html#id6">根据所使用的CSI接口配置对应的设备树</a></li>
+<li class="toctree-l4"><a class="reference internal" href="csi.html#id7">系统重启后检查</a></li>
+<li class="toctree-l4"><a class="reference internal" href="csi.html#v4l2">安装V4L2测试工具</a></li>
+<li class="toctree-l4"><a class="reference internal" href="csi.html#jetpack6-2-sdk">安装Jetpack6.2 SDK</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="csi.html#id8">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="csi.html#gmsl2">GMSL2使用</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="rtc.html">RTC</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html#id4">配置步骤</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#id5">查看当前系统时间</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#id6">读取当前硬时钟的时间信息</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#id7">将当前系统时间写入硬时钟</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#id8">系统关机，等待一段时间后，重新开机检查当前系统时间是否准确</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html#id9">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#jepack5-xrtc">Jepack5.x的默认RTC设备的内核设备信息</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#jepack6-xrtc">Jepack6.x的默认RTC设备的内核设备信息</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rtc.html#jetpack5-xrc-local">Jetpack5.x版本如何设置开机自动启动脚本rc.local</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="fan.html">FAN</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="fan.html#id1">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fan.html#id2">电气特性</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fan.html#id3">支持列表</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fan.html#id4">配置步骤</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fan.html#id5">常见说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="fan.html#q1">Q1  如何手工控制风扇转速</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="uart.html">UART</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="uart.html#id1">前置知识</a></li>
+<li class="toctree-l2"><a class="reference internal" href="uart.html#id2">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="uart.html#id3">接口实验</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="uart.html#uart1">实验1：UART1回环实验</a></li>
+<li class="toctree-l3"><a class="reference internal" href="uart.html#uart2">实验2：UART2串口调试</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="i2c.html">I2C</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="i2c.html#id1">前置知识</a></li>
+<li class="toctree-l2"><a class="reference internal" href="i2c.html#id2">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="i2c.html#id3">接口实验</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="i2c.html#i2coled">通过I2C接口在OLED屏显示图形</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="i2c.html#id4">关键问题</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="i2c.html#q1-i2c">Q1.I2C设备的地址如何确定？</a></li>
+<li class="toctree-l3"><a class="reference internal" href="i2c.html#q2-oled">Q2.OLED屏幕的地址？</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="spi.html">SPI</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="spi.html#id1">前置知识</a></li>
+<li class="toctree-l2"><a class="reference internal" href="spi.html#id2">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="spi.html#id3">接口实验</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="spi.html#id4">实验1：回环实验</a></li>
+<li class="toctree-l3"><a class="reference internal" href="spi.html#rfid">实验2：RFID读卡实验</a></li>
+<li class="toctree-l3"><a class="reference internal" href="spi.html#id5">实验3：气压温度传感器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="can.html">CAN</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="can.html#id1">前置知识</a></li>
+<li class="toctree-l2"><a class="reference internal" href="can.html#id2">接口说明</a></li>
+<li class="toctree-l2"><a class="reference internal" href="can.html#id3">接口实验</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="can.html#id4">CAN内回环通信实验</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="gpio.html">GPIO</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="gpio.html#id1">前置知识</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpio.html#id2">接口实验</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="gpio.html#gpioled">GPIO控制LED实验</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="gpio.html#id3">常见问题</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="gpio.html#q1-jetson-gpio">Q1 如何验证Jetson.GPIO库已经安装成功？</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">设备安装</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../04-Installation/index.html">载板安装</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../04-Installation/index.html#id2">载板安装孔</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../04-Installation/index.html#id3">载板共地</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他配件</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../05-Accessory/index.html">相关配件</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">应用案例</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../20-Application/index.html">应用案例</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">技术资源</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../30-Resource/index.html">NVIDIA官方</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">隐溪科技 C1201</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">DC电源</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section class="tex2jax_ignore mathjax_ignore" id="dc">
+<h1>DC电源<a class="headerlink" href="#dc" title="此标题的永久链接"></a></h1>
+<section id="id1">
+<h2>接口说明<a class="headerlink" href="#id1" title="此标题的永久链接"></a></h2>
+<p>DC5521 +9V ～ +19V电压</p>
+<p><img alt="alt text" src="../_images/c1201-front-dc.png" /></p>
+</section>
+<section id="id2">
+<h2>电气特性<a class="headerlink" href="#id2" title="此标题的永久链接"></a></h2>
+<ul class="simple">
+<li><p>+9V ～ +19V电压</p></li>
+<li><p>标配12V电源适配器</p></li>
+</ul>
+</section>
+<section id="id3">
+<h2>支持列表<a class="headerlink" href="#id3" title="此标题的永久链接"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>型号</p></th>
+<th class="head"><p>规格</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DC直流电源适配器</p></td>
+<td><p>12V-3A电源适配器（3C认证） <br> 型号：J482-1203000DI<br>JINPUT：100-240V-50/60Hz 1.5A <br> OUTPUT：12.0V=3.0A 38.0W</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id4">
+<h2>配置步骤<a class="headerlink" href="#id4" title="此标题的永久链接"></a></h2>
+<p>无</p>
+</section>
+<section id="id5">
+<h2>常见说明<a class="headerlink" href="#id5" title="此标题的永久链接"></a></h2>
+<p>无</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="../02-Tool/jtop.html" class="btn btn-neutral float-left" title="jtop" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="aimodule.html" class="btn btn-neutral float-right" title="AI模组" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; 版权所有 2023, hckdigi.com.</p>
+  </div>
+
+  利用 <a href="https://www.sphinx-doc.org/">Sphinx</a> 构建，使用的 
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">主题</a>
+    由 <a href="https://readthedocs.org">Read the Docs</a> 开发.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

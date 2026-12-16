@@ -1,0 +1,82 @@
+{
+  "schema": "spatial-check-input.v1",
+  "depth": {
+    "png": "depth_z16.png",
+    "scale_m": 0.001,
+    "source": "synthetic two-side obstacle ray cast, no real sensor"
+  },
+  "intrinsics": {
+    "width": 640,
+    "height": 480,
+    "fx": 300,
+    "fy": 300,
+    "cx": 320,
+    "cy": 240,
+    "distortion_model": "none",
+    "coefficients": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "synthetic pinhole, no real stream"
+  },
+  "camera_to_world": {
+    "matrix": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "source": "synthetic fixed mount"
+  },
+  "scope": {
+    "left_m": -0.4,
+    "right_m": 0.4,
+    "near_m": 1.5,
+    "far_m": 2.3,
+    "cell_m": 0.05,
+    "cell_source": "synthetic provisional grid",
+    "source": "synthetic finite corridor"
+  },
+  "body": {
+    "width_m": 0.4,
+    "height_m": 1.6,
+    "depth_m": 0.3,
+    "clearance_m": 0.05,
+    "source": "synthetic provisional example",
+    "width_source": "synthetic provisional",
+    "height_source": "synthetic provisional",
+    "depth_source": "synthetic provisional",
+    "clearance_source": "synthetic provisional"
+  },
+  "frame_monotonic_s": 10,
+  "evaluation_monotonic_s": 10.1,
+  "max_age_s": 0.5,
+  "max_age_source": "synthetic provisional",
+  "evaluation_mode": "offline_replay",
+  "age_origin": "offline_injected",
+  "boot_id": "synthetic-boot",
+  "session_id": "synthetic-session"
+}

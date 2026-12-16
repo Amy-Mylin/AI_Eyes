@@ -1,0 +1,25 @@
+{
+  "image": "data/eyeview_structure_batch_v1/working_images/O02.png",
+  "objects": [
+    {
+      "id": "lectern_visible",
+      "class_id": 5,
+      "bbox": [
+        559,
+        331,
+        1017,
+        719
+      ]
+    },
+    {
+      "id": "chair_visible",
+      "class_id": 10,
+      "bbox": [
+        435,
+        325,
+        686,
+        586
+      ]
+    }
+  ]
+}

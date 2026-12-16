@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>教学 C 栋 · 室内路线</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; font: 15px/1.55 system-ui,"Microsoft YaHei",sans-serif; color:#213d36; background:#f5f7f1; }
+    body { margin:0; }
+    main { max-width:1440px; margin:auto; padding:clamp(12px,2.3vw,30px); }
+    header,.view-buttons,.legend,.playback { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    header { justify-content:space-between; margin-bottom:14px; }
+    h1 { margin:0; font-size:clamp(22px,3.2vw,34px); line-height:1.15; letter-spacing:-.04em; }
+    header p { margin:5px 0 0; color:#52665b; }
+    button,select,input { font:inherit; }
+    button,select,.back { color:#213f35; border:1px solid #b4c4ba; border-radius:6px; background:#fff; padding:5px 10px; }
+    button,select,.back { cursor:pointer; }
+    button:disabled { cursor:wait; opacity:.55; }
+    button[aria-pressed="true"] { color:#fff; background:#245640; border-color:#245640; }
+    :focus-visible { outline:3px solid #3975ab; outline-offset:2px; }
+    .back { font-size:13px; text-decoration:none; }
+    .embedded .back { display:none; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(210px,26%); gap:12px; align-items:start; }
+    section,aside { background:white; border:1px solid #c9d5ca; border-radius:10px; overflow:hidden; }
+    #stage { position:relative; background:#283533; width:100%; height:clamp(310px,57vh,700px); }
+    canvas { display:block; width:100%; height:100%; touch-action:none; }
+    #notice { position:absolute; margin:0; left:12px; bottom:10px; padding:4px 9px; color:#fff; background:#1b2826eb; border-radius:5px; font-size:13px; }
+    .view-buttons,.legend,.controls { padding:9px 12px; }
+    .view-buttons { justify-content:space-between; }
+    .view-buttons div { display:flex; gap:5px; }
+    .view-buttons button,.legend, .view-buttons label { font-size:13px; }
+    .legend { gap:14px; border-top:1px solid #dce4dc; background:#f9fbf6; color:#465b51; }
+    .legend span::before { content:""; display:inline-block; border-radius:50%; width:10px; height:10px; margin-right:4px; background:var(--color); }
+    .legend span.track::before { width:17px; height:4px; vertical-align:middle; border-radius:0; }
+    .controls { border-top:1px solid #dce4dc; }
+    .playback { flex-wrap:nowrap; }
+    #scrub { flex:1 1 auto; min-width:45px; accent-color:#296a52; }
+    #time { font-variant-numeric:tabular-nums; font-size:13px; }
+    #play { min-width:56px; }
+    #summary { margin:5px 0 0; font-size:13px; color:#51675b; }
+    aside { padding:12px; }
+    label[for="route"] { display:block; margin-bottom:5px; font-weight:600; }
+    #route { width:100%; margin-bottom:11px; }
+    figure { margin:0; }
+    figcaption { font-size:13px; margin-bottom:5px; color:#4e6258; }
+    .photo { background:#283533; border-radius:5px; overflow:hidden; text-align:center; }
+    #photo { display:block; margin:auto; width:auto; max-width:100%; height:clamp(180px,31vh,340px); object-fit:contain; }
+    #observation { font-size:13px; min-height:22px; margin:6px 0 0; }
+    #gaps { border-top:1px solid #dce4dc; margin-top:10px; padding-top:9px; font-size:13px; }
+    #gap-buttons,#mark-buttons { display:flex; gap:5px; flex-wrap:wrap; margin-top:5px; }
+    #gap-buttons button,#mark-buttons button { padding:3px 6px; font-size:12px; }
+    #marks { margin-top:10px; font-size:13px; }
+    .up-floor { color:#21523e; font-size:14px; }
+    [hidden] { display:none!important; }
+    @media(max-width:760px) {
+      main { padding:10px; } .layout { grid-template-columns:1fr; } #stage { height:45vh; min-height:230px; }
+      #photo { height:170px; } .view-buttons,.legend,.controls { padding:7px; }
+      header { margin-bottom:8px; } aside { padding:10px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><div><a class="up-floor" id="up-floor" href="教学C栋分层总览.html">← C 栋楼层总览</a><h1>教学 C 栋 · 室内路线</h1><p id="scope">局部走廊实拍重建，拍摄机位与原片对应。</p></div>
+      <a class="back" href="打开校园地图.html">← 返回校园</a></header>
+    <div class="layout">
+      <section aria-label="走廊三维模型与路线">
+        <div class="view-buttons"><div>
+          <button id="overview" aria-pressed="true">路线全景</button><button id="eye" aria-pressed="false">沿途视角</button>
+        </div><label><input id="overlay" type="checkbox" checked> 显示拍摄轨迹</label></div>
+        <div id="stage"><canvas aria-label="可旋转缩放的实拍走廊模型"></canvas><p id="notice" role="status">正在载入室内模型…</p></div>
+        <div class="legend"><span class="track" style="--color:#db9225">拍摄轨迹</span><span style="--color:#18835d">起点</span><span style="--color:#bd4c3c">终点</span><span style="--color:#377dd8">当前机位</span><span id="mark-legend" style="--color:#8c5aaa">路标观察点</span></div>
+        <div class="controls"><div class="playback"><button id="play" disabled>播放</button>
+          <input id="scrub" type="range" min="0" max="0" value="0" aria-label="沿拍摄时间查看机位" disabled>
+          <output id="time"></output></div><p id="summary"></p></div>
+      </section>
+      <aside>
+        <label for="route">选择室内轨迹</label><select id="route" disabled></select>
+        <figure><figcaption>对应时刻的实拍画面</figcaption><div class="photo"><img id="photo" alt="所选时刻的走廊原片画面"></div></figure>
+        <p id="observation"></p>
+        <div id="marks" hidden><span>从实拍辨认的路标</span><div id="mark-buttons"></div></div>
+        <div id="gaps" hidden><span>轨迹断段</span><div id="gap-buttons"></div></div>
+      </aside>
+    </div>
+  </main>
+  <script type="application/json" id="route-data">__ROUTES__</script>
+  <script type="application/octet-stream" id="glb-gzip">__MODEL__</script>
+  <script type="application/octet-stream" id="gs-gzip">__SPLATS__</script>
+  <script>__VIEWER__</script>
+</body>
+</html>

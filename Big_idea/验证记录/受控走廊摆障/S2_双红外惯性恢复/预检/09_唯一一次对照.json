@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T17:08:11.576+08:00",
+  "end": "2026-12-15T17:08:20.446+08:00",
+  "returncode": 0,
+  "stdout": "{\"boot_id\": \"02e1f2bd-f3e2-48b1-b238-25533b7de04d\", \"program\": \"d431fe8a55023140e3dd55caea7e943b4610e90ade962724c95b6929961e0a38\", \"started_wall_ns\": 1797325692923517218, \"errors\": [], \"node_inode\": 174, \"acl_before\": \"user::rw-\\ngroup::rw-\\nother::r--\\n\\n\", \"exit_ns\": 3098806423453, \"returncode\": 0, \"stopped_sha256\": \"bb4315c46d5d3dec553aa72a897189bc6971345fb044b8b4072cef58c88061ac\", \"closed_sha256\": \"c65549595a6743dfb1c5e3f6f227d05da3d74bf3443f151980dbd2aaddd728fe\", \"metadata_sha256\": \"98f9a8c9710cdcfa2ad90ca70c32f13878a37647f899266abf316855146d9584\", \"request_ns_from_start_s\": 2.201998323, \"stop_ns_from_start_s\": 2.216743282, \"close_ns_from_start_s\": 3.447295889, \"counts\": {\"cam0\": 31, \"cam1\": 31, \"gyro\": 0, \"accel\": 0}, \"closed_within_limit\": true, \"acl_restored\": true, \"restored\": true, \"end_wall_ns\": 1797325701154705193}\n",
+  "stderr": ""
+}

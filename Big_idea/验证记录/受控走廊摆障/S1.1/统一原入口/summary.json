@@ -1,0 +1,1795 @@
+{
+  "depth": {
+    "source": {
+      "kind": "source",
+      "session": "classroom_live_20261115T064209Z_62d5",
+      "sourceEpoch": 1,
+      "depthScaleM": 0.0010000000474974513,
+      "depthSerial": "045322072127",
+      "depthIntrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 384.1252136230469,
+        "fy": 384.1252136230469,
+        "cx": 323.56793212890625,
+        "cy": 245.9020538330078,
+        "distortion_model": "distortion.brown_conrady",
+        "coefficients": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source": "当前启用深度流 SDK profile"
+      },
+      "colorIntrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 604.251220703125,
+        "fy": 604.6708374023438,
+        "cx": 320.8523864746094,
+        "cy": 243.41641235351562,
+        "distortion_model": "distortion.inverse_brown_conrady",
+        "coefficients": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source": "当前启用深度流 SDK profile"
+      },
+      "depthClock": "timestamp_domain.global_time",
+      "colorClock": "timestamp_domain.global_time",
+      "firstDepthFrame": 0,
+      "firstColorFrame": 3
+    },
+    "profile": "21ed9875ac26b9602869cffdbc4ce3ea15b7607dbd3ddafad88f1da8e9fc5155",
+    "events_sha": "47d4c51af3c175fc790cab538365ccf506f1c498995b6cb493675a23026582f9",
+    "archive_audio": [
+      {
+        "kind": "audio",
+        "session": "classroom_live_20261115T064209Z_62d5",
+        "mode": "live",
+        "sourceEpoch": 1,
+        "seq": 1,
+        "state": "started",
+        "phrase": "blocked",
+        "text": "停！",
+        "boxNs": 76982887573182,
+        "sourceSeq": 3439
+      },
+      {
+        "kind": "audio",
+        "session": "classroom_live_20261115T064209Z_62d5",
+        "mode": "live",
+        "sourceEpoch": 1,
+        "seq": 2,
+        "state": "completed",
+        "phrase": "blocked",
+        "text": "停！",
+        "boxNs": 76983280324212,
+        "sourceSeq": 3439
+      }
+    ],
+    "receive": {
+      "n": 26,
+      "first_ns": 76982070080477,
+      "last_ns": 76983741808011,
+      "duration_s": 1.671727534,
+      "max_interval_ms": 87.491442
+    },
+    "sdk": {
+      "depth": {
+        "n": 26,
+        "first_ns": 1794725159695057664,
+        "last_ns": 1794725161362938112,
+        "duration_s": 1.667880448,
+        "max_interval_ms": 66.715648
+      },
+      "color": {
+        "n": 26,
+        "first_ns": 1794725159695178752,
+        "last_ns": 1794725161363058944,
+        "duration_s": 1.667880192,
+        "max_interval_ms": 66.715648
+      }
+    },
+    "max_pair_ms": 0.12109375,
+    "surface": {
+      "unknown": 10,
+      "blocked": 16
+    },
+    "first_blocked": 3439,
+    "floor_rejected": 26,
+    "equal_old": 26,
+    "no_pass": 26
+  },
+  "motion": {
+    "capture": {
+      "completed": true,
+      "counts": [
+        1865,
+        1865,
+        24911,
+        31522
+      ],
+      "error": "",
+      "finished_by": "operator",
+      "streams": [
+        "cam0",
+        "cam1",
+        "gyro",
+        "accel"
+      ]
+    },
+    "profile": {
+      "accel_hz": 250,
+      "accel_intrinsics": {
+        "bias_variances": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "noise_variances": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale_bias": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "accel_to_gyro": {
+        "rotation_column_major": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "emitter_enabled": 0.0,
+      "firmware": "5.17.3.10",
+      "fps": 15,
+      "global_time_requested": true,
+      "gyro_hz": 200,
+      "gyro_intrinsics": {
+        "bias_variances": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "noise_variances": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale_bias": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "gyro_to_left": {
+        "rotation_column_major": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "translation_m": [
+          0.005520000122487545,
+          -0.005100000184029341,
+          -0.011739999987185001
+        ]
+      },
+      "gyro_to_right": {
+        "rotation_column_major": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "translation_m": [
+          -0.04441731795668602,
+          -0.005100000184029341,
+          -0.011739999987185001
+        ]
+      },
+      "left": {
+        "center": [
+          323.56793212890625,
+          245.9020538330078
+        ],
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distortion": "Brown Conrady",
+        "focal": [
+          384.1252136230469,
+          384.1252136230469
+        ],
+        "size": [
+          640,
+          480
+        ]
+      },
+      "left_to_right": {
+        "rotation_column_major": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "translation_m": [
+          -0.04993731901049614,
+          0.0,
+          0.0
+        ]
+      },
+      "right": {
+        "center": [
+          323.56793212890625,
+          245.9020538330078
+        ],
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distortion": "Brown Conrady",
+        "focal": [
+          384.1252136230469,
+          384.1252136230469
+        ],
+        "size": [
+          640,
+          480
+        ]
+      },
+      "sdk_motion_correction": 1.0,
+      "serial": "045322072127"
+    },
+    "inputs": {
+      "cam0.csv": "b60dcdb83026220abf85d3d8eb146c313485f451d9efad3262e237ab5711e7fb",
+      "cam1.csv": "578466fb7f409a9c260ad3b8726c8d91704982302640344fef4cd67e033de79f",
+      "gyro.csv": "3e603312b63af31d17ce864e6c69ae61f5a07bc021e21717eeb3e2662ccbed0f",
+      "accel.csv": "0e91ef8f94b3d607ed303bf6fe8942cfb6dbb6db7f3b79b71430e24e76d825fa",
+      "live/poses.csv": "4cffdda5c93c225a651ec8118adf0c938cb6f3b7fabd3e3df9bc96e11b028444",
+      "calibration.json": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+      "../raw_sha256.json": "c1b2be40b5f1c3a8b5e06487af650a73e9e15250a508fd985e4d80fb9d11f835",
+      "live/travel.jsonl": "472c05eef7dbad0147b7a84162b14435a1c167be38b80697eaddd27860354f52"
+    },
+    "archived_directions": 658,
+    "max_publication_interval_ms": 135.546454,
+    "max_pair_arrival_diff_ms": 1.446477,
+    "spans": {
+      "cam0": {
+        "n": 1865,
+        "first_ns": 1795851397386276096,
+        "last_ns": 1795851521506676992,
+        "duration_s": 124.120400896,
+        "max_interval_ms": 67.210752
+      },
+      "cam1": {
+        "n": 1865,
+        "first_ns": 1795851397386276096,
+        "last_ns": 1795851521506676992,
+        "duration_s": 124.120400896,
+        "max_interval_ms": 67.210752
+      },
+      "gyro": {
+        "n": 24911,
+        "first_ns": 1795851397274812416,
+        "last_ns": 1795851521598194944,
+        "duration_s": 124.323382528,
+        "max_interval_ms": 5.043456
+      },
+      "accel": {
+        "n": 31522,
+        "first_ns": 1795851397201769472,
+        "last_ns": 1795851521598057984,
+        "duration_s": 124.396288512,
+        "max_interval_ms": 3.990784
+      },
+      "pose": {
+        "n": 1865,
+        "first_ns": 1795851397386276096,
+        "last_ns": 1795851521506676992,
+        "duration_s": 124.120400896,
+        "max_interval_ms": 67.210752
+      }
+    },
+    "common_ns": [
+      1795851397386276096,
+      1795851521506676992
+    ],
+    "status": {
+      "initializing": 324,
+      "lost": 168,
+      "tracked": 1373
+    },
+    "reasons": {
+      "stale": 1,
+      "initializing": 323,
+      "lost": 168,
+      "insufficient_displacement": 28,
+      "still_or_starting": 225,
+      "turn_or_still": 189,
+      "stationary_pivot": 26,
+      "stopping": 67,
+      "confirmed_braking": 156,
+      "direction_uncertain": 28,
+      "moving": 654
+    },
+    "with_direction": 654,
+    "loss_checks": 491,
+    "last": {
+      "sensor_ns": 1795851521506676992,
+      "segment": 11,
+      "reason": "lost",
+      "origin_ns": 1795851402382127360,
+      "gap_count": 11,
+      "leading_untracked": 75,
+      "direction_xy": null,
+      "azimuth_deg": null,
+      "observed_path_m": 19.021067097504254,
+      "straight_from_start_m": null,
+      "straight_source": null,
+      "incomplete": true
+    }
+  },
+  "synthetic": {
+    "config": {
+      "limits": {
+        "width": 0.497,
+        "depth": 0.245,
+        "margin": 0.05,
+        "error": 0.035,
+        "sway": 0.025,
+        "speed": 0.35,
+        "stop_time": 0.9,
+        "max_speed": 0.75,
+        "warning_time": 0.25,
+        "drift_per_s": 0.0007,
+        "pivot_forward": 0.11
+      },
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 384.0,
+        "fy": 384.0,
+        "cx": 319.5,
+        "cy": 239.5,
+        "coefficients": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distortion_model": "none",
+        "source": "S1 synthetic"
+      },
+      "scale": 0.001,
+      "static_end_s": 45.0,
+      "clock": "synthetic seconds",
+      "movement_permission": false
+    },
+    "cases": {
+      "C01_empty": {
+        "frames": 10,
+        "checks": {
+          "空路安静": true,
+          "原地侧看无横移": true,
+          "没有虚构接回": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": null,
+            "why": "参考区内，无需横移",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "参考区内，无需横移",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C01_outside": {
+        "frames": 9,
+        "checks": {
+          "路外箱安静": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": null,
+            "why": "参考区内，无需横移",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C02_right": {
+        "frames": 34,
+        "checks": {
+          "按实见路径选右": true,
+          "提前和到点分开": true,
+          "保持通行且未反复改口": true,
+          "有继续而不催回的时段": true,
+          "未见后界不声明绕过": true,
+          "实际回到区域才记接回": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "现在向右前方绕。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          },
+          {
+            "seq": 13,
+            "now": 5.819999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 14,
+            "now": 6.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 15,
+            "now": 6.619999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 16,
+            "now": 7.02,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 17,
+            "now": 7.42,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 18,
+            "now": 7.819999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 19,
+            "now": 8.219999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 20,
+            "now": 8.62,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 21,
+            "now": 9.02,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 22,
+            "now": 9.42,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 23,
+            "now": 9.82,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 24,
+            "now": 10.219999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 25,
+            "now": 10.62,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 26,
+            "now": 11.02,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 27,
+            "now": 11.42,
+            "status": "可通行",
+            "side": null,
+            "why": "斜回及接续已核实",
+            "along": true,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "向左前方逐渐接回。"
+            ]
+          },
+          {
+            "seq": 28,
+            "now": 11.82,
+            "status": "可通行",
+            "side": null,
+            "why": "斜回及接续已核实",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 29,
+            "now": 12.219999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "斜回及接续已核实",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          },
+          {
+            "seq": 30,
+            "now": 12.62,
+            "status": "可通行",
+            "side": null,
+            "why": "斜回及接续已核实",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 31,
+            "now": 13.02,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 32,
+            "now": 13.42,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 33,
+            "now": 13.82,
+            "status": "可通行",
+            "side": null,
+            "why": "当前侧可继续",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 34,
+            "now": 14.219999999999999,
+            "status": "可通行",
+            "side": null,
+            "why": "模拟位置进入参考区且走向稳定",
+            "along": true,
+            "passed": false,
+            "rejoined": true,
+            "actions": []
+          }
+        ]
+      },
+      "C03_left": {
+        "frames": 9,
+        "checks": {
+          "换侧并改距离后选左": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "左",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从左侧绕。"
+            ]
+          }
+        ]
+      },
+      "C04_resume": {
+        "frames": 12,
+        "checks": {
+          "堵住抢占普通回答": true,
+          "移开一帧仍不放行": true,
+          "两帧重查后只恢复一次": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "受阻",
+            "side": null,
+            "why": "无完整旁路",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，前方受阻。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "受阻",
+            "side": null,
+            "why": "无完整旁路",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "可通行",
+            "side": null,
+            "why": "参考区内，无需横移",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "通路已重新确认，可以继续。"
+            ]
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "可通行",
+            "side": null,
+            "why": "参考区内，无需横移",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          }
+        ]
+      },
+      "C05_exit": {
+        "frames": 9,
+        "checks": {
+          "同入口出口藏低障碍": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "受阻",
+            "side": null,
+            "why": "无完整旁路",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，前方受阻。"
+            ]
+          }
+        ]
+      },
+      "C05_unknown": {
+        "frames": 9,
+        "checks": {
+          "出口回波缺测不得放行": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，通路还没看清。"
+            ]
+          }
+        ]
+      },
+      "C05_exit_layer": {
+        "frames": 9,
+        "checks": {
+          "单撤出口地面后转入仍有据而出口未知": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          }
+        ]
+      },
+      "C01_cold": {
+        "frames": 2,
+        "checks": {
+          "空路起步未见脚前仍拒绝": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 1,
+            "now": 1.02,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，通路还没看清。"
+            ]
+          },
+          {
+            "seq": 2,
+            "now": 1.42,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C05_change": {
+        "frames": 11,
+        "checks": {
+          "新阻挡撤销在播": true,
+          "同一时间轴三态": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "原选侧失效，先撤销",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，通路还没看清。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "受阻",
+            "side": null,
+            "why": "无完整旁路",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C06_margin_boundary": {
+        "frames": 16,
+        "checks": {
+          "计入复查间隔后拒绝临界贴墙轨迹": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "现在向右前方绕。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          },
+          {
+            "seq": 13,
+            "now": 5.819999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 14,
+            "now": 6.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 15,
+            "now": 6.619999999999999,
+            "status": "受阻",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，前方受阻。"
+            ]
+          },
+          {
+            "seq": 16,
+            "now": 7.02,
+            "status": "受阻",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C06_no_shift": {
+        "frames": 12,
+        "checks": {
+          "未按提示横移则停步": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "现在向右前方绕。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "受阻",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，前方受阻。"
+            ]
+          }
+        ]
+      },
+      "C06_stop_margin": {
+        "frames": 15,
+        "checks": {
+          "斜向趋墙提前停": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "现在向右前方绕。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          },
+          {
+            "seq": 13,
+            "now": 5.819999999999999,
+            "status": "可通行",
+            "side": "右",
+            "why": "到点",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 14,
+            "now": 6.22,
+            "status": "受阻",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，前方受阻。"
+            ]
+          },
+          {
+            "seq": 15,
+            "now": 6.619999999999999,
+            "status": "受阻",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C06_wait": {
+        "frames": 10,
+        "checks": {
+          "最晚通过超过静态保证期即撤销": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，通路还没看清。"
+            ]
+          }
+        ]
+      },
+      "C07_lost": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "深度、定位或重力缺失",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_jump": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "位姿跳变或倒退",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_zero": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "没有有效深度",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_hole": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，通路还没看清。"
+            ]
+          }
+        ]
+      },
+      "C07_clock": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 5.14,
+            "status": "未知",
+            "side": null,
+            "why": "来源过期、倒序或时钟不符",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          }
+        ]
+      },
+      "C07_epoch": {
+        "frames": 10,
+        "checks": {
+          "失效不放行": true,
+          "撤销且晚回执被拒": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "来源或坐标段变化",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_unconfirmed": {
+        "frames": 1,
+        "checks": {
+          "不能起步": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 1,
+            "now": 1.02,
+            "status": "未知",
+            "side": null,
+            "why": "未确认走廊正向",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_single_wall": {
+        "frames": 1,
+        "checks": {
+          "不能起步": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 1,
+            "now": 1.02,
+            "status": "未知",
+            "side": null,
+            "why": "缺第二面墙",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C07_side_start": {
+        "frames": 1,
+        "checks": {
+          "不能起步": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 1,
+            "now": 1.02,
+            "status": "未知",
+            "side": null,
+            "why": "缺第二面墙",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "停下，暂时看不清。"
+            ]
+          }
+        ]
+      },
+      "C08_pause": {
+        "frames": 14,
+        "checks": {
+          "暂停确认一次": true,
+          "继续先重查": true,
+          "结束后无旧包": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          },
+          {
+            "seq": 10,
+            "now": 4.619999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "主动暂停",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "已暂停。"
+            ]
+          },
+          {
+            "seq": 11,
+            "now": 5.02,
+            "status": "未知",
+            "side": null,
+            "why": "主动暂停",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          },
+          {
+            "seq": 12,
+            "now": 5.42,
+            "status": "未知",
+            "side": null,
+            "why": "停步空间或复查不足",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销",
+              "停下，通路还没看清。"
+            ]
+          },
+          {
+            "seq": 13,
+            "now": 5.819999999999999,
+            "status": "未知",
+            "side": null,
+            "why": "结束",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "撤销"
+            ]
+          },
+          {
+            "seq": 14,
+            "now": 6.22,
+            "status": "未知",
+            "side": null,
+            "why": "会话已结束",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": []
+          }
+        ]
+      },
+      "C08_expire": {
+        "frames": 9,
+        "checks": {
+          "无新帧时队列到期撤销": true
+        },
+        "failures": [],
+        "decisions": [
+          {
+            "seq": 9,
+            "now": 4.22,
+            "status": "可通行",
+            "side": "右",
+            "why": "提前告知",
+            "along": false,
+            "passed": false,
+            "rejoined": false,
+            "actions": [
+              "前方有障碍，准备从右侧绕。"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "synthetic_cases": 25,
+    "failed": {},
+    "assertions": 43
+  },
+  "runtime": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0"
+  },
+  "code": {
+    "A_Eyes_Online/Main_Control/corridor/decision.py": "f5d05bf668cc9499f4204fca33620d791bed7622624cc4ca8a6b3e26bcba51c7",
+    "A_Eyes_Online/Main_Control/corridor/silent.py": "88a09733a2b38dcd80a34bd4d3b87dd08febe5c92d3e6620e2a4bc42f8806895",
+    "A_Eyes_Online/Main_Control/corridor/space.py": "b1ed2c3c9abbac38df1fc59cb91f3e4de2f6d34d4d45bd2df2e8a8c8f1dcd602",
+    "A_Eyes_Online/Main_Control/corridor/trend.py": "3bab8639b62cf4e1a9159409887d025a45c0229addf2c3f45389c130df66650a",
+    "A_Eyes_Online/Main_Control/motion/travel.py": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+    "A_Eyes_Online/Main_Control/motion/wearer_heading.py": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0",
+    "A_Eyes_Online/Main_Control/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "A_Eyes_Online/联网链路测试/受控走廊/cases.py": "770a93e46449d75696a475f62f0312b3832109a2449c837979dcdcc4f9e1c121",
+    "A_Eyes_Online/联网链路测试/受控走廊/replay.py": "fdbe2e145d12005f3d7257a48d146c8657bf2b37ba086b959754e0b0a9d9e54d",
+    "A_Eyes_Online/联网链路测试/受控走廊/scenes.py": "cd97fb12a3c74b21310e5ca8a2fea9b06b9534731628c73a2308941fcb00d0a1",
+    "Main_Control/guidance_control/control.py": "60f1cd2429de0430c38c344fc28413055a24ea69d8a4a66fd695483e086944a0",
+    "Main_Control/guidance_control/policy.py": "13e7205e53c96ed53ba5aabba99ba3058e0a98399a8b7eec9a005c1e6a8a0604",
+    "Main_Control/spatial_check/bootstrap_floor_candidate.py": "7de626c91d6b75f013d858580b00973c5f03236b385a5615acf20ae74cba8489",
+    "Main_Control/spatial_check/check.py": "59c2438055ffdc846abd01f6adbea5ea4f218eb126e84227c6da1cd934f8e049",
+    "Main_Control/spatial_check/connected_bypass_candidate.py": "02372a289c170f79961cf8de2636e82aef27569ca88f58f60b6f3a61d6065840",
+    "Main_Control/spatial_check/connected_bypass_channels.py": "f638831789e95f0464d910d5d252a8debc61cd21610b1c5074d2e56129b2d479",
+    "Main_Control/spatial_check/connected_bypass_native.py": "996f95ae4ba121521fbccfdb79b3cca0db339ae623f496cfc7a3b2d75008dbf2",
+    "Main_Control/spatial_check/contract_candidate/rear_evidence.py": "b5ec0d9893b6b4aa519be8a01b5ea3555cf93b6fd9a34dc8c126395d0f7a09ee",
+    "Main_Control/spatial_check/engine.py": "60e7a3cb9ce6a95a89f0b8fb3c3cf19f722b0426b875680985948cb42abe1969"
+  },
+  "evidence": {
+    "C01_cold.jsonl": "82508daaf6c4904ec0be4d133ffce9db213149d9454e23ec857b33a2eb7eb144",
+    "C01_empty.jsonl": "7d64aeed9392cc2cb7f57bffff0ec6d61425596adb68c0cf77f71ae618ad1b55",
+    "C01_outside.jsonl": "e1a6e429aa55656cf1cf22ac3134637d2308dc5c52f354488fe7214f54488c33",
+    "C02_right.jsonl": "957c1e16fb8014e2b379c3b347353aa9ed65b6301c958f5c7160520b9a56ba25",
+    "C03_left.jsonl": "2495b28e0c9693ba006510c92f3e256a08347e1ffb122c3133e3a363119602d9",
+    "C04_resume.jsonl": "58b243f67899eb7dbc1d131d4522ac4c40b25184f8dfa1aa317b48355dd559e4",
+    "C05_change.jsonl": "1494632a79114beaa39c96c0865c6be1dcaaf093492ad7295c9f7b98de06454a",
+    "C05_exit.jsonl": "d8ccda488eab774838b99c472f68a6620d428827fc5efa239dac7749d8ba938b",
+    "C05_exit_layer.jsonl": "1f5567639c2e60033bc0d23a96ddf544b670116d2aff144c11b93eac01161d91",
+    "C05_unknown.jsonl": "fa4e160d3572d53d57b37a0aa0d15e295f2b8a2130f7167942f73e64eac188a9",
+    "C06_margin_boundary.jsonl": "97c85217d0a3a98169d5a0e0ab1c419cbd1e895ead6d902427b7e6bb26d94fd6",
+    "C06_no_shift.jsonl": "106ebd330c97f9a4dc787a97caa49f1fa87f980f26f4c4bc0e3df8802b77ec45",
+    "C06_stop_margin.jsonl": "93bbd2e8989123d385d1aac968f8765e86dcdae922238a7cfcb53b41daaa4d1c",
+    "C06_wait.jsonl": "a7e49ec6bfb4094f7d6a0f93a3ea065b30a0fcdd2a3f082e709e0ce92b96125c",
+    "C07_clock.jsonl": "a7c9722df9cc6d14ae6f122913e1138b6fbc95878cc7fc39e869bf671a303abf",
+    "C07_epoch.jsonl": "b4e832b990fe8d68d18c93ea5d23f062a7aa7c9127965dcb197dab3b1a892084",
+    "C07_hole.jsonl": "dee78d4acd5f48f8df09fb15f5b5cab8c515d9838ee1b31202787c2255127bb1",
+    "C07_jump.jsonl": "a0c2b4bcb5ea72f434943d2944815746988b3f7c675835a35c80f60f03e8aa60",
+    "C07_lost.jsonl": "415b6c4542864ef7fd1e51339d0bca800ce58463a7eda8238a0b33114d67ffc7",
+    "C07_side_start.jsonl": "26449a008d815e9f62349e074e6483d6342883702ecabb6b6e3edfa9788342b9",
+    "C07_single_wall.jsonl": "daf9c2bc6b8e9e01e9cb3ad09158ee482e298a868dd62d112fb972fb04fdaec2",
+    "C07_unconfirmed.jsonl": "b2ca605766e7f8177e56b73a483ef5f64d913e0b2f5dc485f70e5f64c32c214c",
+    "C07_zero.jsonl": "0a23bcab94a6ef25338ed618d97319e86a145425f1f9e310744fb29be91cd4ab",
+    "C08_expire.jsonl": "9a839be415dd27bb25457d6253954269881ffadda85cbfde783f33aa23d59ceb",
+    "C08_pause.jsonl": "e1d7ed56df1c5c82d41d72a8d7bbc6e562a3be85f20f3724e0b7f99d8cf855d6",
+    "depth.jsonl": "86410c06fb8b8d2e05c8bb86dfc1a5b30c90237e1dad4bb594e3e76bb8301634",
+    "motion.jsonl": "59703a121027778018da62d1e32c552087ffb65825db11e8be9776c304234759"
+  }
+}

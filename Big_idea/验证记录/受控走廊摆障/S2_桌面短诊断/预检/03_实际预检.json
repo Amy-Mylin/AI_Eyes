@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:50:41.621+08:00",
+  "end": "2026-12-15T16:50:45.532+08:00",
+  "returncode": 0,
+  "stdout": "health {'critical_warning': 0, 'media_errors': 0, 'num_err_log_entries': 0, 'unsafe_shutdowns': 177, 'temperature': 313, 'free_bytes': 60375601152, 'ext4_errors': 0, 'aer': {'aer_dev_nonfatal': 0, 'aer_dev_correctable': 0, 'aer_dev_fatal': 0}}\npermissions True\n{\"serial\": \"045322072127\", \"boot_id\": \"02e1f2bd-f3e2-48b1-b238-25533b7de04d\", \"version\": \"2.58.1\", \"rates\": {\"gyro\": 200, \"accel\": 250, \"depth\": 15, \"cam0\": 15, \"cam1\": 15, \"color\": 15}, \"indices\": {\"cam0\": 0, \"cam1\": 0, \"depth\": 0, \"color\": 1, \"accel\": 2, \"gyro\": 2}, \"global_time\": [1, 1, 1], \"emitter\": 1.0, \"active\": 0}\n{\"state\": \"ready\", \"message\": \"本次只运行一次，设备放稳后由你点击。\", \"error\": null, \"checks\": [{\"label\": \"计算盒与设备原态\", \"ok\": true}, {\"label\": \"惯性双流与原生对照\", \"ok\": true}, {\"label\": \"仅计数和时标\", \"ok\": true}]}\n8cc0c25b876f491f1bcf0d3e58d8c4e21cd4974b7a1ab86034ffdc4658b89797  native\nf88e2917008eee15572c74c1f64c8f31d28e24b4ff6411b86f6477205a2bd969  sdk/pyrealsense2.so\nfc80aa52c86309ad6e66ecb6d475dad616966d0309bc7d38eed509553e50f607  box.py\n2026-12-15T16:50:46,433310927+08:00\n",
+  "stderr": ""
+}

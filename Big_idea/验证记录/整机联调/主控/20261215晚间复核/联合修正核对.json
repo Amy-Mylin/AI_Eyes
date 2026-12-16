@@ -1,0 +1,309 @@
+{
+  "original_failures": [
+    "通路轴反向",
+    "缺通路轴",
+    "通路长度为零",
+    "通路穿越早于停步"
+  ],
+  "original_wrong_session_count": 1,
+  "new_failures": [],
+  "new_wrong_session_count": 0,
+  "test_file_sha256": "6b3d69d344dd0de1dd7ff7d96b18a7a8ae4b871a1b3ae93b9e62426b93f3f88d",
+  "original_tests": 11,
+  "held_lock_tests": 5,
+  "checks": {
+    "正常": [
+      true,
+      "route_and_passage_confirmed"
+    ],
+    "恰到截止": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "签发过期": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "停步取代通路来源": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "通路轴反向": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "缺通路轴": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "通路长度为零": [
+      false,
+      "current_connected_passage_unverified"
+    ],
+    "通路穿越早于停步": [
+      false,
+      "current_connected_passage_unverified"
+    ]
+  },
+  "acknowledgement_order": {
+    "early": false,
+    "started": true,
+    "reversed": false,
+    "duplicate": false,
+    "completed": true
+  },
+  "interrupt_tests": [
+    {
+      "switched": false,
+      "failure": false,
+      "result": {
+        "accepted": true,
+        "state": "queued",
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      "old_actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ],
+        [
+          "push",
+          "guidance_old",
+          200
+        ],
+        [
+          "finish",
+          "guidance_old"
+        ]
+      ],
+      "new_actions": null,
+      "pending": false,
+      "active": true
+    },
+    {
+      "switched": false,
+      "failure": true,
+      "result": {
+        "accepted": false,
+        "reason": "OUTPUT_UNAVAILABLE"
+      },
+      "old_actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ],
+        [
+          "clear",
+          null
+        ]
+      ],
+      "new_actions": null,
+      "pending": false,
+      "active": false
+    },
+    {
+      "switched": true,
+      "failure": false,
+      "result": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "old_actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ],
+      "new_actions": [],
+      "pending": false,
+      "active": false
+    },
+    {
+      "switched": true,
+      "failure": true,
+      "result": {
+        "accepted": false,
+        "reason": "OUTPUT_UNAVAILABLE"
+      },
+      "old_actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ],
+      "new_actions": [],
+      "pending": false,
+      "active": false
+    }
+  ],
+  "active_swap": {
+    "cancelled": true,
+    "new_player_actions": []
+  },
+  "runtime": {
+    "checker": "c26e8304be71cd651b0ed85c97f3be69edb1bcc3b6125178a08740a3ead368b3",
+    "receiver": "566102d2d578a14a92cc186420d4f278d36d631ec702ad814d7dc63d65693f6f",
+    "real": [
+      {
+        "frame_id": "f00069",
+        "source_capture": "20261109_165408",
+        "clock": "timestamp_domain.system_time",
+        "rgb_timestamp_ms": 1794214485922.994,
+        "local_tracking": "initializing",
+        "local_reason": "anchor_only_no_motion_evidence",
+        "route_status": "localized",
+        "route_reason": "ok",
+        "navigation_state": "awaiting_start",
+        "navigation_reason": "body_direction_unverified",
+        "task_phase": "awaiting_start",
+        "task_reason": "body_direction_unverified",
+        "destination": "开发路线终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "receipt_diagnostics": {
+          "upstream": {
+            "body_reason": "no_independent_body_direction_evidence",
+            "spatial_reason": "no_verified_passage_and_stop_evidence",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "body_missing": [
+              "无同帧独立身体朝向、安装轴标定和有效期",
+              "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+            ],
+            "spatial_missing": [
+              "无已核地面和人体占用、无全段分层通路",
+              "无真实停步预算及其空间覆盖、无有效截止"
+            ],
+            "local_depth": {
+              "source_capture": "20261109_165408",
+              "frame_id": "f00069",
+              "depth_frame_id": 554,
+              "rgb_frame_id": 553,
+              "depth_timestamp_ms": 1794214485933.3823,
+              "rgb_timestamp_ms": 1794214485922.994,
+              "depth_clock": "timestamp_domain.system_time",
+              "depth_sha256": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+              "center_median_depth_m": 2.2570001072017476,
+              "center_valid_pixels": 961,
+              "spatial_status": "未知",
+              "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+              "original_permission": false,
+              "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+              "valid_until_ms": null
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "missing_receipt",
+          "spatial": "missing_receipt",
+          "actionable": false,
+          "live_actionable": false
+        },
+        "input_kind": "recorded_rgb_depth",
+        "rgb_frame_id": 553,
+        "depth_frame_id": 554
+      },
+      {
+        "frame_id": "f00070",
+        "source_capture": "20261109_165408",
+        "clock": "timestamp_domain.system_time",
+        "rgb_timestamp_ms": 1794214486456.658,
+        "local_tracking": "tracking",
+        "local_reason": "ok",
+        "route_status": "localized",
+        "route_reason": "ok",
+        "navigation_state": "awaiting_start",
+        "navigation_reason": "body_direction_unverified",
+        "task_phase": "awaiting_start",
+        "task_reason": "body_direction_unverified",
+        "destination": "开发路线终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "receipt_diagnostics": {
+          "upstream": {
+            "body_reason": "no_independent_body_direction_evidence",
+            "spatial_reason": "no_verified_passage_and_stop_evidence",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "body_missing": [
+              "无同帧独立身体朝向、安装轴标定和有效期",
+              "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+            ],
+            "spatial_missing": [
+              "无已核地面和人体占用、无全段分层通路",
+              "无真实停步预算及其空间覆盖、无有效截止"
+            ],
+            "local_depth": {
+              "source_capture": "20261109_165408",
+              "frame_id": "f00070",
+              "depth_frame_id": 562,
+              "rgb_frame_id": 561,
+              "depth_timestamp_ms": 1794214486466.771,
+              "rgb_timestamp_ms": 1794214486456.658,
+              "depth_clock": "timestamp_domain.system_time",
+              "depth_sha256": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0",
+              "center_median_depth_m": 2.2480001067742705,
+              "center_valid_pixels": 961,
+              "spatial_status": "未知",
+              "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+              "original_permission": false,
+              "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+              "valid_until_ms": null
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "missing_receipt",
+          "spatial": "missing_receipt",
+          "actionable": false,
+          "live_actionable": false
+        },
+        "input_kind": "recorded_rgb_depth",
+        "rgb_frame_id": 561,
+        "depth_frame_id": 562
+      }
+    ],
+    "queue": 16,
+    "synthetic": [
+      [
+        "selected_target",
+        true,
+        "route_and_passage_confirmed"
+      ],
+      [
+        "progress",
+        true,
+        "route_and_passage_confirmed"
+      ],
+      [
+        "observation_lost",
+        false,
+        "synthetic_localization_lost"
+      ],
+      [
+        "fresh_recovery",
+        true,
+        "route_restored"
+      ],
+      [
+        "fresh_after_stale_ack",
+        true,
+        "route_and_passage_confirmed"
+      ],
+      [
+        "end",
+        null,
+        null
+      ]
+    ]
+  },
+  "movement_permission": false,
+  "live_actionable": false
+}

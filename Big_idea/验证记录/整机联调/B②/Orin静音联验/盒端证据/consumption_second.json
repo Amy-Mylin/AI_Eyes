@@ -1,0 +1,6 @@
+{
+  "status": "failed_no_fallback",
+  "error": "RuntimeError: 两类 PCM 块摘要重合，无法可靠归类",
+  "output_kind": "GStreamer fakesink only",
+  "audio_device_opened": false
+}

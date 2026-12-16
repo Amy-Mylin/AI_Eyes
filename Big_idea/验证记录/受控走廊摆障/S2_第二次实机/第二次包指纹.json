@@ -1,0 +1,12 @@
+{
+  "archive": "a221eeb13ff69acd5bfd9ac769de3e0c9008e1c7d6b0b462607ad976beba3f4a",
+  "files": {
+    "box.py": "370f6c9e0da6a49dfaf6d5daccd43c8a3f4bd188347f20a5c0421a84e305e121",
+    "fixed_foot/d435.py": "2eba1ffdd531bcbb99059726334490f5ee2c3abed8574c3b36d308777600478e",
+    "fixed_foot/record.py": "8ae4cf6bdf5276019783235af1f22c1218754733a4b764c0361ff519c7c5d117",
+    "fixed_foot/review.py": "86b8c85833b39f23834af11736913623747e1e03cd1b6b3c9624c56951531280",
+    "fixed_foot/queue_trace.py": "f9a942fc1887c41a6fe0b60b3e35699723821bd8dafb51559a23106502b1f2d1",
+    "motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+    "motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70"
+  }
+}

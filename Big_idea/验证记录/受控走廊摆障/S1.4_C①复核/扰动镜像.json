@@ -1,0 +1,682 @@
+[
+  {
+    "hz": 15,
+    "frames": 151,
+    "states": {
+      "可通行": 122,
+      "受阻": 19,
+      "未知": 10
+    },
+    "spans": [
+      {
+        "first": 91,
+        "at": 7.02,
+        "cause": "停步空间或复查不足",
+        "detail": "身体扫掠遇障碍网格 row=45 col=5",
+        "last": 119,
+        "resumed": 120,
+        "since": 8.95333333,
+        "why": "当前侧可继续"
+      }
+    ],
+    "first": {
+      "seq": 91,
+      "t": 7.0,
+      "now": 7.02,
+      "status": "受阻",
+      "reason": "停步空间或复查不足",
+      "side": null,
+      "proposal": "停下，前方受阻。",
+      "urgency": null,
+      "risk_id": [
+        "c13",
+        "sim-Z16",
+        1,
+        "left_wall"
+      ],
+      "progress_speed_m_s": 0.35,
+      "speed_basis": "近期深度、前段进度和位置共同限制",
+      "stop_budget_m": 0.8975,
+      "deadline": 7.5,
+      "position_returned": false,
+      "continuation_verified": true,
+      "rejoined": false,
+      "passed": false,
+      "permission": false,
+      "x": -0.635,
+      "z": 1.3900000000000001,
+      "yaw": 0.0,
+      "error": [
+        0.0,
+        0.0
+      ],
+      "pose_sha": "54b281ff1855f6a1ec49374ec4a81f92415c37f5beae9640b5adab5c60e54047",
+      "source_sha": "92ffdce0047b81a0905464b7cd507aeac1efe2811e7038b737343aa98a76022a",
+      "depth_sha": "15a8c77ea1bc7d2d08b6edcc1704ba6dfa884e5f2e91a9fc593cc0b603daf678",
+      "mode": "noise",
+      "mm": 3,
+      "changed": 263255,
+      "valid": 307200,
+      "max_mm": 3,
+      "plane": false,
+      "bound": 0.07,
+      "still": false,
+      "at_rest": false,
+      "angles_deg": [
+        -24.217996160019812,
+        -14.345287223870082
+      ],
+      "depth": {
+        "surfaces": {
+          "end": [
+            0.027984422569507394,
+            0.03533522220786889
+          ],
+          "left": [
+            -0.01258726466628024,
+            -0.009036585191540047
+          ],
+          "right": [
+            -0.0129919297047838,
+            -0.00864526345305805
+          ]
+        },
+        "x": [
+          -0.01258726466628024,
+          -0.009036585191540047
+        ],
+        "z": [
+          0.027984422569507394,
+          0.03533522220786889
+        ],
+        "complete": true,
+        "conflict": false,
+        "from_s": 6.93333333,
+        "to_s": 7.0,
+        "dt": 0.06666667000000004,
+        "pose_delta": [
+          -0.010833400709719831,
+          0.03166664538541131
+        ],
+        "lower_speed": 0.44110909160732253,
+        "directions": [
+          -0.42268377122768924,
+          -0.2503724942008098
+        ],
+        "gap": false,
+        "progress_check": {
+          "rest_confirmed": false,
+          "restart": false,
+          "period_s": 0.06666667000000004,
+          "gap": false,
+          "allowed_speed": 0.35,
+          "basis": "近期深度、前段进度和位置共同限制",
+          "end_support": true,
+          "seq_gap": false,
+          "clock_gap": false,
+          "elapsed_s": 0.06666667000000004,
+          "arrival_age_s": 0.019999999999999574,
+          "rest_since_s": null,
+          "last_depth_m_s": 0.4197663175542948,
+          "prior_depth_m_s": 0.42056420370447395,
+          "prior_span_s": 0.40000000000000036,
+          "pose_floor_m_s": 0.3874996174579919,
+          "prior_until_s": 6.93333333
+        }
+      },
+      "stop": {
+        "start": [
+          -0.6350075769476119,
+          3.589998659779572
+        ],
+        "end": [
+          -1.003170606313423,
+          4.408510867268372
+        ],
+        "status": "受阻",
+        "reason": "身体扫掠遇障碍网格 row=45 col=5",
+        "cells": 85,
+        "hit": [
+          45,
+          5,
+          1
+        ],
+        "frame": 54
+      },
+      "straight": [
+        {
+          "start": [
+            -0.6350075769476119,
+            3.589998659779572
+          ],
+          "end": [
+            -0.6350075769476119,
+            4.867498659779572
+          ],
+          "status": "已观测",
+          "reason": "完整扫掠有依据",
+          "cells": 198,
+          "weakest": [
+            37,
+            9,
+            0
+          ],
+          "frame": 34,
+          "progress_speed_m_s": 0.35,
+          "remaining_m": 1.6822586112049993,
+          "last_s": 3.2,
+          "expires_s": 45.0,
+          "through_s": 12.976453174871427,
+          "issue_before_s": 39.04354682512857
+        }
+      ],
+      "current": "event-s1-c13-5",
+      "out_error": null,
+      "events": [
+        {
+          "type": "guidance.event",
+          "ms": 7020,
+          "id": "event-s1-c13-5",
+          "text": "停下，前方受阻。",
+          "until": 7500
+        }
+      ],
+      "truth": [
+        -0.010833333874999962,
+        0.031666668249999974
+      ],
+      "true_velocity": [
+        -0.16249999999999934,
+        0.4749999999999993
+      ],
+      "inside_interval": [
+        true,
+        true
+      ],
+      "outer": 1.3302683031640323,
+      "heading": -18.886087369709244
+    },
+    "joined": [
+      199
+    ],
+    "events": [
+      [
+        49,
+        {
+          "type": "guidance.event",
+          "ms": 4220,
+          "id": "event-s1-c13-1",
+          "text": "前方有障碍，准备从左侧绕。",
+          "until": 4700
+        }
+      ],
+      [
+        54,
+        {
+          "type": "output.cancel",
+          "ms": 4553,
+          "id": "event-s1-c13-1",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        54,
+        {
+          "type": "guidance.event",
+          "ms": 4553,
+          "id": "event-s1-c13-3",
+          "text": "现在向左前方绕。",
+          "until": 5033
+        }
+      ],
+      [
+        62,
+        {
+          "type": "output.cancel",
+          "ms": 5033,
+          "id": "event-s1-c13-3",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        91,
+        {
+          "type": "guidance.event",
+          "ms": 7020,
+          "id": "event-s1-c13-5",
+          "text": "停下，前方受阻。",
+          "until": 7500
+        }
+      ],
+      [
+        99,
+        {
+          "type": "output.cancel",
+          "ms": 7500,
+          "id": "event-s1-c13-5",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        99,
+        {
+          "type": "guidance.event",
+          "ms": 7553,
+          "id": "event-s1-c13-7",
+          "text": "停下，通路还没看清。",
+          "until": 8033
+        }
+      ],
+      [
+        107,
+        {
+          "type": "output.cancel",
+          "ms": 8033,
+          "id": "event-s1-c13-7",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        107,
+        {
+          "type": "guidance.event",
+          "ms": 8087,
+          "id": "event-s1-c13-9",
+          "text": "停下，前方受阻。",
+          "until": 8566
+        }
+      ],
+      [
+        115,
+        {
+          "type": "output.cancel",
+          "ms": 8566,
+          "id": "event-s1-c13-9",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        120,
+        {
+          "type": "guidance.event",
+          "ms": 8953,
+          "id": "event-s1-c13-11",
+          "text": "通路已重新确认，可以继续。",
+          "until": 9433
+        }
+      ],
+      [
+        128,
+        {
+          "type": "output.cancel",
+          "ms": 9433,
+          "id": "event-s1-c13-11",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        152,
+        {
+          "type": "guidance.event",
+          "ms": 11087,
+          "id": "event-s1-c13-13",
+          "text": "向右前方逐渐接回。",
+          "until": 11566
+        }
+      ],
+      [
+        160,
+        {
+          "type": "output.cancel",
+          "ms": 11566,
+          "id": "event-s1-c13-13",
+          "text": null,
+          "until": null
+        }
+      ]
+    ]
+  },
+  {
+    "hz": 30,
+    "frames": 301,
+    "states": {
+      "可通行": 212,
+      "受阻": 81,
+      "未知": 8
+    },
+    "spans": [
+      {
+        "first": 149,
+        "at": 5.9533333299999995,
+        "cause": "停步空间或复查不足",
+        "detail": "身体扫掠遇障碍网格 row=39 col=5",
+        "last": 237,
+        "resumed": 238,
+        "since": 8.92,
+        "why": "当前侧可继续"
+      }
+    ],
+    "first": {
+      "seq": 149,
+      "t": 5.93333333,
+      "now": 5.9533333299999995,
+      "status": "受阻",
+      "reason": "停步空间或复查不足",
+      "side": null,
+      "proposal": "停下，前方受阻。",
+      "urgency": null,
+      "risk_id": [
+        "c13",
+        "sim-Z16",
+        1,
+        "left_wall"
+      ],
+      "progress_speed_m_s": 0.35,
+      "speed_basis": "近期深度、前段进度和位置共同限制",
+      "stop_budget_m": 0.8975,
+      "deadline": 6.43333333,
+      "position_returned": false,
+      "continuation_verified": false,
+      "rejoined": false,
+      "passed": false,
+      "permission": false,
+      "x": -0.4233333325,
+      "z": 0.8833333317500001,
+      "yaw": 0.0,
+      "error": [
+        0.0,
+        0.0
+      ],
+      "pose_sha": "b52e244985b4ef2e055cbbf11fbaa317f40e0a584f5d3aa1a2e38692c02c797c",
+      "source_sha": "b38e277364ad16cc3e6e92583f03bdcbdd63c457996747631231d17880bbcac9",
+      "depth_sha": "6fd658685727653ff0821734ed2b1e8f1f74336ca88c8f59ea4ef51deabd4e81",
+      "mode": "noise",
+      "mm": 3,
+      "changed": 262930,
+      "valid": 307200,
+      "max_mm": 3,
+      "plane": false,
+      "bound": 0.07,
+      "still": false,
+      "at_rest": false,
+      "angles_deg": [
+        -39.669578156978716,
+        -18.5657767091531
+      ],
+      "depth": {
+        "surfaces": {
+          "end": [
+            0.012179588236193695,
+            0.019411207643692308
+          ],
+          "left": [
+            -0.010100769534387544,
+            -0.006519688048487238
+          ],
+          "right": [
+            -0.010395618223582481,
+            -0.006278391607373646
+          ]
+        },
+        "x": [
+          -0.010100769534387544,
+          -0.006519688048487238
+        ],
+        "z": [
+          0.012179588236193695,
+          0.019411207643692308
+        ],
+        "complete": true,
+        "conflict": false,
+        "from_s": 5.9,
+        "to_s": 5.93333333,
+        "dt": 0.033333329999999606,
+        "pose_delta": [
+          -0.008333365917348456,
+          0.01583331416187672
+        ],
+        "lower_speed": 0.41444404449854166,
+        "directions": [
+          -0.6923647517165026,
+          -0.3240339317647992
+        ],
+        "gap": false,
+        "progress_check": {
+          "rest_confirmed": false,
+          "restart": false,
+          "period_s": 0.033333330000000494,
+          "gap": false,
+          "allowed_speed": 0.35,
+          "basis": "近期深度、前段进度和位置共同限制",
+          "end_support": true,
+          "seq_gap": false,
+          "clock_gap": false,
+          "elapsed_s": 0.033333329999999606,
+          "arrival_age_s": 0.019999999999999574,
+          "rest_since_s": null,
+          "last_depth_m_s": 0.3653876836245835,
+          "prior_depth_m_s": 0.36696452728461637,
+          "prior_span_s": 0.40000000000000036,
+          "pose_floor_m_s": 0.3874993932098485,
+          "prior_until_s": 5.9
+        }
+      },
+      "stop": {
+        "start": [
+          -0.4233398400922286,
+          3.0833324382681795
+        ],
+        "end": [
+          -0.9962672275550548,
+          3.7741728385742275
+        ],
+        "status": "受阻",
+        "reason": "身体扫掠遇障碍网格 row=39 col=5",
+        "cells": 81,
+        "hit": [
+          39,
+          5,
+          1
+        ],
+        "frame": 80
+      },
+      "straight": [
+        {
+          "start": [
+            -0.4233398400922286,
+            3.0833324382681795
+          ],
+          "end": [
+            -0.4233398400922286,
+            4.360832438268179
+          ],
+          "status": "受阻",
+          "reason": "身体扫掠遇障碍网格 row=49 col=19",
+          "cells": 162,
+          "hit": [
+            49,
+            19,
+            1
+          ],
+          "frame": 133
+        }
+      ],
+      "current": "event-s1-c13-5",
+      "out_error": null,
+      "events": [
+        {
+          "type": "guidance.event",
+          "ms": 5953,
+          "id": "event-s1-c13-5",
+          "text": "停下，前方受阻。",
+          "until": 6433
+        }
+      ],
+      "truth": [
+        -0.008333332499999957,
+        0.015833331750000013
+      ],
+      "true_velocity": [
+        -0.25000000000000167,
+        0.475000000000006
+      ],
+      "inside_interval": [
+        true,
+        true
+      ],
+      "outer": 1.246099367172276,
+      "heading": -27.758540601059885
+    },
+    "joined": [
+      397
+    ],
+    "events": [
+      [
+        97,
+        {
+          "type": "guidance.event",
+          "ms": 4220,
+          "id": "event-s1-c13-1",
+          "text": "前方有障碍，准备从左侧绕。",
+          "until": 4700
+        }
+      ],
+      [
+        107,
+        {
+          "type": "output.cancel",
+          "ms": 4553,
+          "id": "event-s1-c13-1",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        107,
+        {
+          "type": "guidance.event",
+          "ms": 4553,
+          "id": "event-s1-c13-3",
+          "text": "现在向左前方绕。",
+          "until": 5033
+        }
+      ],
+      [
+        122,
+        {
+          "type": "output.cancel",
+          "ms": 5033,
+          "id": "event-s1-c13-3",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        149,
+        {
+          "type": "guidance.event",
+          "ms": 5953,
+          "id": "event-s1-c13-5",
+          "text": "停下，前方受阻。",
+          "until": 6433
+        }
+      ],
+      [
+        164,
+        {
+          "type": "output.cancel",
+          "ms": 6433,
+          "id": "event-s1-c13-5",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        165,
+        {
+          "type": "guidance.event",
+          "ms": 6487,
+          "id": "event-s1-c13-7",
+          "text": "停下，前方受阻。",
+          "until": 6966
+        }
+      ],
+      [
+        180,
+        {
+          "type": "output.cancel",
+          "ms": 6966,
+          "id": "event-s1-c13-7",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        181,
+        {
+          "type": "guidance.event",
+          "ms": 7020,
+          "id": "event-s1-c13-9",
+          "text": "停下，前方受阻。",
+          "until": 7500
+        }
+      ],
+      [
+        196,
+        {
+          "type": "output.cancel",
+          "ms": 7500,
+          "id": "event-s1-c13-9",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        238,
+        {
+          "type": "guidance.event",
+          "ms": 8920,
+          "id": "event-s1-c13-11",
+          "text": "通路已重新确认，可以继续。",
+          "until": 9400
+        }
+      ],
+      [
+        253,
+        {
+          "type": "output.cancel",
+          "ms": 9400,
+          "id": "event-s1-c13-11",
+          "text": null,
+          "until": null
+        }
+      ],
+      [
+        302,
+        {
+          "type": "guidance.event",
+          "ms": 11053,
+          "id": "event-s1-c13-13",
+          "text": "向右前方逐渐接回。",
+          "until": 11533
+        }
+      ],
+      [
+        317,
+        {
+          "type": "output.cancel",
+          "ms": 11533,
+          "id": "event-s1-c13-13",
+          "text": null,
+          "until": null
+        }
+      ]
+    ]
+  }
+]

@@ -1,0 +1,842 @@
+{
+  "open": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\"RuntimeError(\\'模拟彩色打开失败\\')\"]')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "start": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\"RuntimeError(\\'模拟第三组启动失败\\')\"]')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "no_right": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\\'ValueError(\"同一传感器未提供 depth,cam0,cam1。可用组合 [[\\\\\\'cam0\\\\\\', \\\\\\'depth\\\\\\'], [\\\\\\'color\\\\\\'], [\\\\\\'accel\\\\\\', \\\\\\'gyro\\\\\\']]\")\\']')"
+    ],
+    "warnings": [],
+    "cleanup": [],
+    "first_missing": null
+  },
+  "restore": {
+    "finished_by": "limit",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError(\"中止或异常原档 ['关闭或恢复未通过']\")"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": false,
+        "error": "模拟恢复失败"
+      }
+    ],
+    "first_missing": null
+  },
+  "stop": {
+    "finished_by": "operator_stop",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 operator_stop')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "overflow": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\"RuntimeError(\\'写盘队列溢出\\')\", \\'写盘队列溢出\\']')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "stall": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\"TimeoutError(\\'depth 持续断流或队列滞后\\')\"]')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "startup": {
+    "finished_by": "failed",
+    "completed": false,
+    "accepted_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\\'TimeoutError(\"六路未共同就绪 [\\\\\\'color\\\\\\']\")\\']')"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "drop": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": false,
+    "errors": [
+      "时标或帧号不连续 cam1",
+      "图像、惯性覆盖或深度缺失"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": {
+      "seq": 7,
+      "sensor_ns": 1700000000420000000,
+      "host_ns": 30456000000,
+      "session": "test-drop",
+      "clock_span_ns": 800,
+      "wall_ns": 1700000000456000000,
+      "images": {
+        "depth": {
+          "seq": 7,
+          "frame": 10006,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "cam0": {
+          "seq": 7,
+          "frame": 30006,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "color": {
+          "seq": 7,
+          "frame": 20006,
+          "skew_ns": 4000000,
+          "actual_exposure": "6500"
+        }
+      },
+      "imu_rows": {
+        "accel": [
+          89,
+          107
+        ],
+        "gyro": [
+          71,
+          86
+        ]
+      },
+      "valid_fraction": 1.0,
+      "bottom_valid_fraction": 1.0,
+      "pitch_deg": null,
+      "missing": [
+        "missing_cam1"
+      ],
+      "permission": false
+    }
+  },
+  "skew": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": false,
+    "errors": [
+      "图像、惯性覆盖或深度缺失"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": {
+      "seq": 1,
+      "sensor_ns": 1700000000020000000,
+      "host_ns": 30056000000,
+      "session": "test-skew",
+      "clock_span_ns": 800,
+      "wall_ns": 1700000000056000000,
+      "images": {
+        "depth": {
+          "seq": 1,
+          "frame": 10000,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "cam0": {
+          "seq": 1,
+          "frame": 30000,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "color": {
+          "seq": 1,
+          "frame": 20000,
+          "skew_ns": 4000000,
+          "actual_exposure": "6500"
+        }
+      },
+      "imu_rows": {
+        "accel": [
+          6,
+          7
+        ],
+        "gyro": [
+          5,
+          6
+        ]
+      },
+      "valid_fraction": 1.0,
+      "bottom_valid_fraction": 1.0,
+      "pitch_deg": null,
+      "missing": [
+        "missing_cam1"
+      ],
+      "permission": false
+    }
+  },
+  "domain": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": false,
+    "errors": [
+      "时钟域、帧龄或采样顺序无效 depth"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "clock": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": false,
+    "errors": [
+      "墙钟与单调钟对照不可靠"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "invalid": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": false,
+    "errors": [
+      "图像、惯性覆盖或深度缺失"
+    ],
+    "warnings": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": {
+      "seq": 8,
+      "sensor_ns": 1700000000486666752,
+      "host_ns": 30522666667,
+      "session": "test-invalid",
+      "clock_span_ns": 800,
+      "wall_ns": 1700000000522666667,
+      "images": {
+        "depth": {
+          "seq": 8,
+          "frame": 10007,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "cam0": {
+          "seq": 8,
+          "frame": 30007,
+          "skew_ns": 0,
+          "actual_exposure": "6500"
+        },
+        "cam1": {
+          "seq": 8,
+          "frame": 40007,
+          "skew_ns": 999936,
+          "actual_exposure": "6500"
+        },
+        "color": {
+          "seq": 8,
+          "frame": 20007,
+          "skew_ns": 4000000,
+          "actual_exposure": "6500"
+        }
+      },
+      "imu_rows": {
+        "accel": [
+          106,
+          124
+        ],
+        "gyro": [
+          85,
+          100
+        ]
+      },
+      "valid_fraction": 0.0,
+      "bottom_valid_fraction": 0.0,
+      "pitch_deg": null,
+      "missing": [
+        "no_depth_returns"
+      ],
+      "permission": false
+    }
+  },
+  "metadata": {
+    "finished_by": "limit",
+    "completed": true,
+    "accepted_for_alignment": true,
+    "errors": [],
+    "warnings": [
+      "部分元数据不可核 depth",
+      "部分元数据不可核 color",
+      "部分元数据不可核 cam0",
+      "部分元数据不可核 cam1"
+    ],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "first_missing": null
+  },
+  "disk_low": [
+    "OSError('空间不足，未打开传感器')"
+  ],
+  "write": [
+    "OSError('模拟写入失败')"
+  ]
+}

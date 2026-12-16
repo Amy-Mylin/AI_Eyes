@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教室连续三维扫描</title>
+<style>
+body{margin:0;background:#15232b;color:#ebf1f2;font:16px system-ui}header{padding:15px 20px;background:#243942}h1{font-size:23px;margin:0 0 10px}button,a,select{font:inherit;padding:7px 12px;margin:0 7px 7px 0}button{cursor:pointer}button:disabled{cursor:default}a{color:#a2e5e3}p{margin:5px 0;line-height:1.5}.workspace{display:grid;grid-template-columns:32% 68%;height:calc(100vh - 225px);min-height:350px}figure{margin:0;position:relative;overflow:hidden}figure img{width:100%;height:100%;object-fit:contain}figcaption{position:absolute;left:12px;top:10px;background:#15232bc9;padding:5px 8px;border-radius:4px}canvas{width:100%;height:100%;display:block;touch-action:none}.lost{color:#ffd39a}#download[hidden]{display:none}@media(max-width:800px){.workspace{grid-template-columns:1fr;height:auto}.workspace figure:first-child{height:220px}.workspace figure:last-child{height:480px}}
+#returnView{position:absolute;left:10px;bottom:12px;width:48%;background:#1d3038f0;padding:4px;border:1px solid #cfae73;border-radius:4px}#returnView img{height:auto;display:block}#returnView span{font-size:13px;line-height:1.4}
+</style>
+<header>
+ <h1>教室连续三维扫描</h1>
+ <button id="live">开始相机扫描</button><button id="replay">回放上次录像</button><button id="stop" disabled>结束并保存</button>
+ <button id="import" hidden>读取盒端新采集</button><a id="capturePage" hidden href="http://127.0.0.1:34742/">打开原采集页</a>
+ <select id="mode" aria-label="三维呈现方式"><option value="points">彩色点云</option><option value="surface" disabled>融合表面</option><option value="textured" disabled>实拍贴图</option></select>
+ <button id="full">看完整模型</button><button id="front">回到首视角</button><a id="download" hidden>下载已保存点云</a>
+ <a href="routes.html">已存路线与量距</a>
+ <p id="status" role="status">正在连接计算盒…</p><p id="metrics"></p>
+ <p>沿过道移动并扫向两侧。失跟时缓慢转回已扫区域。左键旋转三维模型，右键平移，滚轮缩放。</p>
+</header>
+<div class="workspace">
+ <figure><img id="camera" alt="相机实拍画面"><figcaption id="source">等待输入</figcaption><aside id="returnView" hidden><img alt="失跟前已定位的实拍参考"><span></span></aside></figure>
+ <figure><canvas></canvas><figcaption id="map">等待三维表面</figcaption></figure>
+</div>
+<script type="module" src="viewer.bundle.js?v=20261116trackball"></script>
+</html>

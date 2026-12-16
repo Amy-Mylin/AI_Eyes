@@ -1,0 +1,50 @@
+{
+  "version": "D2-R1",
+  "status": "同一空间绘图坐标的五向投影，非制造CAD实体",
+  "axes": {
+    "X": "佩戴者右",
+    "Y": "前",
+    "Z": "上"
+  },
+  "draft_mm": {
+    "front_width": 164,
+    "front_inner_width": 144,
+    "front_depth_center": 22,
+    "temple_rear_projection": 145,
+    "SC0874_center_x": 54,
+    "SC0874_center_z": -3.6
+  },
+  "reference_mm": {
+    "stereo_baseline": 50,
+    "SC0874_board": [
+      25,
+      24,
+      12.4
+    ]
+  },
+  "factory_reference_g": {
+    "SC0874": 4
+  },
+  "conditional_SC0874_lateral_mass_moment_gmm": {
+    "R0": 266.8,
+    "R1": 216
+  },
+  "assembly_mass_g": null,
+  "assembly_center_of_mass": null,
+  "support_reactions": null,
+  "not_verified": [
+    "D435i内部版次和占位",
+    "全部器件/接头/线材",
+    "声音与振动完整布局",
+    "强度与散热",
+    "重量平衡",
+    "佩戴",
+    "制造"
+  ],
+  "projection_check": {
+    "shared_coordinate_scene": true,
+    "view_count": 5,
+    "solid_model": false,
+    "mechanical_hidden_line_algorithm": false
+  }
+}

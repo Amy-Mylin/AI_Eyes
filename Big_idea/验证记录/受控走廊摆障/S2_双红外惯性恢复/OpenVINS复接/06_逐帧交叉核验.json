@@ -1,0 +1,36 @@
+{
+  "source": "B_7be29ec9",
+  "count": 858,
+  "states": {
+    "initializing": 639,
+    "lost": 66,
+    "tracked": 153
+  },
+  "reasons": {
+    "initializing": 639,
+    "lost": 66,
+    "insufficient_displacement": 11,
+    "still_or_starting": 5,
+    "turn_or_still": 19,
+    "incoherent_motion": 1,
+    "moving": 117
+  },
+  "epoch": {
+    "1": 272,
+    "2": 586
+  },
+  "direction_count": 117,
+  "native_tracked": 153,
+  "first_sensor_ns": 1795835838566020608,
+  "last_sensor_ns": 1795835895642407168,
+  "first_tracked_seq": 56,
+  "last_tracked_seq": 239,
+  "first_direction_seq": 103,
+  "last_direction_seq": 239,
+  "observed_path_m": 11.289918815800963,
+  "final_straight_from_start_m": null,
+  "incomplete": true,
+  "output_sha256": "aa88cea11fe5b44df076147249bd287a05141fbb168fe0e11e86e03525d2d167",
+  "guard_ok": true,
+  "derived_removed": true
+}

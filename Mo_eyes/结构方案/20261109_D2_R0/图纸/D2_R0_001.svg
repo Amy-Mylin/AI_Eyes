@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="white"/>
+<rect x="8" y="8" width="404" height="281" rx="0" stroke="#17202a" stroke-width="0.4" fill="none"/>
+<text x="13" y="18" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="5" text-anchor="start">AI_Eyes / D2 眉梁式开放镜架</text>
+<text x="13" y="27" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="4" text-anchor="start">01  总体三视与空间分配</text>
+<text x="407" y="18" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.4" text-anchor="end">R0 · 二维结构方案 / 待评审</text>
+<text x="407" y="27" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="end">原厂外壳拆除后内置组件；未进入三维建模</text>
+<line x1="8" y1="33" x2="412" y2="33" stroke="#17202a" stroke-width="0.3"/>
+<rect x="12" y="39" width="234" height="213" rx="0" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<text x="16" y="46" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.3" text-anchor="start">三视布局 / 外形试排，非人体实测</text>
+<line x1="12" y1="49" x2="246" y2="49" stroke="#65717c" stroke-width="0.18"/>
+<rect x="252" y="39" width="156" height="213" rx="0" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<text x="256" y="46" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.3" text-anchor="start">尺寸依据与本轮改动</text>
+<line x1="252" y1="49" x2="408" y2="49" stroke="#65717c" stroke-width="0.18"/>
+<polygon points="29.0,78.2 33.4,76.0 187.4,76.0 205.0,79.3 209.4,82.6 209.4,95.8 205.0,98.0 147.8,98.0 141.2,100.2 95.0,100.2 88.4,98.0 63.1,98.0 60.900000000000006,107.9 56.5,110.1 33.4,110.1 29.0,105.7" stroke="#17202a" stroke-width="0.4" fill="#f1f3f5"/>
+<text x="29" y="58" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">正视 / 1.1:1</text>
+<text x="29" y="121" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">图左 = 佩戴者右；图右 = 佩戴者左</text>
+<circle cx="91.7" cy="87.55" r="4.07" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<circle cx="91.7" cy="87.55" r="2.3100000000000005" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<circle cx="146.7" cy="87.55" r="4.07" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<circle cx="146.7" cy="87.55" r="2.3100000000000005" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<rect x="111.5" y="84.25" width="5.5" height="5.5" rx="0.7" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<circle cx="162.10000000000002" cy="87.55" r="2.2" stroke="#65717c" stroke-width="0.25" fill="none"/>
+<rect x="32.08" y="79.3" width="27.500000000000004" height="26.400000000000002" rx="0" stroke="#146b91" stroke-width="0.18" fill="none" stroke-dasharray="2 1.2"/>
+<circle cx="45.83" cy="89.86" r="3.8225000000000002" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<line x1="110.4" y1="100.2" x2="108.2" y2="104.6" stroke="#17202a" stroke-width="0.6"/>
+<rect x="107.10000000000001" y="104.6" width="5.5" height="9.9" rx="2" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<line x1="128.0" y1="100.2" x2="130.2" y2="104.6" stroke="#17202a" stroke-width="0.6"/>
+<rect x="124.7" y="104.6" width="5.5" height="9.9" rx="2" stroke="#17202a" stroke-width="0.25" fill="none"/>
+<line x1="119.2" y1="65" x2="119.2" y2="115" stroke="#65717c" stroke-width="0.15" stroke-dasharray="2 1.2"/>
+<line x1="29" y1="68" x2="209.4" y2="68" stroke="#895528" stroke-width="0.18"/>
+<polyline points="30.8,67.3 29,68 30.8,68.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="207.6,67.3 209.4,68 207.6,68.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="119.2" y="66.3" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">总宽 164 [D]</text>
+<line x1="91.7" y1="87.55" x2="91.7" y2="95.8" stroke="#146b91" stroke-width="0.12"/>
+<line x1="146.7" y1="87.55" x2="146.7" y2="95.8" stroke="#146b91" stroke-width="0.12"/>
+<line x1="91.7" y1="95.8" x2="146.7" y2="95.8" stroke="#146b91" stroke-width="0.18"/>
+<polyline points="93.5,95.1 91.7,95.8 93.5,96.5" stroke="#146b91" stroke-width="0.18" fill="none"/>
+<polyline points="144.89999999999998,95.1 146.7,95.8 144.89999999999998,96.5" stroke="#146b91" stroke-width="0.18" fill="none"/>
+<text x="119.19999999999999" y="94.1" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">双目 50 [R]，待核实物</text>
+<polyline points="163.20000000000002,88.1 223,96 223,105" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<circle cx="163.20000000000002" cy="88.1" r="0.65" stroke="#65717c" stroke-width="0.1" fill="#65717c"/>
+<text x="224" y="104" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.3" text-anchor="start">原RGB待核</text>
+<text x="29" y="132" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">俯视 / 0.65:1</text>
+<rect x="38" y="145" width="106.60000000000001" height="14.3" rx="2" stroke="#17202a" stroke-width="0.5" fill="none"/>
+<polygon points="38.0,159.3 38.0,197.0 39.95,221.7 41.9,239.25 44.5,239.25 43.2,218.45 44.5,159.3" stroke="#17202a" stroke-width="0.4" fill="#f1f3f5"/>
+<polygon points="144.60000000000002,159.3 144.60000000000002,197.0 142.65000000000003,221.7 140.70000000000002,239.25 138.10000000000002,239.25 139.40000000000003,218.45 138.10000000000002,159.3" stroke="#17202a" stroke-width="0.4" fill="#f1f3f5"/>
+<rect x="39.82" y="146.3" width="16.25" height="8.06" rx="0" stroke="#146b91" stroke-width="0.2" fill="none" stroke-dasharray="2 1.2"/>
+<rect x="68.2575" y="146.3" width="46.08500000000001" height="6.974500000000001" rx="0" stroke="#146b91" stroke-width="0.25" fill="none" stroke-dasharray="2 1.2"/>
+<rect x="67.705" y="154.1" width="47.19" height="2.691" rx="0" stroke="#146b91" stroke-width="0.25" fill="none" stroke-dasharray="2 1.2"/>
+<text x="91.30000000000001" y="167.1" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.4" text-anchor="middle">前舱可拆后盖</text>
+<line x1="44.5" y1="187.9" x2="138.10000000000002" y2="187.9" stroke="#895528" stroke-width="0.18"/>
+<polyline points="46.3,187.20000000000002 44.5,187.9 46.3,188.6" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="136.3,187.20000000000002 138.10000000000002,187.9 136.3,188.6" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="91.30000000000001" y="186.20000000000002" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">佩戴内宽 144 [D]</text>
+<text x="91.30000000000001" y="199.6" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.4" text-anchor="middle">按实际头宽重定</text>
+<text x="157" y="132" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">左侧视 / 0.48:1</text>
+<polygon points="157.0,155.0 167.56,155.0 180.04,156.44 202.6,157.88 226.6,158.84 233.8,161.72 237.16,171.32 233.8,172.76 230.44,164.6 224.2,163.64 195.4,163.16 173.8,163.64 167.56,165.56 157.0,165.56" stroke="#17202a" stroke-width="0.4" fill="#f1f3f5"/>
+<rect x="176.2" y="158.84" width="3.84" height="1.92" rx="0.7" stroke="#895528" stroke-width="0.25" fill="none"/>
+<line x1="168.52" y1="157.4" x2="226.6" y2="159.8" stroke="#146b91" stroke-width="0.2" stroke-dasharray="2 1.2"/>
+<polyline points="235.24,168.44 238.12,176.12 236.68,184.76" stroke="#65717c" stroke-width="0.5" fill="none"/>
+<line x1="157" y1="150" x2="167.56" y2="150" stroke="#895528" stroke-width="0.18"/>
+<polyline points="158.8,149.3 157,150 158.8,150.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="165.76,149.3 167.56,150 165.76,150.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="162.28" y="148.3" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">前舱深 22 [D]</text>
+<line x1="167.56" y1="184" x2="237.16" y2="184" stroke="#895528" stroke-width="0.18"/>
+<polyline points="169.36,183.3 167.56,184 169.36,184.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="235.35999999999999,183.3 237.16,184 235.35999999999999,184.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="202.36" y="182.3" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">镜腿长 145 [D]</text>
+<text x="157" y="204" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">01 按钮在固定前段外侧</text>
+<text x="157" y="210" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">02 导线收进内侧线槽</text>
+<text x="157" y="216" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">03 耳后保留柔性下行段</text>
+<text x="157" y="222" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">04 后段才收细，前舱不强行削薄</text>
+<text x="157" y="240" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">外露双槽取消；接口尺寸尚待实测。</text>
+<text x="258" y="58" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">[R] 有资料依据的参考包络</text>
+<text x="258" y="64" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">D430：70.9 × 14.2 × 10.73</text>
+<text x="258" y="70" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">D4 V3：72.6 × 16.2 × 4.14</text>
+<text x="258" y="76" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">SC0874：25 × 24 × 12.4</text>
+<text x="258" y="82" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">双目光心间距：50</text>
+<text x="258" y="88" fill="#146b91" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">D430/D4须与D435i内部实物逐项核对。</text>
+<line x1="258" y1="95" x2="402" y2="95" stroke="#65717c" stroke-width="0.15"/>
+<text x="258" y="104" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">[D] 为讨论建立的外形试排</text>
+<text x="258" y="110" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">佩戴内宽 144；总宽 164；镜腿长 145。</text>
+<text x="258" y="116" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">中央眉梁高 22；局部相机舱高 31。</text>
+<text x="258" y="122" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">前舱深度 22；前镜腿截面约 10 × 16。</text>
+<text x="258" y="128" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">后耳段收窄；不增加无功能对称配重。</text>
+<text x="258" y="134" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">以上均不是实测尺寸或已批准外形。</text>
+<line x1="258" y1="142" x2="402" y2="142" stroke="#65717c" stroke-width="0.15"/>
+<text x="258" y="151" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">结构调整</text>
+<text x="258" y="157" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">前舱：刚性内架与外壳分工，光机不承受</text>
+<text x="258" y="163" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">镜腿夹持变形；后盖可拆，保留维修入口。</text>
+<text x="258" y="169" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">镜腿：只在按键及连接区域局部留厚度。</text>
+<text x="258" y="175" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">导线：走内部可开盖线槽，取消外露双筋。</text>
+<text x="258" y="181" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">按钮：小键帽 + 独立开关板 + 背部支撑，</text>
+<text x="258" y="187" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">详见第3页，不再画一块无机构的大胶垫。</text>
+<line x1="258" y1="195" x2="402" y2="195" stroke="#65717c" stroke-width="0.15"/>
+<text x="258" y="204" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">TBD / 暂不能冻结</text>
+<text x="258" y="210" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">佩戴者头宽、鼻梁/眼位、耳位；</text>
+<text x="258" y="216" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">拆壳后实际板卡与线端；原RGB的占位；</text>
+<text x="258" y="222" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">完整音频/振动、散热、线材弯曲与质量。</text>
+<text x="258" y="228" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">左侧按键为本轮建议，不代表已确认。</text>
+<line x1="8" y1="259" x2="412" y2="259" stroke="#17202a" stroke-width="0.3"/>
+<text x="13" y="266" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">蓝色 = 原厂参考值 [R]；棕色 = 本轮试排值 [D]；TBD = 待测。</text>
+<text x="13" y="271" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">本页说明尺寸关系；参考件数据不等于这台实机的已核尺寸。</text>
+<text x="13" y="284" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">未给加工公差；未检验装配、通光、热和佩戴。此版不得直接加工。</text>
+<line x1="270" y1="259" x2="270" y2="289" stroke="#17202a" stroke-width="0.25"/>
+<text x="275" y="266" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">图号 D2-R0-001     单位 mm</text>
+<text x="275" y="273" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">日期 2026-11-09     第 1 / 3 页</text>
+<text x="275" y="280" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">比例按各视图标注；矢量图可放大</text>
+</svg>

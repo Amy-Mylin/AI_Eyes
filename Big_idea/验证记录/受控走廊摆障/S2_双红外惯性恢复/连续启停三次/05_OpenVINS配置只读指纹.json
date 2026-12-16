@@ -1,0 +1,51 @@
+{
+  "local_start": "2026-12-15T22:39:41.587+08:00",
+  "local_end": "2026-12-15T22:39:42.149+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "default_template": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine/config/rs_d455",
+    "engine_source_is_dir": true,
+    "defaults": {
+      "estimator_config.yaml": {
+        "exists": true,
+        "sha256": "7129287034f1dc4b870c2a76dff885a9ff4eddc08206b7b6be418552f4eaaca2"
+      },
+      "kalibr_imu_chain.yaml": {
+        "exists": true,
+        "sha256": "7a854b3d353667d57d3804d1b8915550a75dd8dc22216f608d6f3ce34afc0560"
+      }
+    },
+    "archives": {
+      "A": {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/A_c5570f5f/raw/live/config",
+        "files": {
+          "estimator_config.yaml": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+          "kalibr_imu_chain.yaml": "35e3a3b55985c5ec33642f5d98cb8c62b0f5f54c121c72bc5af6de2301a4bf66",
+          "kalibr_imucam_chain.yaml": "cdbb932b3c6e953b05d62293884e59687d6113714573de17de0cba5be92c368c"
+        },
+        "settings": [
+          "use_stereo: true",
+          "max_cameras: 2",
+          "calib_cam_timeoffset: true",
+          "num_opencv_threads: 2"
+        ]
+      },
+      "B2": {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw/live/config",
+        "files": {
+          "estimator_config.yaml": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+          "kalibr_imu_chain.yaml": "35e3a3b55985c5ec33642f5d98cb8c62b0f5f54c121c72bc5af6de2301a4bf66",
+          "kalibr_imucam_chain.yaml": "cdbb932b3c6e953b05d62293884e59687d6113714573de17de0cba5be92c368c"
+        },
+        "settings": [
+          "use_stereo: true",
+          "max_cameras: 2",
+          "calib_cam_timeoffset: true",
+          "num_opencv_threads: 2"
+        ]
+      }
+    },
+    "executed": false
+  },
+  "stderr": ""
+}

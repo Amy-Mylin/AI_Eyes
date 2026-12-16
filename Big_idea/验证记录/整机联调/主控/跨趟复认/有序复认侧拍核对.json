@@ -1,0 +1,328 @@
+[
+  {
+    "version": "c4af5f580751989895cbffe409d052408195decfb24200a2a9e15188a6b19d68",
+    "mode": "ordered_0",
+    "final_step": 2,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/v3/ordered_0.jsonl": "c823acfc79f2a8806c5ca06bbb16db3faa918cc7b108d633f11ad45efd3ad53a",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 115,
+    "scored": 66,
+    "not_scored": {
+      "outside_reference": 49
+    },
+    "confirmed_unscored": 6,
+    "near_n": 58,
+    "confirmed_scored": 19,
+    "confirmed_near_correct": 19,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 20,
+        "correct": 8,
+        "first_near_s": 0.2283,
+        "first_confirmed_s": 0.2283
+      },
+      {
+        "name": "B",
+        "near": 12,
+        "correct": 6,
+        "first_near_s": 10.6858,
+        "first_confirmed_s": 13.6824
+      },
+      {
+        "name": "A",
+        "near": 15,
+        "correct": 5,
+        "first_near_s": 18.2121,
+        "first_confirmed_s": 20.2096
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 0,
+        "first_near_s": 27.7338,
+        "first_confirmed_s": null
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  },
+  {
+    "version": "c4af5f580751989895cbffe409d052408195decfb24200a2a9e15188a6b19d68",
+    "mode": "ordered_250",
+    "final_step": 2,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/v3/ordered_250.jsonl": "b0e9166acf3b57771283f5288dd8125e36d355fcce9ad5844a8bd9b357909d2f",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 114,
+    "scored": 64,
+    "not_scored": {
+      "outside_reference": 49,
+      "feet_unavailable": 1
+    },
+    "confirmed_unscored": 2,
+    "near_n": 55,
+    "confirmed_scored": 18,
+    "confirmed_near_correct": 18,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 19,
+        "correct": 8,
+        "first_near_s": 0.4281,
+        "first_confirmed_s": 0.4281
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 6,
+        "first_near_s": 10.9522,
+        "first_confirmed_s": 13.4827
+      },
+      {
+        "name": "A",
+        "near": 14,
+        "correct": 4,
+        "first_near_s": 18.4785,
+        "first_confirmed_s": 19.9433
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 0,
+        "first_near_s": 27.4675,
+        "first_confirmed_s": null
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  },
+  {
+    "version": "c4af5f580751989895cbffe409d052408195decfb24200a2a9e15188a6b19d68",
+    "mode": "wrong_direction_0",
+    "final_step": 0,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/v3/wrong_direction_0.jsonl": "caae406b46bd8d64acc7b59021a10c3ce1220964d2819b6e3de3dcb91e2bb4b1",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 115,
+    "scored": 66,
+    "not_scored": {
+      "outside_reference": 49
+    },
+    "confirmed_unscored": 0,
+    "near_n": 58,
+    "confirmed_scored": 4,
+    "confirmed_near_correct": 4,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 20,
+        "correct": 0,
+        "first_near_s": 0.2283,
+        "first_confirmed_s": null
+      },
+      {
+        "name": "B",
+        "near": 12,
+        "correct": 0,
+        "first_near_s": 10.6858,
+        "first_confirmed_s": null
+      },
+      {
+        "name": "A",
+        "near": 15,
+        "correct": 4,
+        "first_near_s": 18.2121,
+        "first_confirmed_s": 20.7423
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 0,
+        "first_near_s": 27.7338,
+        "first_confirmed_s": null
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  },
+  {
+    "version": "8ad9fa00f00b073f35228d60863b219aabdf0886f0c22d1b644d25c0adc3fa90",
+    "mode": "ordered_0",
+    "final_step": 3,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/stable_A/ordered_0.jsonl": "8d0dcc9443ebc4edaf680b62b91f31baf97179e638822b2b64da23359b016508",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 115,
+    "scored": 66,
+    "not_scored": {
+      "outside_reference": 49
+    },
+    "confirmed_unscored": 6,
+    "near_n": 58,
+    "confirmed_scored": 29,
+    "confirmed_near_correct": 29,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 20,
+        "correct": 14,
+        "first_near_s": 0.2283,
+        "first_confirmed_s": 0.2283
+      },
+      {
+        "name": "B",
+        "near": 12,
+        "correct": 6,
+        "first_near_s": 10.6858,
+        "first_confirmed_s": 13.6824
+      },
+      {
+        "name": "A",
+        "near": 15,
+        "correct": 4,
+        "first_near_s": 18.2121,
+        "first_confirmed_s": 22.7398
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 5,
+        "first_near_s": 27.7338,
+        "first_confirmed_s": 29.7313
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  },
+  {
+    "version": "8ad9fa00f00b073f35228d60863b219aabdf0886f0c22d1b644d25c0adc3fa90",
+    "mode": "ordered_250",
+    "final_step": 3,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/stable_A/ordered_250.jsonl": "b228e2bb02ea22654b043fa9146bce8781abad074daed400792b79cb532b4d55",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 114,
+    "scored": 64,
+    "not_scored": {
+      "outside_reference": 49,
+      "feet_unavailable": 1
+    },
+    "confirmed_unscored": 7,
+    "near_n": 55,
+    "confirmed_scored": 30,
+    "confirmed_near_correct": 30,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 19,
+        "correct": 14,
+        "first_near_s": 0.4281,
+        "first_confirmed_s": 0.4281
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 6,
+        "first_near_s": 10.9522,
+        "first_confirmed_s": 13.4827
+      },
+      {
+        "name": "A",
+        "near": 14,
+        "correct": 4,
+        "first_near_s": 18.4785,
+        "first_confirmed_s": 22.4735
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 6,
+        "first_near_s": 27.4675,
+        "first_confirmed_s": 28.9323
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  },
+  {
+    "version": "8ad9fa00f00b073f35228d60863b219aabdf0886f0c22d1b644d25c0adc3fa90",
+    "mode": "wrong_direction_0",
+    "final_step": 1,
+    "sources": {
+      "A_Eyes_Online/联网链路测试/短路线导航/路段复认/stable_A/wrong_direction_0.jsonl": "0f4060c8722965e6f5699335f3ed3d8bc3a90035dbd2c1df89b431c20d17e77b",
+      "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+      "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+    },
+    "frames": 115,
+    "scored": 66,
+    "not_scored": {
+      "outside_reference": 49
+    },
+    "confirmed_unscored": 0,
+    "near_n": 58,
+    "confirmed_scored": 8,
+    "confirmed_near_correct": 8,
+    "wrong_or_far": [],
+    "visits": [
+      {
+        "name": "C",
+        "near": 20,
+        "correct": 0,
+        "first_near_s": 0.2283,
+        "first_confirmed_s": null
+      },
+      {
+        "name": "B",
+        "near": 12,
+        "correct": 0,
+        "first_near_s": 10.6858,
+        "first_confirmed_s": null
+      },
+      {
+        "name": "A",
+        "near": 15,
+        "correct": 3,
+        "first_near_s": 18.2121,
+        "first_confirmed_s": 23.2059
+      },
+      {
+        "name": "B",
+        "near": 11,
+        "correct": 5,
+        "first_near_s": 27.7338,
+        "first_confirmed_s": 29.7313
+      }
+    ],
+    "evidence": "offline_development_only",
+    "permission": false
+  }
+]

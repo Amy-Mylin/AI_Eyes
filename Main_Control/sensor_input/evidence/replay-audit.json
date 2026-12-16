@@ -1,0 +1,86 @@
+{
+  "scene_folder": "Scene_Capture/captures/20261109_165408",
+  "frames": 112,
+  "runtime": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0"
+  },
+  "temporal_valid": 112,
+  "depth_valid": 112,
+  "cross_pixel_valid": 0,
+  "pair_error_ms_min_max": [
+    9.612548828125,
+    10.599365234375
+  ],
+  "reasons": {
+    "cross_pixel_calibration_unverified": 112
+  },
+  "example_depth_pixel_xy": [
+    322,
+    295
+  ],
+  "example_optical_right_down_forward_m": [
+    -0.007502395801174115,
+    0.23492867986987945,
+    1.8380000873003155
+  ],
+  "example_nominal_left_up_forward_m": [
+    0.007502395801174115,
+    -0.23492867986987945,
+    1.8380000873003155
+  ],
+  "imu_present_frames": 0,
+  "source_hashes": {
+    "scene_capture_json_sha256": "ebf76b1281fc12cff82b77ee455b0e3439fd38aadd43a6c40292052a17f4289e",
+    "scene_rgb_depth_png_bundle_sha256": "8602d4a79285190e54af3cd17f0edd04531828931318d47b248a67df129b16f8",
+    "door_original_capture_py_sha256": "394bbdd7fe246d763469cbdf246270e0c91655ae380d33f906b919660a86a767",
+    "20261109-122952": {
+      "result_json_sha256": "d8c832a314a0ffe5f44e0549ca287e30d2426460eb28903be72516eadab46956",
+      "depth_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "saved_depth_pair_bundle_sha256": "858f1b347d3961537a1b8c74e09754a6787e1a52459f808db416659f4ad7448b"
+    },
+    "20261109-123144": {
+      "result_json_sha256": "ecfbe41199c12d97602da68c38a36713cbda8d41b6e8e0e5aafe694989571332",
+      "depth_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "saved_depth_pair_bundle_sha256": "12b39dcb0d4f3331795eafbc4a91db9dd68404717ddaafe1621d72c93f626f4b"
+    },
+    "dynamic_result_json_sha256": "114d5cefc4040bc54ff1507cd52db92cf12848abc19460068a77d5ef57479cdd"
+  },
+  "door": {
+    "frames": 11,
+    "raw_rgb_frames": 0,
+    "temporal_valid": 0,
+    "cross_pixel_valid": 0,
+    "scale_provenance": "earlier_d435i_scale_json"
+  },
+  "door_batches": {
+    "20261109-122952": {
+      "saved_depth_frames": 11,
+      "original_report_paired_frames": 179,
+      "depth_data_valid": 11,
+      "temporal_valid": 0,
+      "raw_rgb_frames": 0,
+      "cross_pixel_valid": 0
+    },
+    "20261109-123144": {
+      "saved_depth_frames": 11,
+      "original_report_paired_frames": 179,
+      "depth_data_valid": 11,
+      "temporal_valid": 0,
+      "raw_rgb_frames": 0,
+      "cross_pixel_valid": 0
+    }
+  },
+  "dynamic": {
+    "folder": "Scene_Capture/captures/20261109_213545_dynamic",
+    "frames": 504,
+    "temporal_valid": 0,
+    "aligned_color_pixel": 504,
+    "reasons": {
+      "time_origin_missing_or_mismatch": 504,
+      "time_domain_missing_or_mismatch": 504,
+      "cross_pixel_calibration_unverified": 504
+    }
+  }
+}

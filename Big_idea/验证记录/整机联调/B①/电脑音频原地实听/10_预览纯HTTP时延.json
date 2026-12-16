@@ -1,0 +1,27 @@
+{
+  "url": "http://127.0.0.1:8796",
+  "tunnel_pid": 25624,
+  "server_pid": 7690,
+  "mode": "unarmed",
+  "can_start": false,
+  "live_verified": false,
+  "fixture": false,
+  "status_time_total_ms": [
+    69.74,
+    30.76,
+    30.97,
+    78.19,
+    77.6,
+    46.25,
+    35.23,
+    82.21,
+    77.99,
+    30.42,
+    82.28,
+    44.16
+  ],
+  "sample_count": 12,
+  "more_than_v1_browser_timeout_180ms": 0,
+  "measurement": "curl time_total; separate HTTP GET transfers, no browser timing or playback",
+  "socket_and_service_started_for_measurement_only": true
+}

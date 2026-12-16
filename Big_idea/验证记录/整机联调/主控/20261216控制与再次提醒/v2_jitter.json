@@ -1,0 +1,27 @@
+{
+  "version": "v2",
+  "case": "jitter",
+  "zip_sha256": "b8d845f14100d001402f76165684950e9ae6d8a2ecab1a13d8628adf74718c42",
+  "isolated": true,
+  "real_hardware": false,
+  "real_audio": false,
+  "real_app_js": true,
+  "chromium": true,
+  "start_requests": 1,
+  "keep_count": 50,
+  "injected_pause_at_s": 3.75,
+  "last_keep_s": 3.75,
+  "end": "ended",
+  "why": "disconnected",
+  "exit_code": 0,
+  "opens": 0,
+  "completed": 0,
+  "browser": {
+    "planned": 0,
+    "stopped": 0,
+    "contexts": 1,
+    "title": "本轮已结束",
+    "summary": "无浏览器完成回执 · 盒端恢复未核回"
+  },
+  "errors": []
+}

@@ -1,0 +1,2790 @@
+{
+  "trace": [
+    {
+      "seq": 49,
+      "now": 4.22,
+      "t": 4.2,
+      "deadline": 4.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "前方有障碍，准备从右侧绕。",
+      "reason": "提前告知",
+      "sent": [
+        {
+          "type": "guidance.event",
+          "ms": 4220,
+          "id": "event-s1-review12-1",
+          "text": "前方有障碍，准备从右侧绕。",
+          "until": 4700
+        }
+      ]
+    },
+    {
+      "seq": 50,
+      "now": 4.28666667,
+      "t": 4.26666667,
+      "deadline": 4.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "前方有障碍，准备从右侧绕。",
+      "reason": "提前告知",
+      "sent": []
+    },
+    {
+      "seq": 51,
+      "now": 4.35333333,
+      "t": 4.33333333,
+      "deadline": 4.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "前方有障碍，准备从右侧绕。",
+      "reason": "提前告知",
+      "sent": []
+    },
+    {
+      "seq": 52,
+      "now": 4.42,
+      "t": 4.4,
+      "deadline": 4.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "前方有障碍，准备从右侧绕。",
+      "reason": "提前告知",
+      "sent": []
+    },
+    {
+      "seq": 53,
+      "now": 4.48666667,
+      "t": 4.46666667,
+      "deadline": 4.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "前方有障碍，准备从右侧绕。",
+      "reason": "提前告知",
+      "sent": []
+    },
+    {
+      "seq": 54,
+      "now": 4.553333329999999,
+      "t": 4.53333333,
+      "deadline": 5.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 4553,
+          "id": "event-s1-review12-1",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 4553,
+          "id": "event-s1-review12-3",
+          "text": "现在向右前方绕。",
+          "until": 5033
+        }
+      ]
+    },
+    {
+      "seq": 55,
+      "now": 4.619999999999999,
+      "t": 4.6,
+      "deadline": 5.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 56,
+      "now": 4.686666669999999,
+      "t": 4.66666667,
+      "deadline": 5.16666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 57,
+      "now": 4.753333329999999,
+      "t": 4.73333333,
+      "deadline": 5.23333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 58,
+      "now": 4.819999999999999,
+      "t": 4.8,
+      "deadline": 5.3,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 59,
+      "now": 4.886666669999999,
+      "t": 4.86666667,
+      "deadline": 5.36666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 60,
+      "now": 4.9533333299999995,
+      "t": 4.93333333,
+      "deadline": 5.43333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 61,
+      "now": 5.02,
+      "t": 5.0,
+      "deadline": 5.5,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 62,
+      "now": 5.08666667,
+      "t": 5.06666667,
+      "deadline": 5.56666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 5033,
+          "id": "event-s1-review12-3",
+          "text": null,
+          "until": null
+        }
+      ]
+    },
+    {
+      "seq": 63,
+      "now": 5.15333333,
+      "t": 5.13333333,
+      "deadline": 5.63333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "现在向右前方绕。",
+      "reason": "到点",
+      "sent": []
+    },
+    {
+      "seq": 64,
+      "now": 5.22,
+      "t": 5.2,
+      "deadline": 5.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "guidance.event",
+          "ms": 5220,
+          "id": "event-s1-review12-5",
+          "text": "停下，前方受阻。",
+          "until": 5700
+        }
+      ]
+    },
+    {
+      "seq": 65,
+      "now": 5.28666667,
+      "t": 5.26666667,
+      "deadline": 5.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 66,
+      "now": 5.35333333,
+      "t": 5.33333333,
+      "deadline": 5.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 67,
+      "now": 5.42,
+      "t": 5.4,
+      "deadline": 5.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "未知",
+      "proposal": "停下，通路还没看清。",
+      "reason": "停步后重新核对趋势",
+      "sent": []
+    },
+    {
+      "seq": 68,
+      "now": 5.48666667,
+      "t": 5.46666667,
+      "deadline": 5.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 69,
+      "now": 5.553333329999999,
+      "t": 5.53333333,
+      "deadline": 6.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 70,
+      "now": 5.619999999999999,
+      "t": 5.6,
+      "deadline": 6.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 71,
+      "now": 5.686666669999999,
+      "t": 5.66666667,
+      "deadline": 6.16666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 72,
+      "now": 5.753333329999999,
+      "t": 5.73333333,
+      "deadline": 6.23333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 5700,
+          "id": "event-s1-review12-5",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 5753,
+          "id": "event-s1-review12-7",
+          "text": "停下，前方受阻。",
+          "until": 6233
+        }
+      ]
+    },
+    {
+      "seq": 73,
+      "now": 5.819999999999999,
+      "t": 5.8,
+      "deadline": 6.3,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 74,
+      "now": 5.886666669999999,
+      "t": 5.86666667,
+      "deadline": 6.36666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 5887,
+          "id": "event-s1-review12-7",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 5887,
+          "id": "event-s1-review12-9",
+          "text": "停下，前方受阻。",
+          "until": 6366
+        }
+      ]
+    },
+    {
+      "seq": 75,
+      "now": 5.9533333299999995,
+      "t": 5.93333333,
+      "deadline": 6.43333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 5953,
+          "id": "event-s1-review12-9",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 5953,
+          "id": "event-s1-review12-11",
+          "text": "停下，前方受阻。",
+          "until": 6433
+        }
+      ]
+    },
+    {
+      "seq": 76,
+      "now": 6.02,
+      "t": 6.0,
+      "deadline": 6.5,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6020,
+          "id": "event-s1-review12-11",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6020,
+          "id": "event-s1-review12-13",
+          "text": "停下，前方受阻。",
+          "until": 6500
+        }
+      ]
+    },
+    {
+      "seq": 77,
+      "now": 6.08666667,
+      "t": 6.06666667,
+      "deadline": 6.56666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 78,
+      "now": 6.15333333,
+      "t": 6.13333333,
+      "deadline": 6.63333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6153,
+          "id": "event-s1-review12-13",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6153,
+          "id": "event-s1-review12-15",
+          "text": "停下，前方受阻。",
+          "until": 6633
+        }
+      ]
+    },
+    {
+      "seq": 79,
+      "now": 6.22,
+      "t": 6.2,
+      "deadline": 6.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 80,
+      "now": 6.28666667,
+      "t": 6.26666667,
+      "deadline": 6.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6287,
+          "id": "event-s1-review12-15",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6287,
+          "id": "event-s1-review12-17",
+          "text": "停下，前方受阻。",
+          "until": 6766
+        }
+      ]
+    },
+    {
+      "seq": 81,
+      "now": 6.35333333,
+      "t": 6.33333333,
+      "deadline": 6.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 82,
+      "now": 6.42,
+      "t": 6.4,
+      "deadline": 6.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 83,
+      "now": 6.48666667,
+      "t": 6.46666667,
+      "deadline": 6.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 84,
+      "now": 6.553333329999999,
+      "t": 6.53333333,
+      "deadline": 7.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6553,
+          "id": "event-s1-review12-17",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6553,
+          "id": "event-s1-review12-19",
+          "text": "停下，前方受阻。",
+          "until": 7033
+        }
+      ]
+    },
+    {
+      "seq": 85,
+      "now": 6.619999999999999,
+      "t": 6.6,
+      "deadline": 7.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 86,
+      "now": 6.686666669999999,
+      "t": 6.66666667,
+      "deadline": 7.16666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6687,
+          "id": "event-s1-review12-19",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6687,
+          "id": "event-s1-review12-21",
+          "text": "停下，前方受阻。",
+          "until": 7166
+        }
+      ]
+    },
+    {
+      "seq": 87,
+      "now": 6.753333329999999,
+      "t": 6.73333333,
+      "deadline": 7.23333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 88,
+      "now": 6.819999999999999,
+      "t": 6.8,
+      "deadline": 7.3,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 89,
+      "now": 6.886666669999999,
+      "t": 6.86666667,
+      "deadline": 7.36666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 90,
+      "now": 6.9533333299999995,
+      "t": 6.93333333,
+      "deadline": 7.43333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 6953,
+          "id": "event-s1-review12-21",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 6953,
+          "id": "event-s1-review12-23",
+          "text": "停下，前方受阻。",
+          "until": 7433
+        }
+      ]
+    },
+    {
+      "seq": 91,
+      "now": 7.02,
+      "t": 7.0,
+      "deadline": 7.5,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 92,
+      "now": 7.08666667,
+      "t": 7.06666667,
+      "deadline": 7.56666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 7087,
+          "id": "event-s1-review12-23",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 7087,
+          "id": "event-s1-review12-25",
+          "text": "停下，前方受阻。",
+          "until": 7566
+        }
+      ]
+    },
+    {
+      "seq": 93,
+      "now": 7.15333333,
+      "t": 7.13333333,
+      "deadline": 7.63333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 94,
+      "now": 7.22,
+      "t": 7.2,
+      "deadline": 7.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 95,
+      "now": 7.28666667,
+      "t": 7.26666667,
+      "deadline": 7.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 96,
+      "now": 7.35333333,
+      "t": 7.33333333,
+      "deadline": 7.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 7353,
+          "id": "event-s1-review12-25",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 7353,
+          "id": "event-s1-review12-27",
+          "text": "停下，前方受阻。",
+          "until": 7833
+        }
+      ]
+    },
+    {
+      "seq": 97,
+      "now": 7.42,
+      "t": 7.4,
+      "deadline": 7.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 98,
+      "now": 7.48666667,
+      "t": 7.46666667,
+      "deadline": 7.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 7487,
+          "id": "event-s1-review12-27",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 7487,
+          "id": "event-s1-review12-29",
+          "text": "停下，前方受阻。",
+          "until": 7966
+        }
+      ]
+    },
+    {
+      "seq": 99,
+      "now": 7.553333329999999,
+      "t": 7.53333333,
+      "deadline": 8.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 100,
+      "now": 7.619999999999999,
+      "t": 7.6,
+      "deadline": 8.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 101,
+      "now": 7.686666669999999,
+      "t": 7.66666667,
+      "deadline": 8.16666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 102,
+      "now": 7.753333329999999,
+      "t": 7.73333333,
+      "deadline": 8.23333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 7753,
+          "id": "event-s1-review12-29",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 7753,
+          "id": "event-s1-review12-31",
+          "text": "停下，前方受阻。",
+          "until": 8233
+        }
+      ]
+    },
+    {
+      "seq": 103,
+      "now": 7.819999999999999,
+      "t": 7.8,
+      "deadline": 8.3,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 104,
+      "now": 7.886666669999999,
+      "t": 7.86666667,
+      "deadline": 8.36666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 105,
+      "now": 7.9533333299999995,
+      "t": 7.93333333,
+      "deadline": 8.43333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 106,
+      "now": 8.02,
+      "t": 8.0,
+      "deadline": 8.5,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 107,
+      "now": 8.08666667,
+      "t": 8.06666667,
+      "deadline": 8.56666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 108,
+      "now": 8.153333329999999,
+      "t": 8.13333333,
+      "deadline": 8.63333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 109,
+      "now": 8.219999999999999,
+      "t": 8.2,
+      "deadline": 8.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 110,
+      "now": 8.286666669999999,
+      "t": 8.26666667,
+      "deadline": 8.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 8233,
+          "id": "event-s1-review12-31",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 8287,
+          "id": "event-s1-review12-33",
+          "text": "停下，前方受阻。",
+          "until": 8766
+        }
+      ]
+    },
+    {
+      "seq": 111,
+      "now": 8.35333333,
+      "t": 8.33333333,
+      "deadline": 8.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 8353,
+          "id": "event-s1-review12-33",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 8353,
+          "id": "event-s1-review12-35",
+          "text": "停下，前方受阻。",
+          "until": 8833
+        }
+      ]
+    },
+    {
+      "seq": 112,
+      "now": 8.42,
+      "t": 8.4,
+      "deadline": 8.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 113,
+      "now": 8.48666667,
+      "t": 8.46666667,
+      "deadline": 8.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 8487,
+          "id": "event-s1-review12-35",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 8487,
+          "id": "event-s1-review12-37",
+          "text": "停下，前方受阻。",
+          "until": 8966
+        }
+      ]
+    },
+    {
+      "seq": 114,
+      "now": 8.55333333,
+      "t": 8.53333333,
+      "deadline": 9.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 115,
+      "now": 8.62,
+      "t": 8.6,
+      "deadline": 9.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 116,
+      "now": 8.68666667,
+      "t": 8.66666667,
+      "deadline": 9.16666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 117,
+      "now": 8.75333333,
+      "t": 8.73333333,
+      "deadline": 9.23333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 118,
+      "now": 8.82,
+      "t": 8.8,
+      "deadline": 9.3,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 119,
+      "now": 8.88666667,
+      "t": 8.86666667,
+      "deadline": 9.36666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 120,
+      "now": 8.95333333,
+      "t": 8.93333333,
+      "deadline": 9.43333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 121,
+      "now": 9.02,
+      "t": 9.0,
+      "deadline": 9.5,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "passage_blocked"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 8966,
+          "id": "event-s1-review12-37",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 9020,
+          "id": "event-s1-review12-39",
+          "text": "停下，前方受阻。",
+          "until": 9500
+        }
+      ]
+    },
+    {
+      "seq": 122,
+      "now": 9.08666667,
+      "t": 9.06666667,
+      "deadline": 9.56666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 9087,
+          "id": "event-s1-review12-39",
+          "text": null,
+          "until": null
+        },
+        {
+          "type": "guidance.event",
+          "ms": 9087,
+          "id": "event-s1-review12-41",
+          "text": "停下，前方受阻。",
+          "until": 9566
+        }
+      ]
+    },
+    {
+      "seq": 123,
+      "now": 9.153333329999999,
+      "t": 9.13333333,
+      "deadline": 9.63333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 124,
+      "now": 9.219999999999999,
+      "t": 9.2,
+      "deadline": 9.7,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "reason": "停步空间或复查不足",
+      "sent": []
+    },
+    {
+      "seq": 125,
+      "now": 9.286666669999999,
+      "t": 9.26666667,
+      "deadline": 9.76666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "未知",
+      "proposal": "停下，通路还没看清。",
+      "reason": "停步后重新核对趋势",
+      "sent": []
+    },
+    {
+      "seq": 126,
+      "now": 9.35333333,
+      "t": 9.33333333,
+      "deadline": 9.83333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "未知",
+      "proposal": "停下，通路还没看清。",
+      "reason": "停步后重新核对趋势",
+      "sent": []
+    },
+    {
+      "seq": 127,
+      "now": 9.42,
+      "t": 9.4,
+      "deadline": 9.9,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "未知",
+      "proposal": "停下，通路还没看清。",
+      "reason": "停步后重新核对趋势",
+      "sent": []
+    },
+    {
+      "seq": 128,
+      "now": 9.48666667,
+      "t": 9.46666667,
+      "deadline": 9.96666667,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "right_wall"
+      ],
+      "priority": "emergency",
+      "status": "未知",
+      "proposal": "停下，通路还没看清。",
+      "reason": "停步后重新核对趋势",
+      "sent": []
+    },
+    {
+      "seq": 129,
+      "now": 9.55333333,
+      "t": 9.53333333,
+      "deadline": 10.03333333,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": "通路已重新确认，可以继续。",
+      "reason": "当前侧可继续",
+      "sent": [
+        {
+          "type": "output.cancel",
+          "ms": 9553,
+          "id": "event-s1-review12-41",
+          "text": null,
+          "until": null
+        }
+      ]
+    },
+    {
+      "seq": 130,
+      "now": 9.62,
+      "t": 9.6,
+      "deadline": 10.1,
+      "key": [
+        "review12",
+        "sim-Z16",
+        1
+      ],
+      "risk_id": [
+        "review12",
+        "sim-Z16",
+        1,
+        "observation_lost"
+      ],
+      "priority": "navigation",
+      "status": "可通行",
+      "proposal": null,
+      "reason": "当前侧可继续",
+      "sent": [
+        {
+          "type": "guidance.event",
+          "ms": 9620,
+          "id": "event-s1-review12-43",
+          "text": "通路已重新确认，可以继续。",
+          "until": 10100
+        }
+      ]
+    }
+  ],
+  "queued": [
+    {
+      "seq": 49,
+      "ms": 4220,
+      "id": "event-s1-review12-1",
+      "risk": "observation_lost",
+      "text": "前方有障碍，准备从右侧绕。",
+      "attempts": null
+    },
+    {
+      "seq": 54,
+      "ms": 4553,
+      "id": "event-s1-review12-1",
+      "cancel": true
+    },
+    {
+      "seq": 54,
+      "ms": 4553,
+      "id": "event-s1-review12-3",
+      "risk": "observation_lost",
+      "text": "现在向右前方绕。",
+      "attempts": null
+    },
+    {
+      "seq": 62,
+      "ms": 5033,
+      "id": "event-s1-review12-3",
+      "cancel": true
+    },
+    {
+      "seq": 64,
+      "ms": 5220,
+      "id": "event-s1-review12-5",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 72,
+      "ms": 5700,
+      "id": "event-s1-review12-5",
+      "cancel": true
+    },
+    {
+      "seq": 72,
+      "ms": 5753,
+      "id": "event-s1-review12-7",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 2
+    },
+    {
+      "seq": 74,
+      "ms": 5887,
+      "id": "event-s1-review12-7",
+      "cancel": true
+    },
+    {
+      "seq": 74,
+      "ms": 5887,
+      "id": "event-s1-review12-9",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 75,
+      "ms": 5953,
+      "id": "event-s1-review12-9",
+      "cancel": true
+    },
+    {
+      "seq": 75,
+      "ms": 5953,
+      "id": "event-s1-review12-11",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 76,
+      "ms": 6020,
+      "id": "event-s1-review12-11",
+      "cancel": true
+    },
+    {
+      "seq": 76,
+      "ms": 6020,
+      "id": "event-s1-review12-13",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 78,
+      "ms": 6153,
+      "id": "event-s1-review12-13",
+      "cancel": true
+    },
+    {
+      "seq": 78,
+      "ms": 6153,
+      "id": "event-s1-review12-15",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 80,
+      "ms": 6287,
+      "id": "event-s1-review12-15",
+      "cancel": true
+    },
+    {
+      "seq": 80,
+      "ms": 6287,
+      "id": "event-s1-review12-17",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 84,
+      "ms": 6553,
+      "id": "event-s1-review12-17",
+      "cancel": true
+    },
+    {
+      "seq": 84,
+      "ms": 6553,
+      "id": "event-s1-review12-19",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 86,
+      "ms": 6687,
+      "id": "event-s1-review12-19",
+      "cancel": true
+    },
+    {
+      "seq": 86,
+      "ms": 6687,
+      "id": "event-s1-review12-21",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 90,
+      "ms": 6953,
+      "id": "event-s1-review12-21",
+      "cancel": true
+    },
+    {
+      "seq": 90,
+      "ms": 6953,
+      "id": "event-s1-review12-23",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 92,
+      "ms": 7087,
+      "id": "event-s1-review12-23",
+      "cancel": true
+    },
+    {
+      "seq": 92,
+      "ms": 7087,
+      "id": "event-s1-review12-25",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 96,
+      "ms": 7353,
+      "id": "event-s1-review12-25",
+      "cancel": true
+    },
+    {
+      "seq": 96,
+      "ms": 7353,
+      "id": "event-s1-review12-27",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 98,
+      "ms": 7487,
+      "id": "event-s1-review12-27",
+      "cancel": true
+    },
+    {
+      "seq": 98,
+      "ms": 7487,
+      "id": "event-s1-review12-29",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 102,
+      "ms": 7753,
+      "id": "event-s1-review12-29",
+      "cancel": true
+    },
+    {
+      "seq": 102,
+      "ms": 7753,
+      "id": "event-s1-review12-31",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 110,
+      "ms": 8233,
+      "id": "event-s1-review12-31",
+      "cancel": true
+    },
+    {
+      "seq": 110,
+      "ms": 8287,
+      "id": "event-s1-review12-33",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 111,
+      "ms": 8353,
+      "id": "event-s1-review12-33",
+      "cancel": true
+    },
+    {
+      "seq": 111,
+      "ms": 8353,
+      "id": "event-s1-review12-35",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 113,
+      "ms": 8487,
+      "id": "event-s1-review12-35",
+      "cancel": true
+    },
+    {
+      "seq": 113,
+      "ms": 8487,
+      "id": "event-s1-review12-37",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 121,
+      "ms": 8966,
+      "id": "event-s1-review12-37",
+      "cancel": true
+    },
+    {
+      "seq": 121,
+      "ms": 9020,
+      "id": "event-s1-review12-39",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 2
+    },
+    {
+      "seq": 122,
+      "ms": 9087,
+      "id": "event-s1-review12-39",
+      "cancel": true
+    },
+    {
+      "seq": 122,
+      "ms": 9087,
+      "id": "event-s1-review12-41",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "seq": 129,
+      "ms": 9553,
+      "id": "event-s1-review12-41",
+      "cancel": true
+    },
+    {
+      "seq": 130,
+      "ms": 9620,
+      "id": "event-s1-review12-43",
+      "risk": "observation_lost",
+      "text": "通路已重新确认，可以继续。",
+      "attempts": null
+    }
+  ],
+  "started": [
+    {
+      "seq": 49,
+      "ms": 4220,
+      "id": "event-s1-review12-1",
+      "risk": "observation_lost",
+      "text": "前方有障碍，准备从右侧绕。",
+      "attempts": null
+    },
+    {
+      "seq": 54,
+      "ms": 4553,
+      "id": "event-s1-review12-1",
+      "cancel": true
+    },
+    {
+      "seq": 54,
+      "ms": 4553,
+      "id": "event-s1-review12-3",
+      "risk": "observation_lost",
+      "text": "现在向右前方绕。",
+      "attempts": null
+    },
+    {
+      "seq": 62,
+      "ms": 5033,
+      "id": "event-s1-review12-3",
+      "cancel": true
+    },
+    {
+      "seq": 64,
+      "ms": 5220,
+      "id": "event-s1-review12-5",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-5",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-5",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 74,
+      "ms": 5887,
+      "id": "event-s1-review12-6",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-6",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 75,
+      "ms": 5953,
+      "id": "event-s1-review12-6",
+      "cancel": true
+    },
+    {
+      "seq": 75,
+      "ms": 5953,
+      "id": "event-s1-review12-8",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-8",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 76,
+      "ms": 6020,
+      "id": "event-s1-review12-8",
+      "cancel": true
+    },
+    {
+      "seq": 76,
+      "ms": 6020,
+      "id": "event-s1-review12-10",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-10",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 78,
+      "ms": 6153,
+      "id": "event-s1-review12-10",
+      "cancel": true
+    },
+    {
+      "seq": 78,
+      "ms": 6153,
+      "id": "event-s1-review12-12",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-12",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 80,
+      "ms": 6287,
+      "id": "event-s1-review12-12",
+      "cancel": true
+    },
+    {
+      "seq": 80,
+      "ms": 6287,
+      "id": "event-s1-review12-14",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-14",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-14",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 84,
+      "ms": 6553,
+      "id": "event-s1-review12-15",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-15",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 86,
+      "ms": 6687,
+      "id": "event-s1-review12-15",
+      "cancel": true
+    },
+    {
+      "seq": 86,
+      "ms": 6687,
+      "id": "event-s1-review12-17",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-17",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-17",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 90,
+      "ms": 6953,
+      "id": "event-s1-review12-18",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-18",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 92,
+      "ms": 7087,
+      "id": "event-s1-review12-18",
+      "cancel": true
+    },
+    {
+      "seq": 92,
+      "ms": 7087,
+      "id": "event-s1-review12-20",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-20",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-20",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 96,
+      "ms": 7353,
+      "id": "event-s1-review12-21",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-21",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 98,
+      "ms": 7487,
+      "id": "event-s1-review12-21",
+      "cancel": true
+    },
+    {
+      "seq": 98,
+      "ms": 7487,
+      "id": "event-s1-review12-23",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-23",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-23",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 102,
+      "ms": 7753,
+      "id": "event-s1-review12-24",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-24",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-24",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 110,
+      "ms": 8287,
+      "id": "event-s1-review12-25",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-25",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 111,
+      "ms": 8353,
+      "id": "event-s1-review12-25",
+      "cancel": true
+    },
+    {
+      "seq": 111,
+      "ms": 8353,
+      "id": "event-s1-review12-27",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-27",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "seq": 113,
+      "ms": 8487,
+      "id": "event-s1-review12-27",
+      "cancel": true
+    },
+    {
+      "seq": 113,
+      "ms": 8487,
+      "id": "event-s1-review12-29",
+      "risk": "passage_blocked",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-29",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-29",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 122,
+      "ms": 9087,
+      "id": "event-s1-review12-30",
+      "risk": "right_wall",
+      "text": "停下，前方受阻。",
+      "attempts": 1
+    },
+    {
+      "id": "event-s1-review12-30",
+      "state": "started",
+      "accepted": true
+    },
+    {
+      "id": "event-s1-review12-30",
+      "state": "completed",
+      "accepted": true
+    },
+    {
+      "seq": 129,
+      "ms": 9553,
+      "id": "event-s1-review12-31",
+      "risk": "observation_lost",
+      "text": "通路已重新确认，可以继续。",
+      "attempts": null
+    }
+  ]
+}

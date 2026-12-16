@@ -1,0 +1,735 @@
+{
+  "items": [
+    {
+      "id": "X04",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X04/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X04.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X04.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "8e0fd839ce160ba7f8c73f6d66bc6c308bfd9ce87a4d42d193318eb3e41d82f7",
+        "mask": "fc62e8feeb8704533111b778a3139eafbf90ed0f45027ba219519b202718a3d3",
+        "annotation": "f85150478c5aa424900fb1df5b735a3f81960835cb91df1c8e3206bc37d17898",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X05",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X05/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X05.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X05.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "fa8ac7c5cd0c76d7eddd170fc4ebff1a63daf69898c89b44dc4a499b48f43e9d",
+        "mask": "6aaeb1fff3ac1ddf01065de224a00c97dd0afe4ae106dca61f338eea62981a1d",
+        "annotation": "7411a675080d2647effac3db5ea693acafdc37832d36092f9d90c3af9e0dbff7",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X06",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X06/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X06.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X06.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ae9863424b0fd23896064dda4f56044d3d0be8c96c8d6d76651f641d3858564a",
+        "mask": "c4428828ed10e21f3d150a79a8d9406783b9d48fa28216bff46abad983e72cdf",
+        "annotation": "3e5b091e17b6c3fe475955e6ec89e3d0c496bd39a8621aa8bd194de0fc752b42",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X07",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X07/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X07.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X07.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "1474369fd09efb51f36d776331d2d97d9e645c839f91f83406c1deca4369016c",
+        "mask": "fc1f57fd1e6461b1674d1f6f7ae972849217fd671ef43cc475e177499a64b109",
+        "annotation": "b2307e2c93c112f273b67dba2fb5464e9d0c1f72120a59dab7c99a2b5c0184ed",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X08",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X08/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X08.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X08.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "8d1cbf5ce4f04c678da1902473e85cb32e06cb29d00fe2b901cc2a579bbde356",
+        "mask": "350160f4b52fd428315086669c712f36e787726eda73b49f22d0344b4c9115d0",
+        "annotation": "4d49235355dfa6b3c6d208b36a92346c7a9401524a0d67f4abcd832a5da74aab",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X13",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X13/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X13.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X13.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "426ceaefe4ecb41cca71f8796a1a64f2a3083a604a46f982deb1ecb9f22b4f67",
+        "mask": "76fdc51fe7294fec49b795ade0b12f410317d47202c10a5ee6fd66b3e664f00f",
+        "annotation": "138383d08b21ebae57ac9a2e82faca440f064587485a39f73777ed0db13b297e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X17",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X17/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X17.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X17.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "9e51b88b605d1199f2ffcd9a8bfe9c8489fbc90333f3cc8d5951bc4487d6e2ee",
+        "mask": "36dfdd2f4725fc58157d2453e3b36736600e88558d463b6066ce69561a56df1d",
+        "annotation": "6ad64f99d7eac285fec1f93249b1427523fcddc55595b784312327b95d171c0c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X22",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X22/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X22.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X22.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ec46a7c2d3e63bfd6245d9b76fdc7a7598482d50b479ebd470ce56aad2d5378a",
+        "mask": "2e8274d74a45d65754b921e79b7bfe74e25ccbd7a52defe6a057ef1b8484108b",
+        "annotation": "f622a6f05a980280bf2f2919bc533b5c518abeafc662e878e7c2a44fb245282a",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C01",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C01/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C01.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C01.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "mask": "b6c1a1085fcf877e01dc6383a3f67e091315550edc34f5c010cf40bfd1cf9fc5",
+        "annotation": "5aabaced66778c67defa8ed99ae4d7ca0e3a809f3dfd9183287f37aa49b34bb0",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C02",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C02/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C02.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C02.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "mask": "aa8e6cc17b5a1594eccc42b73ec0db10ecbe2245b769fad049a7f6e812f81a92",
+        "annotation": "229a483121215ec35cf7971c8671eb0912c7d8c5516e8dc39a82eb734ae01b27",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C03",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C03/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C03.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C03.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "mask": "349f8082a487614222fbacd7d91a6a504531ef1eae5dfaac99b1d9ee0bd7d68c",
+        "annotation": "976254e6f77c336e80467da0a41ee4c1f67088c38836db0cfafbb04250dca175",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C04",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C04/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C04.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C04.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "mask": "7654994deba17d5fd62ce416f7ac83e372a88b5653e00ab8f852c7e436599c0f",
+        "annotation": "e15f98cd92ecb276d93fbbc4441d9c2987f8c1ac1911491a9c562c72edadf11c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C05",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C05/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C05.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C05.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053",
+        "mask": "9c8780f18921cc6b40de10ef0ba608d47e8917dbe1d0277ee99f66388b9485a5",
+        "annotation": "70b58cdaf68ad97805ef261aeeac65404224c4251c65c431fffcc6a20c83114b",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C06",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C06/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C06.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C06.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "8e9092593589df3dfae1100b0afe74246105e9df15cfa68475a323ac7710b69d",
+        "mask": "e691a04a944618b63ed521830c2d18cb0bc6ce5d0aa292ac2c09c1222a0fb49f",
+        "annotation": "d13f638858563906e3c4d08f0734ec7ca2a34b118e24b088e883eb03e55b4b6f",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C07",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C07/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C07.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C07.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ba36180db8705f90004d6c9b647fe2daf15e8e64663655b3fd84fcfd3cc436b6",
+        "mask": "8b05665e48f21de2fc4923295539ca2284570fe02da8d98cf0033ddbe957153d",
+        "annotation": "24717b5cf99734e36ac000af2f044adc9d83a2362bbd5138ed0e6c7561afefe7",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C10",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C10/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C10.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C10.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "994b3965f2d9984563738398fd3d96236db7bb30f55cfb1e5a1eb856623e4acb",
+        "mask": "12e60a93c3ddf2de671b6528dae2d8b182cdef93a6bfd49bd1d74a04f0c34d42",
+        "annotation": "fb573d66ccfd1a85491cad91235695ad79196288efc8985c4381f86e00ba3e6e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C11",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C11/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C11.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C11.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "2279a2e2e116c480640efe7d906d1e2d2fff3c87029321f937601656f34f272f",
+        "mask": "1842ea47aae1d2fcbff235b3f8f22590d2c03d31466e1959ce7b6dc1c27ec6dc",
+        "annotation": "340373d319ad37bfe54aeeebfc748836866899dbb9dda41e3c5d7ea76d7fa904",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C12",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C12/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C12.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C12.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "63064162a023eeb88098c1f8329b3c6b293e66d75388e2712c394f3e7d9c4fe9",
+        "mask": "880c2194be1614b54b50cf3a178c5b85d5381313ef29e1c1936b2f9f70bd7b7d",
+        "annotation": "ea7cb38fa8bf7f77687ac7b14a0a1283616a6081713161b51b8f34caa058f30e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C13",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C13/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C13.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C13.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "239a05ce0a5dd0d32d8b4a0f2e92fddfd0e381bcd01099fa3316757b8070c6ea",
+        "mask": "b4ff486f529e5ff10ca12b0a9c0ba0785caf7b78898398414d88dfed2c9b128c",
+        "annotation": "5b6e547b09008ea0713c1f6914ab4117247c7281e5037498c891ce5722e3980a",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C14",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C14/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C14.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C14.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "da48a24d612cf6ac4fa11ccd7e3e9c092983d7b3976a69e63ec502547670f814",
+        "mask": "c4626214368265ebbeb32fa9f17fe1f72f47c1c007e4c3c001b2cbe115c47c83",
+        "annotation": "fa6e81f85bb376a87e261b3a71b15e5811ae061e1d82e41f569da857eca0544f",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C15",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C15/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C15.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C15.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5f0d29a45ef4bcd9a79ae09a3c5a0a05687d98977420626bd5569606b906cbc9",
+        "mask": "722e2fb2490487ee6b01c5032f889265b9594716ecc62fc195c3985cc03cc244",
+        "annotation": "2ae5be220885711cd3cb6986e1f6ef90742c3c6b1f743015d430b2d7c42fde13",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C16",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C16/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C16.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C16.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "676c827d3b5d5ae44146e47ca3c80911031145e3707fb75b60316de541cf8069",
+        "mask": "32d9d0d6e8241ea6b95cafc2e04a70d93eddfd88a87007f95764f5e8c6d3b4c5",
+        "annotation": "6146ab4e3cc37df047b9344d1fff6e31c2b03d83760972b7b435ab736259e20c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C17",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C17/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C17.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C17.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210",
+        "mask": "57405211ea386f1c6792b09e2c21d4c3017f5b68278f5749ee5c0c9c6c214d33",
+        "annotation": "b4846a19a2bb262d5df4966d401cb22be9fc928a30959526520614af1eee1c31",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C18",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C18/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C18.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C18.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "2fedec7223360e2f59beda8f8910ae833fae7d66d4aecbb68265864775396d09",
+        "mask": "209043e5bcc9d5e0150328a0bc052d3dc61c04eaf97b28704dbede1f24bbc41c",
+        "annotation": "5a17299dca61a36eb9e281317cf8bac21253b797b18ba8d28080e9479f9eedb2",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C19",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C19/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C19.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C19.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "bb9a1fe5900d4afda75aa4aebe9af56048b18d8a9a454470b8b1ef7156cff5bb",
+        "mask": "cc2efb42a5ebe5b7757f88d63a350a5102add89ef2b050be25083de64ff668dc",
+        "annotation": "c773e81fe76fb3c67693c42c414cbeb8cb93cbab369dd9ef681b4bffc8cf5114",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "C20",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C20/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C20.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C20.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "e130ffc0707df78abccdcd18f9fe4815bbb2408240342697125b1716cb368603",
+        "mask": "32c521f9a095c90676f81c1f20a24127f41c982ca6c9db2c9cad0501f18695a9",
+        "annotation": "56154df1241dcd9b38793492a921e5ae5ed59b09832435c5ec9787c062732573",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "old_train26"
+    },
+    {
+      "id": "X01",
+      "split": "seen",
+      "image": "results/development_pilot_v1/frozen_inputs/X01/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X01.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X01.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e",
+        "mask": "6e32ccc23a26b4f7b061c716ce6ef3aece3c81481cf1570c118ba61506848e0d",
+        "annotation": "53fadfede9957f31063987672dac99b58ce0b7415afdf6c8bd955ab4ba3203d1",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      },
+      "group": "seen_dev2"
+    },
+    {
+      "id": "X14",
+      "split": "seen",
+      "image": "results/development_pilot_v1/frozen_inputs/X14/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/X14.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/X14.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f",
+        "mask": "0fbbaa46d1a8aec02e740accb35b768638e6bc8c02acbb622527b367ad74e384",
+        "annotation": "6b4c755bc21dfa09d477479bd6dcce31cc8932a7f3489511e448c67a387fb5e6",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      },
+      "group": "seen_dev2"
+    },
+    {
+      "id": "N04A01",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A01.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A01.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A01.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V03",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "ff9ff4384440db1ff61703b41996bf719b47e8f3b8d7074f1052abd965e83b9b",
+        "mask": "c5cc057012b0d242a46e60ef0009376c53287eb887e375a5ee4d5c4c2f05ac4a",
+        "annotation": "e360ed64b7995cffff4f3a57acef77e2c98198daba1b7121b6cbf22e2d67711e",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04A02",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A02.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A02.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A02.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V05",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "971d0e34bb515bac733c6f3fd456a27746cd66e961eea09909eb6fdaf6619b3d",
+        "mask": "0b1e8288dc9c990e2f809ae0973e13214c8d3f81dd9f55913d2747b29769bcf4",
+        "annotation": "ddcb39515b564b059391d04bf3767950bc1b94283fac55f0ab018557aab1c652",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04A03",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A03.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A03.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A03.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V06",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "eea6a67db0fe9c9b774637d5c9b897e183894ba2e3bb11b6d3c443251d28b5f7",
+        "mask": "b3f613176a8b30a8432a1faebee7cd3d017b64ecb684ac09f994d48834e61e5a",
+        "annotation": "5ef873dd0ff348287531af7db806fa43ad415a3c83d4abac8c75a1d83097de34",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04A04",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A04.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A04.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A04.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V01",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "112819f4d85c369be172447089a488ed396186c96c33d44598e6274f4c1eecb2",
+        "mask": "a725e4df6fd9c44f4999b40e5c24bd7326be083259539702da3eef8f7b0b30cb",
+        "annotation": "6d54b00c3acbff70b659843ca2aede42762c96cee48e6da5d51adb3978b9f931",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04B01",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B01.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B01.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B01.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "0709753aa15aa6f0a47d86849ddc495db6dca0de50c940f0b87ec81f22f8d6e7",
+        "mask": "9c8e11d67140a5f0913ba53c437b6e82f79860a1e9fdd8f45040ece276d1c54d",
+        "annotation": "cb15606044797ef751db3e310a2085e5ae7b1a5725aeb343c02a300ffe028c77",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B02",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B02.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B02.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B02.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "d9ecddd15f3c821a25e6272724f8785c36f8c7d921bf6cea0038ac7f648b26a8",
+        "mask": "c6c58f6c798278497be7fae1efbce545d2a627981f1016e6c536bc861d0cb2e6",
+        "annotation": "ac3dad4af260ee649fa07515d1fb26430d33f198a009cbb395bafe046b170b7d",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B03",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B03.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B03.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B03.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "2e38a231e9b16925e60e777a6a14d52a74e95e8b83ca86eeb31a89d33ff096f3",
+        "mask": "9ab253adf7d0d1c3000fc8e71ea708e4aa9e0296136d15f6448b925c145435e1",
+        "annotation": "9b12ef8abb8e3b661f75b1fe1d13eca0a5d3e5569f1e87f520395dbda3ee70ed",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B04",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B04.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B04.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B04.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "61aeae040905184699f87b991daa3e86a906fe41b18d9b283f0901e15a299afd",
+        "mask": "bc17147c3338bde92d89fd6da5fe7e213f366da49bbb277e212e72dc6d6918c0",
+        "annotation": "ee93b021bbfb8a32e7361be36be35d9cd70a50508c148b1d32725db901886220",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B05",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B05.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B05.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B05.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "b5768051de048b20875623e04dd8e40d45800d9876cfdb3f041e882332788f14",
+        "mask": "92553c76549225cabc2ed5875dc38926fb8f5c2ef220a9da67c22c99bd3b7589",
+        "annotation": "a7e2cbf15ccf8d60cc0c03c491a3a0997594f6166a47d283d5fe040cc4c49659",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B06",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B06.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B06.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B06.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "5c9b7ee8c930062015bbca18f81af32ed229cd40b0513137246bd847159d2000",
+        "mask": "f84654d26777b88e6dc1250973e0b29be4108d83bcf1104009a8432cdd3b5f69",
+        "annotation": "e1bb6804a5f0b1cc4bb87434d630047e9733a86d207331e5c8c2a002850d5fc8",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "X02",
+      "image": "data/curb_tree_annotation_v1/working_images/X02.png",
+      "mask": "data/curb_tree_annotation_v1/masks/X02.png",
+      "annotation": "data/curb_tree_annotation_v1/annotations/X02.json",
+      "approval": "results\\curb_tree_annotation_v1\\human_review_three_20261104.json",
+      "split": "train",
+      "group": "curb_tree_new3",
+      "binding": {
+        "image": "e53fa0d1bdf64e56e0a775bff50a562081ae63230724dc87d4272764d3e9556b",
+        "mask": "f7d72f0351b14da101a166599a5847cd63b9e4a03d8c029ee6e97f03910dc35f",
+        "annotation": "592217da1f9ad2384147c102664f6978cee4770e81621f175b1191a0d3853b69",
+        "approval": "fd66cd0005ae79ceb7a5b5e1662abac675d521a82359faeb15216d9abfdc8c98"
+      }
+    },
+    {
+      "id": "X11",
+      "image": "data/curb_tree_annotation_v1/working_images/X11.png",
+      "mask": "data/curb_tree_annotation_v1/masks/X11.png",
+      "annotation": "data/curb_tree_annotation_v1/annotations/X11.json",
+      "approval": "results\\curb_tree_annotation_v1\\human_review_three_20261104.json",
+      "split": "train",
+      "group": "curb_tree_new3",
+      "binding": {
+        "image": "5bd9e24a3f76803ca4d8d9ce7381859cbe15b661a54a6c42ac28b4ba50d0af0c",
+        "mask": "8d6e57b02f9b10aaee41b88984c9051f5f20a25fd9a7fab5d7d8b993a2ce99f6",
+        "annotation": "6b903878b25b60bd4f0d438b72b821a37d11e97db3821acf89d44c6e4287e050",
+        "approval": "fd66cd0005ae79ceb7a5b5e1662abac675d521a82359faeb15216d9abfdc8c98"
+      }
+    },
+    {
+      "id": "X21",
+      "image": "data/curb_tree_annotation_v1/working_images/X21.png",
+      "mask": "data/curb_tree_annotation_v1/masks/X21.png",
+      "annotation": "data/curb_tree_annotation_v1/annotations/X21.json",
+      "approval": "results\\curb_tree_annotation_v1\\human_review_three_20261104.json",
+      "split": "train",
+      "group": "curb_tree_new3",
+      "binding": {
+        "image": "4975183fad89aa379b45d258b39ee5981c7f85b8acc9a4a431ad66d8364501cc",
+        "mask": "ecf76d920f2e0cb6744fc87b3edd87200eae9b654f23494d5117d25353e77f9a",
+        "annotation": "fa1744386741f0a2e25bb6fcf3f10350c39ec5308ecabd8e2df3a50c87fb3fc4",
+        "approval": "fd66cd0005ae79ceb7a5b5e1662abac675d521a82359faeb15216d9abfdc8c98"
+      }
+    }
+  ],
+  "names": {
+    "0": "步行硬质表面候选",
+    "1": "车行道路",
+    "2": "自然地面",
+    "3": "台阶结构",
+    "4": "路沿或地面突变边缘候选",
+    "5": "其他静态实体",
+    "6": "人",
+    "7": "车辆",
+    "8": "其他植被物体",
+    "9": "其他明确背景",
+    "10": "椅子",
+    "11": "纸箱",
+    "12": "树木"
+  },
+  "seed": 20261101,
+  "schema_version": "pilot-v0.3-draft1",
+  "software": {
+    "torch": "2.9.1+cu128",
+    "ultralytics": "8.4.194",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "Pillow": "12.0.0"
+  },
+  "initialization_checkpoint": {
+    "path": "models/e13_initialization_probe_v1/E_expanded13_initial.pt",
+    "sha256": "80b60ed295b6194eb9518045586b7a49a5e4152bc65e765cb0cea30bc3647528",
+    "gate_path": "results/e13_initialization_probe_v1/result.json",
+    "gate_sha256": "9f7df8acea7e5185b15117efc867a062002c7dd58ee8623d7c97fc8cdac3f2aa"
+  },
+  "protected_sources": {
+    "path": "data/xiamen_capture_incoming/phone_originals_20261104/scene_groups.json",
+    "sha256": "edb48a4212901552086241bf22db0d63d6495fe2303699a1951418f47d955bd0",
+    "ids": [
+      "N04V08",
+      "N04V09",
+      "N04V10",
+      "N04V11",
+      "N04V12",
+      "N04V13"
+    ],
+    "used_for_training_or_selection": false
+  },
+  "E_baseline": {
+    "checkpoint": "models/head_warmup_development_v1/stage_E/last_epoch20.pt",
+    "sha256": "202c739f050442052dee588ee700e433df4203f09e77cc7439c55672686d4cdc"
+  },
+  "input_rows": [],
+  "mixed_data_source": {
+    "path": "configs\\e13_newrows_development_v1\\contract.json",
+    "sha256": "3ec225e4a0b9fb0b142f7c63249a3b7056f11b156b22ce203aeab63d5d291651"
+  },
+  "purpose": "39_train_2_seen_supervision_expansion",
+  "source_contract": {
+    "path": "configs\\head_local_adapt_probe_v1\\contract.json",
+    "sha256": "7fc6c74a60e635cd2cbd244b49fa3a9bb919a780942c55d609fda23b01a9197f"
+  },
+  "max_steps": 780,
+  "evaluate_every": 780,
+  "wall_limit_seconds": 900,
+  "optimizer": "AdamW",
+  "backbone_lr": 1e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0,
+  "class_weights": null,
+  "loss": "official CE + Dice + aux CE * 0.4; ignore255",
+  "precision": "FP32",
+  "batch": 1,
+  "input_long_side": 960,
+  "stride": 32,
+  "augmentation": "none",
+  "trainable": "all parameters including all 13 output rows; BN running statistics fixed",
+  "gate": {
+    "classes": [
+      0,
+      10,
+      11
+    ],
+    "aggregate_precision_recall_min": 0.95,
+    "each_positive_paper_image_recall_min": 0.9,
+    "paper_FP_fraction_on_valid_paper_absent_image_max": 0.01
+  },
+  "max_real_forwards": 822,
+  "constructor_dummy_separate": true,
+  "independent_test": 0,
+  "deployment_candidate": false,
+  "causal_scope": "same initialization and uniform-loss recipe, 20 exposures each; +3 approved partial images, +60 updates, shuffled order differs; compare old36/new3/seen2 separately",
+  "runner_sha256": "8bbd9013c471785826745a7a6ec635ad302b845b3ba5f3c033bdba76bfb54b59",
+  "epochs": 20,
+  "new_approved_ids": [
+    "X02",
+    "X11",
+    "X21"
+  ],
+  "uniform_reference": [
+    {
+      "path": "configs\\n_mixed_development_v1\\contract.json",
+      "sha256": "1e90308d83bdd70093320dd9e087eab5bdbdf2c2817ef722f2d49e2984983292"
+    },
+    {
+      "path": "results\\n_mixed_development_v1\\result.json",
+      "sha256": "caa556ff801326a93363c2a6ff57a5a9f3be0d564d44468f53b7d670e0becabb"
+    }
+  ]
+}

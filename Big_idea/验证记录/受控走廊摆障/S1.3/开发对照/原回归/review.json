@@ -1,0 +1,5185 @@
+{
+  "synthetic_only": true,
+  "original_summary_sha": "053e2129f66917bc427e4d8391321fb93edb9d7d856fe67f9abb438ebea6ddf0",
+  "changed_sources": [
+    "A_Eyes_Online/Main_Control/corridor/decision.py",
+    "A_Eyes_Online/Main_Control/corridor/silent.py",
+    "A_Eyes_Online/Main_Control/corridor/space.py"
+  ],
+  "variants": [
+    {
+      "scene": "C06_stop_margin",
+      "fps": 2.5,
+      "rejected": [
+        14,
+        15
+      ],
+      "conflicts": [],
+      "rejoined": [],
+      "samples": [
+        {
+          "seq": 14,
+          "now": 6.22,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.4499979202144961,
+            3.300000283606447
+          ],
+          "delta": [
+            0.1499998739523693,
+            0.20000009453566125
+          ],
+          "stop_budget_m": 1.025,
+          "wall_reserve_m": [
+            1.5452171066376068,
+            0.6452142800163534
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [
+            "停下，前方受阻。"
+          ],
+          "stop_end": [
+            1.0634008643404598,
+            4.121195648996194
+          ],
+          "diagonal": {
+            "start": [
+              0.4499979202144961,
+              3.300000283606447
+            ],
+            "end": [
+              1.0649974034192096,
+              4.120000671202657
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 109,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 8
+          },
+          "outer_x_m": 1.469756014624209
+        },
+        {
+          "seq": 15,
+          "now": 6.619999999999999,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.5999977941668654,
+            3.500000378142108
+          ],
+          "delta": [
+            0.1499998739523693,
+            0.2000000945356608
+          ],
+          "stop_budget_m": 1.0249999999999992,
+          "wall_reserve_m": [
+            1.695216980589976,
+            0.49521440606398415
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.213210300665044,
+            4.321337959088103
+          ],
+          "diagonal": {
+            "start": [
+              0.5999977941668654,
+              3.500000378142108
+            ],
+            "end": [
+              1.2149972773715794,
+              4.320000765738317
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 83,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 8
+          },
+          "outer_x_m": 1.6197558885765788
+        }
+      ]
+    },
+    {
+      "scene": "C06_stop_margin",
+      "fps": 15.0,
+      "rejected": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "conflicts": [],
+      "rejoined": [],
+      "samples": [
+        {
+          "seq": 79,
+          "now": 6.22,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.4499979202144961,
+            3.300000283606447
+          ],
+          "delta": [
+            0.024999978992061522,
+            0.03333334908927732
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.5452171066376068,
+            0.6452142800163534
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [
+            "停下，前方受阻。"
+          ],
+          "stop_end": [
+            0.9988787812601054,
+            4.010096087268059
+          ],
+          "diagonal": {
+            "start": [
+              0.4499979202144961,
+              3.300000283606447
+            ],
+            "end": [
+              0.9884974677034963,
+              4.018000622989474
+            ],
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 200,
+            "weakest": [
+              34,
+              20,
+              0
+            ],
+            "frame": 27,
+            "progress_speed_m_s": 0.35,
+            "remaining_m": 1.3022586112049994,
+            "last_s": 2.73333333,
+            "expires_s": 45.0,
+            "through_s": 11.09073888915714,
+            "issue_before_s": 40.12926111084286,
+            "sources": [
+              27,
+              29,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79
+            ]
+          },
+          "outer_x_m": 1.3932560789084958
+        },
+        {
+          "seq": 80,
+          "now": 6.28666667,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.4749978992065576,
+            3.3333336326957235
+          ],
+          "delta": [
+            0.024999978992061522,
+            0.03333334908927643
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.5702170856296682,
+            0.620214301024292
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.0038342324736165,
+            4.058480778188728
+          ],
+          "diagonal": {
+            "start": [
+              0.4749978992065576,
+              3.3333336326957235
+            ],
+            "end": [
+              1.013497446695567,
+              4.051333972078743
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 100,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.4182560579005665
+        },
+        {
+          "seq": 81,
+          "now": 6.35333333,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.4999978781986192,
+            3.366666981785001
+          ],
+          "delta": [
+            0.024999978992061578,
+            0.03333334908927732
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.5952170646217299,
+            0.5952143220322303
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.0310528720042724,
+            4.090190888476465
+          ],
+          "diagonal": {
+            "start": [
+              0.4999978781986192,
+              3.366666981785001
+            ],
+            "end": [
+              1.0384974256876203,
+              4.084667321168027
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 100,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.4432560368926197
+        },
+        {
+          "seq": 82,
+          "now": 6.42,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.5249978571906807,
+            3.400000330874277
+          ],
+          "delta": [
+            0.024999978992061522,
+            0.03333334908927643
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.6202170436137913,
+            0.5702143430401688
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.054561637343952,
+            4.124616403529154
+          ],
+          "diagonal": {
+            "start": [
+              0.5249978571906807,
+              3.400000330874277
+            ],
+            "end": [
+              1.0634974046796901,
+              4.118000670257297
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 92,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.4682560158846896
+        },
+        {
+          "seq": 83,
+          "now": 6.48666667,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.5499978361827422,
+            3.433333679963554
+          ],
+          "delta": [
+            0.024999978992061522,
+            0.033333349089276876
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.6452170226058531,
+            0.5452143640481073
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.0795328684191627,
+            4.157970761290733
+          ],
+          "diagonal": {
+            "start": [
+              0.5499978361827422,
+              3.433333679963554
+            ],
+            "end": [
+              1.088497383671747,
+              4.151334019346578
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 83,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.4932559948767465
+        },
+        {
+          "seq": 84,
+          "now": 6.553333329999999,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.5749978151748038,
+            3.466667029052831
+          ],
+          "delta": [
+            0.024999978992061522,
+            0.033333349089276876
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.6702170015979145,
+            0.5202143850560458
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.1044744236950277,
+            4.191346800420793
+          ],
+          "diagonal": {
+            "start": [
+              0.5749978151748038,
+              3.466667029052831
+            ],
+            "end": [
+              1.1134973626638085,
+              4.184667368435854
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 83,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.518255973868808
+        },
+        {
+          "seq": 85,
+          "now": 6.619999999999999,
+          "status": "受阻",
+          "reason": "停步空间或复查不足",
+          "proposal": "停下，前方受阻。",
+          "permission": false,
+          "center": [
+            0.5999977941668654,
+            3.500000378142108
+          ],
+          "delta": [
+            0.024999978992061633,
+            0.033333349089276876
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.695216980589976,
+            0.49521440606398415
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            1.1298439446249327,
+            4.224410004558521
+          ],
+          "diagonal": {
+            "start": [
+              0.5999977941668654,
+              3.500000378142108
+            ],
+            "end": [
+              1.1384973416558717,
+              4.21800071752513
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 83,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "outer_x_m": 1.5432559528608711
+        }
+      ]
+    },
+    {
+      "scene": "C02_right",
+      "fps": 2.5,
+      "rejected": [],
+      "conflicts": [],
+      "rejoined": [
+        34
+      ],
+      "samples": [
+        {
+          "seq": 33,
+          "now": 13.82,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.216292249574514e-06,
+            6.689999999998671
+          ],
+          "delta": [
+            -8.823332061889989e-08,
+            0.13999999999997303
+          ],
+          "stop_budget_m": 1.025,
+          "wall_reserve_m": [
+            1.095214970130861,
+            1.095216416523099
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.0023884089240063617,
+            7.714997227129308
+          ]
+        },
+        {
+          "seq": 34,
+          "now": 14.219999999999999,
+          "status": "可通行",
+          "reason": "模拟位置进入参考区且走向稳定",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.304525570193413e-06,
+            6.829999999998643
+          ],
+          "delta": [
+            -8.823332061889819e-08,
+            0.13999999999997215
+          ],
+          "stop_budget_m": 1.0249999999999986,
+          "wall_reserve_m": [
+            1.0952148818975405,
+            1.0952165047564197
+          ],
+          "stable": true,
+          "along": true,
+          "passed": false,
+          "rejoined": true,
+          "messages": [],
+          "stop_end": [
+            -0.45971615903865615,
+            7.746127726257453
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "C02_right",
+      "fps": 15.0,
+      "rejected": [],
+      "conflicts": [],
+      "rejoined": [
+        199
+      ],
+      "samples": [
+        {
+          "seq": 193,
+          "now": 13.82,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.216292249574514e-06,
+            6.689999999998671
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.023333333333328987
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.095214970130861,
+            1.095216416523099
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.011595912663215682,
+            7.587425140372643
+          ]
+        },
+        {
+          "seq": 194,
+          "now": 13.88666667,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.2309978030109974e-06,
+            6.713333333332
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.023333333333328987
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.0952149554253077,
+            1.0952164312286525
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.011571009725005672,
+            7.610758795211635
+          ]
+        },
+        {
+          "seq": 195,
+          "now": 13.95333333,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.2457033564474805e-06,
+            6.736666666665329
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.023333333333328987
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.0952149407197542,
+            1.095216445934206
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.011606107793334925,
+            7.634091675675021
+          ]
+        },
+        {
+          "seq": 196,
+          "now": 14.02,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.2604089098839635e-06,
+            6.759999999998657
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.0233333333333281
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.0952149260142008,
+            1.0952164606397594
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.011572289706388711,
+            7.657425445759012
+          ]
+        },
+        {
+          "seq": 197,
+          "now": 14.08666667,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.2751144633204465e-06,
+            6.783333333331985
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.0233333333333281
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.0952149113086473,
+            1.0952164753453129
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.817820733721109,
+            7.153039284098381
+          ]
+        },
+        {
+          "seq": 198,
+          "now": 14.153333329999999,
+          "status": "可通行",
+          "reason": "当前侧可继续",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.2898200167569296e-06,
+            6.806666666665314
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.023333333333328987
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.095214896603094,
+            1.0952164900508663
+          ],
+          "stable": false,
+          "along": false,
+          "passed": false,
+          "rejoined": false,
+          "messages": [],
+          "stop_end": [
+            -0.8532627478734868,
+            7.084976303149958
+          ]
+        },
+        {
+          "seq": 199,
+          "now": 14.219999999999999,
+          "status": "可通行",
+          "reason": "模拟位置进入参考区且走向稳定",
+          "proposal": null,
+          "permission": false,
+          "center": [
+            -4.304525570193413e-06,
+            6.829999999998643
+          ],
+          "delta": [
+            -1.4705553436483032e-08,
+            0.023333333333328987
+          ],
+          "stop_budget_m": 0.8975,
+          "wall_reserve_m": [
+            1.0952148818975405,
+            1.0952165047564197
+          ],
+          "stable": true,
+          "along": true,
+          "passed": false,
+          "rejoined": true,
+          "messages": [],
+          "stop_end": [
+            -0.8534356494872927,
+            7.107779029870995
+          ]
+        }
+      ]
+    }
+  ],
+  "delayed": [
+    {
+      "seq": 9,
+      "now": 4.22,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-review-delayed-1",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-review-delayed"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 4220,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-review-delayed-1",
+              "sequence": 1,
+              "priority": "emergency",
+              "issued_mono_ms": 4220,
+              "valid_until_mono_ms": 4700,
+              "state_id": "9",
+              "text": "停下，前方受阻。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-review-delayed-1",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-review-delayed-1",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-1",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": -1,
+          "issued_ms": 4220,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 9,
+          "until_ms": 4700
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "seq": 10,
+      "now": 4.619999999999999,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": "event-s1-review-delayed-1",
+        "events": [],
+        "current": "event-s1-review-delayed-1",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-1",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": -1,
+          "issued_ms": 4220,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 9,
+          "until_ms": 4700
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "seq": 11,
+      "now": 5.02,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": "event-s1-review-delayed-1",
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "output.cancel",
+            "message_id": "s1-review-delayed-2",
+            "reply_to": null,
+            "request_id": "cancel-s1-review-delayed-2",
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-review-delayed"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 4700,
+            "evidence_mode": "synthetic",
+            "data": {
+              "scope": "guidance_event",
+              "target_request_id": null,
+              "target_event_id": "event-s1-review-delayed-1",
+              "old_generation": null,
+              "new_generation": null,
+              "reason": "expired"
+            },
+            "deadline_mono_ms": 5700,
+            "simulated_ack": {
+              "id": "event-s1-review-delayed-1",
+              "state": "cancelled",
+              "accepted": true
+            },
+            "simulated_cancel": "stopped"
+          },
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-review-delayed-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-review-delayed"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 5020,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-review-delayed-3",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 5020,
+              "valid_until_mono_ms": 5500,
+              "state_id": "11",
+              "text": "停下，前方受阻。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-review-delayed-3",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-review-delayed-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-3",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 4700,
+          "issued_ms": 5020,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 11,
+          "until_ms": 5500
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "seq": 12,
+      "now": 5.42,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": "event-s1-review-delayed-3",
+        "events": [],
+        "current": "event-s1-review-delayed-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-3",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 4700,
+          "issued_ms": 5020,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 11,
+          "until_ms": 5500
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "seq": 13,
+      "now": 5.819999999999999,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": "event-s1-review-delayed-3",
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "output.cancel",
+            "message_id": "s1-review-delayed-4",
+            "reply_to": null,
+            "request_id": "cancel-s1-review-delayed-4",
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-review-delayed"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 5500,
+            "evidence_mode": "synthetic",
+            "data": {
+              "scope": "guidance_event",
+              "target_request_id": null,
+              "target_event_id": "event-s1-review-delayed-3",
+              "old_generation": null,
+              "new_generation": null,
+              "reason": "expired"
+            },
+            "deadline_mono_ms": 6500,
+            "simulated_ack": {
+              "id": "event-s1-review-delayed-3",
+              "state": "cancelled",
+              "accepted": true
+            },
+            "simulated_cancel": "stopped"
+          },
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-review-delayed-5",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-review-delayed"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 5820,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-review-delayed-5",
+              "sequence": 5,
+              "priority": "emergency",
+              "issued_mono_ms": 5820,
+              "valid_until_mono_ms": 6300,
+              "state_id": "13",
+              "text": "停下，前方受阻。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-review-delayed-5",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-review-delayed-5",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-5",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 3,
+          "started": false,
+          "closed_ms": 5500,
+          "issued_ms": 5820,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 13,
+          "until_ms": 6300
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "seq": 14,
+      "now": 6.22,
+      "status": "受阻",
+      "proposal": "停下，前方受阻。",
+      "output": {
+        "old": "event-s1-review-delayed-5",
+        "events": [],
+        "current": "event-s1-review-delayed-5",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-review-delayed-5",
+          "identity": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "stop",
+            "normal"
+          ],
+          "state": "queued",
+          "attempts": 3,
+          "started": false,
+          "closed_ms": 5500,
+          "issued_ms": 5820,
+          "cause": [
+            "review-delayed",
+            "sim-Z16",
+            1,
+            "passage_blocked"
+          ],
+          "source_seq": 13,
+          "until_ms": 6300
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    }
+  ],
+  "cold": [
+    {
+      "pitch": 14,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.6346283358626944,
+          0.6346283363671584
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 214,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.6346283358626944,
+              0.6346283363671584
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5993395132656483,
+              0.668055684683916
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5622927246131216,
+              0.6995235105749856
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5235966345192012,
+              0.7289395134852863
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.48336474528326656,
+              0.7562174112100585
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.44171506396819166,
+              0.7812771929754357
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.39876975626529637,
+              0.8040453541238306
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3546547881613257,
+              0.8244551117157594
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.30949955645850763,
+              0.84244660041571
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2634365092314375,
+              0.857967048087486
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.216600757334055,
+              0.870970930583974
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.16912967809623086,
+              0.8814201052773105
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12116251237238918,
+              0.8892839229377818
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0728399561240903,
+              0.8945393176332946
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.024303747734534857,
+              0.8971708743857304
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              0.8975
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.024303747734534857,
+              0.8971708743857304
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0728399561240903,
+              0.8945393176332946
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12116251237238918,
+              0.8892839229377818
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.16912967809623086,
+              0.8814201052773105
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.216600757334055,
+              0.870970930583974
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.26343650923143747,
+              0.857967048087486
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.30949955645850763,
+              0.84244660041571
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3546547881613258,
+              0.8244551117157592
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3987697562652964,
+              0.8040453541238305
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44171506396819166,
+              0.7812771929754357
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.48336474528326656,
+              0.7562174112100585
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5235966345192011,
+              0.7289395134852864
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5622927246131217,
+              0.6995235105749855
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5993395132656483,
+              0.668055684683916
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6346283358626944,
+              0.6346283363671584
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 10,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          -4.235164736271502e-22,
+          1.3877787807814457e-17
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -4.235164736271502e-22,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 20,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          -4.235164736271502e-22,
+          0.0
+        ],
+        "end": [
+          -0.724784450428147,
+          0.7247844510042757
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.724784450428147,
+              0.7247844510042757
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606086,
+              0.7584501487498795
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6526074281960011,
+              0.7903977129669604
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072986,
+              0.8205547721472175
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.574520292041329,
+              0.8488530108521417
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299525,
+              0.8752283244694558
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4912302111605247,
+              0.8996209644306798
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676143,
+              0.9219756735608557
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306957,
+              0.9422418112538207
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3582007839155764,
+              0.9603734681894678
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.31209865442379026,
+              0.9763295703331226
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.26528952109891607,
+              0.9900739719814414
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.21787942168323535,
+              1.0015755376440556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.16997575530051512,
+              1.0108082125754716
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244938,
+              1.0177510817974484
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227254,
+              1.0223884174781521
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.024392639972418705,
+              1.024709714560751
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -4.235164736271502e-22,
+              1.0250000000000001
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.024392639972418705,
+              1.024709714560751
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227254,
+              1.0223884174781521
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244938,
+              1.0177510817974484
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.16997575530051512,
+              1.0108082125754716
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.21787942168323535,
+              1.0015755376440556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.26528952109891607,
+              0.9900739719814414
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.31209865442379026,
+              0.9763295703331226
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.35820078391557636,
+              0.9603734681894678
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230695,
+              0.9422418112538207
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761425,
+              0.9219756735608559
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605246,
+              0.89962096443068
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299526,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5745202920413292,
+              0.8488530108521417
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072986,
+              0.8205547721472175
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6526074281960011,
+              0.7903977129669604
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606086,
+              0.7584501487498795
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.724784450428147,
+              0.7247844510042757
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 30,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          -1.3877787807814457e-17
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 40,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          1.3877787807814457e-17
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 50,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 55,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 50,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 40,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          1.3877787807814457e-17
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 30,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          -1.3877787807814457e-17
+        ],
+        "end": [
+          -0.7247844504281463,
+          0.7247844510042751
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281463,
+              0.7247844510042751
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606079,
+              0.7584501487498788
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6526074281960006,
+              0.7903977129669596
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.614259607907298,
+              0.8205547721472168
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413286,
+              0.8488530108521409
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.533479502929952,
+              0.875228324469455
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052423,
+              0.8996209644306791
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676139,
+              0.921975673560855
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4034914734230692,
+              0.9422418112538199
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3582007839155761,
+              0.960373468189467
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.31209865442379,
+              0.9763295703331217
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.26528952109891585,
+              0.9900739719814405
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.21787942168323515,
+              1.0015755376440547
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.16997575530051498,
+              1.0108082125754707
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244929,
+              1.0177510817974476
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227247,
+              1.0223884174781512
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.024392639972418684,
+              1.0247097145607502
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.0249999999999992
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.024392639972418684,
+              1.0247097145607502
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227247,
+              1.0223884174781512
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244929,
+              1.0177510817974476
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.16997575530051498,
+              1.0108082125754707
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.21787942168323515,
+              1.0015755376440547
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.26528952109891585,
+              0.9900739719814405
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.31209865442379,
+              0.9763295703331217
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.358200783915576,
+              0.960373468189467
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230691,
+              0.9422418112538199
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761386,
+              0.9219756735608551
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605242,
+              0.8996209644306792
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299522,
+              0.8752283244694549
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5745202920413287,
+              0.8488530108521409
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.614259607907298,
+              0.8205547721472168
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6526074281960006,
+              0.7903977129669596
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606079,
+              0.7584501487498788
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281463,
+              0.7247844510042751
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 20,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          -4.235164736271502e-22,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -4.235164736271502e-22,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 14,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281469,
+          0.7247844510042756
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413289,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5334795029299524,
+              0.8752283244694556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052457,
+              0.8996209644306796
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676142,
+              0.9219756735608555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.40349147342306946,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.35820078391557636,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.025
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0243926399724187,
+              1.0247097145607509
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227253,
+              1.022388417478152
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244936,
+              1.0177510817974482
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.1699757553005151,
+              1.0108082125754714
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.2178794216832353,
+              1.0015755376440554
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.265289521098916,
+              0.9900739719814412
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3120986544237902,
+              0.9763295703331224
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.3582007839155763,
+              0.9603734681894676
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230694,
+              0.9422418112538204
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761413,
+              0.9219756735608556
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605245,
+              0.8996209644306797
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299525,
+              0.8752283244694555
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.574520292041329,
+              0.8488530108521415
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6142596079072985,
+              0.8205547721472174
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.652607428196001,
+              0.7903977129669602
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606084,
+              0.7584501487498793
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281469,
+              0.7247844510042756
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    },
+    {
+      "pitch": 14,
+      "status": "未知",
+      "reason": "停步空间或复查不足",
+      "stop": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "end": [
+          -0.7247844504281463,
+          0.7247844510042751
+        ],
+        "status": "未知",
+        "reason": "身体扫掠经过未知网格",
+        "cells": 233,
+        "weakest": [
+          1,
+          15,
+          0
+        ],
+        "frame": -1,
+        "probes": [
+          {
+            "end": [
+              -0.7247844504281463,
+              0.7247844510042751
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6894768827606079,
+              0.7584501487498788
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.6526074281960006,
+              0.7903977129669596
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.614259607907298,
+              0.8205547721472168
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.5745202920413286,
+              0.8488530108521409
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.533479502929952,
+              0.875228324469455
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.49123021116052423,
+              0.8996209644306791
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4478681249676139,
+              0.921975673560855
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.4034914734230692,
+              0.9422418112538199
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.3582007839155761,
+              0.960373468189467
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.31209865442379,
+              0.9763295703331217
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.26528952109891585,
+              0.9900739719814405
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.21787942168323515,
+              1.0015755376440547
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.16997575530051498,
+              1.0108082125754707
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.12168703916244929,
+              1.0177510817974476
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.07312266274227247,
+              1.0223884174781512
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              -0.024392639972418684,
+              1.0247097145607502
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.0,
+              1.0249999999999992
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.024392639972418684,
+              1.0247097145607502
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.07312266274227247,
+              1.0223884174781512
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.12168703916244929,
+              1.0177510817974476
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.16997575530051498,
+              1.0108082125754707
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.21787942168323515,
+              1.0015755376440547
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.26528952109891585,
+              0.9900739719814405
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.31209865442379,
+              0.9763295703331217
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.358200783915576,
+              0.960373468189467
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4034914734230691,
+              0.9422418112538199
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.44786812496761386,
+              0.9219756735608551
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.4912302111605242,
+              0.8996209644306792
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5334795029299522,
+              0.8752283244694549
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.5745202920413287,
+              0.8488530108521409
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.614259607907298,
+              0.8205547721472168
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6526074281960006,
+              0.7903977129669596
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.6894768827606079,
+              0.7584501487498788
+            ],
+            "status": "未知",
+            "hit": null
+          },
+          {
+            "end": [
+              0.7247844504281463,
+              0.7247844510042751
+            ],
+            "status": "未知",
+            "hit": null
+          }
+        ]
+      }
+    }
+  ]
+}

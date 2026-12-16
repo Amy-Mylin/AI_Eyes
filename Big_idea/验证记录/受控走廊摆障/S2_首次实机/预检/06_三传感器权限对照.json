@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:12:53.024+08:00",
+  "end": "2026-12-15T16:12:54.702+08:00",
+  "returncode": 1,
+  "stdout": "HID\nlrwxrwxrwx 1 root root 0 Jan  1  1970 /sys/class/hidraw/hidraw0/device -> ../../../0003:8086:0B3A.0001\nRSUSB\n/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58\nsdk_device_count 1\ndevice [('name', 'Intel RealSense D435I'), ('serial_number', '045322072127'), ('firmware_version', '5.17.3.10'), ('usb_type_descriptor', '3.2'), ('product_id', '0B3A')]\nsensor 0 Stereo Module 104 active 0 global_time 1.0 writable True\nsensor 1 RGB Camera 160 active 0 global_time 1.0 writable True\n",
+  "stderr": "ls: cannot access '/sys/bus/iio/devices/*': No such file or directory\nTraceback (most recent call last):\n  File \"<stdin>\", line 17, in <module>\n  File \"/home/mylin/Desktop/Eyes/corridor/s2_20261215_04d06ba10cf6/fixed_foot/d435.py\", line 79, in choose\n    raise ValueError('同一传感器未提供 '+','.join(names)+'。可用组合 '+str([sorted(a) for _,a in groups]))\nValueError: 同一传感器未提供 gyro,accel。可用组合 [['cam0', 'cam1', 'depth'], ['color']]\n"
+}

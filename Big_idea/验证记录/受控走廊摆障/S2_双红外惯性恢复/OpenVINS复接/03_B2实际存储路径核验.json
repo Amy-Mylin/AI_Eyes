@@ -1,0 +1,37 @@
+{
+  "local_start": "2026-12-15T22:44:12.062+08:00",
+  "local_end": "2026-12-15T22:44:12.935+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "raw": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+    "resolved": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+    "manifest": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+    "sample_parent": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw/cam0",
+    "calibration": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+    "capture_state": true,
+    "files": [
+      "cam0/0.pgm",
+      "cam0/1.pgm",
+      "cam0/2.pgm",
+      "cam0/3.pgm",
+      "cam0/4.pgm",
+      "cam0/5.pgm"
+    ],
+    "last_keys": [
+      "calibration.json",
+      "capture.json",
+      "gyro.csv",
+      "accel.csv",
+      "cam0.csv",
+      "cam1.csv"
+    ],
+    "indices": [
+      "cam0.csv",
+      "cam1.csv",
+      "gyro.csv",
+      "accel.csv"
+    ],
+    "original_runtime": "/home/mylin/Desktop/A_Eyes_Online/motion"
+  },
+  "stderr": ""
+}

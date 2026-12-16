@@ -1,0 +1,15 @@
+{
+  "image": "data/eyeview_structure_batch_v1/working_images/S02.png",
+  "objects": [
+    {
+      "id": "foreground_railing",
+      "class_id": 5,
+      "bbox": [
+        978,
+        260,
+        1279,
+        719
+      ]
+    }
+  ]
+}

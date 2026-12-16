@@ -1,0 +1,56 @@
+{
+  "comparisons": [
+    {
+      "id": "X04",
+      "pixels": 1230080,
+      "different_pixels": 0,
+      "class_agreement": 1.0,
+      "first_difference_yx": [],
+      "pc_mask_available": true,
+      "pc_baseline_class_agreement": 1.0,
+      "tie_rule": "strict >; lowest class ID wins",
+      "max_resized_logit_error": 3.147125244140625e-05,
+      "pixels_tied_at_final_best": 0
+    },
+    {
+      "id": "X05",
+      "pixels": 1230080,
+      "different_pixels": 0,
+      "class_agreement": 1.0,
+      "first_difference_yx": [],
+      "pc_mask_available": true,
+      "pc_baseline_class_agreement": 1.0,
+      "tie_rule": "strict >; lowest class ID wins",
+      "max_resized_logit_error": 2.288818359375e-05,
+      "pixels_tied_at_final_best": 0
+    },
+    {
+      "id": "X06",
+      "pixels": 1230080,
+      "different_pixels": 0,
+      "class_agreement": 1.0,
+      "first_difference_yx": [],
+      "pc_mask_available": true,
+      "pc_baseline_class_agreement": 1.0,
+      "tie_rule": "strict >; lowest class ID wins",
+      "max_resized_logit_error": 3.24249267578125e-05,
+      "pixels_tied_at_final_best": 0
+    },
+    {
+      "id": "X14",
+      "pixels": 1227520,
+      "different_pixels": 0,
+      "class_agreement": 1.0,
+      "first_difference_yx": [],
+      "pc_mask_available": true,
+      "pc_baseline_class_agreement": 1.0,
+      "tie_rule": "strict >; lowest class ID wins",
+      "max_resized_logit_error": 1.7642974853515625e-05,
+      "pixels_tied_at_final_best": 0
+    }
+  ],
+  "accuracy_measured": false,
+  "memory_comparison_valid": false,
+  "reason": "validation holds both restore representations; use fresh benchmark processes for memory",
+  "all_pixel_identical": true
+}

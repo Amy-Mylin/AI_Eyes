@@ -1,0 +1,109 @@
+{
+  "queue": {
+    "正常": {
+      "accepted": true,
+      "last": {
+        "type": "playback.status",
+        "source_event_id": "event-control-1",
+        "state": "started",
+        "occurred_mono_ms": 1002,
+        "start_basis": "estimated",
+        "evidence_mode": "synthetic",
+        "actual_device_audio": false,
+        "user_heard": null,
+        "reason_code": "silent_simulation",
+        "data": {
+          "source_event_id": "event-control-1",
+          "source_request_id": null,
+          "utterance_id": "silent-event-control-1",
+          "segment_index": 0,
+          "generation": null,
+          "priority": "navigation",
+          "state": "started",
+          "occurred_mono_ms": 1002,
+          "start_basis": "estimated",
+          "reason_code": "silent_simulation"
+        }
+      }
+    },
+    "错误编号": {
+      "accepted": false,
+      "last": {
+        "type": "simulated_ack_refused",
+        "source_event_id": "unknown",
+        "state": "started",
+        "reason": "not_pending"
+      }
+    },
+    "撤后回执": {
+      "accepted": false,
+      "last": {
+        "type": "simulated_ack_refused",
+        "source_event_id": "event-control-1",
+        "state": "started",
+        "reason": "not_pending"
+      }
+    },
+    "已到期": {
+      "accepted": false,
+      "last": {
+        "type": "playback.status",
+        "source_event_id": "event-control-1",
+        "state": "dropped_stale",
+        "occurred_mono_ms": 1080,
+        "start_basis": null,
+        "evidence_mode": "synthetic",
+        "reason_code": "expired_before_delivery",
+        "actual_device_audio": false,
+        "data": {
+          "source_event_id": "event-control-1",
+          "source_request_id": null,
+          "utterance_id": "silent-event-control-1",
+          "segment_index": 0,
+          "generation": null,
+          "priority": "navigation",
+          "state": "dropped_stale",
+          "occurred_mono_ms": 1080,
+          "start_basis": null,
+          "reason_code": "expired_before_delivery"
+        }
+      }
+    },
+    "早于提交": {
+      "accepted": true,
+      "last": {
+        "type": "playback.status",
+        "source_event_id": "event-control-1",
+        "state": "started",
+        "occurred_mono_ms": 999,
+        "start_basis": "estimated",
+        "evidence_mode": "synthetic",
+        "actual_device_audio": false,
+        "user_heard": null,
+        "reason_code": "silent_simulation",
+        "data": {
+          "source_event_id": "event-control-1",
+          "source_request_id": null,
+          "utterance_id": "silent-event-control-1",
+          "segment_index": 0,
+          "generation": null,
+          "priority": "navigation",
+          "state": "started",
+          "occurred_mono_ms": 999,
+          "start_basis": "estimated",
+          "reason_code": "silent_simulation"
+        }
+      }
+    }
+  },
+  "adapter": {
+    "fixture_to_formal": {
+      "accepted": false,
+      "error": "正式实例不能注入测试事件"
+    },
+    "formal_to_fixture": {
+      "accepted": false,
+      "error": "测试身份不能调用正式回调"
+    }
+  }
+}

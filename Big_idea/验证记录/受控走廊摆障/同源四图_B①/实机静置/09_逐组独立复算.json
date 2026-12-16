@@ -1,0 +1,195 @@
+{
+  "session": "13ef0fa12e114745999c1c83a8d91a34",
+  "real_stationary": true,
+  "one_shot": true,
+  "actual_user_request": false,
+  "timing_ms": {
+    "opened": 56.335001,
+    "first_valid_near": 2003.621196,
+    "last_valid_near": 9944.676336,
+    "request": 10001.027921,
+    "stop_return": 10796.349455,
+    "stop_duration": 795.321534,
+    "options_checked": 10797.418326,
+    "worker_exit_checked": 11094.410416,
+    "cli_exit_checked": 11174.47181,
+    "cli_total": 12596.90485
+  },
+  "groups": 134,
+  "paired": 119,
+  "groups_rejected": {
+    "exposure_time_mismatch": 14,
+    "counter_or_time_reversed": 1
+  },
+  "fraction": 0.8880597014925373,
+  "valid_spans": [
+    {
+      "first": 15,
+      "last": 109,
+      "length": 95,
+      "sensor_hz": 14.988,
+      "near_spacing_ms": {
+        "n": 94,
+        "min": 59.386268,
+        "median": 65.857951,
+        "p95": 70.809699,
+        "max": 73.848799
+      }
+    },
+    {
+      "first": 111,
+      "last": 134,
+      "length": 24,
+      "sensor_hz": 14.9826,
+      "near_spacing_ms": {
+        "n": 23,
+        "min": 63.500954,
+        "median": 65.611213,
+        "p95": 69.903384,
+        "max": 71.851523
+      }
+    }
+  ],
+  "near": {
+    "unknown": 46,
+    "clear": 73
+  },
+  "near_age_ms": {
+    "n": 119,
+    "min": 70.992462,
+    "median": 75.98755,
+    "p95": 79.437828,
+    "max": 81.491674
+  },
+  "near_max_processing_ms": 12.80898,
+  "overlap_count": 103,
+  "overlap_near_age_ms": {
+    "n": 103,
+    "min": 70.992462,
+    "median": 75.924127,
+    "p95": 79.231911,
+    "max": 81.491674
+  },
+  "submitted_recomputed": [
+    15,
+    23,
+    31,
+    39,
+    47,
+    55,
+    63,
+    71,
+    79,
+    87,
+    95,
+    103,
+    111,
+    119,
+    127
+  ],
+  "pending_dropped": 7,
+  "untagged_remainder": 2,
+  "route_timeouts": [
+    {
+      "seq": 15,
+      "input_age_ms": 74.824435,
+      "received_to_produced_ms": 1137.165413,
+      "produced_to_parent_ms": 2.691486,
+      "age_at_parent_ms": 1214.681334,
+      "expired_before_parent_ms": 311.989848,
+      "other_near_deliveries": 16
+    },
+    {
+      "seq": 31,
+      "input_age_ms": 72.908533,
+      "received_to_produced_ms": 1179.749883,
+      "produced_to_parent_ms": 0.820118,
+      "age_at_parent_ms": 1253.478534,
+      "expired_before_parent_ms": 352.658416,
+      "other_near_deliveries": 17
+    },
+    {
+      "seq": 47,
+      "input_age_ms": 73.932963,
+      "received_to_produced_ms": 1217.155319,
+      "produced_to_parent_ms": 1.487845,
+      "age_at_parent_ms": 1292.576127,
+      "expired_before_parent_ms": 391.088282,
+      "other_near_deliveries": 18
+    },
+    {
+      "seq": 63,
+      "input_age_ms": 75.526668,
+      "received_to_produced_ms": 1266.37834,
+      "produced_to_parent_ms": 7.643243,
+      "age_at_parent_ms": 1349.548251,
+      "expired_before_parent_ms": 441.905008,
+      "other_near_deliveries": 18
+    },
+    {
+      "seq": 79,
+      "input_age_ms": 76.606123,
+      "received_to_produced_ms": 1305.654077,
+      "produced_to_parent_ms": 0.333078,
+      "age_at_parent_ms": 1382.593278,
+      "expired_before_parent_ms": 482.2602,
+      "other_near_deliveries": 19
+    },
+    {
+      "seq": 111,
+      "input_age_ms": 74.583889,
+      "received_to_produced_ms": 1394.651089,
+      "produced_to_parent_ms": 11.802336,
+      "age_at_parent_ms": 1481.037314,
+      "expired_before_parent_ms": 569.234978,
+      "other_near_deliveries": 20
+    }
+  ],
+  "route_return_age_ms": {
+    "n": 6,
+    "min": 1214.681334,
+    "median": 1321.062189,
+    "p95": 1481.037314,
+    "max": 1481.037314
+  },
+  "summary": {
+    "groups": 134,
+    "received_four": 134,
+    "matched_four": 119,
+    "paired_observations": 119,
+    "longest_continuous": 95,
+    "paired_fraction": 0.8880597014925373,
+    "last_paired": true,
+    "reasons": {
+      "exposure_time_mismatch": 14,
+      "counter_or_time_reversed": 1
+    },
+    "route_selected": true,
+    "route_verification": "tested",
+    "joint_ratio": 0.0,
+    "same_group_delivered": 6,
+    "visual_results": 0,
+    "visual_only": 0,
+    "four_without_joint": 134,
+    "joint_computed": 0,
+    "joint_usable": 0,
+    "joint_confirmed": 0
+  },
+  "restored": true,
+  "cli_rc": 1,
+  "sha256": {
+    "01_主机.json": "e577e4062e708a5d2e4e8d576129b7fa9a0390c65b143e47791e04d76aa9ff14",
+    "02_温度锁权限与开发包.json": "94418672b37601276639d8b25094fd20e3d5f0f7ee33d7e7abab0be7fad9cd7f",
+    "03_隔离部署与静态预检.json": "b7e0bd1422ff977bf616ff3e8c1ceed8b9e3c2c4f7338c288d5fe08f8ea14ed8",
+    "04_只读四档与同机开发包加载.json": "1d3aa0d5b970a6be33b1ce5bbe80adca726412bb0a2fd8c9609d4ab51ad48963",
+    "05_唯一10秒CLI.json": "6857e22df32bf38668ddf82a7e8328a1f64b40831762098683a8ce7d78cfa7a2",
+    "06_停后SDK独立核对.json": "6fc5a78b43999d8c1b0fa40db363b3c4c9f694264fcc549f0b1ebc7992bcbc6d",
+    "07_盒端数值件与指纹.json": "2c902e6f694e7800f9723c3092aa258baa447bca2fab62e324668c9fdcdce7fa",
+    "08_独立原态与释放核对.json": "8dbb993b9da3373dbfcad55e0d3e64b048e7a4a20bb43ec98bf839796dd367ce",
+    "changes.jsonl": "e43bb8dd47a1371f94d39a66e68329c6270f6b9276b9714c08186c820d25c466",
+    "pairing.jsonl": "00b41c8ecde05d0de38b711e905a3182969cce07bcd157e6302607075f694ed4",
+    "route.jsonl": "0ba605a9eef9486fa4ea3f5c8c93bbb0cb45549a4d98a3cd014705709c8ca354",
+    "summary.json": "3cacb45ec9f1ba10e8f73f7538378f78d77639e39664f300da2fecc41416ca27",
+    "数值复算.py": "e61aef17184a337a66965d8a8f555f5cfc11b5db4022fd0842371028ad7da519"
+  }
+}

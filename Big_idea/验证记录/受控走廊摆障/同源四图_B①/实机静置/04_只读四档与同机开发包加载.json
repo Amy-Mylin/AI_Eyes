@@ -1,0 +1,88 @@
+{
+  "local_start": "2026-12-15T20:25:44.962+08:00",
+  "local_end": "2026-12-15T20:25:46.942+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "serial": "045322072127",
+    "name": "Intel RealSense D435I",
+    "product": "0B3A",
+    "usb": "3.2",
+    "firmware": "5.17.3.10",
+    "profile": [
+      [
+        "stream.infrared",
+        1,
+        "format.y8",
+        15,
+        640,
+        480,
+        1
+      ],
+      [
+        "stream.infrared",
+        2,
+        "format.y8",
+        15,
+        640,
+        480,
+        2
+      ],
+      [
+        "stream.depth",
+        0,
+        "format.z16",
+        15,
+        640,
+        480,
+        0
+      ],
+      [
+        "stream.color",
+        0,
+        "format.rgb8",
+        15,
+        640,
+        480,
+        3
+      ]
+    ],
+    "settings": {
+      "Stereo Module": {
+        "global_time": 1.0,
+        "active": 0,
+        "emitter": 1.0
+      },
+      "RGB Camera": {
+        "global_time": 1.0,
+        "active": 0
+      }
+    },
+    "global_time_name": "timestamp_domain.global_time",
+    "streams_started": 0,
+    "sdk": "2.58.1.10581",
+    "ready": true,
+    "stereo_profile_sha256": "a237b12e0e5cfdd53fbae09882cbda4cf3c84c53d74cc2fa5c49714619b60d8f",
+    "calibration_check": true,
+    "options_unchanged": true,
+    "route_precheck": {
+      "package_matched": true,
+      "feature_sets": 14,
+      "revision": "32b5153e873841b4f750e89b891af418a51f91ba86534c5d89f58da16e5c8c4a",
+      "max_age_ns": 900000000,
+      "step": -1,
+      "active": false,
+      "synthetic_text_only": true,
+      "movement": false,
+      "arrival": false,
+      "input_pairs": 0
+    },
+    "protection": {
+      "prepare_ns": 8000000000,
+      "grace_ns": 4000000000,
+      "no_sample_ns": 2500000000,
+      "stop_handlers": true
+    }
+  },
+  "stderr": ""
+}

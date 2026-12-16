@@ -1,0 +1,302 @@
+{
+  "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "program": "d431fe8a55023140e3dd55caea7e943b4610e90ade962724c95b6929961e0a38",
+  "started_wall_ns": 1797325692923517218,
+  "checks": {
+    "restore_acl": {
+      "begin_ns": 3098806994457,
+      "ok": true,
+      "value": 0,
+      "end_ns": 3099121500432
+    },
+    "acl_readback": {
+      "begin_ns": 3099121505138,
+      "ok": true,
+      "value": "user::rw-\ngroup::rw-\nother::r--\n\n",
+      "end_ns": 3099122788736
+    },
+    "idle_before": {
+      "begin_ns": 3099123419954,
+      "ok": true,
+      "value": true,
+      "end_ns": 3099296075036
+    },
+    "options": {
+      "begin_ns": 3099296080190,
+      "ok": true,
+      "value": {
+        "serial": "045322072127",
+        "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+        "version": "2.58.1",
+        "rates": {
+          "gyro": 200,
+          "accel": 250,
+          "depth": 15,
+          "cam0": 15,
+          "cam1": 15,
+          "color": 15
+        },
+        "indices": {
+          "cam0": 0,
+          "cam1": 0,
+          "depth": 0,
+          "color": 1,
+          "accel": 2,
+          "gyro": 2
+        },
+        "global_time": [
+          1,
+          1,
+          1
+        ],
+        "emitter": 1.0,
+        "active": 0
+      },
+      "end_ns": 3101595381672
+    },
+    "app_inactive": {
+      "begin_ns": 3101595388651,
+      "ok": true,
+      "value": true,
+      "end_ns": 3101604595600
+    },
+    "idle_after": {
+      "begin_ns": 3101604598961,
+      "ok": true,
+      "value": true,
+      "end_ns": 3101778334036
+    },
+    "health": {
+      "begin_ns": 3101778339190,
+      "ok": true,
+      "value": {
+        "critical_warning": 0,
+        "media_errors": 0,
+        "num_err_log_entries": 0,
+        "unsafe_shutdowns": 177,
+        "temperature": 313,
+        "free_bytes": 60374433792,
+        "ext4_errors": 0,
+        "aer": {
+          "aer_dev_nonfatal": 0,
+          "aer_dev_correctable": 0,
+          "aer_dev_fatal": 0
+        }
+      },
+      "end_ns": 3101890760541
+    }
+  },
+  "errors": [],
+  "node_inode": 174,
+  "original_options": {
+    "serial": "045322072127",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "version": "2.58.1",
+    "rates": {
+      "gyro": 200,
+      "accel": 250,
+      "depth": 15,
+      "cam0": 15,
+      "cam1": 15,
+      "color": 15
+    },
+    "indices": {
+      "cam0": 0,
+      "cam1": 0,
+      "depth": 0,
+      "color": 1,
+      "accel": 2,
+      "gyro": 2
+    },
+    "global_time": [
+      1,
+      1,
+      1
+    ],
+    "emitter": 1.0,
+    "active": 0
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+  "exit_ns": 3098806423453,
+  "returncode": 0,
+  "device_status": [
+    [
+      3094747542505,
+      "active",
+      "6484",
+      "usbhid"
+    ],
+    [
+      3094904465774,
+      "active",
+      "6584",
+      "usbhid"
+    ],
+    [
+      3095061918056,
+      "active",
+      "6773",
+      "usbhid"
+    ],
+    [
+      3095217082507,
+      "active",
+      "6784",
+      "usbfs"
+    ],
+    [
+      3095371917963,
+      "active",
+      "6790",
+      "usbfs"
+    ],
+    [
+      3095526684430,
+      "active",
+      "6794",
+      "usbfs"
+    ],
+    [
+      3095681519021,
+      "active",
+      "6803",
+      "usbfs"
+    ],
+    [
+      3095836331716,
+      "active",
+      "6809",
+      "usbfs"
+    ],
+    [
+      3095991251592,
+      "active",
+      "6813",
+      "usbfs"
+    ],
+    [
+      3096146993650,
+      "active",
+      "6820",
+      "usbfs"
+    ],
+    [
+      3096301732046,
+      "active",
+      "6824",
+      "usbfs"
+    ],
+    [
+      3096456387881,
+      "active",
+      "6830",
+      "usbfs"
+    ],
+    [
+      3096610981740,
+      "active",
+      "6835",
+      "usbfs"
+    ],
+    [
+      3096765506277,
+      "active",
+      "6837",
+      "usbfs"
+    ],
+    [
+      3096920041338,
+      "active",
+      "6839",
+      "usbfs"
+    ],
+    [
+      3097074523770,
+      "active",
+      "6842",
+      "usbfs"
+    ],
+    [
+      3097229136654,
+      "active",
+      "6844",
+      "usbfs"
+    ],
+    [
+      3097383986142,
+      "active",
+      "6848",
+      "usbhid"
+    ],
+    [
+      3097538560034,
+      "active",
+      "6850",
+      "usbhid"
+    ],
+    [
+      3097693015383,
+      "active",
+      "6850",
+      "usbhid"
+    ],
+    [
+      3097848244770,
+      "active",
+      "6905",
+      "usbhid"
+    ],
+    [
+      3098002743415,
+      "active",
+      "6905",
+      "usbhid"
+    ],
+    [
+      3098157128000,
+      "active",
+      "6905",
+      "usbhid"
+    ],
+    [
+      3098311482269,
+      "active",
+      "6905",
+      "usbhid"
+    ],
+    [
+      3098465863077,
+      "active",
+      "6905",
+      "usbhid"
+    ],
+    [
+      3098620167887,
+      "active",
+      "6948",
+      "usbhid"
+    ],
+    [
+      3098773797092,
+      "active",
+      "6948",
+      "usbhid"
+    ]
+  ],
+  "stopped_sha256": "bb4315c46d5d3dec553aa72a897189bc6971345fb044b8b4072cef58c88061ac",
+  "closed_sha256": "c65549595a6743dfb1c5e3f6f227d05da3d74bf3443f151980dbd2aaddd728fe",
+  "metadata_sha256": "98f9a8c9710cdcfa2ad90ca70c32f13878a37647f899266abf316855146d9584",
+  "request_ns_from_start_s": 2.201998323,
+  "stop_ns_from_start_s": 2.216743282,
+  "close_ns_from_start_s": 3.447295889,
+  "counts": {
+    "cam0": 31,
+    "cam1": 31,
+    "gyro": 0,
+    "accel": 0
+  },
+  "closed_within_limit": true,
+  "acl_restored": true,
+  "restored": true,
+  "end_wall_ns": 1797325701154705193
+}

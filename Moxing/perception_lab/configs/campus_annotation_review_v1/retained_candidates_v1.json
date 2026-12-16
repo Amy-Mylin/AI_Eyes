@@ -1,0 +1,244 @@
+{
+  "scope": "26条未精标候选用途，不是标签批准或整图不可见结论",
+  "source": "主控2026-11-02转交Astra完整候选用途表",
+  "evidence_legend": {
+    "contact": "接触表粗筛，不声称逐像素审阅",
+    "original": "Astra实际看过源PNG大图，不代表人工标签批准"
+  },
+  "items": [
+    {
+      "candidate_id": "C01O_V001_f000006",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "空走廊/左栏杆与C01同构，无新目标",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V001_f000851",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "C15同转角带轮容器更小，必要时补尺度",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V001_f002119",
+      "use": "difficult_observation",
+      "evidence_level": "original",
+      "reason": "上行台阶明显运动模糊，保留观察不硬精标",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V001_f002963",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "接近C16门面上下文，平台/围栏C12已覆盖",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V002_f000528",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C17与C05之间同单椅接近过程",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V002_f001311",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "单椅离开后空走廊，C01已覆盖",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V002_f001571",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "回看小单椅，可反向观察，C05/06/19已有侧背",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V002_f001832",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "单椅边缘裁切，C14已有更明显近距裁切",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V003_f000006",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "C06同侧较小单椅，当前用C17补尺度",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V003_f000733",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C06同接近过程同侧外观",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V003_f001463",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "回看单椅/栏杆，与C06/C19部分重叠",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V004_f000006",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C01同无椅走廊录制主要相机位置变",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V004_f001052",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C01近邻地面/栏杆墙无新目标",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V004_f001201",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "边缘红色静态物可补，非纸箱替代",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V005_f000006",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "反向空走廊，可C07清晰背景参考，未对齐不能迁移标签",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V005_f000220",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "墙面展示区/转头前视角，无新增核心目标不扩OCR",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V005_f001082",
+      "use": "reserve",
+      "evidence_level": "contact",
+      "reason": "C19同向远端多椅，可留远目标观察，C18已有完整较小布局",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V006_f001052",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C02同组接近，C18/C02/C14已有完整/中近/极近",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V006_f001315",
+      "use": "difficult_observation",
+      "evidence_level": "contact",
+      "reason": "清单motion challenge，近椅模糊细腿失真，不整段排除",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V007_cvf000006",
+      "use": "difficult_observation",
+      "evidence_level": "original",
+      "reason": "极暗叠加模糊/亮反射，不借C10补标签",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V007_cvf000257",
+      "use": "difficult_observation",
+      "evidence_level": "contact",
+      "reason": "暗走廊亮点，缺比已选样本更多可靠标注依据",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V008_cvf000676",
+      "use": "difficult_observation",
+      "evidence_level": "original",
+      "reason": "C20同向但弱光叠加模糊，更难可靠描边",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V009_cvf000188",
+      "use": "difficult_observation",
+      "evidence_level": "contact",
+      "reason": "C04同教室扫描极暗局部桌面，不能靠记忆补",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V009_cvf000370",
+      "use": "difficult_observation",
+      "evidence_level": "contact",
+      "reason": "同暗室扫描局部桌椅，暂不追加mask，非全教室覆盖",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V010_cvf000265",
+      "use": "reserve",
+      "evidence_level": "original",
+      "reason": "C10更近照明过渡，可未来补暗远端/高光，当前C10/C20已有互补",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    },
+    {
+      "candidate_id": "C01O_V010_cvf000522",
+      "use": "near_duplicate",
+      "evidence_level": "contact",
+      "reason": "C10同照明同向连续主要位置变",
+      "evidence_reader": "Astra只读筛选，经主控明确转交",
+      "annotation_created": false,
+      "source_file_retained": true
+    }
+  ]
+}

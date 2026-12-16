@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="white"/>
+<rect x="8" y="8" width="404" height="281" rx="0" stroke="#17202a" stroke-width="0.4" fill="none"/>
+<text x="13" y="18" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="5" text-anchor="start">AI_Eyes / D2 眉梁式开放镜架</text>
+<text x="13" y="27" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="4" text-anchor="start">03  主按键机构、隐藏走线与待测输入</text>
+<text x="407" y="18" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.4" text-anchor="end">R0 · 二维结构方案 / 待评审</text>
+<text x="407" y="27" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="end">原厂外壳拆除后内置组件；未进入三维建模</text>
+<line x1="8" y1="33" x2="412" y2="33" stroke="#17202a" stroke-width="0.3"/>
+<rect x="12" y="39" width="248" height="213" rx="0" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<text x="16" y="46" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.3" text-anchor="start">左镜腿主按键 / 外侧面与 B-B 原理剖面</text>
+<line x1="12" y1="49" x2="260" y2="49" stroke="#65717c" stroke-width="0.18"/>
+<rect x="266" y="39" width="142" height="213" rx="0" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<text x="270" y="46" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="3.3" text-anchor="start">线束布置与冻结前输入</text>
+<line x1="266" y1="49" x2="408" y2="49" stroke="#65717c" stroke-width="0.18"/>
+<text x="20" y="58" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">外侧局部 / 4:1；尺寸均为机构试排 [D]</text>
+<rect x="25" y="69" width="120" height="64" rx="3" stroke="#17202a" stroke-width="0.4" fill="#edf1f4"/>
+<rect x="66" y="91" width="34.4" height="18.4" rx="3" stroke="#895528" stroke-width="0.2" fill="none"/>
+<rect x="67.2" y="92.2" width="32" height="16" rx="3" stroke="#895528" stroke-width="0.35" fill="#f5e9d8"/>
+<line x1="76" y1="98" x2="90" y2="98" stroke="#895528" stroke-width="0.6"/>
+<line x1="83.2" y1="78" x2="83.2" y2="123" stroke="#65717c" stroke-width="0.2" stroke-dasharray="2 1.2"/>
+<text x="83.2" y="76" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="middle">B</text>
+<text x="83.2" y="129" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="middle">B</text>
+<line x1="67.2" y1="117" x2="99.2" y2="117" stroke="#895528" stroke-width="0.18"/>
+<polyline points="69.0,116.3 67.2,117 69.0,117.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="97.4,116.3 99.2,117 97.4,117.7" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="83.2" y="115.3" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="middle">键帽长 8 [D]</text>
+<line x1="109" y1="92.2" x2="109" y2="108.2" stroke="#895528" stroke-width="0.18"/>
+<polyline points="108.3,94.0 109,92.2 109.7,94.0" stroke="#895528" stroke-width="0.18" fill="none"/>
+<polyline points="108.3,106.4 109,108.2 109.7,106.4" stroke="#895528" stroke-width="0.18" fill="none"/>
+<text x="111" y="100.2" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">4 [D]</text>
+<text x="155" y="76" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">键帽：8 × 4；低凸约0.4。</text>
+<text x="155" y="82" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">开口：8.6 × 4.6试排。</text>
+<text x="155" y="88" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">每侧0.3装配间隙仅供试样。</text>
+<text x="155" y="94" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">实际间隙须随打印工艺修订。</text>
+<text x="155" y="100" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start"></text>
+<text x="155" y="106" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">取消大凸点，改浅触摸短纹。</text>
+<text x="155" y="112" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">按键功能与按法另行确定。</text>
+<text x="20" y="150" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">B-B 原理剖面 / 4.5:1；图左为镜腿外侧，图右为内侧</text>
+<rect x="30" y="165" width="45.0" height="72.0" rx="0" stroke="#17202a" stroke-width="0.4" fill="none"/>
+<rect x="30" y="165" width="7.2" height="25.650000000000002" rx="0" stroke="#17202a" stroke-width="0.25" fill="#edf1f4"/>
+<rect x="30" y="211.35" width="7.2" height="25.650000000000002" rx="0" stroke="#17202a" stroke-width="0.25" fill="#edf1f4"/>
+<rect x="67.80000000000001" y="165" width="7.2" height="72.0" rx="0" stroke="#17202a" stroke-width="0.25" fill="#edf1f4"/>
+<rect x="28.2" y="192.0" width="5.3999999999999995" height="18.0" rx="0.8" stroke="#895528" stroke-width="0.25" fill="#f5e9d8"/>
+<rect x="33.6" y="194.7" width="6.75" height="12.6" rx="0" stroke="#895528" stroke-width="0.25" fill="#f5e9d8"/>
+<rect x="37.2" y="189.3" width="2.25" height="23.400000000000002" rx="0" stroke="#895528" stroke-width="0.25" fill="#f5e9d8"/>
+<rect x="40.35" y="197.4" width="0.9" height="7.2" rx="0" stroke="#895528" stroke-width="0.25" fill="#f5e9d8"/>
+<rect x="41.25" y="187.5" width="19.349999999999998" height="27.0" rx="0" stroke="#65717c" stroke-width="0.25" fill="#e4e9ed"/>
+<rect x="60.599999999999994" y="178.5" width="3.6" height="45.0" rx="0" stroke="#146b91" stroke-width="0.25" fill="#c5e3ee"/>
+<rect x="64.19999999999999" y="178.5" width="3.6" height="13.5" rx="0" stroke="#17202a" stroke-width="0.25" fill="#edf1f4"/>
+<rect x="64.19999999999999" y="210.0" width="3.6" height="13.5" rx="0" stroke="#17202a" stroke-width="0.25" fill="#edf1f4"/>
+<polyline points="23,201.0 29,201.0" stroke="#895528" stroke-width="0.55" fill="none"/>
+<polyline points="27.3,200.0 29,201.0 27.3,202.0" stroke="#895528" stroke-width="0.4" fill="none"/>
+<text x="19" y="204" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.6" text-anchor="start">按压</text>
+<polyline points="30.9,196.5 91,174" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<circle cx="30.9" cy="196.5" r="0.65" stroke="#65717c" stroke-width="0.1" fill="#65717c"/>
+<text x="92" y="173" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">键帽 + 推杆；内侧肩部防脱</text>
+<polyline points="50.25,201.0 91,188" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<circle cx="50.25" cy="201.0" r="0.65" stroke="#65717c" stroke-width="0.1" fill="#65717c"/>
+<text x="92" y="187" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">开关示意：6 × 6 × 4.3，型号待测</text>
+<polyline points="62.4,214.5 91,204" stroke="#65717c" stroke-width="0.18" fill="none"/>
+<circle cx="62.4" cy="214.5" r="0.65" stroke="#65717c" stroke-width="0.1" fill="#65717c"/>
+<text x="92" y="203" fill="#65717c" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">小板固定在壳体支撑上，不能悬空</text>
+<text x="94" y="220" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">行程S按实际开关确定；压到底前有壳体止挡。</text>
+<text x="94" y="226" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">静置不预压开关；复位方式随实选件确定。</text>
+<text x="94" y="232" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">不能把侧按压力传给前端光机。</text>
+<text x="20" y="248" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.5" text-anchor="start">剖面为机构原理；防脱肩、止挡、螺钉/卡扣尚需细化，不是加工剖面。</text>
+<text x="274" y="58" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.9" text-anchor="start">固定镜腿内部路线 / 示意</text>
+<rect x="275" y="69" width="120" height="26" rx="3" stroke="#17202a" stroke-width="0.35" fill="#edf1f4"/>
+<line x1="278" y1="75" x2="387" y2="75" stroke="#146b91" stroke-width="0.4" stroke-dasharray="2 1.2"/>
+<line x1="278" y1="78" x2="387" y2="78" stroke="#146b91" stroke-width="0.4" stroke-dasharray="2 1.2"/>
+<rect x="297" y="84" width="14" height="6" rx="1.5" stroke="#895528" stroke-width="0.3" fill="none"/>
+<polyline points="387,75 394,84 399,103 397,112" stroke="#146b91" stroke-width="0.45" fill="none"/>
+<text x="274" y="121" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">线槽在壳内，内侧可拆盖用于装线维修。</text>
+<text x="274" y="127" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">导线绕开按键背部、螺柱和光学固定面。</text>
+<text x="274" y="133" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">出口止拉夹独立于连接器；留转头活动量。</text>
+<text x="274" y="139" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">USB与RGB链保持独立，是否成束及槽宽</text>
+<text x="274" y="145" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">取决于真实接口、线径和最小弯曲半径。</text>
+<text x="274" y="151" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">当前没有把CSI长线或转换板当作已解决。</text>
+<line x1="273" y1="157" x2="400" y2="157" stroke="#65717c" stroke-width="0.2"/>
+<text x="274" y="168" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">进入尺寸冻结前，集中补齐四组输入</text>
+<text x="274" y="174" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">A. 舒适眼镜的内宽、镜腿长度、鼻托位置。</text>
+<text x="274" y="180" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">B. D435i拆壳后各面、板件与接头尺寸。</text>
+<text x="274" y="186" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">C. 现有轻触开关及线材：尺寸、行程、</text>
+<text x="274" y="192" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">   按压方向、插头与自然弯曲空间。</text>
+<text x="274" y="198" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">D. 音频/振动、散热件的实际安装体积。</text>
+<text x="274" y="213" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">资料不足时只保留本版“试排”，</text>
+<text x="274" y="219" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">不把原厂壳尺寸套给裸件，也不靠效果图</text>
+<text x="274" y="225" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">承诺最终厚度、重量或制造可行性。</text>
+<line x1="8" y1="259" x2="412" y2="259" stroke="#17202a" stroke-width="0.3"/>
+<text x="13" y="266" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">蓝色 = 原厂参考值 [R]；棕色 = 本轮试排值 [D]；TBD = 待测。</text>
+<text x="13" y="271" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">本轮建议：取消外露双线槽与大胶垫；将按钮、导线、支撑及限位共同设计。</text>
+<text x="13" y="284" fill="#895528" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.7" text-anchor="start">未给加工公差；未检验装配、通光、热和佩戴。此版不得直接加工。</text>
+<line x1="270" y1="259" x2="270" y2="289" stroke="#17202a" stroke-width="0.25"/>
+<text x="275" y="266" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">图号 D2-R0-003     单位 mm</text>
+<text x="275" y="273" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">日期 2026-11-09     第 3 / 3 页</text>
+<text x="275" y="280" fill="#17202a" font-family="Microsoft YaHei,SimHei,sans-serif" font-size="2.8" text-anchor="start">比例按各视图标注；矢量图可放大</text>
+</svg>

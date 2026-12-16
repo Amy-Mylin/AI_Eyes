@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "fixture_only": true,
+  "default_disabled": true,
+  "refresh_read_only": true,
+  "concurrent_start_http": [
+    200,
+    409
+  ],
+  "four_stream_busy_http": 409,
+  "normal_separate_feedback": true,
+  "manual_cleanup": true,
+  "disconnect_cancelled": true,
+  "late_keep_rejected": true,
+  "timeout_cleanup_s": 10,
+  "real_device": false,
+  "actual_audio": false,
+  "live_verified": false
+}

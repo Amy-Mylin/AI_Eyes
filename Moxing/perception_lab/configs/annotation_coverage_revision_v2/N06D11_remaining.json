@@ -1,0 +1,35 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D11.png",
+  "objects": [
+    {
+      "id": "left_worn_shoe_leg",
+      "class_id": 6,
+      "bbox": [
+        514,
+        590,
+        675,
+        719
+      ]
+    },
+    {
+      "id": "right_worn_shoe_leg",
+      "class_id": 6,
+      "bbox": [
+        680,
+        541,
+        992,
+        719
+      ]
+    },
+    {
+      "id": "visible_bag",
+      "class_id": 5,
+      "bbox": [
+        55,
+        620,
+        221,
+        719
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "nx-object-file-v1",
+  "status": "authorized_short_test_candidate",
+  "source": "data/xiamen_capture_incoming/development_next/phone_originals_20261106/VID_20261106_151210.mp4",
+  "source_sha256": "84041abcd14c513ad47b51e101f56eee5b7361ed8706f9faf8aef30b72e35dec",
+  "source_orientation_meta_deg": 180,
+  "weight": "models/yoloe_object_frontend_v1/yoloe-26n-seg-pf.pt",
+  "weight_sha256": "ae805a9ac11c85214588b32da8248d68a516e1d071465e1e86a03cbfadb66ba7",
+  "class_names": {"821": "chair", "741": "cardboard box"},
+  "predictor": {
+    "classes": [821, 741],
+    "imgsz": 960,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 50,
+    "fp32": true,
+    "retina_masks": true
+  },
+  "max_age_ms": 300,
+  "cache": {
+    "ultralytics": ".cache/ultralytics",
+    "torch": ".cache/torch",
+    "xdg": ".cache/xdg",
+    "matplotlib": ".cache/matplotlib",
+    "huggingface": ".cache/huggingface"
+  },
+  "trial_contract_snapshot": "results/object_feed_video_v1/contract.json"
+}

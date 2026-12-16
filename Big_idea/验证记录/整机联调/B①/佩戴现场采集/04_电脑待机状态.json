@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-16T08:12:22.5620936+08:00",
+  "url": "http://127.0.0.1:18629/",
+  "page_status": 200,
+  "api_phase": "offline",
+  "ready": false,
+  "counts": {
+    "left": 0,
+    "right": 0,
+    "gyro": 0,
+    "accel": 0
+  },
+  "started": false,
+  "listening": 25660
+}

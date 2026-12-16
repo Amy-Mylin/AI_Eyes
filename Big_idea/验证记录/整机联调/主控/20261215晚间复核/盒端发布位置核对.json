@@ -1,0 +1,230 @@
+{
+  "scope": "archived_stereo_orin_posthoc_only",
+  "inputs": {
+    "A_Eyes_Online\\联网链路测试\\短路线导航\\逐帧入口\\box_B2_summary.json": "45e86052b411360c5d08e40b6628a56eed2fb1acd8e534ea357d98906e94f0ff",
+    "A_Eyes_Online\\联网链路测试\\短路线导航\\逐帧入口\\B2_cached.summary.json": "5fb17d2c3b67a3a229572fd325ee9ecb2383727c60e5a77f07a5fbd786e6f320",
+    "Big_idea\\验证记录\\整机联调\\主控\\跨趟复认\\实录位置评分.py": "f55a21ce96e4b7a090901d6406a68fc4cf601fa1e3cf620de2d3632e79e97cf3",
+    "联网链路测试\\数据\\20261128_111411_029fbccc_运动复验\\sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+    "A_Eyes_Online\\联网链路测试\\盒端复验\\佩戴运动估计_20261128\\B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+    "Big_idea\\验证记录\\20261130-眼镜记路与隔次复用\\双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+    "联网链路测试\\数据\\20261128_111411_029fbccc_运动复验\\side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+  },
+  "annotation_interval_s": 0.1,
+  "anchors": {
+    "A": [
+      0.0,
+      0.0
+    ],
+    "B": [
+      3.0,
+      0.0
+    ],
+    "C": [
+      3.0,
+      2.0
+    ]
+  },
+  "baseline": {
+    "observations": {
+      "unlocated": 42,
+      "rejected": 34,
+      "wrong_segment": 2,
+      "seen": 5,
+      "confirmed": 21,
+      "approaching": 2
+    },
+    "dropped": 2,
+    "submit_to_result_ms": {
+      "median": 493.971,
+      "p95": 1449.601,
+      "max": 1674.951
+    },
+    "legs": [
+      {
+        "leg": "mark_c->mark_b",
+        "next_phase": "turn",
+        "next_phase_s": 12.45,
+        "near_frame": "360",
+        "preview_lead_to_phase_s": 1.4171,
+        "before_processing": {
+          "clock_s": 10.6858,
+          "nearest_reference_s": 10.7,
+          "foot_xy_m": [
+            3.016,
+            0.688
+          ],
+          "to_marker_m": 0.688
+        },
+        "at_release": {
+          "clock_s": 11.0329,
+          "nearest_reference_s": 11.0,
+          "foot_xy_m": [
+            3.017,
+            0.546
+          ],
+          "to_marker_m": 0.546
+        },
+        "confirmation_frame": "400",
+        "confirmation_lag_s": 1.7013,
+        "at_confirmation": {
+          "clock_s": 14.1513,
+          "nearest_reference_s": 14.2,
+          "foot_xy_m": [
+            3.119,
+            -0.02
+          ],
+          "to_marker_m": 0.12
+        }
+      },
+      {
+        "leg": "mark_b->mark_a",
+        "next_phase": "turn",
+        "next_phase_s": 20.1,
+        "confirmation_frame": "544",
+        "confirmation_lag_s": 3.2771,
+        "at_confirmation": {
+          "clock_s": 23.3771,
+          "nearest_reference_s": 23.4,
+          "foot_xy_m": [
+            -0.328,
+            -0.062
+          ],
+          "to_marker_m": 0.334
+        }
+      },
+      {
+        "leg": "mark_a->mark_b",
+        "next_phase": "still",
+        "next_phase_s": 29.35
+      }
+    ]
+  },
+  "cached": {
+    "observations": {
+      "unlocated": 59,
+      "wrong_segment": 3,
+      "seen": 9,
+      "confirmed": 29,
+      "approaching": 7,
+      "ambiguous": 1
+    },
+    "dropped": 0,
+    "submit_to_result_ms": {
+      "median": 330.889,
+      "p95": 658.022,
+      "max": 804.049
+    },
+    "legs": [
+      {
+        "leg": "mark_c->mark_b",
+        "next_phase": "turn",
+        "next_phase_s": 12.45,
+        "near_frame": "360",
+        "preview_lead_to_phase_s": 1.4986,
+        "before_processing": {
+          "clock_s": 10.6858,
+          "nearest_reference_s": 10.7,
+          "foot_xy_m": [
+            3.016,
+            0.688
+          ],
+          "to_marker_m": 0.688
+        },
+        "at_release": {
+          "clock_s": 10.9514,
+          "nearest_reference_s": 11.0,
+          "foot_xy_m": [
+            3.017,
+            0.546
+          ],
+          "to_marker_m": 0.546
+        },
+        "confirmation_frame": "400",
+        "confirmation_lag_s": 1.4493,
+        "at_confirmation": {
+          "clock_s": 13.8993,
+          "nearest_reference_s": 13.9,
+          "foot_xy_m": [
+            3.122,
+            -0.014
+          ],
+          "to_marker_m": 0.123
+        }
+      },
+      {
+        "leg": "mark_b->mark_a",
+        "next_phase": "turn",
+        "next_phase_s": 20.1,
+        "near_frame": "480",
+        "preview_lead_to_phase_s": 0.6164,
+        "before_processing": {
+          "clock_s": 18.6782,
+          "nearest_reference_s": 18.7,
+          "foot_xy_m": [
+            0.423,
+            0.1
+          ],
+          "to_marker_m": 0.435
+        },
+        "at_release": {
+          "clock_s": 19.4836,
+          "nearest_reference_s": 19.5,
+          "foot_xy_m": [
+            -0.035,
+            0.203
+          ],
+          "to_marker_m": 0.206
+        },
+        "confirmation_frame": "544",
+        "confirmation_lag_s": 3.1651,
+        "at_confirmation": {
+          "clock_s": 23.2651,
+          "nearest_reference_s": 23.3,
+          "foot_xy_m": [
+            -0.313,
+            -0.064
+          ],
+          "to_marker_m": 0.319
+        }
+      },
+      {
+        "leg": "mark_a->mark_b",
+        "next_phase": "still",
+        "next_phase_s": 29.35,
+        "near_frame": "616",
+        "preview_lead_to_phase_s": 1.1112,
+        "before_processing": {
+          "clock_s": 27.7338,
+          "nearest_reference_s": 27.7,
+          "foot_xy_m": [
+            2.426,
+            -0.011
+          ],
+          "to_marker_m": 0.574
+        },
+        "at_release": {
+          "clock_s": 28.2388,
+          "nearest_reference_s": 28.2,
+          "foot_xy_m": [
+            2.79,
+            -0.025
+          ],
+          "to_marker_m": 0.212
+        },
+        "confirmation_frame": "656",
+        "confirmation_lag_s": 1.7194,
+        "at_confirmation": {
+          "clock_s": 31.0694,
+          "nearest_reference_s": 31.1,
+          "foot_xy_m": [
+            3.162,
+            0.061
+          ],
+          "to_marker_m": 0.174
+        }
+      }
+    ]
+  },
+  "includes_voice": false,
+  "movement_permission": false
+}

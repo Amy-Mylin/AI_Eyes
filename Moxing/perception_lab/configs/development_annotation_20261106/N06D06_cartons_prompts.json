@@ -1,0 +1,15 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D06.png",
+  "objects": [
+    {
+      "id": "visible_cartons",
+      "class_id": 11,
+      "bbox": [
+        921,
+        164,
+        983,
+        219
+      ]
+    }
+  ]
+}

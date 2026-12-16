@@ -1,0 +1,68 @@
+{
+  "policy_id": "lighting_policy_v1",
+  "status": "user_confirmed",
+  "scope": "first_primary_training_round_only",
+  "confirmation_event": {
+    "path": "results/campus_annotation_batch2_v1/lighting_policy_user_confirmation_20261102.json",
+    "sha256": "60074565da85ccc951193243e766e2ea44719295990ad60d1e456b0bb76aa595"
+  },
+  "main_training_candidate_rule": "清晰及仍能可靠辨认的真实弱光；仍需人审/许可/划分/配置准入",
+  "restricted_samples": [
+    {
+      "id": "C08",
+      "candidate_id": "C01O_V007_cvf000509",
+      "source": {
+        "path": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V007_cvf000509.png",
+        "sha256": "a56b4e9f7444b0fb2ec8f964e1776b0a062844595d4a9759f5ea6f23acefe7c3"
+      },
+      "working_image": {
+        "path": "data/campus_annotation_batch2_v1/working_images/C08.png",
+        "sha256": "a56b4e9f7444b0fb2ec8f964e1776b0a062844595d4a9759f5ea6f23acefe7c3"
+      },
+      "source_family_id": "PHONE_V007",
+      "leakage_group": "campus_C_same_day_01",
+      "primary_training_policy_permitted": false,
+      "retained_uses": [
+        "qualitative_difficult_observation",
+        "future_failure_regression_candidate"
+      ],
+      "quantitative_ground_truth_allowed_currently": false
+    },
+    {
+      "id": "C09",
+      "candidate_id": "C01O_V008_cvf001344",
+      "source": {
+        "path": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V008_cvf001344.png",
+        "sha256": "0ec0c7fe9c5deb25acd0b616ee51201bdf029b56119a93c13e5769b474f10f83"
+      },
+      "working_image": {
+        "path": "data/campus_annotation_batch2_v1/working_images/C09.png",
+        "sha256": "0ec0c7fe9c5deb25acd0b616ee51201bdf029b56119a93c13e5769b474f10f83"
+      },
+      "source_family_id": "PHONE_V008",
+      "leakage_group": "campus_C_same_day_01",
+      "primary_training_policy_permitted": false,
+      "retained_uses": [
+        "qualitative_difficult_observation",
+        "future_failure_regression_candidate"
+      ],
+      "quantitative_ground_truth_allowed_currently": false
+    }
+  ],
+  "C04_no_automatic_exclusion": true,
+  "C05_C06_C07_C10_status": "候选，仍pending；本策略不授予标签批准或训练准入",
+  "quantitative_regression_rule": "当前C08/C09无人审GT，只作定性观察；未来标签批准后可作明确标记的开发失败回归，无需为所有开发数字另采独立场次",
+  "thresholds": {
+    "luma": null,
+    "lux": null,
+    "ignore_ratio": null
+  },
+  "ignore_semantics": "255仅标签忽略，比例不是不可见比例或自动剔除阈值，也不自动教会拒绝/未知",
+  "automatic_low_light_failure_detection": "未实现/未验收",
+  "night_product_function_cancelled": false,
+  "ten_class_schema_changed": false,
+  "historical_smoke_contract_membership_changed": false,
+  "training_authorized_by_this_policy": false,
+  "new_independent_generalization_or_final_acceptance_rule": "只有新的独立泛化/最终验收才要求与训练隔离的来源组；同C栋同日开发组不冒充独立test",
+  "restriction_identity_scope": "仅C08/C09这两帧及相同像素来源，不排除整个V007/V008视频或其他未看候选"
+}

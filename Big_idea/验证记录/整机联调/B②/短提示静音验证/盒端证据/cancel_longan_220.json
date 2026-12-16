@@ -1,0 +1,69 @@
+{
+  "status": "completed_silent",
+  "source": "synthetic_test_fixture",
+  "input_manifest_sha256": "68dc0b3a1d463b08d9f8a912133ceee5d56671bdd0ee464717f302f86df737ca",
+  "original_cache_manifest_sha256": "07345da356c240d0788b44eff964885fb9aade0633f8bdf3a97f449777be225c",
+  "module_sha256": {
+    "conversation": "5d881853570f5e3db91ee027dc588e0c19125323f8ba6faf77612f537f59bc93",
+    "media": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11",
+    "voice_prompts": "379a38062146abd56fe2e8a7c8edd639aac1de2624de2c9cfd467ddd759b07c2"
+  },
+  "cases": [
+    {
+      "name": "longan_trim_140",
+      "text": "请停步。",
+      "budget_ms": 500,
+      "mode": "explicit_cancel",
+      "clip_bytes": 23004,
+      "clip_duration_ms": 479.2,
+      "clip_sha256": "3d0c3d3bac407b12f4566c77f8677b583895abb463c1eb41ecc842483ea2f266",
+      "issued_mono_ms": 10085307,
+      "deadline_mono_ms": 10085807,
+      "submitted_mono_ms": 10085308,
+      "budget_after_submit_ms": 499,
+      "first_stop_handoff_ms": 10085309,
+      "last_stop_handoff_ms": 10085509,
+      "consumed_stop_bytes": 19200,
+      "consumed_prefix_sha256": "88fe2105e07fc86bc6ad11da7027095344f9a7c8491a4573f91a450f34957844",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10085528,
+      "explicit_cancelled": true,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10085307,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10085309,
+          "bytes": 9600,
+          "sha256": "629d93edb9cb056d36cdcfd8780a1fa212c38b11cb00b736b287b829917e137b"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10085509,
+          "bytes": 9600,
+          "sha256": "3894f70e579a15c380665e3ffe6b7b1a238effd6782584c178d0ee715100dacc"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    }
+  ],
+  "audio_device_opened": false,
+  "microphone_started": false,
+  "camera_started": false,
+  "network_connected": false,
+  "user_heard": null,
+  "live_actionable": false,
+  "movement_permission": false
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "campus-display-index.v1",
+  "locations": [
+    {
+      "id": "indoor-20261109-165408",
+      "name": "室内移动采集",
+      "note": "柜子、木板与摆件所在的室内采集区；具体楼栋和楼层未核实"
+    }
+  ],
+  "assets": [
+    {
+      "id": "route-development-165408",
+      "locationId": "indoor-20261109-165408",
+      "kind": "route",
+      "title": "相机轨迹",
+      "note": "约9厘米手持相机轨迹；待实地复核，不可行动",
+      "sourcePath": "Main_Control/route_navigation/evidence/development_route.json",
+      "sourceSha256": "1fc194b62dce6f65e93d858ee29b6174e1ad4f682bf955ad69ddea4b01b38b15",
+      "routeId": "development_camera_motion_20261109",
+      "sourceCapture": "20261109_165408",
+      "revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+      "cameraPathLengthM": 0.0938,
+      "bodyPathVerified": false,
+      "pointsXZ": [
+        [
+          0.0215152,
+          -0.0194847
+        ],
+        [
+          0.0048123,
+          -0.0040694
+        ],
+        [
+          0.0007773,
+          0.0181229
+        ],
+        [
+          -0.0123715,
+          0.0629344
+        ]
+      ]
+    },
+    {
+      "id": "gaussian-replay-1794383138677",
+      "locationId": "indoor-20261109-165408",
+      "kind": "scene",
+      "title": "高斯重建预览",
+      "note": "已有112帧RGB-D记录的高斯离线回放预览；非现场实时",
+      "sourcePath": "Scene_Capture/captures/gs_1794383138677/summary.json",
+      "sourceSha256": "b08b94922dbff7eaffce196a66121a08e90d60d2180179c9136cda15a1dd0fe3",
+      "captureBatch": "20261109_165408",
+      "sceneBatch": "gs_1794383138677",
+      "previewUrl": "/campus/previews/gaussian-replay-1794383138677.jpg",
+      "previewSha256": "f7d8c32c6729bd0d6bc8fe3030a662277d5f6bbf79a3ad83566a0b584a325338",
+      "mode": "replay",
+      "counts": {
+        "initializing": 3,
+        "tracking": 95,
+        "rendered": 95,
+        "lost": 14
+      },
+      "virtualShiftM": 0.05,
+      "detailsUrl": "/campus/frame-index-gaussian-replay-1794383138677.json",
+      "files": {
+        "color": {
+          "count": 112,
+          "path": "Scene_Capture/captures/20261109_165408/rgb"
+        },
+        "depth": {
+          "count": 112,
+          "path": "Scene_Capture/captures/20261109_165408/depth"
+        },
+        "pose": {
+          "count": 112,
+          "path": "Main_Control/integration/results/moving_replay_with_route.json"
+        },
+        "gaussian": {
+          "count": 2,
+          "path": "Scene_Capture/captures/gs_1794383138677/epoch-*.ply"
+        }
+      }
+    }
+  ]
+}

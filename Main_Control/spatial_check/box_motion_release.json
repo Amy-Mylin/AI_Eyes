@@ -1,0 +1,9 @@
+{
+  "release": "/home/mylin/Desktop/Eyes/spatial_check/releases/box-motion-d65880d4514a",
+  "sha256": {
+    "continuous_box.py": "a48d99dcdd1f8c698b1450b80252e6c08b61ded7f09cdfddd00214aa60ea35f6",
+    "continuous_chairs.py": "fe3c85f371b9a173e810364a9473bf2a182b170b2c31a5cebd6354fb5d43ecb8",
+    "capture.py": "9148d806c4287616d5b615829b427ecc7c53651cd7fd2c9e32104f45f9fdef3a",
+    "candidate_display.py": "936495d81485e41cdb200cd98dca907b1762f09c23daa5e8573769201ed5ec39"
+  }
+}

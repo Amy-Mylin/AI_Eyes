@@ -1,0 +1,230 @@
+{
+  "threads": 4,
+  "submissions": 16,
+  "returned": 14,
+  "both_current": 11,
+  "count_by_returned_state": {
+    "unlocated": 14
+  },
+  "obsolete_seq": [
+    57,
+    90
+  ],
+  "withdrawn_before_route_return": [
+    49,
+    107,
+    131
+  ],
+  "missing_in_timing": 0,
+  "extra_in_timing": 0,
+  "matched_location_and_near": 0,
+  "stage_costs": {
+    "exposure_to_offer": {
+      "n": 16,
+      "median_ms": 76.911,
+      "max_ms": 80.199
+    },
+    "queue": {
+      "n": 16,
+      "median_ms": 0.113,
+      "max_ms": 0.138
+    },
+    "calculation": {
+      "n": 16,
+      "median_ms": 329.07,
+      "max_ms": 340.864
+    },
+    "feature": {
+      "n": 16,
+      "median_ms": 114.365,
+      "max_ms": 119.501
+    },
+    "after_feature": {
+      "n": 16,
+      "median_ms": 214.442,
+      "max_ms": 226.615
+    },
+    "age_at_parent": {
+      "n": 14,
+      "median_ms": 413.906,
+      "max_ms": 475.507
+    }
+  },
+  "details": [
+    {
+      "seq": 9,
+      "terminal": "delivered",
+      "computed_ms": 337.162,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 475.507,
+      "remaining_ms": 24.493
+    },
+    {
+      "seq": 17,
+      "terminal": "delivered",
+      "computed_ms": 330.037,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 409.158,
+      "remaining_ms": 90.842
+    },
+    {
+      "seq": 25,
+      "terminal": "delivered",
+      "computed_ms": 329.165,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 411.679,
+      "remaining_ms": 88.321
+    },
+    {
+      "seq": 33,
+      "terminal": "delivered",
+      "computed_ms": 340.864,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 418.471,
+      "remaining_ms": 81.529
+    },
+    {
+      "seq": 41,
+      "terminal": "delivered",
+      "computed_ms": 327.815,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 413.845,
+      "remaining_ms": 86.155
+    },
+    {
+      "seq": 49,
+      "terminal": "delivered",
+      "computed_ms": 327.644,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": false,
+      "reason": "no_route_position_evidence",
+      "age_ms": 413.018,
+      "remaining_ms": 86.982
+    },
+    {
+      "seq": 57,
+      "terminal": "generation_processing",
+      "computed_ms": 327.536,
+      "near_state": "clear",
+      "route_state": null
+    },
+    {
+      "seq": 66,
+      "terminal": "delivered",
+      "computed_ms": 330.996,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 458.356,
+      "remaining_ms": 41.644
+    },
+    {
+      "seq": 74,
+      "terminal": "delivered",
+      "computed_ms": 328.977,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 414.952,
+      "remaining_ms": 85.048
+    },
+    {
+      "seq": 82,
+      "terminal": "delivered",
+      "computed_ms": 328.676,
+      "near_state": "unknown",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 413.967,
+      "remaining_ms": 86.033
+    },
+    {
+      "seq": 90,
+      "terminal": "generation_processing",
+      "computed_ms": 329.896,
+      "near_state": "unknown",
+      "route_state": null
+    },
+    {
+      "seq": 99,
+      "terminal": "delivered",
+      "computed_ms": 328.621,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 454.193,
+      "remaining_ms": 45.807
+    },
+    {
+      "seq": 107,
+      "terminal": "delivered",
+      "computed_ms": 328.66,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": false,
+      "reason": "no_route_position_evidence",
+      "age_ms": 411.231,
+      "remaining_ms": 88.769
+    },
+    {
+      "seq": 115,
+      "terminal": "delivered",
+      "computed_ms": 329.163,
+      "near_state": "unknown",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 413.231,
+      "remaining_ms": 86.769
+    },
+    {
+      "seq": 123,
+      "terminal": "delivered",
+      "computed_ms": 328.714,
+      "near_state": "unknown",
+      "route_state": "unlocated",
+      "same_time": true,
+      "reason": "no_route_position_evidence",
+      "age_ms": 414.947,
+      "remaining_ms": 85.053
+    },
+    {
+      "seq": 131,
+      "terminal": "delivered",
+      "computed_ms": 330.943,
+      "near_state": "clear",
+      "route_state": "unlocated",
+      "same_time": false,
+      "reason": "no_route_position_evidence",
+      "age_ms": 411.775,
+      "remaining_ms": 88.225
+    }
+  ],
+  "allfiles": {
+    "summary.json": "c189bca1e3ebcad23d83ccc207381a8a74c682dacdfe77e6080d5ab434a51b20",
+    "pairing.jsonl": "fc73bd73595ebf96e1db202891882e87c7696408655b63eb896daf826c270d47",
+    "route.jsonl": "ae2c64dea9db2f997ec3d4cd83ade76ca0f95dd08b19498da4b5c8b54a5ef322",
+    "timing.jsonl": "965ab3715328ea76cb4889dce947fb21153aa7882adc830a103fe7972f1dddf8"
+  },
+  "movement_permission": false
+}

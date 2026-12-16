@@ -1,0 +1,36 @@
+{
+  "phase": "done",
+  "message": "采集已结束，结果仅描述本次观察。",
+  "elapsed_s": 90,
+  "counts": {
+    "left": 1353,
+    "right": 1353,
+    "gyro": 18088,
+    "accel": 22872
+  },
+  "markers": [],
+  "result": {
+    "ram": true,
+    "complete": true,
+    "paired": 1353,
+    "tracked": 1101,
+    "valid_direction": 759,
+    "withdrawals": 13,
+    "duration_s": 90,
+    "counts": {
+      "left": 1353,
+      "right": 1353,
+      "gyro": 18088,
+      "accel": 22872
+    },
+    "findings": [
+      "侧看走向：缺动作时间，不能判断。从首个发布记录起约 24.34 秒首次有走向输出。",
+      "左转：缺动作时间，不能判断，右转：缺动作时间，不能判断。",
+      "停稳撤回：缺动作时间，不能判断。"
+    ],
+    "error": null,
+    "capture_exitcode": 0,
+    "ram_removed": true,
+    "restored": true
+  }
+}

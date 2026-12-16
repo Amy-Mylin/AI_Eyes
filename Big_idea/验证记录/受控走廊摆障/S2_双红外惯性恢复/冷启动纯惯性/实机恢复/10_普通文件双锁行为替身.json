@@ -1,0 +1,14 @@
+{
+  "local_start": "2026-12-15T22:16:07.982+08:00",
+  "local_end": "2026-12-15T22:16:08.437+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "process_rc": 0,
+    "nested_lock_rejected": true,
+    "inherited_lock_retained": true,
+    "lock_free_after_exit": true,
+    "regular_file_only": true,
+    "streams_started": 0
+  },
+  "stderr": ""
+}

@@ -1,0 +1,40 @@
+{
+ "note": "逐帧重拟合地面、格内≥5点、相邻两帧确认；只计向上越阈；真实静止帧，地面区全为假占用",
+ "result": {
+  "0.04m": {
+   "false_floor_cum": 60,
+   "false_floor_median": 4.5,
+   "wheel_cells_cum": 0
+  },
+  "0.06m": {
+   "false_floor_cum": 14,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  },
+  "0.08m": {
+   "false_floor_cum": 1,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  },
+  "0.10m": {
+   "false_floor_cum": 0,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  },
+  "0.12m": {
+   "false_floor_cum": 0,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  },
+  "0.15m": {
+   "false_floor_cum": 0,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  },
+  "0.20m": {
+   "false_floor_cum": 0,
+   "false_floor_median": 0.0,
+   "wheel_cells_cum": 0
+  }
+ }
+}

@@ -1,0 +1,4274 @@
+{
+ "X3 | 30 | 1 | S1.3": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    37.1
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    39.6,
+    43.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.9,
+    42.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.4,
+    37.3
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    38.3,
+    48.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.9,
+    48.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.1,
+    37.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    37.8,
+    53.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    36.9,
+    53.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    35.5,
+    38.3
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    37.4,
+    67.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    36.9,
+    67.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 30 | 1 | P1ω0": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    40.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    40.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    40.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    40.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  }
+ ],
+ "X3 | 30 | 1 | P1ω10": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.1,
+    48.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    26.9,
+    50.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.1,
+    48.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.6,
+    48.2
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    27.4,
+    50.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.6,
+    48.2
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.7,
+    48.0
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    27.5,
+    49.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.7,
+    48.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.9,
+    47.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    27.7,
+    49.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.9,
+    47.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 30 | 1 | P1ω20": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    15.3,
+    58.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    17.1,
+    60.2
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    15.3,
+    58.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 141
+  },
+  {
+   "prefix_rejected": 142
+  },
+  {
+   "prefix_rejected": 143
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.3,
+    57.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    18.1,
+    59.2
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.3,
+    57.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 144
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.6,
+    57.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    18.5,
+    58.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.6,
+    57.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 145
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    17.0,
+    56.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    18.8,
+    58.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    17.0,
+    56.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 30 | -1 | S1.3": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.1,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -43.4,
+    -39.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -42.5,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.3,
+    -36.4
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -38.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.6,
+    -36.1
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -53.3,
+    -37.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -53.3,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.4,
+    -35.5
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -67.0,
+    -37.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -67.0,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 30 | -1 | P1ω0": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -40.7,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -40.7,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -40.7,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -40.7,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  }
+ ],
+ "X3 | 30 | -1 | P1ω10": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.7,
+    -25.1
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -50.5,
+    -26.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.7,
+    -25.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.2,
+    -25.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -50.0,
+    -27.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.2,
+    -25.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -25.7
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -49.8,
+    -27.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -25.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -47.8,
+    -25.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -49.7,
+    -27.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -47.8,
+    -25.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 30 | -1 | P1ω20": [
+  {
+   "mode": "维持",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.4,
+    -15.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -60.2,
+    -17.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 5,
+   "dt": 0.2,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.4,
+    -15.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 141
+  },
+  {
+   "prefix_rejected": 142
+  },
+  {
+   "prefix_rejected": 143
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.4,
+    -16.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -59.2,
+    -18.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.1,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.4,
+    -16.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 144
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.1,
+    -16.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.9,
+    -18.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.0667,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.1,
+    -16.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 145
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.2558,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -56.8,
+    -17.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.6,
+    -18.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0333,
+   "true_outer": 1.5441,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -56.8,
+    -17.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | 1 | S1.3": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.6,
+    37.1
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    42.4,
+    49.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.9,
+    47.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.5,
+    37.2
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    40.6,
+    55.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    36.9,
+    52.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    36.2,
+    37.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    38.9,
+    66.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    36.9,
+    66.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | 1 | P1ω0": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    38.4,
+    42.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    38.4,
+    42.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    38.4,
+    42.5
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    34.8,
+    38.9
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  }
+ ],
+ "X3 | 15 | 1 | P1ω10": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    25.1,
+    48.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    28.7,
+    52.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    25.1,
+    48.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    25.4,
+    48.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    29.0,
+    52.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    25.4,
+    48.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.7,
+    48.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    29.4,
+    51.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    25.7,
+    48.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | 1 | P1ω20": [
+  {
+   "prefix_rejected": 71
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    15.3,
+    58.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    18.9,
+    62.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    15.3,
+    58.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 72
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.0,
+    57.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    19.6,
+    61.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.0,
+    57.8
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 73
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.6,
+    57.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    20.3,
+    60.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    16.6,
+    57.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | -1 | S1.3": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.1,
+    -36.6
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -49.6,
+    -42.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -47.8,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.2,
+    -36.5
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -55.7,
+    -40.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -52.9,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -37.6,
+    -36.2
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -66.3,
+    -38.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -66.3,
+    -36.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | -1 | P1ω0": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -42.5,
+    -38.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -42.5,
+    -38.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -42.5,
+    -38.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -38.9,
+    -34.8
+   ],
+   "second": "可通行",
+   "second_reason": "到点"
+  }
+ ],
+ "X3 | 15 | -1 | P1ω10": [
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -48.7,
+    -25.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -52.3,
+    -28.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -48.7,
+    -25.1
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -48.3,
+    -25.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -52.0,
+    -29.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -48.3,
+    -25.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -25.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -51.6,
+    -29.4
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "可通行",
+   "first_reason": "到点",
+   "first_checked": [
+    -48.0,
+    -25.7
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X3 | 15 | -1 | P1ω20": [
+  {
+   "prefix_rejected": 71
+  },
+  {
+   "mode": "维持",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.4,
+    -15.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -62.0,
+    -18.9
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 2,
+   "dt": 0.2,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -58.4,
+    -15.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 72
+  },
+  {
+   "mode": "维持",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.8,
+    -16.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -61.4,
+    -19.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 1,
+   "dt": 0.1333,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.8,
+    -16.0
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "prefix_rejected": 73
+  },
+  {
+   "mode": "维持",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.2683,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.1,
+    -16.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -60.7,
+    -20.3
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  },
+  {
+   "mode": "突变含偏差",
+   "missing": 0,
+   "dt": 0.0667,
+   "true_outer": 1.5667,
+   "first": "受阻",
+   "first_reason": "停步空间或复查不足",
+   "first_checked": [
+    -57.1,
+    -16.6
+   ],
+   "second": "受阻",
+   "second_reason": "停步空间或复查不足"
+  }
+ ],
+ "X4 | 15 | S1.3": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "受阻",
+    "reason": "停步空间或复查不足",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -38.1,
+     -9.3
+    ]
+   },
+   "any_stop": true,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.3,
+     0.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.1,
+     0.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "受阻",
+    "reason": "停步空间或复查不足",
+    "outer_tangent": 1.6401,
+    "checked": [
+     9.3,
+     38.1
+    ]
+   },
+   "any_stop": true,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.3,
+     0.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.1,
+     0.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 15 | P1ω0": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 15 | P1ω10": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -18.4,
+     3.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -19.1,
+     4.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -18.4,
+     3.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -19.1,
+     4.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.1,
+     11.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.7,
+     11.7
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -3.8,
+     18.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -4.4,
+     19.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -3.8,
+     18.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -4.4,
+     19.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.1,
+     11.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.7,
+     11.7
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 15 | P1ω20": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -27.5,
+     12.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -28.8,
+     14.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.5,
+     12.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -28.8,
+     14.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -20.2,
+     20.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -21.5,
+     21.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -12.8,
+     27.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -14.2,
+     28.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -12.8,
+     27.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -14.2,
+     28.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -20.2,
+     20.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 6
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -21.5,
+     21.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 30 | S1.3": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "受阻",
+    "reason": "停步空间或复查不足",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -42.5,
+     -9.3
+    ]
+   },
+   "any_stop": true,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.2,
+     -11.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.6,
+     0.6
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.1,
+     0.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "受阻",
+    "reason": "停步空间或复查不足",
+    "outer_tangent": 1.6401,
+    "checked": [
+     9.3,
+     42.5
+    ]
+   },
+   "any_stop": true,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     11.3,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.6,
+     0.6
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -0.1,
+     0.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 30 | P1ω0": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -9.3,
+     -5.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     5.3,
+     9.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -2.0,
+     2.0
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 30 | P1ω10": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -18.3,
+     3.6
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -19.1,
+     4.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -18.3,
+     3.6
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -19.1,
+     4.4
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -10.9,
+     10.9
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.7,
+     11.7
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -3.6,
+     18.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -4.4,
+     19.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -3.6,
+     18.3
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -4.4,
+     19.1
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -10.9,
+     10.9
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -11.7,
+     11.7
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ],
+ "X4 | 30 | P1ω20": [
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -27.2,
+     12.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -28.8,
+     14.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -27.2,
+     12.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -28.8,
+     14.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -19.8,
+     19.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": -1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -21.5,
+     21.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -12.5,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "圆弧",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.6401,
+    "checked": [
+     -14.2,
+     28.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": true
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -12.5,
+     27.2
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同终点直线",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 1.3489,
+    "checked": [
+     -14.2,
+     28.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": false,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -19.8,
+     19.8
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  },
+  {
+   "side": 1,
+   "mode": "同速直行",
+   "drop": true,
+   "prefix": {
+    "可通行": 12
+   },
+   "last": {
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "outer_tangent": 0.9548,
+    "checked": [
+     -21.5,
+     21.5
+    ]
+   },
+   "any_stop": false,
+   "must_stop": false
+  }
+ ]
+}

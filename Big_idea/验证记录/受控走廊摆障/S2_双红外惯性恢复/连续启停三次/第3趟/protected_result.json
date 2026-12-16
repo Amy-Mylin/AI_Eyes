@@ -1,0 +1,241 @@
+{
+  "target": {
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "port": "2-1",
+    "bus": 2,
+    "address": 3,
+    "port_inode": 63303,
+    "node": "/dev/bus/usb/002/003",
+    "node_inode": 1111,
+    "rdev": 48514,
+    "uid": 0,
+    "gid": 0,
+    "mode": 436
+  },
+  "started": true,
+  "errors": [],
+  "restored": true,
+  "guard": {
+    "returncode": 0,
+    "exit_checked_ns": 2135860509475,
+    "stop_signal_ns": null,
+    "forced_ns": null,
+    "supervisor_reason": null
+  },
+  "guardian_rc": 0,
+  "acl_restored": true,
+  "independent": {
+    "same_node": true,
+    "free": true,
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    }
+  },
+  "restoration_checks": {
+    "video_stop": true,
+    "motion_stop": true,
+    "video_close": true,
+    "motion_close": true,
+    "emitter_restore": true,
+    "ordered_checkpoints": true,
+    "options_match": true,
+    "same_node": true,
+    "node_free": true,
+    "service_inactive": true,
+    "acl_restored": true,
+    "independent_emitter": true,
+    "native_exited": true,
+    "guardian_exited": true,
+    "execution_tracked": true
+  },
+  "emitter_verified": true,
+  "assessment": {
+    "streams": {
+      "gyro": {
+        "raw": 12054,
+        "domain": [
+          "Global Time"
+        ],
+        "first": [
+          2073843767167,
+          1,
+          1797345660114.6252,
+          "Global Time"
+        ],
+        "last": [
+          2134041818019,
+          12054,
+          1797345747017.3472,
+          "Global Time"
+        ],
+        "common_samples": 12021,
+        "common_source_hz": 200.34601332093308,
+        "max_sensor_gap_ms": 5.026611328125,
+        "max_host_gap_ms": 6.017987,
+        "retained_span_s": 60.005682612,
+        "established_span_s": 60.005682612,
+        "frame_gaps": 0,
+        "frame_repeats_or_regressions": 0,
+        "time_domains": {
+          "Global Time": 12023
+        },
+        "transitions": [
+          [
+            2073843767167,
+            1,
+            "Global Time"
+          ]
+        ],
+        "valid": true
+      },
+      "accel": {
+        "raw": 15255,
+        "domain": [
+          "Global Time"
+        ],
+        "first": [
+          2073843395468,
+          1,
+          1797345659672.7212,
+          "Global Time"
+        ],
+        "last": [
+          2134043312937,
+          15255,
+          1797345747018.995,
+          "Global Time"
+        ],
+        "common_samples": 15194,
+        "common_source_hz": 253.24078890213218,
+        "max_sensor_gap_ms": 3.978271484375,
+        "max_host_gap_ms": 5.007031,
+        "retained_span_s": 60.001692368,
+        "established_span_s": 60.001692368,
+        "frame_gaps": 0,
+        "frame_repeats_or_regressions": 0,
+        "time_domains": {
+          "Global Time": 15196
+        },
+        "transitions": [
+          [
+            2073843395468,
+            1,
+            "Global Time"
+          ]
+        ],
+        "valid": true
+      },
+      "left": {
+        "raw": 901,
+        "domain": [
+          "Global Time"
+        ],
+        "first": [
+          2074034615937,
+          0,
+          1797345687000.129,
+          "Global Time"
+        ],
+        "last": [
+          2134039699774,
+          900,
+          1797345747006.833,
+          "Global Time"
+        ],
+        "common_samples": 899,
+        "common_source_hz": 14.998324161859193,
+        "max_sensor_gap_ms": 67.07958984375,
+        "max_host_gap_ms": 67.443245,
+        "retained_span_s": 60.005083837,
+        "established_span_s": 60.005083837,
+        "frame_gaps": 0,
+        "frame_repeats_or_regressions": 0,
+        "time_domains": {
+          "Global Time": 901
+        },
+        "transitions": [
+          [
+            2074034615937,
+            0,
+            "Global Time"
+          ]
+        ],
+        "valid": true
+      },
+      "right": {
+        "raw": 901,
+        "domain": [
+          "Global Time"
+        ],
+        "first": [
+          2074034639651,
+          0,
+          1797345687000.129,
+          "Global Time"
+        ],
+        "last": [
+          2134039709823,
+          900,
+          1797345747006.833,
+          "Global Time"
+        ],
+        "common_samples": 899,
+        "common_source_hz": 14.998324161859193,
+        "max_sensor_gap_ms": 67.07958984375,
+        "max_host_gap_ms": 67.445197,
+        "retained_span_s": 60.005070172,
+        "established_span_s": 60.005070172,
+        "frame_gaps": 0,
+        "frame_repeats_or_regressions": 0,
+        "time_domains": {
+          "Global Time": 901
+        },
+        "transitions": [
+          [
+            2074034639651,
+            0,
+            "Global Time"
+          ]
+        ],
+        "valid": true
+      }
+    },
+    "full_common_60": true,
+    "first_imu": 2073843395468,
+    "first_ir": 2074034615937,
+    "first_raw_pair": [
+      2074034639651,
+      0,
+      1797345687000.129
+    ],
+    "window_start_ns": 2074038235643,
+    "window_end_ns": 2134038235643,
+    "imu_before_images": true,
+    "first_accel_ns": 2073843395468,
+    "first_2p2s": {
+      "gyro": 434,
+      "accel": 566,
+      "left": 31,
+      "right": 31
+    },
+    "ir_pair_valid": true,
+    "ir_pairs_all": 901,
+    "ir_pairs_in_common": 899,
+    "ir_pair_bracket": [
+      [
+        2074034639651,
+        0,
+        1797345687000.129
+      ],
+      [
+        2134039709823,
+        900,
+        1797345747006.833
+      ]
+    ],
+    "ir_pair_max_host_gap_ms": 67.445197,
+    "candidate_pass": true,
+    "reason": "limit"
+  }
+}

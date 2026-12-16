@@ -1,0 +1,114 @@
+{
+  "capture_id": "20261109_213545_dynamic",
+  "fixture_id": "213545_v1",
+  "original_capture_result_sha256": "114d5cefc4040bc54ff1507cd52db92cf12848abc19460068a77d5ef57479cdd",
+  "original_raw_db3_sha256": "8ae0e121614e03aa2498114f5e5ca05bdf794b631c1de38b6fa6fdf2f4d83205",
+  "raw_camera_info": {
+    "depth": {
+      "topic": "/device_0/sensor_0/Depth_0/camera_info",
+      "message_type": "std_msgs/msg/String",
+      "source_db3": "captures/20261109_213545_dynamic/source.db3",
+      "value": {
+        "width": 640,
+        "height": 480,
+        "fx": 384.125214,
+        "fy": 384.125214,
+        "ppx": 323.567932,
+        "ppy": 245.902054,
+        "model": "Brown Conrady",
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "color": {
+      "topic": "/device_0/sensor_1/Color_0/camera_info",
+      "message_type": "std_msgs/msg/String",
+      "source_db3": "captures/20261109_213545_dynamic/source.db3",
+      "value": {
+        "width": 640,
+        "height": 480,
+        "fx": 604.251221,
+        "fy": 604.670837,
+        "ppx": 320.852386,
+        "ppy": 243.416412,
+        "model": "Inverse Brown Conrady",
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "tf_ref_0": {
+    "depth": {
+      "topic": "/device_0/sensor_0/Depth_0/tf/ref_0",
+      "source_db3": "captures/20261109_213545_dynamic/source.db3",
+      "rotation_flat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction_note": "stream/ref_0 topic; matrix order and depth-to-color direction not asserted"
+    },
+    "color": {
+      "topic": "/device_0/sensor_1/Color_0/tf/ref_0",
+      "source_db3": "captures/20261109_213545_dynamic/source.db3",
+      "rotation_flat": [
+        0.999975,
+        -0.007044,
+        -0.000921,
+        0.007037,
+        0.999951,
+        -0.006993,
+        0.00097,
+        0.006986,
+        0.999975
+      ],
+      "translation": [
+        0.014655,
+        0.000127,
+        0.000455
+      ],
+      "direction_note": "stream/ref_0 topic; matrix order and depth-to-color direction not asserted"
+    }
+  },
+  "tf_direction": "topic ref_0 only; not asserted as verified depth-to-color",
+  "color_intrinsics": {
+    "width": 640,
+    "height": 480,
+    "fx": 604.251220703125,
+    "fy": 604.6708374023438,
+    "ppx": 320.8523864746094,
+    "ppy": 243.41641235351562,
+    "model": "distortion.inverse_brown_conrady",
+    "coeffs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "depth_scale_m": 0.0010000000474974513,
+  "aligned_to": "color",
+  "raw_timestamp_domain": "matched original DB3 metadata"
+}

@@ -1,0 +1,47 @@
+{
+  "local_start": "2026-12-15T22:27:33.762+08:00",
+  "local_end": "2026-12-15T22:27:34.504+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "ready": true,
+    "prepare_ok": true,
+    "needs_acl": true,
+    "allowed": {
+      "fuser": true,
+      "grant": true,
+      "restore": true
+    },
+    "static": {
+      "checks": {
+        "host": true,
+        "private": true,
+        "locks": true,
+        "original_sdk": true,
+        "executable": true,
+        "unused": true,
+        "camera_node": false
+      },
+      "target": {
+        "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+        "port": "2-1",
+        "bus": 2,
+        "address": 3,
+        "port_inode": 63303,
+        "node": "/dev/bus/usb/002/003",
+        "node_inode": 1111,
+        "rdev": 48514,
+        "uid": 0,
+        "gid": 0,
+        "mode": 436
+      },
+      "error": null,
+      "static_ok": false,
+      "sdk_loaded": false,
+      "streams_started": 0
+    },
+    "streams_started": 0,
+    "same_enumeration": true,
+    "applied_acl": false
+  },
+  "stderr": ""
+}

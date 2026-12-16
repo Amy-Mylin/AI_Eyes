@@ -1,0 +1,133 @@
+{
+  "passed": 3,
+  "same_boot_and_device": true,
+  "windows": [
+    {
+      "number": 1,
+      "sha256": "f4cf7606650a62b5f7162609d1e0cdd62f759ec8de5a9f8a730881f2a59ce45a",
+      "streams": {
+        "gyro": {
+          "count": 12019,
+          "hz": 200.3187,
+          "max_source_ms": 9.9832,
+          "max_host_ms": 9.9984
+        },
+        "accel": {
+          "count": 15183,
+          "hz": 253.042,
+          "max_source_ms": 4.0115,
+          "max_host_ms": 5.2523
+        },
+        "left": {
+          "count": 899,
+          "hz": 14.9967,
+          "max_source_ms": 67.5605,
+          "max_host_ms": 67.555
+        },
+        "right": {
+          "count": 899,
+          "hz": 14.9967,
+          "max_source_ms": 67.5605,
+          "max_host_ms": 67.5933
+        }
+      },
+      "ir_pairs_in_window": 899,
+      "ir_pairs_including_boundaries": 901,
+      "paired_span_seconds": 60.0089,
+      "startup_ms": 195.959,
+      "first_2p2s": [
+        433,
+        564,
+        31,
+        31
+      ],
+      "missing_frames": 0,
+      "released": true
+    },
+    {
+      "number": 2,
+      "sha256": "f06ed7cabf00f5586129e4d7175db0e6d988e4a1651170bd9a6472a50ef24db8",
+      "streams": {
+        "gyro": {
+          "count": 12021,
+          "hz": 200.3494,
+          "max_source_ms": 5.0195,
+          "max_host_ms": 6.0425
+        },
+        "accel": {
+          "count": 15190,
+          "hz": 253.1568,
+          "max_source_ms": 3.9744,
+          "max_host_ms": 5.0349
+        },
+        "left": {
+          "count": 899,
+          "hz": 14.9983,
+          "max_source_ms": 66.9998,
+          "max_host_ms": 67.4386
+        },
+        "right": {
+          "count": 899,
+          "hz": 14.9983,
+          "max_source_ms": 66.9998,
+          "max_host_ms": 67.441
+        }
+      },
+      "ir_pairs_in_window": 899,
+      "ir_pairs_including_boundaries": 901,
+      "paired_span_seconds": 60.0057,
+      "startup_ms": 195.981,
+      "first_2p2s": [
+        433,
+        565,
+        31,
+        31
+      ],
+      "missing_frames": 0,
+      "released": true
+    },
+    {
+      "number": 3,
+      "sha256": "0f59e82b421fa9ac7ee45b648f28e0987a2ea7a4f4d0d428df3ba44e87168265",
+      "streams": {
+        "gyro": {
+          "count": 12021,
+          "hz": 200.346,
+          "max_source_ms": 5.0266,
+          "max_host_ms": 6.018
+        },
+        "accel": {
+          "count": 15194,
+          "hz": 253.2408,
+          "max_source_ms": 3.9783,
+          "max_host_ms": 5.007
+        },
+        "left": {
+          "count": 899,
+          "hz": 14.9983,
+          "max_source_ms": 67.0796,
+          "max_host_ms": 67.4432
+        },
+        "right": {
+          "count": 899,
+          "hz": 14.9983,
+          "max_source_ms": 67.0796,
+          "max_host_ms": 67.4452
+        }
+      },
+      "ir_pairs_in_window": 899,
+      "ir_pairs_including_boundaries": 901,
+      "paired_span_seconds": 60.0051,
+      "startup_ms": 196.245,
+      "first_2p2s": [
+        434,
+        566,
+        31,
+        31
+      ],
+      "missing_frames": 0,
+      "released": true
+    }
+  ],
+  "scope": "static_stream_continuity_only"
+}

@@ -1,0 +1,108 @@
+{
+  "channels": {
+    "gyro": {
+      "n": 0,
+      "first_ms": null,
+      "max_gap_ms": null,
+      "rate_hz": null,
+      "breaks": 0,
+      "sustained": false
+    },
+    "accel": {
+      "n": 0,
+      "first_ms": null,
+      "max_gap_ms": null,
+      "rate_hz": null,
+      "breaks": 0,
+      "sustained": false
+    },
+    "cam0": {
+      "n": 31,
+      "first_ms": 192.84652,
+      "max_gap_ms": 67.409964,
+      "rate_hz": 14.962198544017687,
+      "breaks": 0,
+      "sustained": true
+    },
+    "cam1": {
+      "n": 31,
+      "first_ms": 192.865695,
+      "max_gap_ms": 67.409676,
+      "rate_hz": 14.962198544017687,
+      "breaks": 0,
+      "sustained": true
+    }
+  },
+  "matched": 31,
+  "clock_checks": 14,
+  "usb_status": [
+    [
+      "active",
+      "usbfs"
+    ]
+  ],
+  "usb_device_urb_change": 60,
+  "usb_sample_span": 2.012054147,
+  "historical": [
+    {
+      "source": "盒端文件备份/20261213_到场台架/static/development/20261213/20261213_B_1cff0a53.tar",
+      "first_host_ns": {
+        "cam0": 659304797143,
+        "cam1": 659305881023,
+        "gyro": 659221539782,
+        "accel": 659222025166
+      },
+      "lead_ms": {
+        "gyro": 83.257361,
+        "accel": 82.771977
+      },
+      "fps": 60,
+      "emitter": 0.0,
+      "same_as_previous_S2": true
+    },
+    {
+      "source": "盒端文件备份/20261213_到场台架/bend/development/20261213/20261213_B_9dace85d.tar",
+      "first_host_ns": {
+        "cam0": 368443730681,
+        "cam1": 368443921287,
+        "gyro": 368431490405,
+        "accel": 368360614816
+      },
+      "lead_ms": {
+        "gyro": 12.240276,
+        "accel": 83.115865
+      },
+      "fps": 60,
+      "emitter": 0.0,
+      "same_as_previous_S2": true
+    },
+    {
+      "source": "盒端文件备份/阶段二现场/development/20261214/20261214_A_236d5d7f.tar",
+      "first_host_ns": {
+        "cam0": 835386030360,
+        "cam1": 835386227759,
+        "gyro": 835270243500,
+        "accel": 835198210278
+      },
+      "lead_ms": {
+        "gyro": 115.78686,
+        "accel": 187.820082
+      },
+      "fps": 15,
+      "emitter": 0.0,
+      "same_as_previous_S2": true
+    }
+  ],
+  "restored": true,
+  "prior_seals_match": true,
+  "hashes": {
+    "metadata": "98f9a8c9710cdcfa2ad90ca70c32f13878a37647f899266abf316855146d9584",
+    "stopped": "bb4315c46d5d3dec553aa72a897189bc6971345fb044b8b4072cef58c88061ac",
+    "closed": "c65549595a6743dfb1c5e3f6f227d05da3d74bf3443f151980dbd2aaddd728fe",
+    "proof": "1dfd1cb4579ee86d99a3a1747cbe662407e64dc59cf575a233b733d96744a4cd",
+    "before": "1605a08c7fb175c8c4a9d32df93651d82a0ee1631405daa3bab0aec43f53f7b3",
+    "released": "f31ddfa64ff935601048c4801f2e11f6c28dce5a6547489b87eaeba010e3a895"
+  },
+  "sustained_imu": false,
+  "usable_for_six_channel_alignment": false
+}

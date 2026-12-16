@@ -1,0 +1,35 @@
+{
+  "image": "results\\xiamen_ns_v1\\reference\\X20.png",
+  "objects": [
+    {
+      "id": "person_1",
+      "class_id": 6,
+      "bbox": [
+        158,
+        320,
+        300,
+        796
+      ]
+    },
+    {
+      "id": "person_2",
+      "class_id": 6,
+      "bbox": [
+        446,
+        345,
+        590,
+        759
+      ]
+    },
+    {
+      "id": "person_3",
+      "class_id": 6,
+      "bbox": [
+        808,
+        433,
+        869,
+        667
+      ]
+    }
+  ]
+}

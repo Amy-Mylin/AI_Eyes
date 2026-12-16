@@ -1,0 +1,16 @@
+{
+  "local_start": "2026-12-15T20:24:49.470+08:00",
+  "local_end": "2026-12-15T20:24:49.994+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T20:24:50.630+08:00",
+    "hostname": "ai-eyes",
+    "uid": 2002,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+    "arch": "aarch64",
+    "kernel": "6.8.12-1021-tegra",
+    "python": "3.12.3"
+  },
+  "stderr": ""
+}

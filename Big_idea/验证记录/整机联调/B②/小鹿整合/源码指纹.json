@@ -1,0 +1,58 @@
+[
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/server.py",
+    "sha256": "ce3a274f545b05ec27899dd430352a8074ecb374c16a73ffa795d2e092eee68a"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/media.py",
+    "sha256": "0cc29577ddbb895a64a2d3e236076158a1ba04b96870a683b2c42a03714696d9"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/rgbd.py",
+    "sha256": "71eb37ec946e1da4acd952c9b8be12edf7c0b7efdfd61e90fdaf0538e21b9d9f"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/conversation.py",
+    "sha256": "e0249441ecca4539af7cd8bd3fa3354a55f0e059293d1eb604e1b1b97a94b33a"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/app.js",
+    "sha256": "966e827a8950b6cb3f97a6be71af3085b9013d559759f1848942fb1d27c8f39e"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/index.html",
+    "sha256": "9b847b2c30bff9759902846ddc3d0711e3dcc7c021712d22ea196f623f97e6e9"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/a_eyes_online/pc-audio.js",
+    "sha256": "9e35a3a90ba0c30a184bc50cd83f0f2e66010c2039f5d39bac50812ec5b64781"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/wearable_session/xiaolu_camera.py",
+    "sha256": "241074a26f2bf9ce0cba87b821b142fa052c84049d9f1e632a7154f3a0f86dda"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/wearable_session/xiaolu_priority.py",
+    "sha256": "a375be39ec84eb8560095eceafd982dea780402a9f02d297b0116797d0ed7dcf"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/corridor/xiaolu_perception.py",
+    "sha256": "12a52e80d2ad806ea01f523254c56d9dc2ad5669b748b6d20928fb9012c8d813"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/corridor/xiaolu_near_geometry.py",
+    "sha256": "7ef8d9af4c555fa7a8c930e0d2ead4af33303642e20bb4c19f0b6152297bab9f"
+  },
+  {
+    "path": "A_Eyes_Online/Main_Control/experience_stage1/camera_source.py",
+    "sha256": "e2889822a0246c3f0e183a235fa5eda94b632e688169b974b86f9a8f01598513"
+  },
+  {
+    "path": "A_Eyes_Online/联网链路测试/整机联调/小鹿整合/verify_p0.py",
+    "sha256": "bad6ffc6c1ac903972d7aee5ac28e93f24a36e13dbbfdd6f7d39f2a89808dffe"
+  },
+  {
+    "path": "A_Eyes_Online/联网链路测试/整机联调/小鹿整合/verify_browser.cjs",
+    "sha256": "ded228d584d7ffd88f8263d166396a96e148dc61d2f40df7d8cd3d491ea5c117"
+  }
+]

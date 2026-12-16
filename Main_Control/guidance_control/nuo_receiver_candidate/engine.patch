@@ -1,0 +1,511 @@
+--- a/src/aieyes/interaction/engine.py
++++ b/src/aieyes/interaction/engine.py
+@@ -162,6 +162,10 @@
+         self._loop: asyncio.AbstractEventLoop | None = None
+         self._run_task: asyncio.Task[None] | None = None
+         self._speech_task: asyncio.Task[bool] | None = None
++        # shielded to_thread任务只在真实合成返回后完成；取消外层播报不冒充计算退出。
++        self._tts_jobs: set[asyncio.Task[Any]] = set()
++        # 模型/场景等旧flow的to_thread尚无真实结束回执；被打断后保守保持未确认。
++        self._untracked_flow_compute = False
+         self._flow_task: asyncio.Task[Any] | None = None
+         self._speech_gen = 0
+         self._greeting_audio = None
+@@ -185,6 +189,10 @@
+         self.contract: Any | None = None
+         self._guidance_seen: dict[str, int] = {}
+         self._guidance_pending: dict[str, Any] | None = None
++        self._guidance_cancelled: set[str] = set()
++        self._guidance_sequence = -1
++        self._guidance_source: tuple[str, str | None] | None = None
++        self._guidance_records: dict[str, dict[str, Any]] = {}
+         self._active_request_id: str | None = None
+         self._playback_priority: dict[str, Any] | None = None
+ 
+@@ -379,7 +387,7 @@
+                 self.identity.begin_candidate(ev.t_ms)
+         self._record("listen", "speech_start", 0, state=self.state.value)
+ 
+-    def _silence_now(self) -> None:
++    def _silence_now(self) -> int | None:
+         """同步停声：失效播报/问答代次、取消播放任务并通知播放出口取消。"""
+         self._speech_gen += 1
+         self._qa_gen += 1
+@@ -388,12 +396,16 @@
+         if task is not None and not task.done():
+             task.cancel()
+         try:
++            request = getattr(self.sink, "cancel_write_silence", None)
++            if callable(request):
++                return request()
+             self.sink.cancel()
+         except Exception:  # noqa: BLE001 - AudioSink 未实现 cancel 时退回 stop
+             try:
+                 self.sink.stop()
+             except Exception:  # noqa: BLE001
+                 pass
++        return None
+ 
+     def _start_flow(self, coro: Any) -> asyncio.Task[Any] | None:
+         """启动新的交互流程任务；旧流程与正在播报的内容一并让位。"""
+@@ -401,6 +413,8 @@
+             return None
+         old = self._flow_task
+         if old is not None and not old.done():
++            if self.state is InteractionState.THINKING:
++                self._untracked_flow_compute = True
+             old.cancel()
+             self._silence_now()
+         elif self.sink.is_playing:
+@@ -410,7 +424,7 @@
+         self._flow_task = task
+         return task
+ 
+-    async def _interrupt_speech(self, *, cancel_flow: bool = True, reason: str = "interrupt") -> dict[str, float]:
++    async def _interrupt_speech(self, *, cancel_flow: bool = True, reason: str = "interrupt") -> dict[str, Any]:
+         """停声并记录取消时刻：先失效播报/问答代次，再取消播放任务/当前流程。"""
+         t0 = self.now_ms()
+         try:
+@@ -421,7 +435,9 @@
+         flow_task = self._flow_task if cancel_flow else None
+         if flow_task is not None and flow_task is asyncio.current_task():
+             flow_task = None
+-        self._silence_now()
++        if flow_task is not None and not flow_task.done() and self.state is InteractionState.THINKING:
++            self._untracked_flow_compute = True
++        write_token = self._silence_now()
+         t_silenced = self.now_ms()
+         for task in (speech_task, flow_task):
+             if task is not None and not task.done() and task is not asyncio.current_task():
+@@ -435,6 +451,7 @@
+             "queue_ms": t_silenced - t0,
+             "old_task_ms": self.now_ms() - t0,
+             "played_ms": played_before,
++            "write_silence_token": write_token,
+         }
+         self._record("cancel", "path", metrics["old_task_ms"], reason=reason, **metrics)
+         return metrics
+@@ -479,7 +496,8 @@
+         ref_ms: int | None,
+         meta: dict[str, Any] | None = None,
+     ) -> bool:
+-        pieces = split_text(text, self.cfg.tts.max_segment_chars)
++        # PiperTts.synth 内部可分句合成后拼成一段 PCM；主控引导按整个事件只报一个播放片。
++        pieces = [text] if kind == "guidance" else split_text(text, self.cfg.tts.max_segment_chars)
+         prev_state = self.state
+         self.state = InteractionState.SPEAKING if prev_state is not InteractionState.GREETING else prev_state
+         self.frontend.set_wake_enabled(False)
+@@ -488,13 +506,49 @@
+         try:
+             for idx, piece in enumerate(pieces):
+                 if gen != self._speech_gen or self._closed:
++                    if kind == "guidance":
++                        self._publish_playback("cancelled", kind=kind, segment_index=idx,
++                                               generation=gen, reason_code="interrupted", meta=meta)
+                     played_all = False
+                     break
+                 if kind == "greeting" and idx == 0 and self._greeting_audio is not None:
+                     audio = self._greeting_audio
+                 else:
+-                    audio = await asyncio.to_thread(self.tts.synth, piece)
++                    synth_job = asyncio.create_task(asyncio.to_thread(self.tts.synth, piece))
++                    self._tts_jobs.add(synth_job)
++                    synth_job.add_done_callback(self._tts_jobs.discard)
++                    synth_job.add_done_callback(_log_task_error)
++                    try:
++                        audio = await asyncio.shield(synth_job)
++                    except asyncio.CancelledError:
++                        if kind == "guidance":
++                            self._publish_playback("cancelled", kind=kind, segment_index=idx,
++                                                   generation=gen, reason_code="interrupted", meta=meta)
++                        raise
+                 if gen != self._speech_gen or self._closed:
++                    if kind == "guidance":
++                        self._publish_playback("cancelled", kind=kind, segment_index=idx,
++                                               generation=gen, reason_code="interrupted", meta=meta)
++                    played_all = False
++                    break
++                # 引导短句在 TTS 后、每片写播放器前重新检查主控原期限。
++                record = (meta or {}).get("_record") if kind == "guidance" else None
++                if (record is not None and
++                        (self._guidance_records.get((meta or {}).get("source_event_id")) is not record or
++                         record["state"] != "active" or
++                         record["epoch"] != getattr(getattr(self.contract, "server", None), "epoch", None))):
++                    self._publish_playback("dropped_stale" if record["state"] == "expired" else "cancelled",
++                                           kind=kind, segment_index=idx,
++                                           generation=gen, reason_code="STALE_STATE", meta=meta)
++                    played_all = False
++                    break
++                deadline = (record or {}).get("deadline_mono_ms") if record else (meta or {}).get("valid_until_mono_ms")
++                if deadline is not None and mono_ms() >= deadline:
++                    self._publish_playback("dropped_stale", kind=kind, segment_index=idx,
++                                           generation=gen, reason_code="STALE_STATE", meta=meta)
++                    self._record("guidance", "dropped_stale", 0,
++                                 event_id=(meta or {}).get("source_event_id"),
++                                 deadline_mono_ms=deadline)
+                     played_all = False
+                     break
+                 piece_id = f"{kind}-{gen}-{idx}"
+@@ -513,7 +567,18 @@
+                     base = ref_ms if ref_ms is not None else (self._utterance_t0 or t_play)
+                     self._record("latency", "first_audio", t_play - base, speech_kind=kind)
+                 self.bus.post(events.PlaybackStarted(piece_id, t_play, piece))
+-                finished = await asyncio.to_thread(handle.wait, None)
++                try:
++                    finished = await asyncio.to_thread(handle.wait, None)
++                except asyncio.CancelledError:
++                    if kind == "guidance":
++                        # 断线直接取消 handler 任务时也必须停实际播放出口。
++                        try:
++                            self.sink.cancel()
++                        except Exception:
++                            self.sink.stop()
++                        self._publish_playback("cancelled", kind=kind, segment_index=idx,
++                                               generation=gen, reason_code="interrupted", meta=meta)
++                    raise
+                 self._publish_playback(
+                     "completed" if finished else "cancelled",
+                     kind=kind,
+@@ -535,6 +600,10 @@
+                 if not finished:
+                     played_all = False
+                     break
++            if kind == "guidance" and played_all:
++                record = (meta or {}).get("_record")
++                if record is not None:
++                    self._terminal_guidance(record, "completed")
+         finally:
+             if gen == self._speech_gen and not self._closed:
+                 self.frontend.set_wake_enabled(True)
+@@ -1134,17 +1203,18 @@
+         if contract is None or self._loop is None or self._closed:
+             return
+         meta = meta or {}
+-        request_id = meta.get("source_request_id") or self._active_request_id
+-        if request_id is None and not meta.get("source_event_id"):
++        event_id = meta.get("source_event_id")
++        request_id = None if event_id else (meta.get("source_request_id") or self._active_request_id)
++        if request_id is None and not event_id:
+             # 本地语音回合没有主控请求号：用可识别的本地回合号作为来源，避免伪造主控请求。
+             request_id = f"local-turn-{generation if generation is not None else 0}"
+         payload: dict[str, Any] = {
+             "state": state,
+-            "source_event_id": meta.get("source_event_id"),
++            "source_event_id": event_id,
+             "source_request_id": request_id,
+             "utterance_id": meta.get("utterance_id"),
+             "segment_index": segment_index,
+-            "generation": generation,
++            "generation": None if event_id else generation,
+             "priority": meta.get("priority"),
+             "start_basis": start_basis,
+             "reason_code": reason_code,
+@@ -1179,6 +1249,8 @@
+             "ocr": True,
+             "vlm": True,
+             "contract": True,
++            "guidance_refresh": True,
++            "guidance_single_segment": True,
+             "frame_from_main_control": False,
+             "scene_from_main_control": False,
+             "control_intent": False,
+@@ -1259,24 +1331,78 @@
+         """output.cancel：停声/清队列/停计算，分别如实回报。"""
+         data = getattr(request, "data", None) or {}
+         scope = str(data.get("scope") or "ordinary_turn")
+-        event_id = data.get("event_id") or data.get("source_event_id")
++        event_id = data.get("target_event_id") if scope == "guidance_event" else None
+         reason = data.get("reason_code") or data.get("reason")
+         stopped = cleared = ended = False
+         basis = "not_applicable"
++        write_token = None
+         if scope == "guidance_event":
++            if event_id:
++                self._guidance_cancelled.add(str(event_id))
++                record = self._guidance_records.get(str(event_id))
++                if record is not None:
++                    self._terminal_guidance(record, "cancelled")
++                if len(self._guidance_cancelled) > 128:
++                    self._guidance_cancelled.pop()
+             meta = self._playback_priority
+-            if meta is not None and (event_id is None or meta.get("source_event_id") == event_id):
+-                await self._interrupt_speech(reason="output_cancel")
+-                stopped = cleared = ended = True
++            pending = self._guidance_pending
++            if pending is not None and pending.get("source_event_id") == event_id:
++                self._guidance_pending = None
++                cleared = True
++            if meta is not None and meta.get("source_event_id") == event_id:
++                metrics = await self._interrupt_speech(reason="output_cancel")
++                write_token = metrics.get("write_silence_token")
++                cleared = ended = True
+                 basis = "estimated"
++            elif event_id:
++                # 目标当前没有在播放；不触碰另一条引导事件或普通播报。
++                cleared = True
++                if meta is None and not self.sink.is_playing:
++                    request = getattr(self.sink, "cancel_write_silence", None)
++                    if callable(request):
++                        try:
++                            write_token = request()
++                        except Exception:
++                            write_token = None
+         else:
+-            if self.sink.is_playing or self._speech_task is not None or self._flow_task is not None:
+-                await self._interrupt_speech(reason="output_cancel")
+-                stopped = cleared = ended = True
+-                basis = "estimated"
+-            if scope == "ordinary_session":
+-                self._guidance_pending = None
++            if (self._playback_priority or {}).get("priority") == "emergency":
++                # 普通会话取消只失效普通计算，不取消主控紧急句或其播放任务。
++                self._qa_gen += 1
++                flow = self._flow_task
++                if flow is not None and not flow.done():
++                    self._untracked_flow_compute = True
++                    flow.cancel()
++                    try:
++                        await flow
++                    except (asyncio.CancelledError, Exception):
++                        pass
+                 cleared = True
++                ended = flow is None or flow.done()
++            elif self.sink.is_playing or self._speech_task is not None or self._flow_task is not None:
++                metrics = await self._interrupt_speech(reason="output_cancel")
++                write_token = metrics.get("write_silence_token")
++                cleared = ended = True
++                basis = "estimated"
++        if write_token is not None:
++            wait = getattr(self.sink, "wait_write_silence", None)
++            if callable(wait):
++                try:
++                    verified = await asyncio.to_thread(wait, write_token, .25)
++                except Exception:
++                    verified = False
++                if verified is True and not self.sink.is_playing and self._speech_task is None:
++                    # await归还事件循环前可能已开始并结束另一句；同token同步再核一次。
++                    try:
++                        still_current = wait(write_token, 0)
++                    except Exception:
++                        still_current = False
++                    if still_current is True and not self.sink.is_playing:
++                        stopped = True
++                        basis = "device_write"
++        # _speech_task 结束不代表 to_thread 中的 Piper 合成已退出。
++        tts_inflight = any(not job.done() for job in self._tts_jobs)
++        compute_unconfirmed = tts_inflight or self._untracked_flow_compute
++        ended = ended and not compute_unconfirmed
+         self._record(
+             "contract",
+             "cancel",
+@@ -1285,16 +1411,60 @@
+             device_stopped=stopped,
+             queue_cleared=cleared,
+             compute_ended=ended,
++            compute_unconfirmed="tts_inflight" if tts_inflight else
++                                "untracked_flow" if self._untracked_flow_compute else None,
+             reason=reason,
+         )
+         return cancel_result_data(
+             device_stopped=stopped,
+             queue_cleared=cleared,
+             compute_ended=ended,
+-            reason_code=reason,
++            reason_code="BACKGROUND_COMPUTE_UNCONFIRMED" if compute_unconfirmed else reason,
+             basis=basis,
+         )
+ 
++    def _terminal_guidance(self, record: dict[str, Any], state: str) -> None:
++        if record["state"] != "active":
++            return
++        record["state"] = state
++        timer = record.get("timer")
++        if timer is not None:
++            timer.cancel()
++            record["timer"] = None
++
++    def _arm_guidance_deadline(self, record: dict[str, Any]) -> None:
++        timer = record.get("timer")
++        if timer is not None:
++            timer.cancel()
++        delay = max(0, record["deadline_mono_ms"] - mono_ms()) / 1000
++        record["timer"] = self._loop.call_later(
++            delay, self._guidance_watchdog, record, record["sequence"])
++
++    def _guidance_watchdog(self, record: dict[str, Any], sequence: int) -> None:
++        event_id = record["identity"]["event_id"]
++        epoch = getattr(getattr(self.contract, "server", None), "epoch", None)
++        if (self._guidance_records.get(event_id) is not record or
++                record["epoch"] != epoch or record["state"] != "active" or
++                record["sequence"] != sequence):
++            return
++        if mono_ms() < record["deadline_mono_ms"]:
++            self._arm_guidance_deadline(record)
++            return
++        self._terminal_guidance(record, "expired")
++        self._guidance_cancelled.add(event_id)
++        if (self._guidance_pending or {}).get("source_event_id") == event_id:
++            self._guidance_pending = None
++        if ((self._playback_priority or {}).get("source_event_id") == event_id
++                and self.sink.is_playing):
++            self._silence_now()
++        self._record("guidance", "deadline_stop", 0, event_id=event_id,
++                     deadline_mono_ms=record["deadline_mono_ms"])
++
++    def _guidance_refresh_supported(self) -> bool:
++        link = self.contract
++        return (link is not None and getattr(link, "peer_clock_ok", False) is True and
++                (getattr(link, "peer", None) or {}).get("capabilities", {}).get("guidance_refresh") is True)
++
+     async def handle_guidance_event(self, event: Any) -> None:
+         """guidance.event 入站：核验、去重、过期丢弃，紧急事件抢占普通播报。"""
+         data = getattr(event, "data", None) or {}
+@@ -1303,30 +1473,100 @@
+             self._record("guidance", "invalid", 0, reason="missing_event_id")
+             return
+         now = mono_ms()
+-        if event_id in self._guidance_seen:
+-            self._record("guidance", "duplicate", 0, event_id=event_id)
+-            return
+-        valid_until = data.get("valid_until_mono_ms")
+-        if isinstance(valid_until, int) and valid_until < now:
+-            self._record("guidance", "expired", 0, event_id=event_id, late_ms=now - valid_until)
+-            return
+         clock_id = getattr(event, "clock_id", None)
+         evidence_mode = getattr(event, "evidence_mode", None)
+         if clock_id and evidence_mode == "live" and clock_id != CLOCK_ID:
+             self._record("guidance", "clock_unverified", 0, event_id=event_id, clock_id=clock_id)
+             return
++        producer = getattr(event, "producer", None) or {}
++        source = (producer.get("instance_id", ""), getattr(event, "clock_id", None))
++        refresh = data.get("refresh") is True
++        known = self._guidance_records.get(event_id)
++        if refresh and (known is None or known["source"] != source):
++            self._record("guidance", "refresh_rejected", 0, event_id=event_id)
++            return
++        if evidence_mode == "live":
++            peer = (getattr(self.contract, "peer", None) or {}) if self.contract else {}
++            expected_instance = (peer.get("service") or {}).get("instance_id")
++            if (not getattr(self.contract, "peer_clock_ok", False) or
++                    not expected_instance or source[0] != expected_instance):
++                self._record("guidance", "source_unverified", 0, event_id=event_id)
++                return
++        if source != self._guidance_source:
++            for old_record in self._guidance_records.values():
++                self._terminal_guidance(old_record, "source_changed")
++            if self._playback_priority is not None:
++                self._silence_now()
++            self._guidance_pending = None
++            self._guidance_records.clear()
++            self._guidance_source = source
++            self._guidance_sequence = -1
++            self._guidance_seen.clear()
++            self._guidance_cancelled.clear()
++        record = self._guidance_records.get(event_id)
++        sequence = data.get("sequence")
++        valid_until = data.get("valid_until_mono_ms")
++        if refresh:
++            if (not self._guidance_refresh_supported() or record is None or
++                    record["state"] != "active" or
++                    record["epoch"] != getattr(getattr(self.contract, "server", None), "epoch", None) or
++                    now >= record["deadline_mono_ms"] or
++                    type(sequence) is not int or sequence <= max(record["sequence"], self._guidance_sequence) or
++                    type(valid_until) is not int or valid_until <= record["deadline_mono_ms"] or
++                    not 0 < valid_until - now <= 500 or
++                    record["source"] != source or
++                    any(data.get(key) != value for key, value in record["identity"].items())):
++                self._record("guidance", "refresh_rejected", 0, event_id=event_id)
++                return
++            record["sequence"] = sequence
++            record["deadline_mono_ms"] = valid_until
++            self._guidance_sequence = sequence
++            self._arm_guidance_deadline(record)
++            self._record("guidance", "refreshed", 0, event_id=event_id,
++                         deadline_mono_ms=valid_until)
++            return
++        if event_id in self._guidance_seen or record is not None:
++            self._record("guidance", "duplicate", 0, event_id=event_id)
++            return
++        if not isinstance(sequence, int) or sequence <= self._guidance_sequence:
++            self._record("guidance", "old_sequence", 0, event_id=event_id)
++            return
++        if event_id in self._guidance_cancelled:
++            self._record("guidance", "cancelled_before_dispatch", 0, event_id=event_id)
++            return
++        if isinstance(valid_until, int) and valid_until <= now:
++            self._guidance_seen[event_id] = now
++            self._record("guidance", "expired", 0, event_id=event_id, late_ms=now - valid_until)
++            return
++        priority = str(data.get("priority") or "information")
++        text = str(data.get("text") or "").strip()
++        if not text:
++            self._record("guidance", "empty", 0, event_id=event_id)
++            return
++        if "refresh" in data and type(data["refresh"]) is not bool:
++            self._record("guidance", "invalid_refresh_flag", 0, event_id=event_id)
++            return
++        if (type(valid_until) is not int or valid_until <= now or
++                type(sequence) is not int):
++            return
++        self._guidance_sequence = sequence
+         self._guidance_seen[event_id] = now
+         while len(self._guidance_seen) > 64:
+             self._guidance_seen.pop(next(iter(self._guidance_seen)), None)
+         supersedes = data.get("supersedes_event_id")
+         if supersedes:
+             self._guidance_seen.pop(str(supersedes), None)
+-        priority = str(data.get("priority") or "information")
+-        text = str(data.get("text") or "").strip()
+-        if not text:
+-            self._record("guidance", "empty", 0, event_id=event_id)
+-            return
+-        payload = {"source_event_id": event_id, "priority": priority, "text": text, "state_id": data.get("state_id")}
++        identity_keys = ("event_id", "issued_mono_ms", "state_id", "text", "priority",
++                         "interrupt_policy", "supersedes_event_id")
++        record = {"identity": {key: data.get(key) for key in identity_keys},
++                  "source": source, "epoch": getattr(getattr(self.contract, "server", None), "epoch", None),
++                  "sequence": sequence, "deadline_mono_ms": valid_until,
++                  "state": "active", "timer": None}
++        self._guidance_records[event_id] = record
++        self._arm_guidance_deadline(record)
++        payload = {"source_event_id": event_id, "priority": priority, "text": text,
++                   "state_id": data.get("state_id"), "valid_until_mono_ms": valid_until,
++                   "_record": record}
+         self._record("guidance", "event", 0, event_id=event_id, priority=priority, chars=len(text))
+         if priority == "emergency":
+             await self._preempt_for_guidance(payload)
+@@ -1337,17 +1577,30 @@
+             self._record("guidance", "deferred", 0, event_id=event_id, priority=priority)
+ 
+     async def _play_guidance(self, payload: dict[str, Any]) -> None:
+-        if self._closed:
++        record = payload.get("_record")
++        if (self._closed or payload.get("source_event_id") in self._guidance_cancelled or
++                (record is not None and
++                 (self._guidance_records.get(payload["source_event_id"]) is not record or
++                  record["state"] != "active" or
++                  record["epoch"] != getattr(getattr(self.contract, "server", None), "epoch", None)))):
+             return
+         self._playback_priority = payload
++        played = False
+         try:
+-            await self._speak(
++            played = await self._speak(
+                 payload["text"],
+                 kind="guidance",
+-                meta={"source_event_id": payload.get("source_event_id"), "priority": payload.get("priority")},
++                meta={"source_event_id": payload.get("source_event_id"),
++                      "utterance_id": f"guidance:{payload['source_event_id']}",
++                      "priority": payload.get("priority"),
++                      "valid_until_mono_ms": payload.get("valid_until_mono_ms"),
++                      "_record": record},
+             )
+         finally:
+-            self._playback_priority = None
++            if record is not None and self._guidance_records.get(payload["source_event_id"]) is record:
++                self._terminal_guidance(record, "completed" if played else "failed")
++            if self._playback_priority is payload:
++                self._playback_priority = None
+             self._record("guidance", "done", 0, event_id=payload.get("source_event_id"))
+ 
+     async def _preempt_for_guidance(self, payload: dict[str, Any]) -> None:

@@ -1,0 +1,23 @@
+{
+  "主视图": {
+    "projected_components": 24,
+    "axis_note": "从前向后看；图左为佩戴者右侧"
+  },
+  "俯视图": {
+    "projected_components": 13,
+    "axis_note": "从上向下看；图上为前，图右为佩戴者右侧"
+  },
+  "左侧视图": {
+    "projected_components": 17,
+    "axis_note": "佩戴者左侧；图左为前"
+  },
+  "右侧视图": {
+    "projected_components": 17,
+    "axis_note": "佩戴者右侧；图右为前"
+  },
+  "后视图": {
+    "projected_components": 24,
+    "axis_note": "从后向前看；图左为佩戴者左侧"
+  },
+  "source_sha256": "dc05efcc15a4b22dbe7e20ff53c8bbd38ad1068da4c5a2e72e0ce76ecf1f1162"
+}

@@ -1,0 +1,12 @@
+Use case: precise-object-edit. Input image 1 is the existing AI_Eyes D2 design review board, edit target. Make ONLY a targeted cable-routing correction and fix a callout, preserving the rest of the board and same product design, proportions, four camera apertures plus right-front external RGB lens, open lensless frame, central full-sized D435i camera housing, rear ventilated cradle, matte charcoal finish, wide translucent nose pads, original Chinese title, labels, footer, panel arrangement and lighting.
+The current picture incorrectly says "耳后出线意向" but shows the cables dropping at the front of the temple BEFORE the ear. Correct all three views consistently:
+- REMOVE the under-temple cable exit and the vertical cable hanging between eye and ear.
+- Extend the external two-lead cable routing groove smoothly ALONG the OUTER/UPPER temple for its entire length towards the ear support.
+- Route the two leads above and BEHIND the pinna, following the outside of the ear hook in a gentle curve. They must NOT pass through the ear or against the ear canal.
+- Put a small backward/downward strain relief at the REAR end of the ear hook, behind the pinna. From there the two leads drop behind the ear onto the BACK/side of the neck. Let the two separate leads gather further down in a soft sleeve. No added electronic hub or connector miniature.
+- In the bottom-right side view, the ear is visibly BETWEEN the viewer and the cable drop in front-to-back position: eye on left, ear middle, descending cable on RIGHT of the ear; the cheek and temple-forward region have NO hanging cable. Keep cable visible just behind the ear to explain the route.
+- In the large product view route the cable to the rear-most arm tip, behind the visible hook; position the cable hanging behind the product, never from the front-middle of the arm. In the front view show only small portions behind the arms if visible.
+- Retain literal callout "03 耳后出线意向" and move its leader point to the actual REAR outlet.
+- Move the "01 圆角相机舱" leader point to the outer RGB pod at image-left front corner, rather than the central depth camera.
+Do not reshape or slim hardware, change the frame style, move cameras, change nose pads, or add lenses. The short footers remain exactly "保留完整相机体量；线缆、散热与佩戴待验证。" and "概念效果图 · 非尺寸图 · 未进入建模".
+All added routing is an external appearance intention pending hardware validation, not a claim of built working electronics. Keep professional photorealistic product concept quality and legible Chinese typography.

@@ -1,0 +1,18 @@
+{
+  "schema": "eyes-output-service.v1",
+  "mode": "live-output-only",
+  "host": "127.0.0.1",
+  "port": 18711,
+  "bluetooth_mac": "41:AA:00:FD:41:18",
+  "sink_profile": "headset-head-unit",
+  "volume": 0.9,
+  "receiver_src": "/home/mylin/Desktop/Eyes/control_stack/releases/classroom_guidance_9acb61af9543/receiver/src",
+  "tts_model": "/home/mylin/Desktop/Eyes/control_stack/models/tts/piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx",
+  "assets_dir": "/home/mylin/Desktop/Eyes/experience_stage1/live_assets",
+  "results_dir": "/home/mylin/Desktop/Eyes/experience_stage1/results/output_preflight",
+  "mic_enabled": false,
+  "prepare_headset_profile": true,
+  "headset_profile_name": "headset-head-unit-msbc",
+  "expected_voice": "zh-CN-XiaoxiaoNeural",
+  "expected_manifest": "b30176c8867f5cc2108b0bc7b713f98f010f3c9a6817a83ad7b72641734b81e5"
+}

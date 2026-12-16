@@ -1,0 +1,90 @@
+{
+  "scope": "one_cli_no_content",
+  "session": "ce9344ecabc542cea554e820e4dc9a44",
+  "timing_relative_to_start_attempt": {
+    "control_ms": 5000.0,
+    "opened_ms": 46.676516,
+    "first_rejected_ms": 736.069849,
+    "first_paired_delivery_ms": 801.199502,
+    "first_clear_delivery_ms": 937.00488,
+    "parent_limit_ms": 5003.1442,
+    "stop_request_ms": 5004.649118,
+    "stop_return_ms": 5586.951518,
+    "stop_call_ms": 582.3024,
+    "cleanup_checked_ms": 5587.968087,
+    "worker_exit_checked_ms": 5785.206288,
+    "cli_exit_checked_ms": 5855.717515,
+    "full_cli_ms": 7181.238069
+  },
+  "delivered_samples": 64,
+  "observations": 63,
+  "paired_fraction": 0.984375,
+  "clear_fraction_in_observations": 0.7142857142857143,
+  "over_control_window_hz": 12.6,
+  "transition_samples": 11,
+  "transition_depth_frame_range": [
+    1,
+    60
+  ],
+  "transition_depth_delta_ms": 3932.100830078125,
+  "transition_endpoint_depth_hz": 15.004701697547201,
+  "max_skew_seen_in_transitions_ms": 0.044189453125,
+  "max_age_ms": 79.12521,
+  "max_processing_ms": 11.9158,
+  "clear_windows": [
+    {
+      "first": 4,
+      "last": 6,
+      "groups": 3,
+      "loss_seq": 7,
+      "sensor_observation_span_ms": 133.580544,
+      "delivered_until_withdraw_ms": 195.576528
+    },
+    {
+      "first": 10,
+      "last": 31,
+      "groups": 22,
+      "loss_seq": 32,
+      "sensor_observation_span_ms": 1397.785856,
+      "delivered_until_withdraw_ms": 1465.895556
+    },
+    {
+      "first": 35,
+      "last": 40,
+      "groups": 6,
+      "loss_seq": 41,
+      "sensor_observation_span_ms": 333.331712,
+      "delivered_until_withdraw_ms": 401.50553
+    },
+    {
+      "first": 44,
+      "last": 55,
+      "groups": 12,
+      "loss_seq": 56,
+      "sensor_observation_span_ms": 733.109248,
+      "delivered_until_withdraw_ms": 798.668748
+    },
+    {
+      "first": 59,
+      "last": 60,
+      "groups": 2,
+      "loss_seq": 61,
+      "sensor_observation_span_ms": 66.692864,
+      "delivered_until_withdraw_ms": 136.533475
+    }
+  ],
+  "restored": true,
+  "sha256": {
+    "01_主机身份.json": "226cba8d1f7c0c5501443c2737acd8236964ce865b129d92fccc3f8fb89a13c8",
+    "02_占用权限与健康.json": "ae4f296846d43b24be82e915011526b7b9cddd93fa0a6920d3f13f60b27ef35a",
+    "03_私有目录与CLI静态预检.json": "eac8865fb36b4bcac4cd1c826337f431fd5aef724946091c1b7dddaa8ad30ca5",
+    "04_原SDK两路只读核对.json": "e53966f1edda6ee428a7b8907c5633a7006b2078157fc0ef0ec4173cc058a6d2",
+    "05_进程与盘温检查.json": "d4e7617e0b30b5e0df0145ca0d3042f6f9f4003277d829498e4a721dd7a02b10",
+    "06_唯一5秒CLI.json": "8e0d6a01ad311a5c4733f6604ae4df4a4e1d9bca2c4c2c338266e822cd6ff102",
+    "07_停止后SDK独立只读核对.json": "d2ae3139eb6d6c7403e4250b809e27ec67c68d9d0bbe4ef7bd72a097740745d3",
+    "08_盒端数值原件与目录.json": "630de0c9d50040ecf8a3c828c77bad74b073a22df22b6ee5476de8d8cae46afa",
+    "09_独立收尾.json": "03d49a1d781ed5679047bb7e7070382be668d74c5645c83739979779d8853e18",
+    "changes.jsonl": "399b9cb90f529faf03ca9bd5b5d2b840dbf65d089f750afad041670cf3fb6abc",
+    "summary.json": "a050ba2082b4f9c24d2842af1f936c775b684499dab63759306b4f7e79d586d3"
+  }
+}

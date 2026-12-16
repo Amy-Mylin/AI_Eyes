@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-10",
+  "scope": "pure_file_only_no_device_no_box_no_full_112_frame_replay",
+  "locked_sha256": {
+    "reviewed_owner_raw_bytes": "8323b5e0f61ca3aa9d8e20ab4d6f4b6d3124ed31330ccc44278728b3389c0170",
+    "reviewed_focus_script_raw_bytes": "bd5d40b32c3dd1ab33363dcc6ef67ef348a7bf59a8c6d2d95eca7d4dd98f30fb",
+    "reviewed_focus_config_snapshot_raw_bytes": "e44a7a51b23836cfcc62ebfb7384dbd1744f2e644601017425ab766cb55b67ad",
+    "published_patch_raw_bytes": "c80e1f86b412007f39416bd40252cad4f5acd8079c3f78311eb6b7903953a687",
+    "build_owner_patch_py": "86c92e919176a63fac95a42d00507548698403b6f6d827684b9616b3f9debb35",
+    "owner_path_py": "25b73bdf857726bebf2df284df82a177a09a3c35c3eba2ed662e1fcf03924ca6",
+    "test_owner_patch_py": "353355757e6e809c1c914a5e5df4042d750eea53d37585e33fe2f8c5aec205f3"
+  },
+  "local_test": {
+    "command": "py -3.11 -m unittest discover -s Main_Control/sensor_input -p test_owner_patch.py -v",
+    "passed": 6,
+    "skipped": 1,
+    "skip_reason": "Windows symlink privilege unavailable; same-parent alias logic tested by resolve substitution",
+    "checked": [
+      "public_check_then_apply_on_temporary_reviewed_owner",
+      "legacy_no_argument_generate_still_hash_gated",
+      "extra_trailing_line_rejected_without_target_change",
+      "tampered_published_patch_rejected_without_target_change",
+      "render_patch_and_candidate_api_reject_unreviewed_owner_bytes",
+      "reviewed_focus_snapshot_hash_locked",
+      "bad_run_rejected_before_focus_import_or_results_mkdir",
+      "valid_chinese_run_reaches_next_gate",
+      "same_parent_alias_rejected",
+      "two_consumer_file_adapter_limited_to_first_two_real_frames"
+    ]
+  },
+  "parent_astra_independent_check": {
+    "reported": "Public check/apply, changed-owner refusal, four malicious run IDs, and real Windows Junction results/rgb-depth-check to same-parent results/other refusal passed. Junction target stayed empty.",
+    "note": "Reported by parent; junction was not recreated by this local test because symlink creation lacked privileges."
+  },
+  "older_112_frame_audit": "evidence/producer-audit.json remains prior evidence and was not rerun in this task"
+}

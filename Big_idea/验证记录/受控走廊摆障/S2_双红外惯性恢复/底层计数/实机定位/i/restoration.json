@@ -1,0 +1,110 @@
+{
+  "guard": [],
+  "checks": {
+    "options_before": {
+      "begin_ns": 8737110200812,
+      "returned": true,
+      "value": {
+        "active": 0,
+        "emitter": 1.0,
+        "global_time": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "serial": "045322072127"
+      },
+      "end_ns": 8739152059940
+    },
+    "idle_before_readback": {
+      "begin_ns": 8743216838162,
+      "returned": true,
+      "value": true,
+      "end_ns": 8743639479084
+    },
+    "options_after": {
+      "begin_ns": 8743640380731,
+      "returned": true,
+      "value": {
+        "active": 0,
+        "emitter": 1.0,
+        "global_time": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "serial": "045322072127"
+      },
+      "end_ns": 8745681835582
+    },
+    "restore_acl": {
+      "begin_ns": 8745681841183,
+      "returned": true,
+      "value": 0,
+      "end_ns": 8745796060881
+    },
+    "acl_readback": {
+      "begin_ns": 8745796065842,
+      "returned": true,
+      "value": "user::rw-\ngroup::rw-\nother::r--\n\n",
+      "end_ns": 8745797282522
+    },
+    "same_node": {
+      "begin_ns": 8745797299931,
+      "returned": true,
+      "value": true,
+      "end_ns": 8745798145924
+    },
+    "service_inactive": {
+      "begin_ns": 8745798148356,
+      "returned": true,
+      "value": true,
+      "end_ns": 8745807174088
+    },
+    "released": {
+      "begin_ns": 8745807177832,
+      "returned": true,
+      "value": true,
+      "end_ns": 8745982653548
+    },
+    "health_after": {
+      "begin_ns": 8745982658572,
+      "returned": true,
+      "value": {
+        "available": 60233379840,
+        "ext4": 0,
+        "aer": [
+          0,
+          0,
+          0
+        ],
+        "critical_warning": 0
+      },
+      "end_ns": 8746171132744
+    }
+  },
+  "errors": [],
+  "build": "58690bff48721e17ad44fdee5f68b2d82c41d004c772e9d2e1e413ccc5f1728c",
+  "permission": false,
+  "node": {
+    "bus": 2,
+    "address": 2,
+    "inode": 174,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d"
+  },
+  "health_before": {
+    "available": 60233482240,
+    "ext4": 0,
+    "aer": [
+      0,
+      0,
+      0
+    ],
+    "critical_warning": 0
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+  "exit_ns": 8743216818800,
+  "returncode": 0,
+  "acl_restored": true,
+  "restored": true
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>固定机位空间检查 · 引入微光</title>
+    <style>
+      :root { color-scheme: light dark; font: 18px/1.5 system-ui,sans-serif; }
+      body { margin: 0; background: #f3f6f2; color: #18302a; }
+      main { max-width: 1180px; padding: 24px; margin: auto; }
+      h1 { margin: 0 0 4px; font-size: 28px; }
+      h2 { margin: 0 0 8px; font-size: 18px; }
+      p { margin: 5px 0 12px; }
+      .muted { color: #53645c; }
+      .layout { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .card { background: white; border: 1px solid #cddbd1; border-radius: 8px; padding: 16px; min-width: 0; }
+      .depth { width: 100%; display: block; }
+      .grid { display: grid; gap: 1px; background: #999; border: 1px solid #777; margin: 12px 0; max-width: 500px; }
+      .cell { border: 0; padding: 0; cursor: pointer; min-width: 0; }
+      .cell[data-state="已观测"] { background: #5d9b83; }
+      .cell[data-state="受阻"] { background: #d16b52; }
+      .cell[data-state="未知"] { background: #a5aaa5; }
+      .cell.selected { outline: 2px solid #172b25; z-index: 1; }
+      .verdict { font-size: 28px; font-weight: 700; }
+      .badge { display: inline-block; padding: 5px 12px; background: #ffedb1; color: #382b00; border-radius: 6px; font-weight: 700; }
+      .summary { font-size: 20px; }
+      .tools { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+      .tools button, .tools select { font: inherit; padding: 5px 10px; }
+      .facts { overflow-wrap: anywhere; }
+      input { max-width: 100%; }
+      [hidden] { display: none !important; }
+      @media (max-width: 700px) { .layout { grid-template-columns: 1fr; } main { padding: 14px; } }
+      @media (prefers-color-scheme: dark) {
+        body { background: #17211d; color: #e7f1e9; }
+        .card { background: #25332b; border-color: #4e6757; }
+        .muted { color: #b7c9bc; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>固定机位空间检查</h1>
+      <p><span class="badge" id="badge">记录回看 · 非当前通行判断</span></p>
+      <p class="summary">导入主控空间结果后，查看本次有限通道段的计算结论和依据。没有结果时保持未知。</p>
+      <p class="muted">网格在深度相机标定的地面坐标中；广角画面不参与净宽计算。<a href="./depth-observation.html">查看已有两帧真实深度记录 ↗</a></p>
+      <div class="tools">
+        <button id="recorded" type="button">查看保存的七帧</button>
+        <a href="./records/spatial-seven-review.html" download="七帧空间离线回看.html">下载七帧离线回看页 ↧</a>
+        <label>导入空间结果 JSON / JSONL <input id="file" type="file" accept=".json,.jsonl,application/json" /></label>
+      </div>
+      <div id="sequence-tools" class="tools" hidden>
+        <button id="previous" type="button">上一帧</button>
+        <label>保存帧 <select id="scene"></select></label>
+        <button id="next" type="button">下一帧</button>
+        <span id="position"></span>
+      </div>
+      <p id="provenance" class="muted"></p>
+      <p id="message" role="status">等待导入记录。</p>
+      <section id="result" hidden>
+        <div class="card" style="margin:16px 0">
+          <p id="stage"></p>
+          <p class="verdict" id="verdict"></p>
+          <p id="reason"></p>
+          <p id="width"></p>
+          <p id="edge"></p>
+          <p id="ruler"></p>
+          <p id="segment-summary"></p>
+          <p id="development"></p>
+          <div id="path-view" hidden>
+            <p id="path-facts"></p>
+            <p>任务地面坐标：前方 ↑，镜头左 ←；x 正向镜头左，z 正向前，单位米。圆点为起点，方点为终点。</p>
+            <svg id="path-map" role="img" aria-label="上游候选路径" style="width:100%;max-width:450px;background:#20322c"></svg>
+          </div>
+        </div>
+        <div class="layout">
+          <div class="card">
+            <h2>深度有效返回</h2>
+            <img id="preview" class="depth" alt="原深度坐标下的有效返回与近处表面" />
+            <p class="muted">橙色是检查终点以内的表面，蓝色是更远表面，灰色是无效返回。它只供核对深度输入。</p>
+            <p id="age"></p>
+            <p id="identity"></p>
+            <p id="clock"></p>
+          </div>
+          <div class="card">
+            <h2>指定通道的地面网格</h2>
+            <p class="muted">上方为远处；绿色有地面与分高度射线证据，红色有障碍返回，灰色缺证。它不是定位地图，也不生成行进方向。</p>
+            <p id="axis"></p>
+            <div id="grid" class="grid" role="group" aria-label="通道观察网格"></div>
+            <p id="cell-info"></p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <p id="range"></p>
+          <p id="body"></p>
+          <p id="segments"></p>
+          <p id="resolution"></p>
+          <p>局部地图位置、路线回接、提示及实际播放暂停/打断需同轮事件接入；此文件未提供，不能由空间网格推断。</p>
+          <p class="muted">“通过候选”仅限本次指定短段和标定条件；净宽误差、人体余量及现场响应仍需量具与实机核对。</p>
+          <h2>输入来源</h2>
+          <div class="facts" id="sources"></div>
+        </div>
+      </section>
+    </main>
+    <script id="sample" type="application/json">null</script>
+    <script type="module" src="./src/spatial-check.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "local_start": "2026-12-16T08:11:43.783+08:00",
+  "local_end": "2026-12-16T08:11:46.167+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "streams_started": 0,
+    "fixture": "fixture_pass files=64 fds=4 denied_mlock_preserved_no_data",
+    "config_generated": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+    "state": {
+      "phase": "ready",
+      "ready": true,
+      "identity": "07003144218293b841250f99ae11663c6f0ce60094e0f3b05f61a50d3641150c",
+      "message": "预检通过。请在本人和陪同者都就位后点击开始。",
+      "limit_s": 90,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      },
+      "elapsed_s": 0,
+      "tracking": "unknown",
+      "has_direction": null,
+      "markers": []
+    },
+    "rc": 0,
+    "manifest_sha256": "5b3ac84fb6eed6f56684937b9118118f8319330e5540c6ade83897a32dc31318",
+    "binary": "bdbaf9865f5f837d83c6b19cac3e8857e3ea609d44cab6d7495959935111e292",
+    "used": false,
+    "nofile": [
+      16384,
+      65535
+    ],
+    "memlock": [
+      2044436480,
+      2044436480
+    ],
+    "shm_free": 8177565696
+  },
+  "stderr": ""
+}

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>教室实拍高斯</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14252b;color:#ecf3f2;font:16px system-ui}header{padding:14px 20px;background:#22373e}h1{font-size:22px;margin:0 0 8px}nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap}button,select{font:inherit;background:#29414a;color:#eff6f5;border:1px solid #60818a;border-radius:5px;padding:6px 10px;cursor:pointer}a{color:#9ae5da}p{margin:8px 0 0}main{position:relative;height:calc(100dvh - 138px);min-height:340px}.view{width:100%;height:100%;display:block;touch-action:none}figure{position:absolute;right:14px;bottom:12px;width:clamp(140px,18%,260px);margin:0;background:#14252be8;padding:4px}figure img{display:block;width:100%}figcaption{font-size:13px;margin:2px 0}#status{color:#c1d9dd}@media(max-width:640px){main{height:65vh}header{padding:10px}nav{gap:5px}}
+</style></head><body><header><h1>教室实拍高斯</h1>
+<nav><label>实拍机位 <select id="views"></select></label><button id="front">回到所选机位</button><button id="full">看完整模型</button><label><input id="reference" type="checkbox" checked> 对照原图</label><a id="back" href="routes.html">路线与量距</a><a id="download" hidden>下载高斯 PLY</a></nav>
+<p id="status" role="status">正在读取已保存的高斯模型…</p></header>
+<main><canvas class="view" aria-label="可自由旋转的教室高斯模型"></canvas><figure><img id="source" alt="所选机位的实拍照片"><figcaption>所选机位的原图</figcaption></figure></main>
+<script type="module" src="gaussian.bundle.js?v=20261116"></script></body></html>

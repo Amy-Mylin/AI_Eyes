@@ -1,0 +1,140 @@
+{
+  "run": "/home/mylin/Desktop/Eyes/experience_stage1/results/stage1_20261117_164221_a83a",
+  "app_source": "/home/mylin/Desktop/A_Eyes",
+  "phase": "ended",
+  "exchanges": [
+    {
+      "input": {
+        "text": "这条小路怎么走",
+        "keyword_hit": true,
+        "own_speech": false,
+        "decision": null
+      },
+      "response": {
+        "request_id": "file-0",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": false
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "小",
+        "keyword_hit": true,
+        "own_speech": false,
+        "decision": {
+          "action": "wake_ack"
+        }
+      },
+      "response": {
+        "request_id": "file-1",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "前方有什么",
+        "keyword_hit": false,
+        "own_speech": false,
+        "decision": {
+          "action": "ask",
+          "question": "前方有什么"
+        }
+      },
+      "response": {
+        "request_id": "file-2",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "你叫什么名字",
+        "keyword_hit": false,
+        "own_speech": false
+      },
+      "response": {
+        "request_id": "file-3",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "小鹿小鹿",
+        "keyword_hit": true,
+        "own_speech": false,
+        "decision": {
+          "action": "wake_ack"
+        }
+      },
+      "response": {
+        "request_id": "file-4",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "小路前方有什么",
+        "keyword_hit": true,
+        "own_speech": false,
+        "decision": {
+          "action": "ask",
+          "question": "前方有什么"
+        }
+      },
+      "response": {
+        "request_id": "file-5",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    },
+    {
+      "input": {
+        "text": "结束",
+        "keyword_hit": false,
+        "own_speech": false
+      },
+      "response": {
+        "request_id": "file-6",
+        "status": "ok",
+        "data": {
+          "operation_state": "pending",
+          "accepted": true
+        }
+      }
+    }
+  ],
+  "completed_speeches": [
+    "你好，欢迎使用智能眼镜。",
+    "我在。",
+    "我看到的是走廊、黑色办公椅、楼梯、金属栏杆。",
+    "我是小鹿，你的语音与视觉伙伴。",
+    "我在。",
+    "我看到的是走廊、楼梯、扶手、办公椅。"
+  ],
+  "mode": "real_KWS_ASR_file_results_real_Qwen_Nuo_PCM_timed_null_sink",
+  "identity_question_input": "text_injection",
+  "camera_opened": false,
+  "microphone_opened": false,
+  "physical_audio": false
+}

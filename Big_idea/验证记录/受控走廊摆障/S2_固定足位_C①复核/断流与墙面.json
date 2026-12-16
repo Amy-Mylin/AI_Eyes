@@ -1,0 +1,364 @@
+{
+  "stall": {
+    "completed": false,
+    "reason": "failed",
+    "errors": [
+      "TimeoutError('depth 持续断流或队列滞后')"
+    ],
+    "ready": 30126666667,
+    "exit": 32257000000,
+    "counts": {
+      "depth": 4,
+      "color": 33,
+      "cam0": 34,
+      "cam1": 34,
+      "gyro": 452,
+      "accel": 564
+    },
+    "gaps": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "resources_closed": true,
+    "output_ok": false,
+    "integrity": false,
+    "issues": [
+      "ValueError('中止或异常原档 [\"TimeoutError(\\'depth 持续断流或队列滞后\\')\"]')"
+    ],
+    "first_missing": null,
+    "aligned": null,
+    "motion_pairs": null,
+    "duration_by_channel": {}
+  },
+  "synthetic_only": [
+    {
+      "seq": "1",
+      "frame": "10000",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "2",
+      "frame": "10001",
+      "counts": {
+        "left": 28773,
+        "right": 28773,
+        "end": 7882
+      }
+    },
+    {
+      "seq": "3",
+      "frame": "10002",
+      "counts": {
+        "left": 29263,
+        "right": 29263,
+        "end": 9048
+      }
+    },
+    {
+      "seq": "4",
+      "frame": "10003",
+      "counts": {
+        "left": 16271,
+        "right": 16271,
+        "end": 7244
+      }
+    },
+    {
+      "seq": "5",
+      "frame": "10004",
+      "counts": {
+        "left": 155,
+        "right": 155,
+        "end": 0
+      }
+    },
+    {
+      "seq": "6",
+      "frame": "10005",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "end": 0
+      }
+    },
+    {
+      "seq": "7",
+      "frame": "10006",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "end": 0
+      }
+    },
+    {
+      "seq": "8",
+      "frame": "10007",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "end": 0
+      }
+    },
+    {
+      "seq": "9",
+      "frame": "10008",
+      "counts": {
+        "left": 155,
+        "right": 155,
+        "end": 0
+      }
+    },
+    {
+      "seq": "10",
+      "frame": "10009",
+      "counts": {
+        "left": 16271,
+        "right": 16271,
+        "end": 7244
+      }
+    },
+    {
+      "seq": "11",
+      "frame": "10010",
+      "counts": {
+        "left": 29263,
+        "right": 29263,
+        "end": 9048
+      }
+    },
+    {
+      "seq": "12",
+      "frame": "10011",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "13",
+      "frame": "10012",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "14",
+      "frame": "10013",
+      "counts": {
+        "left": 28785,
+        "right": 28785,
+        "end": 7714
+      }
+    },
+    {
+      "seq": "15",
+      "frame": "10014",
+      "counts": {
+        "left": 0,
+        "right": 98496,
+        "end": 6100
+      }
+    },
+    {
+      "seq": "16",
+      "frame": "10015",
+      "counts": {
+        "left": 98496,
+        "right": 0,
+        "end": 6100
+      }
+    },
+    {
+      "seq": "17",
+      "frame": "10016",
+      "counts": {
+        "left": 0,
+        "right": 75522,
+        "end": 5544
+      }
+    },
+    {
+      "seq": "18",
+      "frame": "10017",
+      "counts": {
+        "left": 75522,
+        "right": 0,
+        "end": 5544
+      }
+    },
+    {
+      "seq": "19",
+      "frame": "10018",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "20",
+      "frame": "10019",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "21",
+      "frame": "10020",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "22",
+      "frame": "10021",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "23",
+      "frame": "10022",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "24",
+      "frame": "10023",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "25",
+      "frame": "10024",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "26",
+      "frame": "10025",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "27",
+      "frame": "10026",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "28",
+      "frame": "10027",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "29",
+      "frame": "10028",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "30",
+      "frame": "10029",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "31",
+      "frame": "10030",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    },
+    {
+      "seq": "32",
+      "frame": "10031",
+      "counts": {
+        "left": 29122,
+        "right": 29122,
+        "end": 8150
+      }
+    }
+  ]
+}

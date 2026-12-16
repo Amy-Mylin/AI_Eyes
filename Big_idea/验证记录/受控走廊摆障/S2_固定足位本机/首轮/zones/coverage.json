@@ -1,0 +1,188 @@
+{
+  "permission": false,
+  "guidance": false,
+  "diagnostic_only": true,
+  "available": true,
+  "session": "test-None",
+  "evidence": "synthetic_sdk_callbacks",
+  "angles_rad": [
+    -0.7853981633974483,
+    -0.7377982747066938,
+    -0.6901983860159394,
+    -0.6425984973251849,
+    -0.5949986086344305,
+    -0.5473987199436761,
+    -0.4997988312529216,
+    -0.4521989425621672,
+    -0.40459905387141276,
+    -0.35699916518065833,
+    -0.3093992764899039,
+    -0.26179938779914946,
+    -0.21419949910839498,
+    -0.1665996104176406,
+    -0.11899972172688611,
+    -0.07139983303613173,
+    -0.023799944345377244,
+    0.0,
+    0.023799944345377244,
+    0.07139983303613162,
+    0.11899972172688611,
+    0.1665996104176405,
+    0.21419949910839498,
+    0.26179938779914935,
+    0.30939927648990384,
+    0.35699916518065833,
+    0.4045990538714128,
+    0.4521989425621671,
+    0.49979883125292157,
+    0.5473987199436761,
+    0.5949986086344305,
+    0.6425984973251848,
+    0.6901983860159393,
+    0.7377982747066938,
+    0.7853981633974483
+  ],
+  "region_cells": {
+    "start": 100,
+    "forward": 100,
+    "diagonal": 206
+  },
+  "registration_sha256": "8beb0dd0b9a27968ae1987265885223e4822176db5335b26315b5736f363993d",
+  "start_ns": 1700000000020000000,
+  "source": "synthetic_pose",
+  "layer_ranges": {
+    "地面": [
+      0,
+      1
+    ],
+    "小腿": [
+      1,
+      6
+    ],
+    "躯干": [
+      6,
+      13
+    ],
+    "头部": [
+      13,
+      null
+    ]
+  },
+  "radius_m": 0.40475861120499945,
+  "stop_budget_m": 1.025,
+  "first_missing": {
+    "seq": 1,
+    "frame": 10000,
+    "region": "start",
+    "layer": "地面",
+    "cell": [
+      1,
+      15
+    ],
+    "xz_m": [
+      -0.44999999999999996,
+      -0.44999999999999996
+    ]
+  },
+  "frame_count": 32,
+  "last": {
+    "seq": 32,
+    "frame": 10031,
+    "sensor_ns": 1700000002086666752,
+    "host_ns": 32122666667,
+    "pitch_from_pose_deg": 14.0,
+    "regions": {
+      "start": {
+        "地面": {
+          "cells": 100,
+          "incomplete": 60,
+          "unknown": 60,
+          "occupied": 0,
+          "supported": 40
+        },
+        "小腿": {
+          "cells": 100,
+          "incomplete": 60,
+          "unknown": 60,
+          "occupied": 0,
+          "supported": 40
+        },
+        "躯干": {
+          "cells": 100,
+          "incomplete": 74,
+          "unknown": 74,
+          "occupied": 0,
+          "supported": 26
+        },
+        "头部": {
+          "cells": 100,
+          "incomplete": 80,
+          "unknown": 80,
+          "occupied": 0,
+          "supported": 20
+        }
+      },
+      "forward": {
+        "地面": {
+          "cells": 100,
+          "incomplete": 0,
+          "unknown": 0,
+          "occupied": 0,
+          "supported": 100
+        },
+        "小腿": {
+          "cells": 100,
+          "incomplete": 0,
+          "unknown": 0,
+          "occupied": 0,
+          "supported": 100
+        },
+        "躯干": {
+          "cells": 100,
+          "incomplete": 0,
+          "unknown": 0,
+          "occupied": 0,
+          "supported": 100
+        },
+        "头部": {
+          "cells": 100,
+          "incomplete": 0,
+          "unknown": 0,
+          "occupied": 0,
+          "supported": 100
+        }
+      },
+      "diagonal": {
+        "地面": {
+          "cells": 206,
+          "incomplete": 32,
+          "unknown": 32,
+          "occupied": 0,
+          "supported": 174
+        },
+        "小腿": {
+          "cells": 206,
+          "incomplete": 50,
+          "unknown": 50,
+          "occupied": 0,
+          "supported": 156
+        },
+        "躯干": {
+          "cells": 206,
+          "incomplete": 48,
+          "unknown": 48,
+          "occupied": 0,
+          "supported": 158
+        },
+        "头部": {
+          "cells": 206,
+          "incomplete": 48,
+          "unknown": 48,
+          "occupied": 0,
+          "supported": 158
+        }
+      }
+    },
+    "permission": false
+  }
+}

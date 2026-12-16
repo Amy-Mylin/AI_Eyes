@@ -1,0 +1,13 @@
+{
+  "status": "pending",
+  "reviewer": null,
+  "reviewed_at": null,
+  "source": null,
+  "statement": null,
+  "source_and_group_reviewed": false,
+  "capture_group_not_in_known_sets": false,
+  "records": [
+    {"id": "NEW001", "approved_payload_sha256": null}
+  ],
+  "note": "仅结构模板；没有真人批准来源，不可直接改approved冒充批准。payload hash按入口approval_payload和digest计算，包含图像/标签hash、来源、完整组与可选ROI。"
+}

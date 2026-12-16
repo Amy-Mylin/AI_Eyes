@@ -1,0 +1,533 @@
+{
+  "schema": "c1.62d5.events.v1",
+  "archive_id": "classroom_live_20261115T064209Z_62d5",
+  "source_epoch": 1,
+  "clock_id": "c1-archive-62d5-monotonic",
+  "recorded_Z16": true,
+  "control_fixture": true,
+  "receipt_fixture": "queued_only_first_event",
+  "guidance_refresh_fixture": true,
+  "live_actionable": false,
+  "movement_permission": false,
+  "events": [
+    {
+      "seq": 3441,
+      "depthFrame": 3440,
+      "depthTimestampMs": 1794725160428.923,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982811777438,
+      "emittedNs": 76982857867889,
+      "validUntilNs": 76983311777438,
+      "png_sha256": "5269dbf5d001b7a5ee5627df29ba8b5aa2ab279d5daa6730e9382be06e19517b",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-2",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982857,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 2,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983311,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null
+        }
+      }
+    },
+    {
+      "seq": 3442,
+      "depthFrame": 3441,
+      "depthTimestampMs": 1794725160495.6382,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982874637764,
+      "emittedNs": 76982913759131,
+      "validUntilNs": 76983374637764,
+      "png_sha256": "68f906d402f4f1d867d51cddf5bba1f1feca3287cc2d6cd2ce464d10e349127b",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-3",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982913,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 3,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983374,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3443,
+      "depthFrame": 3442,
+      "depthTimestampMs": 1794725160562.353,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982946382148,
+      "emittedNs": 76982984558813,
+      "validUntilNs": 76983446382148,
+      "png_sha256": "e1a29c8ad0c209b39db47a1332210487e65347ed4e0a5561d0176f2e9de7d36c",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-4",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982984,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 4,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983446,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3444,
+      "depthFrame": 3443,
+      "depthTimestampMs": 1794725160629.068,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983000608474,
+      "emittedNs": 76983039505225,
+      "validUntilNs": 76983500608474,
+      "png_sha256": "b59d239e44ce696dae3621a82f3e2c248860629a250482fe96c00446c24d71d0",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-5",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983039,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 5,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983500,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3445,
+      "depthFrame": 3444,
+      "depthTimestampMs": 1794725160695.783,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983071738726,
+      "emittedNs": 76983120134819,
+      "validUntilNs": 76983571738726,
+      "png_sha256": "46e89b78b6315dce06a10d7bd16c0da6f69014fdce90059d493e696604bd0f9c",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-6",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983120,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 6,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983571,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3446,
+      "depthFrame": 3445,
+      "depthTimestampMs": 1794725160762.4985,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983137588844,
+      "emittedNs": 76983204309645,
+      "validUntilNs": 76983637588844,
+      "png_sha256": "1c148dcc23b44604b8408c93529f47116316727fa7933b21ce755da010db2c1b",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-7",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983204,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 7,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983637,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3447,
+      "depthFrame": 3446,
+      "depthTimestampMs": 1794725160829.2139,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983225080286,
+      "emittedNs": 76983266507646,
+      "validUntilNs": 76983725080286,
+      "png_sha256": "37dcaf68cac5c5edfc7291c3a5133c4abf40e2434f5c1d19e1d11b98b44b5f3d",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-8",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983266,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-2",
+          "sequence": 8,
+          "priority": "emergency",
+          "issued_mono_ms": 76982857,
+          "valid_until_mono_ms": 76983725,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3448,
+      "depthFrame": 3447,
+      "depthTimestampMs": 1794725160895.9294,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983267430940,
+      "emittedNs": 76983303052740,
+      "validUntilNs": 76983767430940,
+      "png_sha256": "30e220e0edea9f91c8d5103ba44ded678427b49e99f99602aaf75d28f1b8fb41",
+      "verified_risk": false,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "output.cancel",
+        "message_id": "c1-offline-9",
+        "reply_to": null,
+        "request_id": "cancel-c1-offline-9",
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983303,
+        "evidence_mode": "synthetic",
+        "data": {
+          "scope": "guidance_event",
+          "target_request_id": null,
+          "target_event_id": "event-c1-offline-2",
+          "old_generation": null,
+          "new_generation": null,
+          "reason": "risk_withdrawn"
+        },
+        "deadline_mono_ms": 76984303
+      }
+    },
+    {
+      "seq": 3451,
+      "depthFrame": 3450,
+      "depthTimestampMs": 1794725161096.076,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983477764545,
+      "emittedNs": 76983536897650,
+      "validUntilNs": 76983977764545,
+      "png_sha256": "e55f093c233912cb3f045e5dfdc0b96d819763bb79a544c4c996bea57c4530f8",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-10",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983536,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-10",
+          "sequence": 10,
+          "priority": "emergency",
+          "issued_mono_ms": 76983536,
+          "valid_until_mono_ms": 76983977,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null
+        }
+      }
+    },
+    {
+      "seq": 3452,
+      "depthFrame": 3451,
+      "depthTimestampMs": 1794725161162.7915,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983538244348,
+      "emittedNs": 76983588884672,
+      "validUntilNs": 76984038244348,
+      "png_sha256": "35708f7aede7e64d1a1cf974df47dea976bb70c4b988b3e47b0dda53bc433eb2",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-11",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983588,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-10",
+          "sequence": 11,
+          "priority": "emergency",
+          "issued_mono_ms": 76983536,
+          "valid_until_mono_ms": 76984038,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3453,
+      "depthFrame": 3452,
+      "depthTimestampMs": 1794725161229.507,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983603060001,
+      "emittedNs": 76983663614655,
+      "validUntilNs": 76984103060001,
+      "png_sha256": "7921331f2e355fd3d7c38efb7f2eee9dc128ccd7a39304d5421f40b42c1291a7",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-12",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983663,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-10",
+          "sequence": 12,
+          "priority": "emergency",
+          "issued_mono_ms": 76983536,
+          "valid_until_mono_ms": 76984103,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3454,
+      "depthFrame": 3453,
+      "depthTimestampMs": 1794725161296.2224,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983680338001,
+      "emittedNs": 76983725036888,
+      "validUntilNs": 76984180338001,
+      "png_sha256": "95a7cc15d0965bcc281ab971a6442573088b6beda7da3f412b72c9ee3abef4a6",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-13",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983725,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-10",
+          "sequence": 13,
+          "priority": "emergency",
+          "issued_mono_ms": 76983536,
+          "valid_until_mono_ms": 76984180,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": 3455,
+      "depthFrame": 3454,
+      "depthTimestampMs": 1794725161362.938,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983741808011,
+      "emittedNs": 76983784540373,
+      "validUntilNs": 76984241808011,
+      "png_sha256": "30ae52f81bd1319f28ac9cc54e6cdb3cfeb28bbfea7f840eabbed51d6a90d5eb",
+      "verified_risk": true,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "guidance.event",
+        "message_id": "c1-offline-14",
+        "reply_to": null,
+        "request_id": null,
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983784,
+        "evidence_mode": "synthetic",
+        "data": {
+          "event_id": "event-c1-offline-10",
+          "sequence": 14,
+          "priority": "emergency",
+          "issued_mono_ms": 76983536,
+          "valid_until_mono_ms": 76984241,
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "text": "停下。",
+          "interrupt_policy": "preempt_ordinary",
+          "supersedes_event_id": null,
+          "refresh": true
+        }
+      }
+    },
+    {
+      "seq": null,
+      "depthFrame": null,
+      "tick_ms": 76984241,
+      "verified_risk": false,
+      "event": {
+        "schema_version": "interaction.v0.1",
+        "type": "output.cancel",
+        "message_id": "c1-offline-15",
+        "reply_to": null,
+        "request_id": "cancel-c1-offline-15",
+        "session_id": null,
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-offline"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76984241,
+        "evidence_mode": "synthetic",
+        "data": {
+          "scope": "guidance_event",
+          "target_request_id": null,
+          "target_event_id": "event-c1-offline-10",
+          "old_generation": null,
+          "new_generation": null,
+          "reason": "expired_event"
+        },
+        "deadline_mono_ms": 76985241
+      }
+    }
+  ]
+}

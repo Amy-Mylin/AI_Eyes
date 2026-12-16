@@ -1,0 +1,198 @@
+[
+  {
+    "mode": "正常替代",
+    "first": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "second": {
+      "accepted": true,
+      "state": "queued",
+      "audio_device_started": false,
+      "wearer_heard": null
+    },
+    "cancelled": null,
+    "first_actions": [
+      [
+        "clear",
+        "ordinary-1"
+      ],
+      [
+        "clear",
+        null
+      ],
+      [
+        "push",
+        "guidance_second",
+        200
+      ],
+      [
+        "finish",
+        "guidance_second"
+      ]
+    ],
+    "other_actions": [],
+    "pending_after_result": null,
+    "trace": [
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "first",
+        "reason": "new_emergency",
+        "queue_cleared": true,
+        "wearer_heard": null
+      },
+      {
+        "type": "queued",
+        "event_id": "second",
+        "source": "test_fixture",
+        "deadline_ms": 1450,
+        "audio_device_started": false,
+        "wearer_heard": null
+      }
+    ]
+  },
+  {
+    "mode": "取消新事件",
+    "first": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "second": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "cancelled": true,
+    "first_actions": [
+      [
+        "clear",
+        "ordinary-1"
+      ]
+    ],
+    "other_actions": [],
+    "pending_after_result": null,
+    "trace": [
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "first",
+        "reason": "new_emergency",
+        "queue_cleared": true,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "second",
+        "reason": "source_revoked",
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ]
+  },
+  {
+    "mode": "等待中到期",
+    "first": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "second": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "cancelled": null,
+    "first_actions": [
+      [
+        "clear",
+        "ordinary-1"
+      ]
+    ],
+    "other_actions": [],
+    "pending_after_result": null,
+    "trace": [
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "first",
+        "reason": "new_emergency",
+        "queue_cleared": true,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "second",
+        "reason": "expired_or_session_changed_before_interrupt",
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ]
+  },
+  {
+    "mode": "结束",
+    "first": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "second": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "cancelled": null,
+    "first_actions": [
+      [
+        "clear",
+        "ordinary-1"
+      ]
+    ],
+    "other_actions": [],
+    "pending_after_result": null,
+    "trace": [
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "first",
+        "reason": "new_emergency",
+        "queue_cleared": true,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "second",
+        "reason": "session_ended",
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ]
+  },
+  {
+    "mode": "等待锁时更换会话",
+    "first": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "second": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "cancelled": null,
+    "first_actions": [
+      [
+        "clear",
+        "ordinary-1"
+      ]
+    ],
+    "other_actions": [],
+    "pending_after_result": null,
+    "trace": [
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "first",
+        "reason": "new_emergency",
+        "queue_cleared": true,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled_before_enqueue",
+        "event_id": "second",
+        "reason": "expired_or_session_changed_before_interrupt",
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ]
+  }
+]

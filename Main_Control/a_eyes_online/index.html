@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小鹿 · 盒端实时看景对话</title><link rel="stylesheet" href="/style.css"></head><body><main>
+<header><span class="brand">小鹿<span>计算盒 · 联网版</span></span><span class="tag" id="config">正在连接盒子</span></header>
+<section class="intro"><div class="eyebrow">实时语音与看景</div><h1>听你说，也看你眼前。</h1><p>选好语音设备，点「开始对话」就可以说话，也可以接着追问。</p></section>
+<div class="layout"><section class="camera-card"><div class="view"><img id="pic" alt="计算盒摄像头的当前画面" hidden>
+<div class="empty" id="empty"><div class="camera-icon">◉</div><p>你的视角，从这里开始</p><span>可以先预览，确认盒子看向哪里</span></div>
+<div class="view-label"><i></i><span id="camstate">盒端摄像头未开启</span></div></div>
+<div class="camera-tools"><label>计算盒摄像头<small>RealSense D435i · 彩色画面</small></label><button id="preview" class="secondary">预览画面</button></div>
+<label class="vision"><input type="checkbox" id="vision" checked><span>开启盒端相机<small>问景、查询指定物体是否挡路或多远时，盒子会发一张彩色图给千问。深度测量在盒子里完成。</small></span></label>
+<p class="privacy">聊天和问景的语音会发给千问。盒子记录转写和运行状态。</p></section>
+<section class="chat-card"><div class="chat-head"><div><h2>对话</h2><span id="capabilities">本地语音待开始 · 深度待开启 · 千问待检查</span></div><span id="status" class="status" role="status">待开始</span></div>
+<div id="messages" class="messages" aria-live="polite"><div class="welcome"><span>你好，我是小鹿。</span><p>可以问「眼前是什么？」<br>站定并朝前时，也可以问「前面挡住了吗？」</p></div></div>
+<div class="meter"><div class="bars" id="bars">▂ ▃ ▅ ▃ ▂</div><span id="hint">声音从盒端耳机播放</span><span id="latency"></span></div>
+<meter id="mic-meter" aria-label="麦克风输入电平" min="-90" max="0" value="-90" hidden></meter>
+<label class="audio-option" for="audio-source">语音设备 <select id="audio-source"><option value="box_headset">盒端蓝牙耳机</option><option value="computer">电脑麦克风和扬声器</option></select></label>
+<label class="vision"><input type="checkbox" id="mic-own"><span>试麦后回听<small>先听参考音，再比较同一句话的原声和处理后的声音。声音只在盒内临时保留。</small></span></label>
+<div class="actions"><button id="start" class="primary" disabled>开始对话</button><button id="mic-test" class="secondary" disabled>试麦</button><button id="cancel" class="secondary" disabled>打断回答</button><button id="end" class="end" disabled>结束</button></div>
+<p id="notice" role="status">你可以随时插话。要结束本次体验，点「结束」。</p></section></div>
+<footer><span>画面来自计算盒</span><span>本次体验用于聊天与看景</span></footer>
+</main><script defer src="/pc-audio.js"></script><script defer src="/app.js"></script></body></html>

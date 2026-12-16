@@ -1,0 +1,21 @@
+{
+  "resolved": [],
+  "wifi": {
+    "interface": "WLAN",
+    "ipv4": "192.168.2.8",
+    "gateway": "192.168.2.1"
+  },
+  "connection": {
+    "uid": "2002",
+    "boot": "cdf4e053-c064-4681-b61a-6b27ac84a07f",
+    "host": "ai-eyes",
+    "target": "192.168.2.72"
+  },
+  "attempts": [
+    {
+      "exit": 0,
+      "message": null,
+      "target": "192.168.2.72"
+    }
+  ]
+}

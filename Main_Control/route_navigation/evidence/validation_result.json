@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic_state_and_selected_real_frame_boundary_regression",
+  "tests": [
+    "test_navigation.NavigationStateTest.test_binding_negative_matrix_and_segment_projection",
+    "test_navigation.NavigationStateTest.test_body_and_connected_reconnect_gate",
+    "test_navigation.NavigationStateTest.test_conflicting_direct_and_incremental_pose_revokes",
+    "test_navigation.NavigationStateTest.test_deadline_is_exclusive",
+    "test_navigation.NavigationStateTest.test_frame_dtype_and_order_fail_closed",
+    "test_navigation.NavigationStateTest.test_pair_clock_calibration_and_expiry",
+    "test_navigation.NavigationStateTest.test_record_provenance_package_and_calibration_reset",
+    "test_navigation.NavigationStateTest.test_start_progress_loss_restore_and_stale",
+    "test_navigation.NavigationStateTest.test_turn_jump_reconfirmation_and_reconnect_pending",
+    "test_navigation.NavigationStateTest.test_unsupported_clock_nan_reflection_and_start_gate",
+    "test_task_direction.TaskDirectionTest.test_default_unknown_and_bare_begin_rejected",
+    "test_task_direction.TaskDirectionTest.test_development_route_only",
+    "test_task_direction.TaskDirectionTest.test_epoch_change_through_route_branch_revokes_old_declaration",
+    "test_task_direction.TaskDirectionTest.test_explicit_turn_loss_recover_epoch_and_idempotence",
+    "test_task_direction.TaskDirectionTest.test_original_deadline_and_real_records_without_declaration",
+    "test_task_direction.TaskDirectionTest.test_time_identity_and_repeat"
+  ],
+  "run": 16,
+  "failures": [],
+  "errors": [],
+  "passed": true,
+  "output": "................\n----------------------------------------------------------------------\nRan 16 tests in 1.178s\n\nOK\n"
+}

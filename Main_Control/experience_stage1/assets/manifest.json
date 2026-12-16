@@ -1,0 +1,30 @@
+{
+  "前方有障碍物。": {
+    "file": "obstacle.wav",
+    "sha256": "798c35110e2fc4144c10c408b979c1e7945d9b2c7fb8a8e6eb01b76752917197",
+    "voice_id": "zh-CN-XiaoxiaoNeural",
+    "generation_online": true,
+    "runtime_network_required": false
+  },
+  "前方有椅子。": {
+    "file": "chair.wav",
+    "sha256": "6c8ec7d260adfd5b54a19bf0ed30593d0bc807eead429f9c7d3813ff1eb75f6a",
+    "voice_id": "zh-CN-XiaoxiaoNeural",
+    "generation_online": true,
+    "runtime_network_required": false
+  },
+  "前方有箱子。": {
+    "file": "box.wav",
+    "sha256": "fd6897094fb95707613888e31e879b284687659f96315e718fa81b7a986ba199",
+    "voice_id": "zh-CN-XiaoxiaoNeural",
+    "generation_online": true,
+    "runtime_network_required": false
+  },
+  "当前看不清前方。": {
+    "file": "unknown.wav",
+    "sha256": "90bdd40cb22765d9de607e5ebe8d72df047fd996134bfb8201888681302d494c",
+    "voice_id": "zh-CN-XiaoxiaoNeural",
+    "generation_online": true,
+    "runtime_network_required": false
+  }
+}

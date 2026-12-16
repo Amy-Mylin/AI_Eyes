@@ -1,0 +1,198 @@
+{
+  "domain": {
+    "reason": "clock_domain",
+    "withdrawals": 1
+  },
+  "duplicate_depth": {
+    "reason": "duplicate_or_regression",
+    "withdrawals": 1
+  },
+  "color_back": {
+    "reason": "duplicate_or_regression",
+    "withdrawals": 1
+  },
+  "time_back": {
+    "reason": "duplicate_or_regression",
+    "withdrawals": 1
+  },
+  "stale": {
+    "reason": "old_sample",
+    "withdrawals": 1
+  },
+  "future": {
+    "reason": "future_sample",
+    "withdrawals": 1
+  },
+  "skew": {
+    "reason": "pair_skew",
+    "withdrawals": 1
+  },
+  "missing": {
+    "reason": "missing_pair",
+    "withdrawals": 1
+  },
+  "pause": {
+    "reason": "pause_discard",
+    "withdrawals": 1
+  },
+  "frozen": {
+    "reason": "duplicate_content",
+    "withdrawals": 1
+  },
+  "slow": {
+    "reason": "expired_during_measurement",
+    "withdrawals": 1
+  },
+  "late": {
+    "reason": "delivery_time_or_pair",
+    "withdrawals": 1
+  },
+  "late_support": {
+    "reason": "expired_before_delivery",
+    "withdrawals": 1
+  },
+  "seq_skip": {
+    "reason": "gap",
+    "withdrawals": 1
+  },
+  "clock_jump": {
+    "reason": "host_clock_step",
+    "withdrawals": 1
+  },
+  "wrong_stream": {
+    "reason": "stream_changed",
+    "withdrawals": 1
+  },
+  "clean": {
+    "reason": "limit",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": null,
+    "cleanup_error": null
+  },
+  "occupied": {
+    "reason": "failed",
+    "stop_calls": 0,
+    "starts": 0,
+    "restored": false,
+    "error": "discovery/active_sensor",
+    "cleanup_error": null
+  },
+  "wrong_device": {
+    "reason": "failed",
+    "stop_calls": 0,
+    "starts": 0,
+    "restored": false,
+    "error": "discovery/camera_identity",
+    "cleanup_error": null
+  },
+  "global_off": {
+    "reason": "failed",
+    "stop_calls": 0,
+    "starts": 0,
+    "restored": false,
+    "error": "discovery/global_time_disabled",
+    "cleanup_error": null
+  },
+  "bad_scale": {
+    "reason": "failed",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": "profile/ValueError",
+    "cleanup_error": null
+  },
+  "start_failed": {
+    "reason": "failed",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": "start/RuntimeError",
+    "cleanup_error": null
+  },
+  "dropout": {
+    "reason": "no_new_pair",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": null,
+    "cleanup_error": null
+  },
+  "unplug": {
+    "reason": "failed",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": "observe/RuntimeError",
+    "cleanup_error": null
+  },
+  "prefix": {
+    "reason": "limit",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": null,
+    "cleanup_error": null
+  },
+  "stop_failed": {
+    "reason": "limit",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": false,
+    "error": null,
+    "cleanup_error": "ValueError"
+  },
+  "changed_option": {
+    "reason": "limit",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": false,
+    "error": null,
+    "cleanup_error": "ValueError"
+  },
+  "abort": {
+    "reason": "aborted",
+    "stop_calls": 1,
+    "starts": 1,
+    "restored": true,
+    "error": null,
+    "cleanup_error": null
+  },
+  "early_stop": {
+    "reason": "aborted",
+    "stop_calls": 0,
+    "starts": 0,
+    "restored": true,
+    "error": null,
+    "cleanup_error": null
+  },
+  "deadline": {
+    "exited": true,
+    "forced": false,
+    "complete": true,
+    "withdrawals": 1,
+    "last": "limit"
+  },
+  "manual_stop": {
+    "exited": true,
+    "forced": false,
+    "complete": false,
+    "withdrawals": 1,
+    "last": "aborted"
+  },
+  "stuck_worker": {
+    "exited": true,
+    "forced": true,
+    "complete": false,
+    "withdrawals": 1,
+    "last": "expired"
+  },
+  "subscriber_error": {
+    "exited": true,
+    "forced": false,
+    "complete": false,
+    "withdrawals": 1,
+    "last": "delivery_failed"
+  }
+}

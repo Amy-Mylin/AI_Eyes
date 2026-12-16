@@ -1,0 +1,317 @@
+{
+  "scope": "B2_Orin_concurrent_archived_only",
+  "hardware_started": false,
+  "default_preflight": {
+    "source": {
+      "serial": "045322072127",
+      "factory_intrinsics_extrinsics": true,
+      "time_offset_initial_s": 0.0075,
+      "online_time_offset_calibration": false,
+      "time_offset_source": "D435i wearable A; stereo rotations compared with integrated gyroscope",
+      "imu_noise": {
+        "accelerometer_noise_density": 0.04,
+        "gyroscope_noise_density": 0.002,
+        "accelerometer_random_walk": 0.002,
+        "gyroscope_random_walk": 0.0002
+      },
+      "imu_noise_source": "development filter weights, not an Allan measurement"
+    },
+    "settings": {
+      "use_stereo": "true",
+      "max_cameras": "2",
+      "calib_cam_timeoffset": "false",
+      "wearer_metric_bootstrap": "1",
+      "wearer_verified_restart": "1",
+      "num_opencv_threads": "2"
+    },
+    "clock_offsets_s": [
+      0.0075,
+      0.0075
+    ],
+    "files": {
+      "estimator_config.yaml": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+      "kalibr_imu_chain.yaml": "ca654c01f97d64bcee5992ab9c70b2b4793ba4f8932c5de04e2953424614a918",
+      "kalibr_imucam_chain.yaml": "0a01185bb92bf3151ff5efac41cb5ab7238cd461c652a24ce1acc36c0ff7b482",
+      "source.json": "cfe68ae77d8b2c3bfffe9f4e2344e3362c09a46ac11b1cbf82afa39bfb14e7b3"
+    }
+  },
+  "first_original_host_ns": 1438549191111,
+  "input": {
+    "channels": {
+      "cam0": {
+        "count": 858,
+        "first_stamp": 1795835838566020608,
+        "last_stamp": 1795835895642407168,
+        "index_sha256": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c"
+      },
+      "cam1": {
+        "count": 858,
+        "first_stamp": 1795835838566020608,
+        "last_stamp": 1795835895642407168,
+        "index_sha256": "bc257f7f4acc59ab42ea4ccfb7a4cea3163e54fa63c5c0c62405bc433f451332"
+      },
+      "gyro": {
+        "count": 11469,
+        "first_stamp": 1795835831079873280,
+        "last_stamp": 1795835895729113856,
+        "index_sha256": "bb73d1f7762bb9ed116596a462367ec62075efbf8f17b0dd2fa3abd6cf6c85d5"
+      },
+      "accel": {
+        "count": 14532,
+        "first_stamp": 1795835830883072256,
+        "last_stamp": 1795835895726743040,
+        "index_sha256": "854716f7ffa439294116b8defaffbb810e070319449b31dd065c50f43a76bc9e"
+      }
+    },
+    "manifest_hash": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+    "verified_images": 1716,
+    "calibration_hash": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+    "first_input_host_ns": 1438549191111,
+    "numeric_binary": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+    "config": {
+      "estimator_config.yaml": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+      "kalibr_imu_chain.yaml": "35e3a3b55985c5ec33642f5d98cb8c62b0f5f54c121c72bc5af6de2301a4bf66",
+      "kalibr_imucam_chain.yaml": "cdbb932b3c6e953b05d62293884e59687d6113714573de17de0cba5be92c368c"
+    },
+    "raw": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+    "executable_binaries": {
+      "vio_replay": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "replay_arrivals.py": "931b8ca006306150e139b573c9ae852b5645d9aad1be8181a7f049a6431f90fa",
+      "prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+      "live.py": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e",
+      "device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab"
+    },
+    "travel_sha": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+    "heading_sha": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0",
+    "runtime_links": [
+      "libopencv_video.so.406 => /lib/aarch64-linux-gnu/libopencv_video.so.406 (0x0000ffffa96f0000)",
+      "libopencv_calib3d.so.406 => /lib/aarch64-linux-gnu/libopencv_calib3d.so.406 (0x0000ffffa9550000)",
+      "libopencv_imgcodecs.so.406 => /lib/aarch64-linux-gnu/libopencv_imgcodecs.so.406 (0x0000ffffa94e0000)",
+      "libopencv_features2d.so.406 => /lib/aarch64-linux-gnu/libopencv_features2d.so.406 (0x0000ffffa9430000)",
+      "libopencv_imgproc.so.406 => /lib/aarch64-linux-gnu/libopencv_imgproc.so.406 (0x0000ffffa9090000)",
+      "libopencv_core.so.406 => /lib/aarch64-linux-gnu/libopencv_core.so.406 (0x0000ffffa8da0000)",
+      "libov_msckf_lib.so => /home/mylin/Desktop/Eyes/online_realtime/motion_estimation/build/openvins/libov_msckf_lib.so (0x0000ffffa8ae0000)",
+      "libopencv_dnn.so.406 => /lib/aarch64-linux-gnu/libopencv_dnn.so.406 (0x0000ffffa81e0000)",
+      "libopencv_flann.so.406 => /lib/aarch64-linux-gnu/libopencv_flann.so.406 (0x0000ffffa8150000)",
+      "libceres.so.4 => /lib/aarch64-linux-gnu/libceres.so.4 (0x0000ffffa55a0000)"
+    ]
+  },
+  "b3_pins": {
+    "replay_memory_cached.py": "94f0c8e15ec0a3a97fd36a155f2c77704aa02d33e7f83471a494c4cf12df7f1c",
+    "memory_live_cached.py": "6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3",
+    "match_cache.py": "335bff07ea1533224a530d660b3fb2642d1a2d3238624bed062560c9f21d431a",
+    "route_package.npz": "f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9",
+    "route_package.json": "5f52263d387b77fcaec90c630fd80382dd88519586e992d3f5330c719ac9c8ac",
+    "route_catalog.json": "e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7",
+    "query_request_B2.json": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca"
+  },
+  "origin_ns": 3047521969857,
+  "workers": {
+    "vio": {
+      "pid": 13398,
+      "rc": 0,
+      "remaining": []
+    },
+    "route": {
+      "pid": 13399,
+      "rc": 0,
+      "remaining": []
+    }
+  },
+  "ready": {
+    "vio": {
+      "pid": 13398,
+      "ready_ns": 3045108761105,
+      "clock_bracket_ns": 2016
+    },
+    "route": {
+      "pid": 13399,
+      "ready_ns": 3045711670364,
+      "clock_bracket_ns": 1888
+    }
+  },
+  "finished_ns": 3106349317176,
+  "route": {
+    "raw_pairs_fed": 858,
+    "sample_submitted": 108,
+    "sample_skipped": 750,
+    "queue_dropped": 0,
+    "processed_results": 108,
+    "status_counts": {
+      "unlocated": 59,
+      "wrong_segment": 3,
+      "seen": 9,
+      "confirmed": 29,
+      "approaching": 7,
+      "ambiguous": 1
+    },
+    "latency_ms": {
+      "median": 332.927,
+      "p95": 694.766,
+      "max": 826.877
+    },
+    "timeout_revoke": false,
+    "input_sha256": {
+      "package": "f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9",
+      "catalog": "e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7",
+      "request": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca",
+      "capture_index": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c",
+      "capture_manifest": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+      "runner": "94f0c8e15ec0a3a97fd36a155f2c77704aa02d33e7f83471a494c4cf12df7f1c",
+      "memory_module": "6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3"
+    },
+    "route_id": "recorded_6dc91a23f2f8384d",
+    "route_revision": "32b5153e873841b4f750e89b891af418a51f91ba86534c5d89f58da16e5c8c4a"
+  },
+  "vio": {
+    "input": {
+      "channels": {
+        "cam0": {
+          "count": 858,
+          "first_stamp": 1795835838566020608,
+          "last_stamp": 1795835895642407168,
+          "index_sha256": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c"
+        },
+        "cam1": {
+          "count": 858,
+          "first_stamp": 1795835838566020608,
+          "last_stamp": 1795835895642407168,
+          "index_sha256": "bc257f7f4acc59ab42ea4ccfb7a4cea3163e54fa63c5c0c62405bc433f451332"
+        },
+        "gyro": {
+          "count": 11469,
+          "first_stamp": 1795835831079873280,
+          "last_stamp": 1795835895729113856,
+          "index_sha256": "bb73d1f7762bb9ed116596a462367ec62075efbf8f17b0dd2fa3abd6cf6c85d5"
+        },
+        "accel": {
+          "count": 14532,
+          "first_stamp": 1795835830883072256,
+          "last_stamp": 1795835895726743040,
+          "index_sha256": "854716f7ffa439294116b8defaffbb810e070319449b31dd065c50f43a76bc9e"
+        }
+      },
+      "manifest_hash": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+      "verified_images": 1716,
+      "calibration_hash": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+      "first_input_host_ns": 1438549191111,
+      "numeric_binary": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "config": {
+        "estimator_config.yaml": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+        "kalibr_imu_chain.yaml": "35e3a3b55985c5ec33642f5d98cb8c62b0f5f54c121c72bc5af6de2301a4bf66",
+        "kalibr_imucam_chain.yaml": "cdbb932b3c6e953b05d62293884e59687d6113714573de17de0cba5be92c368c"
+      },
+      "raw": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+      "executable_binaries": {
+        "vio_replay": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+        "replay_arrivals.py": "931b8ca006306150e139b573c9ae852b5645d9aad1be8181a7f049a6431f90fa",
+        "prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+        "live.py": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e",
+        "device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab"
+      },
+      "travel_sha": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+      "heading_sha": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0",
+      "runtime_links": [
+        "libopencv_video.so.406 => /lib/aarch64-linux-gnu/libopencv_video.so.406 (0x0000ffffa96f0000)",
+        "libopencv_calib3d.so.406 => /lib/aarch64-linux-gnu/libopencv_calib3d.so.406 (0x0000ffffa9550000)",
+        "libopencv_imgcodecs.so.406 => /lib/aarch64-linux-gnu/libopencv_imgcodecs.so.406 (0x0000ffffa94e0000)",
+        "libopencv_features2d.so.406 => /lib/aarch64-linux-gnu/libopencv_features2d.so.406 (0x0000ffffa9430000)",
+        "libopencv_imgproc.so.406 => /lib/aarch64-linux-gnu/libopencv_imgproc.so.406 (0x0000ffffa9090000)",
+        "libopencv_core.so.406 => /lib/aarch64-linux-gnu/libopencv_core.so.406 (0x0000ffffa8da0000)",
+        "libov_msckf_lib.so => /home/mylin/Desktop/Eyes/online_realtime/motion_estimation/build/openvins/libov_msckf_lib.so (0x0000ffffa8ae0000)",
+        "libopencv_dnn.so.406 => /lib/aarch64-linux-gnu/libopencv_dnn.so.406 (0x0000ffffa81e0000)",
+        "libopencv_flann.so.406 => /lib/aarch64-linux-gnu/libopencv_flann.so.406 (0x0000ffffa8150000)",
+        "libceres.so.4 => /lib/aarch64-linux-gnu/libceres.so.4 (0x0000ffffa55a0000)"
+      ]
+    },
+    "default_preflight": {
+      "source": {
+        "serial": "045322072127",
+        "factory_intrinsics_extrinsics": true,
+        "time_offset_initial_s": 0.0075,
+        "online_time_offset_calibration": false,
+        "time_offset_source": "D435i wearable A; stereo rotations compared with integrated gyroscope",
+        "imu_noise": {
+          "accelerometer_noise_density": 0.04,
+          "gyroscope_noise_density": 0.002,
+          "accelerometer_random_walk": 0.002,
+          "gyroscope_random_walk": 0.0002
+        },
+        "imu_noise_source": "development filter weights, not an Allan measurement"
+      },
+      "settings": {
+        "use_stereo": "true",
+        "max_cameras": "2",
+        "calib_cam_timeoffset": "false",
+        "wearer_metric_bootstrap": "1",
+        "wearer_verified_restart": "1",
+        "num_opencv_threads": "2"
+      },
+      "clock_offsets_s": [
+        0.0075,
+        0.0075
+      ],
+      "files": {
+        "estimator_config.yaml": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+        "kalibr_imu_chain.yaml": "ca654c01f97d64bcee5992ab9c70b2b4793ba4f8932c5de04e2953424614a918",
+        "kalibr_imucam_chain.yaml": "0a01185bb92bf3151ff5efac41cb5ab7238cd461c652a24ce1acc36c0ff7b482",
+        "source.json": "cfe68ae77d8b2c3bfffe9f4e2344e3362c09a46ac11b1cbf82afa39bfb14e7b3"
+      }
+    },
+    "reason": "published",
+    "pose_count": 858,
+    "published": 858,
+    "states": {
+      "initializing": 183,
+      "lost": 89,
+      "tracked": 586
+    },
+    "directional": 278,
+    "first_tracked_ns": 1795835852750305792,
+    "last_tracked_ns": 1795835895642407168,
+    "delay_p95_ms": 124.116597,
+    "fields": [
+      "sensor_ns",
+      "segment",
+      "reason",
+      "origin_ns",
+      "gap_count",
+      "leading_untracked",
+      "direction_xy",
+      "azimuth_deg",
+      "observed_path_m",
+      "straight_from_start_m",
+      "straight_source",
+      "incomplete",
+      "output_host_ns",
+      "latency_ms",
+      "pose_status",
+      "validity_deadline_host_ns"
+    ],
+    "provenance": {
+      "timing_source": "recorded_arrivals",
+      "poses_sha256": "ebbab47b23041e8297b7ce02dcdc0ce18797f9b12e0dd7b541f56dc0d0bddfb1",
+      "travel_sha256": "52d550104b945d3f7e52bbcc70e3c0d864dfc2e866881c785d3fa8f6e6d46fe0",
+      "estimator_sha256": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "settings_sha256": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+      "travel_code_sha256": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+      "heading_code_sha256": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0"
+    },
+    "output_sha256": "c09f9105852039fc2e98d5b364a971c0789e1048fbc56243b19d5fbb1be66449"
+  },
+  "vio_supply_count": 1716,
+  "route_supply_count": 858,
+  "exit_validation": {
+    "vio": {
+      "pid": 13398,
+      "rc": 0,
+      "remaining": []
+    },
+    "route": {
+      "pid": 13399,
+      "rc": 0,
+      "remaining": []
+    }
+  },
+  "temp_removed": true
+}

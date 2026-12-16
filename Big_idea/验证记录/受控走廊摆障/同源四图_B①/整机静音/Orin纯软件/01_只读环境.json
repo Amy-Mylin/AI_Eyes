@@ -1,0 +1,43 @@
+{
+  "local_start": "2026-12-15T21:00:48.521+08:00",
+  "local_end": "2026-12-15T21:00:48.952+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T21:00:49.812+08:00",
+    "hostname": "ai-eyes",
+    "uid": 2002,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+    "arch": "aarch64",
+    "kernel": "6.8.12-1021-tegra",
+    "python": "3.12.3",
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "locks": [
+      {
+        "inode": 14580218,
+        "mode": "0o600",
+        "locked": false
+      },
+      {
+        "inode": 139584,
+        "mode": "0o600",
+        "locked": false
+      }
+    ],
+    "free_bytes": 60192014336,
+    "private_root": true,
+    "libraries": {
+      "libgstapp.so": "9a3b3ef85f602ec8c448eee2064bc4183a905c986e75b94e8f93f7bcec63b583",
+      "libgstcoreelements.so": "10758b2979f3e3d1b8ea3d88389880d65be37d471bbb79023ae47ae5ba954c49"
+    },
+    "existing_gi": true,
+    "related_processes": 0,
+    "video_in_use": 0,
+    "audio_in_use": 4
+  },
+  "stderr": ""
+}

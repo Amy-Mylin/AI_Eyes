@@ -1,0 +1,51 @@
+{
+  "local_start": "2026-12-15T20:25:13.886+08:00",
+  "local_end": "2026-12-15T20:25:15.262+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "directory": "/home/mylin/Desktop/Eyes/corridor/native_four_20261215_e39dbe4d",
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "zip_sha256": "e39dbe4de6d80a921639ba2e65afae99724ea9b580c33b55c82028c3a3baaa1d",
+    "zip_bytes": 63978,
+    "files": {
+      "lib/corridor/standing_rgbd.py": true,
+      "lib/corridor/standing_source.py": true,
+      "lib/corridor/near_surface.py": true,
+      "lib/experience_stage1/camera_source.py": true,
+      "lib/spatial_check/contract_candidate/front_surface.py": true,
+      "lib/short_route/segment_route.py": true,
+      "lib/short_route/memory_live_cached.py": true,
+      "lib/short_route/match_cache.py": true,
+      "lib/short_route/target_route.py": true,
+      "lib/short_route/first_record.py": true,
+      "lib/short_route/cross_trip.py": true,
+      "lib/corridor/four_source.py": true,
+      "lib/corridor/four_match.py": true,
+      "lib/corridor/four_route.py": true,
+      "lib/corridor/four_proof.py": true,
+      "observe_four.py": true
+    },
+    "returncode": 0,
+    "preflight": {
+      "phase": "preflight",
+      "static_ok": true,
+      "checks": {
+        "linux": true,
+        "account": true,
+        "package": true,
+        "boot": true,
+        "locks": true,
+        "sdk": true,
+        "sdk_not_loaded": true
+      },
+      "streams_started": 0,
+      "numpy": "1.26.4",
+      "opencv": "4.6.0",
+      "device_checked": false,
+      "output_authorized": false
+    },
+    "stderr": "",
+    "static_verified": true
+  },
+  "stderr": ""
+}

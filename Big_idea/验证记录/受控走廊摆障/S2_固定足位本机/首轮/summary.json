@@ -1,0 +1,158 @@
+{
+  "plan": {
+    "offline": true,
+    "serial": "045322072127",
+    "video": {
+      "depth": "z16",
+      "color": "rgb8",
+      "cam0": "y8",
+      "cam1": "y8"
+    },
+    "size": [
+      640,
+      480
+    ],
+    "fps": 15,
+    "streams": [
+      "depth",
+      "color",
+      "cam0",
+      "cam1",
+      "gyro",
+      "accel"
+    ],
+    "bytes_per_video_second": 32256000,
+    "guidance": false,
+    "device_opened": false
+  },
+  "simulated": {
+    "kind": "synthetic_sdk_callbacks",
+    "counts": {
+      "depth": 32,
+      "color": 32,
+      "cam0": 32,
+      "cam1": 32,
+      "gyro": 426,
+      "accel": 532
+    },
+    "restored": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "aligned": 32,
+    "motion_pairs": 32,
+    "pitch_rows": 10,
+    "last_pitch_deg": 14.000000000000007,
+    "first_gap": {
+      "seq": 1,
+      "frame": 10000,
+      "region": "start",
+      "layer": "地面",
+      "cell": [
+        1,
+        15
+      ],
+      "xz_m": [
+        -0.44999999999999996,
+        -0.44999999999999996
+      ]
+    },
+    "regions": {
+      "start": 100,
+      "forward": 100,
+      "diagonal": 206
+    },
+    "rejections": 12,
+    "package_sha256": "26aa6ca02055e0aa575019bb8e50795aecc370203e5ead63902ebf2f89abc6e8"
+  },
+  "verified_fault_cases": 16,
+  "forbidden_imports": [],
+  "recorded": {
+    "depth": 26,
+    "blocked": 16,
+    "first": {
+      "seq": 3439,
+      "status": "blocked",
+      "metres": 1.1760000558570027,
+      "depth_frame": 3438,
+      "color_frame": 3441
+    },
+    "stereo_pairs": 1865,
+    "combined": false
+  },
+  "device_opened": false,
+  "hardware_verified": false,
+  "permission": false,
+  "platform": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0"
+  },
+  "source": {
+    "A_Eyes_Online/Main_Control/corridor/space.py": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60",
+    "A_Eyes_Online/Main_Control/fixed_foot/d435.py": "fef140f601f50c8346a80f084a56e74b3665121c7a781f03701d762e9f1ec304",
+    "A_Eyes_Online/Main_Control/fixed_foot/record.py": "ba04f20fbf720abe471221406ff4619c77d4de886c913a89b148773668574aee",
+    "A_Eyes_Online/Main_Control/fixed_foot/review.py": "61510a3097c5127f75d1c5bcb82e60527654ac6ed66b21cd74f5bb55462c0dc5",
+    "A_Eyes_Online/Main_Control/motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+    "A_Eyes_Online/Main_Control/motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+    "A_Eyes_Online/Main_Control/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/coverage_fixed.py": "f3b264e171bfcc7b3bcd266a87ee92dae435ff447cd2fc6f181372a525002373",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/fixture.py": "a5931177a871cffe55f56f08e962128d30198be114be0b9213fde2dacbcc2b32",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/verify.py": "b962bea569d027aa390ac1430df84323882400ade181b83253c2fa3eb38af346",
+    "A_Eyes_Online/联网链路测试/受控走廊/scenes.py": "cd97fb12a3c74b21310e5ca8a2fea9b06b9534731628c73a2308941fcb00d0a1",
+    "Main_Control/spatial_check/check.py": "59c2438055ffdc846abd01f6adbea5ea4f218eb126e84227c6da1cd934f8e049",
+    "Main_Control/spatial_check/engine.py": "60e7a3cb9ce6a95a89f0b8fb3c3cf19f722b0426b875680985948cb42abe1969"
+  },
+  "outputs": {
+    "faults.json": "9196a095f4b089702c8a241e6a367f83848d531985d6fca2edc2363050ad337f",
+    "recorded.json": "fd5780ab80cca8e3e04dad4ac8a6aced8e7bc7d56acda11a27df89c71d11ec38",
+    "rejections.json": "fbfd3d3e127c0cc9b5ef8ef22cef66f4dcb73774069321f3a8bb74ca7f7ea768",
+    "synthetic.zip": "26aa6ca02055e0aa575019bb8e50795aecc370203e5ead63902ebf2f89abc6e8",
+    "zones/cell_sources.npz": "b2ffc2b3042fa6013e290e777f7c10345dbce987b03e10f4024c518693313566",
+    "zones/coverage.json": "0f5cb1c812f1a78051364441e9a7300e20e5a84c0e598b75d04f730820f2be3c",
+    "zones/coverage.jsonl": "22a1cfdbe3f2d0f468d0ef6f7f18bc5f8885fa06087c4d11667f241e8f4d3807",
+    "zones/timing/review.json": "f1a2d17976d21da29faf8f4aba493640f6934ca31cc38dc2be6a47d5b1aef50c",
+    "zones/timing/stereo.input": "30b6b35ff25f238d244b3e26ea840a6bd200268cc05ddbeee774a166268709bd",
+    "zones/timing/timeline.jsonl": "77868384157de6ecd817986db5e761d1b2197d612ffb4c319e02fec00237e39e"
+  }
+}

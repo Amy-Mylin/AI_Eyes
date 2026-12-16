@@ -1,0 +1,4 @@
+# 目标ARM64 Linux CPU路线，仅供板端准备；本轮未在板端安装。
+onnxruntime==1.23.2
+numpy==2.2.6
+opencv-python-headless==4.12.0.88

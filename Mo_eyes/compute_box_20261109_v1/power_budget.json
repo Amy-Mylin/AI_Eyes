@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-09",
+  "scope": "工程估计，未执行硬件测试",
+  "average_W": [
+    25,
+    35,
+    45
+  ],
+  "eta": 0.9,
+  "usable_fraction": 0.9,
+  "extra_energy_fraction_scenario": 0.2,
+  "rows": [
+    {
+      "average_W": 25,
+      "required_Wh_with_scenario_margin": 74.07,
+      "runtime_h_99": 3.2,
+      "runtime_h_148": 4.81
+    },
+    {
+      "average_W": 35,
+      "required_Wh_with_scenario_margin": 103.7,
+      "runtime_h_99": 2.29,
+      "runtime_h_148": 3.43
+    },
+    {
+      "average_W": 45,
+      "required_Wh_with_scenario_margin": 133.33,
+      "runtime_h_99": 1.78,
+      "runtime_h_148": 2.67
+    }
+  ],
+  "source_sha256": {
+    "C1201_module.html": "04b5de028758f5207a0f191707d33cba139d0396784c57b15ed7a513e1fc97df",
+    "C1201_power.html": "f31949400c4ddea3b9b35824a1c1ae8554e4334d5a21aca508fcbfd123c83696",
+    "C1201_specs.html": "925863f3950b3f6ed912b306128e9da953bc2795294b24b6971292182e11a7e8",
+    "VB155_3581B.pdf": "776d7fcdf743ee5c8243475c229bcd10afbe5ba4e7428903812e99a4363eb7c2",
+    "VB99SE_4608.pdf": "e6266324537914f2e8d402aa4012aeb49ed2813ca6e99044a0dddf9d01c63ec2"
+  }
+}

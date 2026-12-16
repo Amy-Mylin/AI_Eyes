@@ -1,0 +1,7 @@
+{
+  "local_start": "2026-12-15T22:08:50.048+08:00",
+  "local_end": "2026-12-15T22:08:51.079+08:00",
+  "ssh_exitcode": 1,
+  "output": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 55, in <module>\n  File \"<stdin>\", line 22, in original\n  File \"<stdin>\", line 16, in current\nAssertionError\n"
+}

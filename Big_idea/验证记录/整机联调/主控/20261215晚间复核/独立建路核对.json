@@ -1,0 +1,48 @@
+{
+  "hash_matches": {
+    "route_package.npz": "a07060e3af17bd75e02265215160606b8d36db8d9008152660c3855fdf40b40f",
+    "route_package.json": "a11c0ed3e753a1ff923455ba7526c0410b004abb44f951a0762e8f44797885c6",
+    "route_catalog.json": "3caf39011f6da2315bca206b3c1a8ba1fee67d68ac337e7dc5646c67c2cba80e",
+    "B2_events.jsonl": "23e9c1f6b32e036873e1879d43e900b97f0275d78d2a03734d41f59d6b11226f"
+  },
+  "archive_frames": [
+    858,
+    858,
+    11469,
+    14532
+  ],
+  "query_used_imu": false,
+  "controls": "injected_text",
+  "first_visit": {
+    "0": [
+      "mark_c",
+      "158"
+    ],
+    "1": [
+      "mark_b",
+      "405"
+    ],
+    "2": [
+      "mark_a",
+      "541"
+    ],
+    "3": [
+      "mark_b",
+      "646"
+    ]
+  },
+  "states": {
+    "unlocated": 60,
+    "wrong_segment": 4,
+    "seen": 9,
+    "confirmed": 33,
+    "approaching": 8,
+    "ambiguous": 1
+  },
+  "elapsed_pc_s": [
+    1.156,
+    18.61
+  ],
+  "actual_arrival_confirmed": false,
+  "movement_permission": false
+}

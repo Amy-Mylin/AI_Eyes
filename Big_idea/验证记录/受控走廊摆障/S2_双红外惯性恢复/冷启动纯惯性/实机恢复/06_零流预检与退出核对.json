@@ -1,0 +1,73 @@
+{
+  "local_start": "2026-12-15T22:10:09.474+08:00",
+  "local_end": "2026-12-15T22:10:10.349+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "preflight": {
+      "checks": {
+        "host": true,
+        "private": true,
+        "locks": true,
+        "original_sdk": true,
+        "executable": true,
+        "unused": true,
+        "camera_node": false
+      },
+      "target": {
+        "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+        "port": "2-1",
+        "bus": 2,
+        "address": 2,
+        "port_inode": 38258,
+        "node": "/dev/bus/usb/002/002",
+        "node_inode": 174,
+        "rdev": 48513,
+        "uid": 0,
+        "gid": 0,
+        "mode": 436
+      },
+      "error": null,
+      "static_ok": false,
+      "sdk_loaded": false,
+      "streams_started": 0
+    },
+    "before_path": "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/before.json",
+    "before_sha256": "16c2395df32842555670419030b6497a45e1f99e9b47d2374768a13541b3c60d",
+    "before_content": "{\n  \"checks\": {\n    \"host\": true,\n    \"private\": true,\n    \"locks\": true,\n    \"original_sdk\": true,\n    \"executable\": true,\n    \"unused\": true,\n    \"camera_node\": false\n  },\n  \"target\": {\n    \"boot\": \"52bb4736-c530-4dd8-aa7e-7c5b1e2a417b\",\n    \"port\": \"2-1\",\n    \"bus\": 2,\n    \"address\": 2,\n    \"port_inode\": 38258,\n    \"node\": \"/dev/bus/usb/002/002\",\n    \"node_inode\": 174,\n    \"rdev\": 48513,\n    \"uid\": 0,\n    \"gid\": 0,\n    \"mode\": 436\n  },\n  \"error\": null,\n  \"static_ok\": false,\n  \"sdk_loaded\": false,\n  \"streams_started\": 0,\n  \"checked_at\": \"2026-12-15T22:10:10.811+08:00\",\n  \"environment\": {\n    \"at\": \"2026-12-15T22:10:10.811+08:00\",\n    \"hostname\": \"ai-eyes\",\n    \"uid\": 2002,\n    \"boot\": \"52bb4736-c530-4dd8-aa7e-7c5b1e2a417b\",\n    \"model\": \"NVIDIA Jetson Orin NX Engineering Reference Developer Kit\",\n    \"arch\": \"aarch64\",\n    \"kernel\": \"6.8.12-1021-tegra\",\n    \"python\": \"3.12.3\",\n    \"usb\": {\n      \"idVendor\": \"8086\",\n      \"idProduct\": \"0b3a\",\n      \"serial\": \"047423052069\",\n      \"speed\": \"5000\",\n      \"busnum\": \"2\",\n      \"devnum\": \"2\",\n      \"dev\": \"189:129\",\n      \"product\": \"Intel(R) RealSense(TM) Depth Camera 435i\",\n      \"bcdDevice\": \"5113\",\n      \"port\": \"2-1\",\n      \"node\": \"/dev/bus/usb/002/002\",\n      \"uid\": 0,\n      \"gid\": 0,\n      \"mode\": \"0o664\",\n      \"port_inode\": 38258,\n      \"node_inode\": 174,\n      \"rdev\": 48513,\n      \"read\": true,\n      \"write\": false\n    },\n    \"service\": {\n      \"MainPID\": \"0\",\n      \"ActiveState\": \"inactive\"\n    },\n    \"locks\": [\n      {\n        \"path\": \"/home/mylin/Desktop/Eyes/corridor/fixed_foot/capture.lock\",\n        \"inode\": 14580218,\n        \"free\": true\n      },\n      {\n        \"path\": \"/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock\",\n        \"inode\": 139584,\n        \"free\": true\n      }\n    ],\n    \"free_bytes\": 60190277632,\n    \"fuser\": {\n      \"nodes\": [\n        \"/dev/bus/usb/002/002\",\n        \"/dev/video5\",\n        \"/dev/video3\",\n        \"/dev/video1\",\n        \"/dev/video4\",\n        \"/dev/video2\",\n        \"/dev/video0\",\n        \"/dev/hidraw0\"\n      ],\n      \"free\": true,\n      \"code\": 1\n    },\n    \"acl\": [\n      \"user::rw-\",\n      \"group::rw-\",\n      \"other::r--\"\n    ],\n    \"disk_state\": \"live\",\n    \"ext4_errors\": 0,\n    \"aer\": {\n      \"aer_dev_nonfatal\": 0,\n      \"aer_dev_correctable\": 0,\n      \"aer_dev_fatal\": 0\n    },\n    \"ntp\": \"yes\",\n    \"environment_ok\": true\n  },\n  \"binary_sha256\": \"152d06eeb3bec05a435f2a4514c528240c1633eb2df0ae4498e9c003ce82d01f\"\n}",
+    "groups": [
+      4,
+      24,
+      27,
+      29,
+      30,
+      44,
+      46,
+      100,
+      108,
+      111,
+      122,
+      983,
+      984,
+      993,
+      2002
+    ],
+    "matching_aarch64": true,
+    "other_private_processes": 0,
+    "final_nodes_free": true,
+    "final_locks": [
+      {
+        "path": "/home/mylin/Desktop/Eyes/corridor/fixed_foot/capture.lock",
+        "inode": 14580218,
+        "free": true
+      },
+      {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock",
+        "inode": 139584,
+        "free": true
+      }
+    ],
+    "ran_native_candidate": false,
+    "run_directory_present": false
+  },
+  "stderr": ""
+}

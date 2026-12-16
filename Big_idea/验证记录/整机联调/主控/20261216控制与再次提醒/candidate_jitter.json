@@ -1,0 +1,39 @@
+{
+  "version": "candidate",
+  "case": "jitter",
+  "zip_sha256": "789c4125a0c62e32b2b36cbffec97102e2c3ccf0a2ba6b09909f161269b7ae61",
+  "isolated": true,
+  "real_hardware": false,
+  "real_audio": false,
+  "real_app_js": true,
+  "chromium": true,
+  "start_requests": 1,
+  "keep_count": 131,
+  "injected_pause_at_s": 3.797,
+  "last_keep_s": 9.922,
+  "end": "ended",
+  "why": "limit",
+  "exit_code": 0,
+  "opens": 2,
+  "completed": 2,
+  "browser": {
+    "planned": 52,
+    "stopped": 0,
+    "contexts": 1,
+    "title": "本段播放已完成",
+    "summary": "本轮已接到 2 段"
+  },
+  "errors": [],
+  "archive": {
+    "browser_totals": {
+      "ok": 130,
+      "http": 0,
+      "timeout": 1,
+      "network": 0,
+      "response": 0
+    },
+    "largest_keep_gap_ms": 203,
+    "episode_count": 2,
+    "completed_count": 2
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "streams": {
+    "gyro": {
+      "samples": 1986,
+      "sensor_hz": 200.27989959401404,
+      "max_sensor_gap_ms": 5.049072265625,
+      "max_host_gap_ms": 15.162918,
+      "first_delay_ms": 91.519669,
+      "last_delay_ms": 9996.656759,
+      "tail_ms": 3.343241,
+      "domain": "Global Time",
+      "missing_frame_numbers": 0,
+      "norm": {
+        "finite": 1986,
+        "max": 0.015101909037349958,
+        "mean": 0.005206039954490902,
+        "min": 0.0,
+        "nonfinite": 0
+      }
+    },
+    "accel": {
+      "samples": 2526,
+      "sensor_hz": 252.88747473209744,
+      "max_sensor_gap_ms": 4.00146484375,
+      "max_host_gap_ms": 14.108485,
+      "first_delay_ms": 24.331768,
+      "last_delay_ms": 9996.148498,
+      "tail_ms": 3.851502,
+      "domain": "Global Time",
+      "missing_frame_numbers": 0,
+      "norm": {
+        "finite": 2526,
+        "max": 9.951435501529735,
+        "mean": 9.56864081160812,
+        "min": 7.849829576712828,
+        "nonfinite": 0
+      }
+    }
+  },
+  "overlap_ms": 9904.628829000001,
+  "raw_callbacks": 4515,
+  "classified": 4512,
+  "physical_stop_request_ms": 10004.99322,
+  "stop_return_ms": 10026.530655,
+  "close_return_ms": 10933.937092,
+  "native_exit_ms": 11828.972904,
+  "supervisor_exit_ms": 12519.624253,
+  "restored": {
+    "boot": true,
+    "usb": true,
+    "acl": true,
+    "locks": true,
+    "service": true,
+    "ext4_errors": true,
+    "aer": true,
+    "disk_state": true
+  },
+  "metadata_sha256": "a261999182b844d06845ee1e6860590e9b1e00c72bead902f61787b36a04eed1",
+  "result_sha256": "6d7ff0b123849ea9046c3fc032bafa02e60e97a8dddaa1015cd9fc9566bdd449"
+}

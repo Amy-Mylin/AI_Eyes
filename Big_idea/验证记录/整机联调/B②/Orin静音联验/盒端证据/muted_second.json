@@ -1,0 +1,38 @@
+{
+  "schema": "orin-fakesink-check.v1",
+  "mode": "muted_only",
+  "module_root": "/home/mylin/Desktop/A_Eyes_Online",
+  "cache_dir": "/home/mylin/Desktop/Eyes/online_realtime/models/local_voice",
+  "deps_dir": "/home/mylin/Desktop/Eyes/online_realtime/deps",
+  "modules": {
+    "gi": true,
+    "sherpa_onnx": true,
+    "aiohttp": true,
+    "cv2": true,
+    "numpy": true,
+    "scipy": true
+  },
+  "files": {
+    "conversation.py": true,
+    "media.py": true,
+    "voice_prompts.py": true,
+    "config.py": true,
+    "guidance_priority.py": true,
+    "local_speech.py": true,
+    "camera_source.py": true,
+    "front_surface.py": true,
+    "manifest.json": true,
+    "guidance_stop.pcm": true
+  },
+  "ready_to_try_import": true,
+  "audio_device_opened": false,
+  "camera_started": false,
+  "microphone_started": false,
+  "network_connected": false,
+  "credential_read": false,
+  "real_event_received": false,
+  "live_actionable": false,
+  "movement_permission": false,
+  "status": "real_components_failed_no_fallback",
+  "error": "RuntimeError: 静音检查禁止网络、服务与外部进程: subprocess.Popen"
+}

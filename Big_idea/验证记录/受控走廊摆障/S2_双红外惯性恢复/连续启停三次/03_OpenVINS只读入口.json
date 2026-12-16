@@ -1,0 +1,98 @@
+{
+  "local_start": "2026-12-15T22:39:12.800+08:00",
+  "local_end": "2026-12-15T22:39:13.280+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "identity": {
+      "at": "2026-12-15T22:39:14.133+08:00",
+      "hostname": "ai-eyes",
+      "uid": 2002,
+      "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+      "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+      "arch": "aarch64",
+      "kernel": "6.8.12-1021-tegra",
+      "python": "3.12.3"
+    },
+    "files": {
+      "/home/mylin/Desktop/A_Eyes_Online/motion/vio_replay": {
+        "bytes": 480096,
+        "sha256": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+        "executable": true
+      },
+      "/home/mylin/Desktop/A_Eyes_Online/motion/replay_arrivals.py": {
+        "bytes": 2757,
+        "sha256": "931b8ca006306150e139b573c9ae852b5645d9aad1be8181a7f049a6431f90fa",
+        "executable": false
+      },
+      "/home/mylin/Desktop/A_Eyes_Online/motion/prepare.py": {
+        "bytes": 9446,
+        "sha256": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+        "executable": false
+      },
+      "/home/mylin/Desktop/A_Eyes_Online/motion/device_config.py": {
+        "bytes": 5044,
+        "sha256": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+        "executable": false
+      },
+      "/home/mylin/Desktop/A_Eyes_Online/motion/live.py": {
+        "bytes": 11304,
+        "sha256": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e",
+        "executable": false
+      },
+      "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine/config/rs_d435i/estimator_config.yaml": null,
+      "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine/config/rs_d435i/kalibr_imu_chain.yaml": null
+    },
+    "archive": {
+      "A": {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/A_c5570f5f/raw",
+        "exists": true,
+        "present": {
+          "calibration.json": true,
+          "capture.json": true,
+          "cam0.csv": true,
+          "cam1.csv": true,
+          "gyro.csv": true,
+          "accel.csv": true,
+          "cam0": true,
+          "cam1": true
+        },
+        "manifest": {
+          "raw_sha256.json": "16f19e8a174cc4ad8f68dda2d5fb65f89818681b8281af4a1fd997db1ac5af69",
+          "raw/calibration.json": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e"
+        },
+        "existing_configs": [
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/A_c5570f5f/raw/live/config/estimator_config.yaml",
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/A_c5570f5f/raw/live/config/kalibr_imucam_chain.yaml",
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/A_c5570f5f/raw/live/config/kalibr_imu_chain.yaml"
+        ]
+      },
+      "B2": {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+        "exists": true,
+        "present": {
+          "calibration.json": true,
+          "capture.json": true,
+          "cam0.csv": true,
+          "cam1.csv": true,
+          "gyro.csv": true,
+          "accel.csv": true,
+          "cam0": true,
+          "cam1": true
+        },
+        "manifest": {
+          "raw_sha256.json": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+          "raw/calibration.json": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e"
+        },
+        "existing_configs": [
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw/live/config/estimator_config.yaml",
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw/live/config/kalibr_imucam_chain.yaml",
+          "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw/live/config/kalibr_imu_chain.yaml"
+        ]
+      }
+    },
+    "source": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine",
+    "run": false,
+    "engine_configs": []
+  },
+  "stderr": ""
+}

@@ -1,0 +1,3116 @@
+{
+  "queued": {
+    "3430": {
+      "seq": 3430,
+      "depthFrame": 3429,
+      "depthTimestampMs": 1794725159695.0576,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982070080477,
+      "emittedNs": 76982116657728,
+      "validUntilNs": 76982570080477,
+      "png_sha256": "5879ac018862d74c14fcc484cfaee37bf56f62ea4cd741c771225cff88e9640b",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 528,
+        "relative_near_pixels": 528,
+        "stable_relative_near_pixels": null,
+        "frames": 1,
+        "far_votes": 0,
+        "far_fraction": 0.7846508563899868,
+        "side_supported_rows": 0.9710144927536232
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "积累三组独立新观察",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3431": {
+      "seq": 3431,
+      "depthFrame": 3430,
+      "depthTimestampMs": 1794725159761.7727,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982133125642,
+      "emittedNs": 76982173264929,
+      "validUntilNs": 76982633125642,
+      "png_sha256": "992142c71d688e1b9270dc88d6f59308b37d5e2508ebecb6a94baa3d6f1c2d21",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 327,
+        "relative_near_pixels": 327,
+        "stable_relative_near_pixels": null,
+        "frames": 2,
+        "far_votes": 0,
+        "far_fraction": 0.7839262187088274,
+        "side_supported_rows": 0.9623188405797102
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "积累三组独立新观察",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3432": {
+      "seq": 3432,
+      "depthFrame": 3431,
+      "depthTimestampMs": 1794725159828.4878,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982205775558,
+      "emittedNs": 76982247825498,
+      "validUntilNs": 76982705775558,
+      "png_sha256": "9a8b12ab2ed57d56950914d48db4f537aad745c7fb4fe037dc7b24e15c90e834",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 489,
+        "relative_near_pixels": 489,
+        "stable_relative_near_pixels": 137,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7843214756258234,
+        "side_supported_rows": 0.9478260869565217
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3433": {
+      "seq": 3433,
+      "depthFrame": 3432,
+      "depthTimestampMs": 1794725159895.203,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982277263198,
+      "emittedNs": 76982324653915,
+      "validUntilNs": 76982777263198,
+      "png_sha256": "6a21997fb3d85cc486616172756163fcb9e4cfb2f2f80479e11148bf32d6ad5c",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 574,
+        "relative_near_pixels": 574,
+        "stable_relative_near_pixels": 137,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7636034255599473,
+        "side_supported_rows": 0.9420289855072463
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3434": {
+      "seq": 3434,
+      "depthFrame": 3433,
+      "depthTimestampMs": 1794725159961.918,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982341824059,
+      "emittedNs": 76982379448802,
+      "validUntilNs": 76982841824059,
+      "png_sha256": "59fe318e45e1adf0a7aaf7ff54f8a8daf6a3c1995c155965037979ecf39cba62",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1319,
+        "relative_near_pixels": 1319,
+        "stable_relative_near_pixels": 217,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7732872200263504,
+        "side_supported_rows": 0.9594202898550724
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3435": {
+      "seq": 3435,
+      "depthFrame": 3434,
+      "depthTimestampMs": 1794725160028.633,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982411261682,
+      "emittedNs": 76982448936827,
+      "validUntilNs": 76982911261682,
+      "png_sha256": "8bd683f688c2b73eff02be06998dbe37891140bdca8b3a59beaed3293453381c",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1011,
+        "relative_near_pixels": 1011,
+        "stable_relative_near_pixels": 316,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7669631093544137,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3436": {
+      "seq": 3436,
+      "depthFrame": 3435,
+      "depthTimestampMs": 1794725160095.3481,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982465746127,
+      "emittedNs": 76982500747012,
+      "validUntilNs": 76982965746127,
+      "png_sha256": "ec7ee030260c7a983d63a24e55cd20ef5e8eaeee075e3b2f61b1372b8b827cf2",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1112,
+        "relative_near_pixels": 1112,
+        "stable_relative_near_pixels": 342,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7534255599472991,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3437": {
+      "seq": 3437,
+      "depthFrame": 3436,
+      "depthTimestampMs": 1794725160162.0632,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982546994268,
+      "emittedNs": 76982595314870,
+      "validUntilNs": 76983046994268,
+      "png_sha256": "b76b6da999039939bb0b939b86ba89096ed633a48cab74af3ddfb4065adea67a",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1594,
+        "relative_near_pixels": 1594,
+        "stable_relative_near_pixels": 474,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7611001317523056,
+        "side_supported_rows": 0.9333333333333333
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3438": {
+      "seq": 3438,
+      "depthFrame": 3437,
+      "depthTimestampMs": 1794725160228.778,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982612111850,
+      "emittedNs": 76982658103515,
+      "validUntilNs": 76983112111850,
+      "png_sha256": "e6ff06eb3b41f13a454e2df12a607227cefd01a2276ca26ca007f3713c2ace50",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1611,
+        "relative_near_pixels": 1611,
+        "stable_relative_near_pixels": 784,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7325757575757575,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3439": {
+      "seq": 3439,
+      "depthFrame": 3438,
+      "depthTimestampMs": 1794725160295.4932,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982675314428,
+      "emittedNs": 76982728278793,
+      "validUntilNs": 76983175314428,
+      "png_sha256": "59fd51a2b6014af067bd6854983f26b48b9c7ffc39c25b38241f3470e730640b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1535,
+        "relative_near_pixels": 1535,
+        "stable_relative_near_pixels": 956,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7380434782608696,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 956,
+      "axisM": 1.1760000558570027,
+      "bbox": [
+        323,
+        320,
+        357,
+        395
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 1,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3440": {
+      "seq": 3440,
+      "depthFrame": 3439,
+      "depthTimestampMs": 1794725160362.2083,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982742791477,
+      "emittedNs": 76982779729511,
+      "validUntilNs": 76983242791477,
+      "png_sha256": "3e642548de82cc1473e47dd7204be6fcf0a2eee94811a54faf05bcc58937ca72",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1542,
+        "relative_near_pixels": 1542,
+        "stable_relative_near_pixels": 1084,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7427865612648221,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 687,
+      "axisM": 1.1560000549070537,
+      "bbox": [
+        335,
+        353,
+        361,
+        393
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 2,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3441": {
+      "seq": 3441,
+      "depthFrame": 3440,
+      "depthTimestampMs": 1794725160428.923,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982811777438,
+      "emittedNs": 76982857867889,
+      "validUntilNs": 76983311777438,
+      "png_sha256": "5269dbf5d001b7a5ee5627df29ba8b5aa2ab279d5daa6730e9382be06e19517b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1922,
+        "relative_near_pixels": 1922,
+        "stable_relative_near_pixels": 1193,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7393280632411067,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 705,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        335,
+        353,
+        362,
+        393
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 3,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3441",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982857,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3441,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982811,
+          "valid_until_mono_ms": 76983311,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-2",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982857,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 2,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983311,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null
+          }
+        }
+      ]
+    },
+    "3442": {
+      "seq": 3442,
+      "depthFrame": 3441,
+      "depthTimestampMs": 1794725160495.6382,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982874637764,
+      "emittedNs": 76982913759131,
+      "validUntilNs": 76983374637764,
+      "png_sha256": "68f906d402f4f1d867d51cddf5bba1f1feca3287cc2d6cd2ce464d10e349127b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2061,
+        "relative_near_pixels": 2061,
+        "stable_relative_near_pixels": 1361,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7411396574440052,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 799,
+      "axisM": 1.1540000548120588,
+      "bbox": [
+        334,
+        353,
+        362,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 4,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3442",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982913,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3442,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982874,
+          "valid_until_mono_ms": 76983374,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 3,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983374,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3443": {
+      "seq": 3443,
+      "depthFrame": 3442,
+      "depthTimestampMs": 1794725160562.353,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982946382148,
+      "emittedNs": 76982984558813,
+      "validUntilNs": 76983446382148,
+      "png_sha256": "e1a29c8ad0c209b39db47a1332210487e65347ed4e0a5561d0176f2e9de7d36c",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1956,
+        "relative_near_pixels": 1956,
+        "stable_relative_near_pixels": 1445,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7283267457180501,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 1443,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        320,
+        315,
+        360,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 5,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3443",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982984,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3443,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982946,
+          "valid_until_mono_ms": 76983446,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-4",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982984,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 4,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983446,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3444": {
+      "seq": 3444,
+      "depthFrame": 3443,
+      "depthTimestampMs": 1794725160629.068,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983000608474,
+      "emittedNs": 76983039505225,
+      "validUntilNs": 76983500608474,
+      "png_sha256": "b59d239e44ce696dae3621a82f3e2c248860629a250482fe96c00446c24d71d0",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1576,
+        "relative_near_pixels": 1576,
+        "stable_relative_near_pixels": 1253,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7272397891963109,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 712,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        332,
+        355,
+        360,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 6,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3444",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983039,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3444,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983000,
+          "valid_until_mono_ms": 76983500,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-5",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983039,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 5,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983500,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3445": {
+      "seq": 3445,
+      "depthFrame": 3444,
+      "depthTimestampMs": 1794725160695.783,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983071738726,
+      "emittedNs": 76983120134819,
+      "validUntilNs": 76983571738726,
+      "png_sha256": "46e89b78b6315dce06a10d7bd16c0da6f69014fdce90059d493e696604bd0f9c",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2137,
+        "relative_near_pixels": 2137,
+        "stable_relative_near_pixels": 1173,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7268115942028985,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 746,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        333,
+        355,
+        360,
+        394
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 7,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3445",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983120,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3445,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983071,
+          "valid_until_mono_ms": 76983571,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-6",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983120,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 6,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983571,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3446": {
+      "seq": 3446,
+      "depthFrame": 3445,
+      "depthTimestampMs": 1794725160762.4985,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983137588844,
+      "emittedNs": 76983204309645,
+      "validUntilNs": 76983637588844,
+      "png_sha256": "1c148dcc23b44604b8408c93529f47116316727fa7933b21ce755da010db2c1b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1840,
+        "relative_near_pixels": 1840,
+        "stable_relative_near_pixels": 1152,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7302042160737813,
+        "side_supported_rows": 0.9536231884057971
+      },
+      "area": 802,
+      "axisM": 1.152000054717064,
+      "bbox": [
+        334,
+        355,
+        362,
+        397
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 8,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3446",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983204,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3446,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983137,
+          "valid_until_mono_ms": 76983637,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-7",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983204,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 7,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983637,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3447": {
+      "seq": 3447,
+      "depthFrame": 3446,
+      "depthTimestampMs": 1794725160829.2139,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983225080286,
+      "emittedNs": 76983266507646,
+      "validUntilNs": 76983725080286,
+      "png_sha256": "37dcaf68cac5c5edfc7291c3a5133c4abf40e2434f5c1d19e1d11b98b44b5f3d",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2957,
+        "relative_near_pixels": 2957,
+        "stable_relative_near_pixels": 1313,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7285902503293807,
+        "side_supported_rows": 0.9101449275362319
+      },
+      "area": 1313,
+      "axisM": 1.139000054099597,
+      "bbox": [
+        316,
+        325,
+        365,
+        400
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 9,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3447",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983266,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3447,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983225,
+          "valid_until_mono_ms": 76983725,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-8",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983266,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 8,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983725,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3448": {
+      "seq": 3448,
+      "depthFrame": 3447,
+      "depthTimestampMs": 1794725160895.9294,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983267430940,
+      "emittedNs": 76983303052740,
+      "validUntilNs": 76983767430940,
+      "png_sha256": "30e220e0edea9f91c8d5103ba44ded678427b49e99f99602aaf75d28f1b8fb41",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 2046,
+        "relative_near_pixels": 2046,
+        "stable_relative_near_pixels": 733,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7355401844532279,
+        "side_supported_rows": 0.9159420289855073
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-9",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-9",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983303,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "risk_withdrawn"
+          },
+          "deadline_mono_ms": 76984303
+        }
+      ]
+    },
+    "3449": {
+      "seq": 3449,
+      "depthFrame": 3448,
+      "depthTimestampMs": 1794725160962.645,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983332719151,
+      "emittedNs": 76983369086767,
+      "validUntilNs": 76983832719151,
+      "png_sha256": "62a5983761aaf05fa492b46548336d9b61b286d089340700dd6164fe1ec49422",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2992,
+        "relative_near_pixels": 2992,
+        "stable_relative_near_pixels": 1571,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7336297760210804,
+        "side_supported_rows": 0.9159420289855073
+      },
+      "area": 913,
+      "axisM": 1.1470000544795766,
+      "bbox": [
+        318,
+        371,
+        355,
+        410
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 1,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3450": {
+      "seq": 3450,
+      "depthFrame": 3449,
+      "depthTimestampMs": 1794725161029.3606,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983399165992,
+      "emittedNs": 76983445625927,
+      "validUntilNs": 76983899165992,
+      "png_sha256": "cadedfbf2ba69767f3386825ed33436d13d9a9ebbd7610eecd51a12247c693d3",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3188,
+        "relative_near_pixels": 3188,
+        "stable_relative_near_pixels": 1728,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7314888010540185,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 1036,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        316,
+        371,
+        355,
+        411
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 2,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3451": {
+      "seq": 3451,
+      "depthFrame": 3450,
+      "depthTimestampMs": 1794725161096.076,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983477764545,
+      "emittedNs": 76983536897650,
+      "validUntilNs": 76983977764545,
+      "png_sha256": "e55f093c233912cb3f045e5dfdc0b96d819763bb79a544c4c996bea57c4530f8",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2739,
+        "relative_near_pixels": 2739,
+        "stable_relative_near_pixels": 1934,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7382081686429512,
+        "side_supported_rows": 0.927536231884058
+      },
+      "area": 1926,
+      "axisM": 1.152000054717064,
+      "bbox": [
+        296,
+        336,
+        368,
+        414
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 3,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451:frame3451",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983536,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "sequence": 3451,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983477,
+          "valid_until_mono_ms": 76983977,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-10",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983536,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-10",
+            "sequence": 10,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76983977,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null
+          }
+        }
+      ]
+    },
+    "3452": {
+      "seq": 3452,
+      "depthFrame": 3451,
+      "depthTimestampMs": 1794725161162.7915,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983538244348,
+      "emittedNs": 76983588884672,
+      "validUntilNs": 76984038244348,
+      "png_sha256": "35708f7aede7e64d1a1cf974df47dea976bb70c4b988b3e47b0dda53bc433eb2",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3342,
+        "relative_near_pixels": 3342,
+        "stable_relative_near_pixels": 2041,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7302371541501976,
+        "side_supported_rows": 0.9217391304347826
+      },
+      "area": 2031,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        296,
+        335,
+        368,
+        416
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 4,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451:frame3452",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983588,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "sequence": 3452,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983538,
+          "valid_until_mono_ms": 76984038,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-11",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983588,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-10",
+            "sequence": 11,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76984038,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3453": {
+      "seq": 3453,
+      "depthFrame": 3452,
+      "depthTimestampMs": 1794725161229.507,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983603060001,
+      "emittedNs": 76983663614655,
+      "validUntilNs": 76984103060001,
+      "png_sha256": "7921331f2e355fd3d7c38efb7f2eee9dc128ccd7a39304d5421f40b42c1291a7",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3258,
+        "relative_near_pixels": 3258,
+        "stable_relative_near_pixels": 2257,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7194664031620553,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 2248,
+      "axisM": 1.1560000549070537,
+      "bbox": [
+        289,
+        335,
+        368,
+        416
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 5,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451:frame3453",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983663,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "sequence": 3453,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983603,
+          "valid_until_mono_ms": 76984103,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-12",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983663,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-10",
+            "sequence": 12,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76984103,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3454": {
+      "seq": 3454,
+      "depthFrame": 3453,
+      "depthTimestampMs": 1794725161296.2224,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983680338001,
+      "emittedNs": 76983725036888,
+      "validUntilNs": 76984180338001,
+      "png_sha256": "95a7cc15d0965bcc281ab971a6442573088b6beda7da3f412b72c9ee3abef4a6",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3322,
+        "relative_near_pixels": 3322,
+        "stable_relative_near_pixels": 2484,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7181159420289855,
+        "side_supported_rows": 0.9478260869565217
+      },
+      "area": 2482,
+      "axisM": 1.1540000548120588,
+      "bbox": [
+        291,
+        333,
+        368,
+        412
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 6,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451:frame3454",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983725,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "sequence": 3454,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983680,
+          "valid_until_mono_ms": 76984180,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-13",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983725,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-10",
+            "sequence": 13,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76984180,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3455": {
+      "seq": 3455,
+      "depthFrame": 3454,
+      "depthTimestampMs": 1794725161362.938,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983741808011,
+      "emittedNs": 76983784540373,
+      "validUntilNs": 76984241808011,
+      "png_sha256": "30ae52f81bd1319f28ac9cc54e6cdb3cfeb28bbfea7f840eabbed51d6a90d5eb",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3618,
+        "relative_near_pixels": 3618,
+        "stable_relative_near_pixels": 2416,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7205204216073782,
+        "side_supported_rows": 0.9101449275362319
+      },
+      "area": 2412,
+      "axisM": 1.1490000545745715,
+      "bbox": [
+        290,
+        333,
+        368,
+        411
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 7,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451:frame3455",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983784,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "sequence": 3455,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983741,
+          "valid_until_mono_ms": 76984241,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-14",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983784,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-10",
+            "sequence": 14,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76984241,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    }
+  },
+  "started": {
+    "3430": {
+      "seq": 3430,
+      "depthFrame": 3429,
+      "depthTimestampMs": 1794725159695.0576,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982070080477,
+      "emittedNs": 76982116657728,
+      "validUntilNs": 76982570080477,
+      "png_sha256": "5879ac018862d74c14fcc484cfaee37bf56f62ea4cd741c771225cff88e9640b",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 528,
+        "relative_near_pixels": 528,
+        "stable_relative_near_pixels": null,
+        "frames": 1,
+        "far_votes": 0,
+        "far_fraction": 0.7846508563899868,
+        "side_supported_rows": 0.9710144927536232
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "积累三组独立新观察",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3431": {
+      "seq": 3431,
+      "depthFrame": 3430,
+      "depthTimestampMs": 1794725159761.7727,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982133125642,
+      "emittedNs": 76982173264929,
+      "validUntilNs": 76982633125642,
+      "png_sha256": "992142c71d688e1b9270dc88d6f59308b37d5e2508ebecb6a94baa3d6f1c2d21",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 327,
+        "relative_near_pixels": 327,
+        "stable_relative_near_pixels": null,
+        "frames": 2,
+        "far_votes": 0,
+        "far_fraction": 0.7839262187088274,
+        "side_supported_rows": 0.9623188405797102
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "积累三组独立新观察",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3432": {
+      "seq": 3432,
+      "depthFrame": 3431,
+      "depthTimestampMs": 1794725159828.4878,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982205775558,
+      "emittedNs": 76982247825498,
+      "validUntilNs": 76982705775558,
+      "png_sha256": "9a8b12ab2ed57d56950914d48db4f537aad745c7fb4fe037dc7b24e15c90e834",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 489,
+        "relative_near_pixels": 489,
+        "stable_relative_near_pixels": 137,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7843214756258234,
+        "side_supported_rows": 0.9478260869565217
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3433": {
+      "seq": 3433,
+      "depthFrame": 3432,
+      "depthTimestampMs": 1794725159895.203,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982277263198,
+      "emittedNs": 76982324653915,
+      "validUntilNs": 76982777263198,
+      "png_sha256": "6a21997fb3d85cc486616172756163fcb9e4cfb2f2f80479e11148bf32d6ad5c",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 574,
+        "relative_near_pixels": 574,
+        "stable_relative_near_pixels": 137,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7636034255599473,
+        "side_supported_rows": 0.9420289855072463
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3434": {
+      "seq": 3434,
+      "depthFrame": 3433,
+      "depthTimestampMs": 1794725159961.918,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982341824059,
+      "emittedNs": 76982379448802,
+      "validUntilNs": 76982841824059,
+      "png_sha256": "59fe318e45e1adf0a7aaf7ff54f8a8daf6a3c1995c155965037979ecf39cba62",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1319,
+        "relative_near_pixels": 1319,
+        "stable_relative_near_pixels": 217,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7732872200263504,
+        "side_supported_rows": 0.9594202898550724
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3435": {
+      "seq": 3435,
+      "depthFrame": 3434,
+      "depthTimestampMs": 1794725160028.633,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982411261682,
+      "emittedNs": 76982448936827,
+      "validUntilNs": 76982911261682,
+      "png_sha256": "8bd683f688c2b73eff02be06998dbe37891140bdca8b3a59beaed3293453381c",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1011,
+        "relative_near_pixels": 1011,
+        "stable_relative_near_pixels": 316,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7669631093544137,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3436": {
+      "seq": 3436,
+      "depthFrame": 3435,
+      "depthTimestampMs": 1794725160095.3481,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982465746127,
+      "emittedNs": 76982500747012,
+      "validUntilNs": 76982965746127,
+      "png_sha256": "ec7ee030260c7a983d63a24e55cd20ef5e8eaeee075e3b2f61b1372b8b827cf2",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1112,
+        "relative_near_pixels": 1112,
+        "stable_relative_near_pixels": 342,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7534255599472991,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3437": {
+      "seq": 3437,
+      "depthFrame": 3436,
+      "depthTimestampMs": 1794725160162.0632,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982546994268,
+      "emittedNs": 76982595314870,
+      "validUntilNs": 76983046994268,
+      "png_sha256": "b76b6da999039939bb0b939b86ba89096ed633a48cab74af3ddfb4065adea67a",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1594,
+        "relative_near_pixels": 1594,
+        "stable_relative_near_pixels": 474,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7611001317523056,
+        "side_supported_rows": 0.9333333333333333
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3438": {
+      "seq": 3438,
+      "depthFrame": 3437,
+      "depthTimestampMs": 1794725160228.778,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982612111850,
+      "emittedNs": 76982658103515,
+      "validUntilNs": 76983112111850,
+      "png_sha256": "e6ff06eb3b41f13a454e2df12a607227cefd01a2276ca26ca007f3713c2ace50",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 1611,
+        "relative_near_pixels": 1611,
+        "stable_relative_near_pixels": 784,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7325757575757575,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3439": {
+      "seq": 3439,
+      "depthFrame": 3438,
+      "depthTimestampMs": 1794725160295.4932,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982675314428,
+      "emittedNs": 76982728278793,
+      "validUntilNs": 76983175314428,
+      "png_sha256": "59fd51a2b6014af067bd6854983f26b48b9c7ffc39c25b38241f3470e730640b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1535,
+        "relative_near_pixels": 1535,
+        "stable_relative_near_pixels": 956,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7380434782608696,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 956,
+      "axisM": 1.1760000558570027,
+      "bbox": [
+        323,
+        320,
+        357,
+        395
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 1,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3440": {
+      "seq": 3440,
+      "depthFrame": 3439,
+      "depthTimestampMs": 1794725160362.2083,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982742791477,
+      "emittedNs": 76982779729511,
+      "validUntilNs": 76983242791477,
+      "png_sha256": "3e642548de82cc1473e47dd7204be6fcf0a2eee94811a54faf05bcc58937ca72",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1542,
+        "relative_near_pixels": 1542,
+        "stable_relative_near_pixels": 1084,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7427865612648221,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 687,
+      "axisM": 1.1560000549070537,
+      "bbox": [
+        335,
+        353,
+        361,
+        393
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 2,
+      "dispatch": false,
+      "tailOnly": false,
+      "scene": null,
+      "outputs": []
+    },
+    "3441": {
+      "seq": 3441,
+      "depthFrame": 3440,
+      "depthTimestampMs": 1794725160428.923,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982811777438,
+      "emittedNs": 76982857867889,
+      "validUntilNs": 76983311777438,
+      "png_sha256": "5269dbf5d001b7a5ee5627df29ba8b5aa2ab279d5daa6730e9382be06e19517b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1922,
+        "relative_near_pixels": 1922,
+        "stable_relative_near_pixels": 1193,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7393280632411067,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 705,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        335,
+        353,
+        362,
+        393
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 3,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3441",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982857,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3441,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982811,
+          "valid_until_mono_ms": 76983311,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-2",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982857,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 2,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983311,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null
+          }
+        }
+      ]
+    },
+    "3442": {
+      "seq": 3442,
+      "depthFrame": 3441,
+      "depthTimestampMs": 1794725160495.6382,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982874637764,
+      "emittedNs": 76982913759131,
+      "validUntilNs": 76983374637764,
+      "png_sha256": "68f906d402f4f1d867d51cddf5bba1f1feca3287cc2d6cd2ce464d10e349127b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2061,
+        "relative_near_pixels": 2061,
+        "stable_relative_near_pixels": 1361,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7411396574440052,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 799,
+      "axisM": 1.1540000548120588,
+      "bbox": [
+        334,
+        353,
+        362,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 4,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3442",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982913,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3442,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982874,
+          "valid_until_mono_ms": 76983374,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 3,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983374,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3443": {
+      "seq": 3443,
+      "depthFrame": 3442,
+      "depthTimestampMs": 1794725160562.353,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76982946382148,
+      "emittedNs": 76982984558813,
+      "validUntilNs": 76983446382148,
+      "png_sha256": "e1a29c8ad0c209b39db47a1332210487e65347ed4e0a5561d0176f2e9de7d36c",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1956,
+        "relative_near_pixels": 1956,
+        "stable_relative_near_pixels": 1445,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7283267457180501,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 1443,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        320,
+        315,
+        360,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 5,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3443",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76982984,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3443,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76982946,
+          "valid_until_mono_ms": 76983446,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-4",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982984,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 4,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983446,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3444": {
+      "seq": 3444,
+      "depthFrame": 3443,
+      "depthTimestampMs": 1794725160629.068,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983000608474,
+      "emittedNs": 76983039505225,
+      "validUntilNs": 76983500608474,
+      "png_sha256": "b59d239e44ce696dae3621a82f3e2c248860629a250482fe96c00446c24d71d0",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1576,
+        "relative_near_pixels": 1576,
+        "stable_relative_near_pixels": 1253,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7272397891963109,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 712,
+      "axisM": 1.1600000550970435,
+      "bbox": [
+        332,
+        355,
+        360,
+        392
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 6,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3444",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983039,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3444,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983000,
+          "valid_until_mono_ms": 76983500,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-5",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983039,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 5,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983500,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3445": {
+      "seq": 3445,
+      "depthFrame": 3444,
+      "depthTimestampMs": 1794725160695.783,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983071738726,
+      "emittedNs": 76983120134819,
+      "validUntilNs": 76983571738726,
+      "png_sha256": "46e89b78b6315dce06a10d7bd16c0da6f69014fdce90059d493e696604bd0f9c",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2137,
+        "relative_near_pixels": 2137,
+        "stable_relative_near_pixels": 1173,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7268115942028985,
+        "side_supported_rows": 0.9391304347826087
+      },
+      "area": 746,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        333,
+        355,
+        360,
+        394
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 7,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3445",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983120,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3445,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983071,
+          "valid_until_mono_ms": 76983571,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-6",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983120,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 6,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983571,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3446": {
+      "seq": 3446,
+      "depthFrame": 3445,
+      "depthTimestampMs": 1794725160762.4985,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983137588844,
+      "emittedNs": 76983204309645,
+      "validUntilNs": 76983637588844,
+      "png_sha256": "1c148dcc23b44604b8408c93529f47116316727fa7933b21ce755da010db2c1b",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 1840,
+        "relative_near_pixels": 1840,
+        "stable_relative_near_pixels": 1152,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7302042160737813,
+        "side_supported_rows": 0.9536231884057971
+      },
+      "area": 802,
+      "axisM": 1.152000054717064,
+      "bbox": [
+        334,
+        355,
+        362,
+        397
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 8,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3446",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983204,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3446,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983137,
+          "valid_until_mono_ms": 76983637,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-7",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983204,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 7,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983637,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3447": {
+      "seq": 3447,
+      "depthFrame": 3446,
+      "depthTimestampMs": 1794725160829.2139,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983225080286,
+      "emittedNs": 76983266507646,
+      "validUntilNs": 76983725080286,
+      "png_sha256": "37dcaf68cac5c5edfc7291c3a5133c4abf40e2434f5c1d19e1d11b98b44b5f3d",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2957,
+        "relative_near_pixels": 2957,
+        "stable_relative_near_pixels": 1313,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7285902503293807,
+        "side_supported_rows": 0.9101449275362319
+      },
+      "area": 1313,
+      "axisM": 1.139000054099597,
+      "bbox": [
+        316,
+        325,
+        365,
+        400
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 9,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3447",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983266,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3447,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983225,
+          "valid_until_mono_ms": 76983725,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-8",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983266,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 8,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983725,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3448": {
+      "seq": 3448,
+      "depthFrame": 3447,
+      "depthTimestampMs": 1794725160895.9294,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983267430940,
+      "emittedNs": 76983303052740,
+      "validUntilNs": 76983767430940,
+      "png_sha256": "30e220e0edea9f91c8d5103ba44ded678427b49e99f99602aaf75d28f1b8fb41",
+      "status": "unknown",
+      "recordedStatus": "unknown",
+      "geometry": {
+        "central_near_pixels": 2046,
+        "relative_near_pixels": 2046,
+        "stable_relative_near_pixels": 733,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7355401844532279,
+        "side_supported_rows": 0.9159420289855073
+      },
+      "area": 0,
+      "axisM": null,
+      "bbox": null,
+      "reason": "中央近物证据或远背景反证不足",
+      "blockedRun": 0,
+      "dispatch": false,
+      "tailOnly": true,
+      "scene": null,
+      "outputs": []
+    },
+    "3449": {
+      "seq": 3449,
+      "depthFrame": 3448,
+      "depthTimestampMs": 1794725160962.645,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983332719151,
+      "emittedNs": 76983369086767,
+      "validUntilNs": 76983832719151,
+      "png_sha256": "62a5983761aaf05fa492b46548336d9b61b286d089340700dd6164fe1ec49422",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2992,
+        "relative_near_pixels": 2992,
+        "stable_relative_near_pixels": 1571,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7336297760210804,
+        "side_supported_rows": 0.9159420289855073
+      },
+      "area": 913,
+      "axisM": 1.1470000544795766,
+      "bbox": [
+        318,
+        371,
+        355,
+        410
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 1,
+      "dispatch": false,
+      "tailOnly": true,
+      "scene": null,
+      "outputs": []
+    },
+    "3450": {
+      "seq": 3450,
+      "depthFrame": 3449,
+      "depthTimestampMs": 1794725161029.3606,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983399165992,
+      "emittedNs": 76983445625927,
+      "validUntilNs": 76983899165992,
+      "png_sha256": "cadedfbf2ba69767f3386825ed33436d13d9a9ebbd7610eecd51a12247c693d3",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3188,
+        "relative_near_pixels": 3188,
+        "stable_relative_near_pixels": 1728,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7314888010540185,
+        "side_supported_rows": 0.936231884057971
+      },
+      "area": 1036,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        316,
+        371,
+        355,
+        411
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 2,
+      "dispatch": false,
+      "tailOnly": true,
+      "scene": null,
+      "outputs": []
+    },
+    "3451": {
+      "seq": 3451,
+      "depthFrame": 3450,
+      "depthTimestampMs": 1794725161096.076,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983477764545,
+      "emittedNs": 76983536897650,
+      "validUntilNs": 76983977764545,
+      "png_sha256": "e55f093c233912cb3f045e5dfdc0b96d819763bb79a544c4c996bea57c4530f8",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 2739,
+        "relative_near_pixels": 2739,
+        "stable_relative_near_pixels": 1934,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7382081686429512,
+        "side_supported_rows": 0.927536231884058
+      },
+      "area": 1926,
+      "axisM": 1.152000054717064,
+      "bbox": [
+        296,
+        336,
+        368,
+        414
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 3,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3451",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983536,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3451,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983477,
+          "valid_until_mono_ms": 76983977,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-9",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983536,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 9,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983977,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3452": {
+      "seq": 3452,
+      "depthFrame": 3451,
+      "depthTimestampMs": 1794725161162.7915,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983538244348,
+      "emittedNs": 76983588884672,
+      "validUntilNs": 76984038244348,
+      "png_sha256": "35708f7aede7e64d1a1cf974df47dea976bb70c4b988b3e47b0dda53bc433eb2",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3342,
+        "relative_near_pixels": 3342,
+        "stable_relative_near_pixels": 2041,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7302371541501976,
+        "side_supported_rows": 0.9217391304347826
+      },
+      "area": 2031,
+      "axisM": 1.1430000542895868,
+      "bbox": [
+        296,
+        335,
+        368,
+        416
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 4,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3452",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983588,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3452,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983538,
+          "valid_until_mono_ms": 76984038,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-10",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983588,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 10,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76984038,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3453": {
+      "seq": 3453,
+      "depthFrame": 3452,
+      "depthTimestampMs": 1794725161229.507,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983603060001,
+      "emittedNs": 76983663614655,
+      "validUntilNs": 76984103060001,
+      "png_sha256": "7921331f2e355fd3d7c38efb7f2eee9dc128ccd7a39304d5421f40b42c1291a7",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3258,
+        "relative_near_pixels": 3258,
+        "stable_relative_near_pixels": 2257,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7194664031620553,
+        "side_supported_rows": 0.9246376811594202
+      },
+      "area": 2248,
+      "axisM": 1.1560000549070537,
+      "bbox": [
+        289,
+        335,
+        368,
+        416
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 5,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3453",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983663,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3453,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983603,
+          "valid_until_mono_ms": 76984103,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-11",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983663,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 11,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76984103,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3454": {
+      "seq": 3454,
+      "depthFrame": 3453,
+      "depthTimestampMs": 1794725161296.2224,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983680338001,
+      "emittedNs": 76983725036888,
+      "validUntilNs": 76984180338001,
+      "png_sha256": "95a7cc15d0965bcc281ab971a6442573088b6beda7da3f412b72c9ee3abef4a6",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3322,
+        "relative_near_pixels": 3322,
+        "stable_relative_near_pixels": 2484,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7181159420289855,
+        "side_supported_rows": 0.9478260869565217
+      },
+      "area": 2482,
+      "axisM": 1.1540000548120588,
+      "bbox": [
+        291,
+        333,
+        368,
+        412
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 6,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3454",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983725,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3454,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983680,
+          "valid_until_mono_ms": 76984180,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-12",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983725,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 12,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76984180,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    },
+    "3455": {
+      "seq": 3455,
+      "depthFrame": 3454,
+      "depthTimestampMs": 1794725161362.938,
+      "depthClock": "timestamp_domain.global_time",
+      "observedNs": 76983741808011,
+      "emittedNs": 76983784540373,
+      "validUntilNs": 76984241808011,
+      "png_sha256": "30ae52f81bd1319f28ac9cc54e6cdb3cfeb28bbfea7f840eabbed51d6a90d5eb",
+      "status": "blocked",
+      "recordedStatus": "blocked",
+      "geometry": {
+        "central_near_pixels": 3618,
+        "relative_near_pixels": 3618,
+        "stable_relative_near_pixels": 2416,
+        "frames": 3,
+        "far_votes": 0,
+        "far_fraction": 0.7205204216073782,
+        "side_supported_rows": 0.9101449275362319
+      },
+      "area": 2412,
+      "axisM": 1.1490000545745715,
+      "bbox": [
+        290,
+        333,
+        368,
+        411
+      ],
+      "reason": "连续三组中央近表面均比左右同排有效参照更近",
+      "blockedRun": 7,
+      "dispatch": true,
+      "tailOnly": false,
+      "scene": {
+        "schema_version": "interaction.v0.1",
+        "type": "scene.result",
+        "status": "ok",
+        "message_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441:frame3455",
+        "request_id": null,
+        "reply_to": null,
+        "session_id": "classroom_live_20261115T064209Z_62d5",
+        "producer": {
+          "role": "test_fixture",
+          "instance_id": "c1-source"
+        },
+        "clock_id": "c1-archive-62d5-monotonic",
+        "timestamp_mono_ms": 76983784,
+        "evidence_mode": "synthetic",
+        "data": {
+          "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "sequence": 3455,
+          "risk_segment_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+          "source_epoch": 1,
+          "observed_mono_ms": 76983741,
+          "valid_until_mono_ms": 76984241,
+          "coordinate_frame": "camera_relative",
+          "navigation": {
+            "decision": "stop",
+            "movement_permission": false,
+            "speech_fact": "停下。"
+          }
+        }
+      },
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-13",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983784,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 13,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76984241,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ]
+    }
+  }
+}

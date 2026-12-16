@@ -1,0 +1,50 @@
+{
+  "test_only": true,
+  "cases": {
+    "pass": {
+      "passed": true,
+      "paired": true,
+      "full_window": true
+    },
+    "short": {
+      "passed": false,
+      "paired": false,
+      "full_window": false
+    },
+    "missing_ir": {
+      "passed": false,
+      "paired": false,
+      "full_window": false
+    },
+    "gap": {
+      "passed": false,
+      "paired": true,
+      "full_window": false
+    },
+    "bad_pair": {
+      "passed": false,
+      "paired": false,
+      "full_window": false
+    },
+    "domain": {
+      "passed": false,
+      "paired": true,
+      "full_window": false
+    },
+    "restore_failure": {
+      "passed": false,
+      "paired": true,
+      "full_window": true
+    }
+  },
+  "window_cpp": true,
+  "identity_rejections": 3,
+  "source": {
+    "four.cpp": "a6b18e196b4dbed964003e36e001a7e588ddda8b6788d96048e094aca56030f7",
+    "window.hpp": "f999a27df8b0115a600660b0bf08462d4f1eed144166e0aa13086783960879c4",
+    "protected_four.py": "49e4551c7e99adf3356502955a957b2016d6f8bf9bfccad2e21fe01748eceaf3",
+    "stream_eval.py": "fbc4437422483f4c5ba2ce4ea310644c9ce8759414b9bee0b0bccfeb71cf61b2",
+    "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+    "check_local.py": "3a025f9995553fd54bd0e59d1cbe1004a0236a70d2e633c09c290147532d9bca"
+  }
+}

@@ -1,0 +1,1322 @@
+{
+  "backend": "Windows Clang, two simulated SDK translation units and one separate shared counter DLL",
+  "full_sdk": false,
+  "real_usb": false,
+  "arm_build": false,
+  "fixture_hashes": {
+    "s2counts.dll": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+    "boolean.dll": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+    "void.dll": "0a46d261d06377ffb122015e3dcf27ad15bebd225437c7f44ed626990b8d147a",
+    "hid.cpp": "0ad078b107211736fe4fb1f58fc749af5a94ee7295314a2d3d57d75b4fd0ad83",
+    "request.cpp": "94ee99ab28f1113bdb682d0cb57ced648c3465d8dea6735701d60aa45442885e"
+  },
+  "commands": [
+    [
+      "-shared",
+      "E:\\AI_Eyes\\A_Eyes_Online\\联网链路测试\\受控走廊\\S2固定足位\\双红外惯性恢复\\底层计数\\上盒准备\\counts.cpp",
+      "-o",
+      "s2counts.dll",
+      "-Wl,--out-implib,libs2counts.dll.a"
+    ],
+    [
+      "-c",
+      "request.cpp",
+      "-o",
+      "request.o"
+    ],
+    [
+      "-c",
+      "hid.cpp",
+      "-o",
+      "boolean.o",
+      "-DS2_QUEUE_BOOL"
+    ],
+    [
+      "-shared",
+      "request.o",
+      "boolean.o",
+      "-L.",
+      "-ls2counts",
+      "-o",
+      "boolean.dll"
+    ],
+    [
+      "-c",
+      "hid.cpp",
+      "-o",
+      "void.o"
+    ],
+    [
+      "-shared",
+      "request.o",
+      "void.o",
+      "-L.",
+      "-ls2counts",
+      "-o",
+      "void.dll"
+    ]
+  ],
+  "cases": [
+    {
+      "key": "power",
+      "variant": "boolean",
+      "code": "power",
+      "next_step": "核对两路 D0 特性请求和返回码，暂不判断硬件损坏。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_error": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "not_submitted",
+      "variant": "boolean",
+      "code": "not_submitted",
+      "next_step": "核对惯性启动是否到达首次中断请求提交点。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {},
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "submit_failed",
+      "variant": "boolean",
+      "code": "submit_failed",
+      "next_step": "核对中断请求提交返回码与接口占用。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_error": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "filtered",
+      "variant": "boolean",
+      "code": "no_return",
+      "next_step": "核对目标端点、提交到停止的等待时间和设备状态。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "no_return",
+      "variant": "boolean",
+      "code": "no_return",
+      "next_step": "核对目标端点、提交到停止的等待时间和设备状态。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "tail_only",
+      "variant": "boolean",
+      "code": "no_return",
+      "next_step": "核对目标端点、提交到停止的等待时间和设备状态。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "before_only",
+      "variant": "boolean",
+      "code": "no_return",
+      "next_step": "核对目标端点、提交到停止的等待时间和设备状态。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2,
+          "usb_return": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "cancel_only",
+      "variant": "boolean",
+      "code": "cancel_only",
+      "next_step": "只收到取消通知，查取消时刻与请求寿命。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "usb_return": 1,
+          "usb_cancelled": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "no_data",
+      "variant": "boolean",
+      "code": "no_data",
+      "next_step": "按返回状态区分空包、超时、暂停、设备离线和其他错误。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "usb_return": 5,
+          "usb_timeout": 1,
+          "usb_stall": 1,
+          "usb_no_device": 1,
+          "usb_error": 1,
+          "usb_empty": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "length",
+      "variant": "boolean",
+      "code": "length",
+      "next_step": "对比实际非空长度与 SDK 期望长度，不改长度判据。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_32": 1,
+          "usb_other_length": 1,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_mismatch": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "before_check",
+      "variant": "boolean",
+      "code": "before_check",
+      "next_step": "检查 USB 完成回调转发、调度器与运行标记。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "usb_return": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "queue_reject",
+      "variant": "boolean",
+      "code": "queue_reject",
+      "next_step": "核对队列明确拒绝的原因。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_false": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "no_dequeue",
+      "variant": "boolean",
+      "code": "no_dequeue",
+      "next_step": "核对入队返回类型、消费线程与清队列时刻。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "profile_filter",
+      "variant": "boolean",
+      "code": "profile_filter",
+      "next_step": "查已取出的报告是否匹配已配置的传感器。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "upper",
+      "variant": "boolean",
+      "code": "upper",
+      "next_step": "检查 SDK 上层分派、流状态与应用注册。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "attributes",
+      "variant": "boolean",
+      "code": "attributes",
+      "next_step": "核对应用属性读取失败与缺失的通道。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2,
+          "imu_entry": 2,
+          "imu_bad": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "both_seen",
+      "variant": "boolean",
+      "code": "both_seen",
+      "next_step": "两路已见记录，另核采样连续性和时间对齐。不能据此判定六路通过。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2,
+          "imu_entry": 2,
+          "gyro_read": 1,
+          "accel_read": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "mixed",
+      "variant": "boolean",
+      "code": "uncertain",
+      "next_step": "存在部分异常或跨阶段在途事件，核对各阶段差额，不能确认全程交付。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 3,
+          "usb_cancelled": 1,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2,
+          "imu_entry": 2,
+          "gyro_read": 1,
+          "accel_read": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "resubmit",
+      "variant": "boolean",
+      "code": "uncertain",
+      "next_step": "存在部分异常或跨阶段在途事件，核对各阶段差额，不能确认全程交付。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 1,
+          "resubmit_error": 1,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_true": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2,
+          "imu_entry": 2,
+          "gyro_read": 1,
+          "accel_read": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "inconsistent",
+      "variant": "boolean",
+      "code": "invalid",
+      "next_step": "状态分类与总数不符，复核动态库和快照。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "usb_nonempty": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "unknown",
+      "variant": "boolean",
+      "code": "invalid",
+      "next_step": "核对计数版本、字段和读取过程。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "boolean.dll",
+          "sha256": "4a9e8e749e34a6d83db14ca4470a8d9f406197e91364b162a9ce8485d2e7f73e",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "unknown_field": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_true": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "no_dequeue",
+      "variant": "void",
+      "code": "no_dequeue",
+      "next_step": "核对入队返回类型、消费线程与清队列时刻。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "void.dll",
+          "sha256": "0a46d261d06377ffb122015e3dcf27ad15bebd225437c7f44ed626990b8d147a",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_void": 2
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_void": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    },
+    {
+      "key": "both_seen",
+      "variant": "void",
+      "code": "both_seen",
+      "next_step": "两路已见记录，另核采样连续性和时间对齐。不能据此判定六路通过。",
+      "loaded": [
+        {
+          "name": "s2counts.dll",
+          "sha256": "fd849eda9bc7a312eda78d31ed562d4448e75bd8e4a2f8e825a271f3a2473176",
+          "path_match": true
+        },
+        {
+          "name": "void.dll",
+          "sha256": "0a46d261d06377ffb122015e3dcf27ad15bebd225437c7f44ed626990b8d147a",
+          "path_match": true
+        }
+      ],
+      "same_counter_store": true,
+      "wrong_path_and_hash_rejected": true,
+      "phases": {
+        "before": {
+          "power_request": 2,
+          "power_ok": 2
+        },
+        "running": {
+          "first_submit": 1,
+          "first_ok": 1,
+          "resubmit": 2,
+          "resubmit_ok": 2,
+          "usb_return": 2,
+          "usb_nonempty": 2,
+          "usb_38": 2,
+          "sdk_check": 2,
+          "expected_38": 2,
+          "length_match": 2,
+          "enqueue_call": 2,
+          "enqueue_void": 2,
+          "dequeued": 2,
+          "upper_call": 2,
+          "upper_return": 2,
+          "imu_entry": 2,
+          "gyro_read": 1,
+          "accel_read": 1
+        },
+        "stopping": {
+          "resubmit": 1,
+          "resubmit_ok": 1,
+          "usb_return": 2,
+          "usb_cancelled": 1,
+          "usb_nonempty": 1,
+          "usb_38": 1,
+          "sdk_check": 1,
+          "expected_38": 1,
+          "length_match": 1,
+          "enqueue_call": 1,
+          "enqueue_void": 1,
+          "dequeued": 1,
+          "upper_call": 1,
+          "upper_return": 1,
+          "imu_entry": 1,
+          "gyro_read": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "phase": "ended",
+  "can_start": false,
+  "live_verified": true,
+  "view": {
+    "code": "failed",
+    "title": "本轮中断",
+    "detail": "没有同时收齐正常结束与恢复证据。"
+  },
+  "output_mode": "computer_speaker",
+  "reason": "disconnected",
+  "player_completed": false,
+  "cancelled": false,
+  "restored": true,
+  "heard": null,
+  "saw_holding": null,
+  "stop_requested_ns": null,
+  "worker_exit_code": null
+}

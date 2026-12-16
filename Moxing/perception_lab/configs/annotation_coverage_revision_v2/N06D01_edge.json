@@ -1,0 +1,25 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D01.png",
+  "objects": [
+    {
+      "id": "upper_left_branches",
+      "class_id": 12,
+      "bbox": [
+        0,
+        0,
+        431,
+        104
+      ]
+    },
+    {
+      "id": "right_palm_only",
+      "class_id": 12,
+      "bbox": [
+        1176,
+        0,
+        1279,
+        198
+      ]
+    }
+  ]
+}

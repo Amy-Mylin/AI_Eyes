@@ -1,0 +1,11 @@
+{
+  "schema": "eyes-mic-control.v1",
+  "mode": "task-active-final-asr",
+  "source_kind": "analog",
+  "source_node_name": "alsa_input.platform-sound.analog-stereo",
+  "sample_rate": 16000,
+  "frame_ms": 20,
+  "receiver_src": "/home/mylin/Desktop/Eyes/control_stack/releases/unified_guidance_999164ef91a9/receiver/src",
+  "asr_model_dir": "/home/mylin/Desktop/Eyes/control_stack/models/asr-streaming/sherpa-onnx-streaming-paraformer-bilingual-zh-en",
+  "results_dir": "/home/mylin/Desktop/Eyes/control_stack/results/mic_control_candidate_20261115"
+}

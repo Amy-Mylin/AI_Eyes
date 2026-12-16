@@ -1,0 +1,37 @@
+{
+  "command": [
+    "/home/mylin/Desktop/Nuo/third_party/llama.cpp/build/bin/llama-server",
+    "--model",
+    "/home/mylin/Desktop/Nuo/models/vlm/Qwen3.5-2B-Q4_K_M.gguf",
+    "--mmproj",
+    "/home/mylin/Desktop/Nuo/testbench/data/models/mmproj-Q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8086",
+    "--ctx-size",
+    "4096",
+    "--n-gpu-layers",
+    "99",
+    "--threads",
+    "4",
+    "--jinja",
+    "--reasoning-budget",
+    "0",
+    "--alias",
+    "qwen35",
+    "--parallel",
+    "2",
+    "--batch-size",
+    "256",
+    "--ubatch-size",
+    "128"
+  ],
+  "environment": {
+    "LLAMA_ARG_CACHE_RAM": "0",
+    "LLAMA_ARG_CTX_CHECKPOINTS": "0",
+    "LLAMA_ARG_IMAGE_MIN_TOKENS": "8",
+    "VLM_MAX_SIDE": "320",
+    "VLM_MAX_TOKENS": "40"
+  }
+}

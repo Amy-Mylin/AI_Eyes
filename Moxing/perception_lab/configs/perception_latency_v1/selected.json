@@ -1,0 +1,12 @@
+{
+  "profile": "e10-dev",
+  "diagnostics": "sampled",
+  "postprocess": "cuda",
+  "warmup_frames": 0,
+  "precision": "fp32",
+  "backend": "torch",
+  "size": 960,
+  "selection_sha256": "a24f413d883e9b2f791f897ee36ab5796b66f058f6920e2b7c3bb0a822b5444d",
+  "default_model_replaced": false,
+  "warmup_scope_note": "before video execution, main chose0 within max1 to match old baseline0; numeric/ROI gates unchanged"
+}

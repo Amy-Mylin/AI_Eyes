@@ -1,0 +1,849 @@
+{
+ "measured_empty_full": [
+  {
+   "cell": [
+    25,
+    17
+   ],
+   "source": 13,
+   "ray_count": 31,
+   "checks": [
+    {
+     "seq": 19,
+     "min_ray_depth_increase_m": 0.03800000180490315,
+     "max_abs_floor_m": 0.024858307448240358,
+     "new_ground_points": 225,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      15
+     ]
+    },
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.057000002707354724,
+     "max_abs_floor_m": 0.017084220499511193,
+     "new_ground_points": 188,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    24,
+    17
+   ],
+   "source": 13,
+   "ray_count": 49,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.0780000037048012,
+     "max_abs_floor_m": 0.011759895482738147,
+     "new_ground_points": 75,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      5,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.06000000284984708,
+     "max_abs_floor_m": 0.02214261739466017,
+     "new_ground_points": 52,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    22,
+    22
+   ],
+   "source": 19,
+   "ray_count": 21,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.042000001994892955,
+     "max_abs_floor_m": 0.020820089249348417,
+     "new_ground_points": 243,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      10,
+      11,
+      13,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.0760000036098063,
+     "max_abs_floor_m": 0.013869759143910643,
+     "new_ground_points": 160,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      10,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": 68
+  },
+  {
+   "cell": [
+    24,
+    18
+   ],
+   "source": 19,
+   "ray_count": 77,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.0720000034198165,
+     "max_abs_floor_m": 0.024208752928025157,
+     "new_ground_points": 185,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      8,
+      9,
+      12,
+      13,
+      15
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.09100000432226807,
+     "max_abs_floor_m": 0.02351545345352235,
+     "new_ground_points": 139,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      13,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    24,
+    19
+   ],
+   "source": 19,
+   "ray_count": 55,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.07900000375229865,
+     "max_abs_floor_m": 0.02160896289487213,
+     "new_ground_points": 186,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      9,
+      12,
+      14
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.05300000251736492,
+     "max_abs_floor_m": 0.020336253743927224,
+     "new_ground_points": 245,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      9,
+      13,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    25,
+    19
+   ],
+   "source": 19,
+   "ray_count": 16,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.050000002374872565,
+     "max_abs_floor_m": 0.024289127533424826,
+     "new_ground_points": 118,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      9,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.04700000223238021,
+     "max_abs_floor_m": 0.020476732982157686,
+     "new_ground_points": 177,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    28,
+    18
+   ],
+   "source": 19,
+   "ray_count": 5,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.17100000812206417,
+     "max_abs_floor_m": 0.024696636234714964,
+     "new_ground_points": 50,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      4,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.12800000607967377,
+     "max_abs_floor_m": 0.011396110289608297,
+     "new_ground_points": 95,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      4,
+      10,
+      14
+     ]
+    }
+   ],
+   "next_hit": 44
+  },
+  {
+   "cell": [
+    22,
+    20
+   ],
+   "source": 25,
+   "ray_count": 25,
+   "checks": [
+    {
+     "seq": 38,
+     "min_ray_depth_increase_m": 0.06700000318232924,
+     "max_abs_floor_m": 0.01113871513867637,
+     "new_ground_points": 231,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 44,
+     "min_ray_depth_increase_m": 0.04000000189989805,
+     "max_abs_floor_m": 0.024344591316016295,
+     "new_ground_points": 288,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      5,
+      11,
+      12,
+      13,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": 74
+  },
+  {
+   "cell": [
+    21,
+    17
+   ],
+   "source": 25,
+   "ray_count": 3,
+   "checks": [
+    {
+     "seq": 44,
+     "min_ray_depth_increase_m": 0.03800000180490315,
+     "max_abs_floor_m": 0.020302934907775128,
+     "new_ground_points": 264,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 50,
+     "min_ray_depth_increase_m": 0.04500000213738531,
+     "max_abs_floor_m": 0.016587703992045122,
+     "new_ground_points": 282,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      9,
+      11,
+      12,
+      13,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": 62
+  },
+  {
+   "cell": [
+    21,
+    18
+   ],
+   "source": 38,
+   "ray_count": 3,
+   "checks": [
+    {
+     "seq": 44,
+     "min_ray_depth_increase_m": 0.10300000489223748,
+     "max_abs_floor_m": 0.015747385236700384,
+     "new_ground_points": 232,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      5,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 50,
+     "min_ray_depth_increase_m": 0.03600000170990825,
+     "max_abs_floor_m": 0.021680583482486915,
+     "new_ground_points": 309,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    29,
+    17
+   ],
+   "source": 50,
+   "ray_count": 3,
+   "checks": [
+    {
+     "seq": 56,
+     "min_ray_depth_increase_m": 1.0500000498723239,
+     "max_abs_floor_m": null,
+     "new_ground_points": 50,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "seq": 62,
+     "min_ray_depth_increase_m": 0.8090000384254381,
+     "max_abs_floor_m": null,
+     "new_ground_points": 72,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      4,
+      10,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": 74
+  },
+  {
+   "cell": [
+    28,
+    17
+   ],
+   "source": 44,
+   "ray_count": 1,
+   "checks": [
+    {
+     "seq": 68,
+     "min_ray_depth_increase_m": 0.05200000246986747,
+     "max_abs_floor_m": 0.02274843496114698,
+     "new_ground_points": 83,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      7,
+      13
+     ]
+    },
+    {
+     "seq": 74,
+     "min_ray_depth_increase_m": 0.10600000503472984,
+     "max_abs_floor_m": 0.003955982299579608,
+     "new_ground_points": 104,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      4,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  }
+ ],
+ "measured_empty_train_only": [
+  {
+   "cell": [
+    24,
+    17
+   ],
+   "source": 13,
+   "ray_count": 48,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.0780000037048012,
+     "max_abs_floor_m": 0.011759895482738147,
+     "new_ground_points": 75,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.06000000284984708,
+     "max_abs_floor_m": 0.02214261739466017,
+     "new_ground_points": 52,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    24,
+    18
+   ],
+   "source": 19,
+   "ray_count": 77,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.0720000034198165,
+     "max_abs_floor_m": 0.024208752928025157,
+     "new_ground_points": 185,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.09100000432226807,
+     "max_abs_floor_m": 0.02351545345352235,
+     "new_ground_points": 139,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    24,
+    19
+   ],
+   "source": 19,
+   "ray_count": 55,
+   "checks": [
+    {
+     "seq": 25,
+     "min_ray_depth_increase_m": 0.07900000375229865,
+     "max_abs_floor_m": 0.02160896289487213,
+     "new_ground_points": 126,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 32,
+     "min_ray_depth_increase_m": 0.05300000251736492,
+     "max_abs_floor_m": 0.020336253743927224,
+     "new_ground_points": 158,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  },
+  {
+   "cell": [
+    21,
+    17
+   ],
+   "source": 25,
+   "ray_count": 3,
+   "checks": [
+    {
+     "seq": 44,
+     "min_ray_depth_increase_m": 0.03800000180490315,
+     "max_abs_floor_m": 0.020302934907775128,
+     "new_ground_points": 264,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 50,
+     "min_ray_depth_increase_m": 0.04500000213738531,
+     "max_abs_floor_m": 0.016587703992045122,
+     "new_ground_points": 282,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": 62
+  },
+  {
+   "cell": [
+    21,
+    18
+   ],
+   "source": 38,
+   "ray_count": 3,
+   "checks": [
+    {
+     "seq": 44,
+     "min_ray_depth_increase_m": 0.10300000489223748,
+     "max_abs_floor_m": 0.015747385236700384,
+     "new_ground_points": 232,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 50,
+     "min_ray_depth_increase_m": 0.03600000170990825,
+     "max_abs_floor_m": 0.021680583482486915,
+     "new_ground_points": 309,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  }
+ ],
+ "core_inside": [
+  {
+   "cell": [
+    22,
+    20
+   ],
+   "source": 138,
+   "ray_count": 2,
+   "checks": [
+    {
+     "seq": 151,
+     "min_ray_depth_increase_m": 0.0780000037048012,
+     "max_abs_floor_m": 0.0046369583878612675,
+     "new_ground_points": 311,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "seq": 157,
+     "min_ray_depth_increase_m": 0.04700000223238021,
+     "max_abs_floor_m": 0.019196070092749706,
+     "new_ground_points": 284,
+     "ground_quadrants": 4,
+     "missing_layers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   ],
+   "next_hit": null
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>教学 C 栋 · 五层总览</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f5f6f0;color:#203e35;font:15px/1.55 "Microsoft YaHei",system-ui,sans-serif}
+    main{max-width:1460px;margin:auto;padding:clamp(12px,2.2vw,30px)}header,.toolbar,.modes,.levels, .links{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    header,.toolbar{justify-content:space-between}header{margin-bottom:14px}h1,h2,p{margin:0}h1{font-size:clamp(24px,3.6vw,40px);line-height:1.2;letter-spacing:-.05em}
+    h2{font-size:17px;line-height:1.4}header p,.caption,.state,.subtitle{color:#50645a}.subtitle{font-size:13px;margin-top:4px}
+    button, .back{cursor:pointer;font:inherit;color:#2a493d;background:white;border:1px solid #b8c8ba;border-radius:6px;padding:5px 10px}
+    button:disabled{cursor:default;opacity:.45}button[aria-pressed="true"]{color:white;background:#285942;border-color:#285942}
+    :focus-visible{outline:3px solid #387ba4;outline-offset:2px}a{color:#225c43}.back{text-decoration:none;font-size:13px}.embedded .back{display:none}
+    .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,31%);gap:13px;align-items:start}
+    .drawing,aside{border:1px solid #c5d1c5;border-radius:11px;background:white;overflow:hidden}.toolbar{padding:9px 12px}
+    .toolbar button,.levels button{font-size:13px}.toolbar-status{font-size:13px;color:#5a6b5e}
+    #stage{height:clamp(318px,60vh,690px);position:relative;overflow:hidden;background:#e8ede4;isolation:isolate}
+    canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+    .floating{position:absolute;z-index:1;transform:translate(-50%,-50%);line-height:1.2;font-size:13px;font-weight:700;padding:3px 7px;border-radius:4px;white-space:nowrap;box-shadow:0 1px 3px #23382d30}
+    #map-error{position:absolute;bottom:10px;left:12px;background:#fff;padding:4px 8px}.caption{font-size:13px;padding:9px 12px;border-top:1px solid #dbe3d9}
+    aside{padding:14px}.levels{margin:9px 0 12px}.levels button{min-width:36px}.list{border-top:1px solid #d7dfd6;padding-top:12px}
+    .list+.list{margin-top:14px}.card{display:grid;grid-template-columns:60px 1fr;gap:10px;margin-top:10px;align-items:center}
+    .card img{width:60px;height:75px;object-fit:cover;border-radius:5px}.card-title{font-size:15px;font-weight:650;color:#213f35;text-decoration:none}
+    .card-title:hover,.links a:hover{text-decoration:underline}.state{font-size:13px;margin-top:4px}.links a{font-size:13px}.links{gap:12px;margin-top:3px}
+    [hidden]{display:none!important}@media(max-width:770px){.layout{grid-template-columns:1fr}main{padding:10px}#stage{height:42vh;min-height:255px}header{margin-bottom:9px}aside{padding:11px}.toolbar{padding:7px}.floating{font-size:11px}.toolbar-status{font-size:12px}}
+  </style>
+</head>
+<body><main>
+  <header><div><h1>教学 C 栋</h1><p>五层总览与局部实拍</p></div><a class="back" href="打开校园地图.html">← 返回校园</a></header>
+  <div class="layout">
+    <section class="drawing" aria-label="C 栋分层三维图">
+      <div class="toolbar"><div class="modes" aria-label="显示方式">
+        <button id="explode" aria-pressed="true">分层展开</button><button id="compact" aria-pressed="false">合拢</button><button id="single" aria-pressed="false" disabled>只看选中层</button>
+      </div><button id="reset-view">视角复位</button></div>
+      <div id="stage"><canvas aria-label="点击楼板选择楼层，拖动旋转，滚轮缩放"></canvas><p id="map-error" role="status" hidden></p></div>
+      <p class="caption">楼板按校园底图的建筑轮廓示意，层高及各层内部布局待测。</p>
+    </section>
+    <aside>
+      <h2>选择楼层</h2><div id="levels" class="levels" aria-label="楼层选择"></div>
+      <section class="list" aria-live="polite"><h2 id="section-title"></h2><p id="state" class="state"></p><div id="assigned"></div></section>
+      <section class="list" id="unplaced"><h2>楼层待核的实拍</h2><p class="subtitle">可先按原片查看已重建的局部区段。</p><div id="unplaced-list"></div></section>
+    </aside>
+  </div>
+</main><script id="floor-data" type="application/json">__FLOOR_DATA__</script><script>__VIEWER__</script></body></html>

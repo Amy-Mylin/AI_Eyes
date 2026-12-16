@@ -1,0 +1,1090 @@
+{
+  "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "verified": false,
+  "errors": [
+    "RuntimeError('原档或六路对时未通过')"
+  ],
+  "before": {
+    "critical_warning": 0,
+    "media_errors": 0,
+    "num_err_log_entries": 0,
+    "unsafe_shutdowns": 177,
+    "temperature": 313,
+    "free_bytes": 60542148608,
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    }
+  },
+  "options_before": {
+    "serial": "045322072127",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "indices": {
+      "gyro": 2,
+      "depth": 0,
+      "color": 1
+    },
+    "firmware": "5.17.3.10",
+    "rates": {
+      "gyro": 200,
+      "accel": 250,
+      "depth": 15,
+      "cam0": 15,
+      "cam1": 15,
+      "color": 15
+    },
+    "clock": {
+      "gyro": 1.0,
+      "depth": 1.0,
+      "color": 1.0
+    },
+    "emitter": 1.0,
+    "active_streams": 0,
+    "sdk": "2.58.1"
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+  "rc": 1,
+  "acl_restored": true,
+  "capture": {
+    "schema": "fixed-foot-capture.v1",
+    "session": "5913cf5bf354401db254e94c588539e2",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "evidence": "device",
+    "requested_s": 25,
+    "mount_delta_label_deg": 0,
+    "fixed_foot": "planned_unverified",
+    "guidance": false,
+    "mode": "record_only",
+    "condition_label": "empty",
+    "quality": "pending_readback",
+    "streams": [
+      "depth",
+      "color",
+      "cam0",
+      "cam1",
+      "gyro",
+      "accel"
+    ],
+    "completed": false,
+    "ready_ns": null,
+    "began_ns": 1629384591636,
+    "errors": [
+      "TimeoutError(\"六路未共同就绪 {'gyro': {'count': 0, 'domain': None}, 'accel': {'count': 0, 'domain': None}}\")"
+    ],
+    "program": {
+      "record.py": "8ae4cf6bdf5276019783235af1f22c1218754733a4b764c0361ff519c7c5d117",
+      "d435.py": "2eba1ffdd531bcbb99059726334490f5ee2c3abed8574c3b36d308777600478e"
+    },
+    "initial_free": 60542103552,
+    "required_bytes": 1569062912,
+    "stop_requested_ns": 1634738747726,
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      }
+    ],
+    "queue_peak": 4,
+    "closed_ns": 1637379311631,
+    "counts": {
+      "depth": 69,
+      "color": 68,
+      "cam0": 68,
+      "cam1": 68,
+      "gyro": 0,
+      "accel": 0
+    },
+    "gaps": [
+      {
+        "channel": "depth",
+        "seq": 5,
+        "frame": 0,
+        "prev": 3,
+        "domain": "Global Time",
+        "previous_domain": "Global Time",
+        "delta_ns": 395475456
+      },
+      {
+        "channel": "cam0",
+        "seq": 5,
+        "frame": 0,
+        "prev": 3,
+        "domain": "Global Time",
+        "previous_domain": "Global Time",
+        "delta_ns": 326678272
+      },
+      {
+        "channel": "cam1",
+        "seq": 5,
+        "frame": 0,
+        "prev": 3,
+        "domain": "Global Time",
+        "previous_domain": "Global Time",
+        "delta_ns": 326678272
+      }
+    ],
+    "max_writer_lag_ns": 5466985,
+    "finished_by": "failed",
+    "final_free": 60393111552
+  },
+  "released": true,
+  "application_inactive": true,
+  "after": {
+    "critical_warning": 0,
+    "media_errors": 0,
+    "num_err_log_entries": 0,
+    "unsafe_shutdowns": 177,
+    "temperature": 313,
+    "free_bytes": 60392841216,
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    }
+  },
+  "options_after": {
+    "serial": "045322072127",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "indices": {
+      "gyro": 2,
+      "depth": 0,
+      "color": 1
+    },
+    "firmware": "5.17.3.10",
+    "rates": {
+      "gyro": 200,
+      "accel": 250,
+      "depth": 15,
+      "cam0": 15,
+      "cam1": 15,
+      "color": 15
+    },
+    "clock": {
+      "gyro": 1.0,
+      "depth": 1.0,
+      "color": 1.0
+    },
+    "emitter": 1.0,
+    "active_streams": 0,
+    "sdk": "2.58.1"
+  },
+  "released_after_query": true,
+  "review": {
+    "archive": "/home/mylin/Desktop/Eyes/corridor/s2_second_20261215/fixed_foot_raw/5913cf5bf354401db254e94c588539e2",
+    "guidance": false,
+    "permission": false,
+    "integrity": false,
+    "usable_for_alignment": false,
+    "errors": [
+      "ValueError('中止或异常原档 [\\'TimeoutError(\"六路未共同就绪 {\\\\\\'gyro\\\\\\': {\\\\\\'count\\\\\\': 0, \\\\\\'domain\\\\\\': None}, \\\\\\'accel\\\\\\': {\\\\\\'count\\\\\\': 0, \\\\\\'domain\\\\\\': None}}\")\\']')"
+    ],
+    "warnings": []
+  },
+  "seal": {
+    "session": "5913cf5bf354401db254e94c588539e2",
+    "sha256": {
+      "session.json": "5f2d4f749ee4c07f7c8dd51bba3c69156950a95a9c4905e21221ec5dfff8d54d",
+      "calibration.json": "9f8302c5bd69b4544f3fabfde9718041d99cd251caac7a5c542a64512ea46831",
+      "capture.json": "ddd0825a9b4d56f5bf7f76a181104a02cc931a86c1318f43e14d1ce67e1077cd",
+      "depth.csv": "703ca34ed8de99954d251a2e7e3e2196f302e06de033ca0aa4ce571e6865aae0",
+      "color.csv": "3769e988635d1be2d42ac49624346f583212e6b888e50d5cf7ab60ac66fa4dfb",
+      "cam0.csv": "26096060216468951e3af55fa4e99b8a49e78ff8520bfb087a72fa2e7a4dcdf4",
+      "cam1.csv": "58007329e4842e4e72331d4ab7d3f613ef4078d42bc7f89e6c4a8275fb6c6cae",
+      "gyro.csv": "5b0171ca110415280cb024fb655880ef2d90a0d91e91b6eea6fa45fb35cc6d9b",
+      "accel.csv": "5b0171ca110415280cb024fb655880ef2d90a0d91e91b6eea6fa45fb35cc6d9b"
+    }
+  },
+  "calibration": {
+    "serial": "045322072127",
+    "firmware": "5.17.3.10",
+    "usb": "3.2",
+    "fps": 15,
+    "depth_scale_m": 0.0010000000474974513,
+    "gyro_hz": 200,
+    "accel_hz": 250,
+    "emitter_enabled": 1.0,
+    "global_time_requested": true,
+    "global_time_options": {
+      "gyro": {
+        "before": 1.0,
+        "readback": 1.0
+      },
+      "depth": {
+        "before": 1.0,
+        "readback": 1.0
+      },
+      "color": {
+        "before": 1.0,
+        "readback": 1.0
+      }
+    },
+    "profiles": {
+      "gyro": {
+        "stream": "gyro",
+        "index": 0,
+        "format": "motion_xyz32f",
+        "uid": 8,
+        "hz": 200
+      },
+      "accel": {
+        "stream": "accel",
+        "index": 0,
+        "format": "motion_xyz32f",
+        "uid": 7,
+        "hz": 250
+      },
+      "depth": {
+        "stream": "depth",
+        "index": 0,
+        "format": "z16",
+        "uid": 0,
+        "hz": 15
+      },
+      "cam0": {
+        "stream": "infrared",
+        "index": 1,
+        "format": "y8",
+        "uid": 1,
+        "hz": 15
+      },
+      "cam1": {
+        "stream": "infrared",
+        "index": 2,
+        "format": "y8",
+        "uid": 2,
+        "hz": 15
+      },
+      "color": {
+        "stream": "color",
+        "index": 0,
+        "format": "rgb8",
+        "uid": 3,
+        "hz": 15
+      }
+    },
+    "sdk_motion_correction": 1.0,
+    "sdk_version": "2.58.1",
+    "metadata_fields": [
+      "actual_exposure",
+      "gain_level",
+      "sensor_timestamp",
+      "frame_timestamp",
+      "frame_counter"
+    ],
+    "depth": {
+      "size": [
+        640,
+        480
+      ],
+      "focal": [
+        384.1252136230469,
+        384.1252136230469
+      ],
+      "center": [
+        323.56793212890625,
+        245.9020538330078
+      ],
+      "distortion": "Brown Conrady",
+      "coeffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "color": {
+      "size": [
+        640,
+        480
+      ],
+      "focal": [
+        604.251220703125,
+        604.6708374023438
+      ],
+      "center": [
+        320.8523864746094,
+        243.41641235351562
+      ],
+      "distortion": "Inverse Brown Conrady",
+      "coeffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "left": {
+      "size": [
+        640,
+        480
+      ],
+      "focal": [
+        384.1252136230469,
+        384.1252136230469
+      ],
+      "center": [
+        323.56793212890625,
+        245.9020538330078
+      ],
+      "distortion": "Brown Conrady",
+      "coeffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "right": {
+      "size": [
+        640,
+        480
+      ],
+      "focal": [
+        384.1252136230469,
+        384.1252136230469
+      ],
+      "center": [
+        323.56793212890625,
+        245.9020538330078
+      ],
+      "distortion": "Brown Conrady",
+      "coeffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "depth_to_color": {
+      "rotation_column_major": [
+        0.99997478723526,
+        -0.007043772842735052,
+        -0.0009211384458467364,
+        0.007037161849439144,
+        0.9999507665634155,
+        -0.0069929854944348335,
+        0.0009703501127660275,
+        0.00698632700368762,
+        0.9999751448631287
+      ],
+      "translation_m": [
+        0.014655075967311859,
+        0.00012671072909142822,
+        0.00045537471305578947
+      ]
+    },
+    "depth_to_left": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "left_to_right": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        -0.04993731901049614,
+        0.0,
+        0.0
+      ]
+    },
+    "gyro_to_left": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        0.005520000122487545,
+        -0.005100000184029341,
+        -0.011739999987185001
+      ]
+    },
+    "gyro_to_right": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        -0.04441731795668602,
+        -0.005100000184029341,
+        -0.011739999987185001
+      ]
+    },
+    "gyro_to_depth": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        0.005520000122487545,
+        -0.005100000184029341,
+        -0.011739999987185001
+      ]
+    },
+    "accel_to_gyro": {
+      "rotation_column_major": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "gyro_intrinsics": {
+      "scale_bias": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "noise_variances": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bias_variances": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "accel_intrinsics": {
+      "scale_bias": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "noise_variances": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bias_variances": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "open_order": [
+      {
+        "index": 2,
+        "channels": [
+          "gyro",
+          "accel"
+        ]
+      },
+      {
+        "index": 1,
+        "channels": [
+          "color"
+        ]
+      },
+      {
+        "index": 0,
+        "channels": [
+          "depth",
+          "cam0",
+          "cam1"
+        ]
+      }
+    ],
+    "start_order": [
+      {
+        "index": 0,
+        "channels": [
+          "depth",
+          "cam0",
+          "cam1"
+        ]
+      },
+      {
+        "index": 1,
+        "channels": [
+          "color"
+        ]
+      },
+      {
+        "index": 2,
+        "channels": [
+          "gyro",
+          "accel"
+        ]
+      }
+    ],
+    "session": "5913cf5bf354401db254e94c588539e2",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "evidence": "device"
+  },
+  "domains": {
+    "depth": {
+      "Global Time": 69
+    },
+    "color": {
+      "Global Time": 68
+    },
+    "cam0": {
+      "Global Time": 68
+    },
+    "cam1": {
+      "Global Time": 68
+    },
+    "gyro": {},
+    "accel": {}
+  },
+  "trace": {
+    "session": "5913cf5bf354401db254e94c588539e2",
+    "evidence": "device",
+    "diagnostic_only": true,
+    "permission": false,
+    "actions": [
+      {
+        "ns": 1629626287209,
+        "group": "gyro+accel",
+        "method": "open",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629639428336,
+        "group": "gyro+accel",
+        "method": "open",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1629639611234,
+        "group": "color",
+        "method": "open",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629655372873,
+        "group": "color",
+        "method": "open",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1629655617633,
+        "group": "depth+cam0+cam1",
+        "method": "open",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629702060773,
+        "group": "depth+cam0+cam1",
+        "method": "open",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1629707600004,
+        "group": "depth+cam0+cam1",
+        "method": "start",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629707706958,
+        "group": "depth+cam0+cam1",
+        "method": "start",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1629707712783,
+        "group": "color",
+        "method": "start",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629707734705,
+        "group": "color",
+        "method": "start",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1629707737873,
+        "group": "gyro+accel",
+        "method": "start",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1629708973130,
+        "group": "gyro+accel",
+        "method": "start",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1634738763407,
+        "group": "gyro+accel",
+        "method": "stop",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1634753633766,
+        "group": "gyro+accel",
+        "method": "stop",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1634753650216,
+        "group": "color",
+        "method": "stop",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1634753676299,
+        "group": "color",
+        "method": "stop",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1634753679787,
+        "group": "depth+cam0+cam1",
+        "method": "stop",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1634753690925,
+        "group": "depth+cam0+cam1",
+        "method": "stop",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1634753710127,
+        "group": "depth+cam0+cam1",
+        "method": "close",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1635749199722,
+        "group": "depth+cam0+cam1",
+        "method": "close",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1635749228045,
+        "group": "color",
+        "method": "close",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1636378999899,
+        "group": "color",
+        "method": "close",
+        "phase": "end",
+        "error": null
+      },
+      {
+        "ns": 1636379025694,
+        "group": "gyro+accel",
+        "method": "close",
+        "phase": "begin",
+        "error": null
+      },
+      {
+        "ns": 1637379293133,
+        "group": "gyro+accel",
+        "method": "close",
+        "phase": "end",
+        "error": null
+      }
+    ],
+    "callback": {
+      "depth": 70,
+      "color": 69,
+      "cam0": 69,
+      "cam1": 69,
+      "gyro": 0,
+      "accel": 0
+    },
+    "accepted": {
+      "depth": 70,
+      "color": 69,
+      "cam0": 69,
+      "cam1": 69,
+      "gyro": 0,
+      "accel": 0
+    },
+    "unqueued": {
+      "depth": 0,
+      "color": 0,
+      "cam0": 0,
+      "cam1": 0,
+      "gyro": 0,
+      "accel": 0
+    },
+    "after_stop": {
+      "depth": 1,
+      "color": 1,
+      "cam0": 1,
+      "cam1": 1,
+      "gyro": 0,
+      "accel": 0
+    },
+    "at_stop_tick": {
+      "depth": 0,
+      "color": 0,
+      "cam0": 0,
+      "cam1": 0,
+      "gyro": 0,
+      "accel": 0
+    },
+    "dequeued": {
+      "depth": 69,
+      "color": 68,
+      "cam0": 68,
+      "cam1": 68,
+      "gyro": 0,
+      "accel": 0
+    },
+    "csv": {
+      "depth": 69,
+      "color": 68,
+      "cam0": 68,
+      "cam1": 68,
+      "gyro": 0,
+      "accel": 0
+    },
+    "pending": {
+      "depth": 1,
+      "color": 1,
+      "cam0": 1,
+      "cam1": 1,
+      "gyro": 0,
+      "accel": 0
+    },
+    "queue_balanced": true,
+    "disk_matches_dequeue": true,
+    "csv_matches_manifest": true,
+    "camera_error": null,
+    "capture_errors": [
+      "TimeoutError(\"六路未共同就绪 {'gyro': {'count': 0, 'domain': None}, 'accel': {'count': 0, 'domain': None}}\")"
+    ],
+    "ready_ns": null,
+    "stop_requested_ns": 1634738747726,
+    "original_completed": false,
+    "sha256": "573d888b5ca36a8553a9981e57e0ee73c7179a54575bbc37db32541ca8cec232",
+    "events_count": 3,
+    "discontinuities": [
+      {
+        "channel": "depth",
+        "prev": 3,
+        "frame": 0,
+        "host_ns": 1630414118452,
+        "delta_ns": 395475456
+      },
+      {
+        "channel": "cam0",
+        "prev": 3,
+        "frame": 0,
+        "host_ns": 1630481039562,
+        "delta_ns": 326678272
+      },
+      {
+        "channel": "cam1",
+        "prev": 3,
+        "frame": 0,
+        "host_ns": 1630482644075,
+        "delta_ns": 326678272
+      }
+    ],
+    "first_last": {
+      "depth": [
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1629824469438,
+          "channel": "depth",
+          "in_cleanup": false,
+          "frame": 0,
+          "sensor_ns": 1797324229085222144,
+          "host_ns": 1629824682356,
+          "profile": 0,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 64921,
+            "gain_level": 16,
+            "sensor_timestamp": 177834398,
+            "frame_timestamp": 177849424,
+            "frame_counter": 0
+          },
+          "offer_ns": 1629825547435,
+          "accepted_ns": 1629825595151,
+          "exit_ns": 1629825617554
+        },
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1634751080234,
+          "channel": "depth",
+          "in_cleanup": true,
+          "frame": 65,
+          "sensor_ns": 1797324234004388608,
+          "host_ns": 1634751168867,
+          "profile": 0,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 21758,
+            "gain_level": 16,
+            "sensor_timestamp": 182765502,
+            "frame_timestamp": 182776381,
+            "frame_counter": 65
+          },
+          "offer_ns": 1634752558286,
+          "accepted_ns": 1634752568559,
+          "exit_ns": 1634752581169
+        }
+      ],
+      "color": [
+        {
+          "group": "color",
+          "enter_ns": 1630204880031,
+          "channel": "color",
+          "in_cleanup": false,
+          "frame": 0,
+          "sensor_ns": 1797324229412859904,
+          "host_ns": 1630205079587,
+          "profile": 3,
+          "domain": "Global Time",
+          "metadata": {
+            "sensor_timestamp": 178172662,
+            "frame_timestamp": 178172745,
+            "frame_counter": 0
+          },
+          "offer_ns": 1630206036947,
+          "accepted_ns": 1630206079063,
+          "exit_ns": 1630206103322
+        },
+        {
+          "group": "color",
+          "enter_ns": 1634740723815,
+          "channel": "color",
+          "in_cleanup": true,
+          "frame": 68,
+          "sensor_ns": 1797324233937760256,
+          "host_ns": 1634740888618,
+          "profile": 3,
+          "domain": "Global Time",
+          "metadata": {
+            "sensor_timestamp": 182709622,
+            "frame_timestamp": 182709705,
+            "frame_counter": 68
+          },
+          "offer_ns": 1634741446776,
+          "accepted_ns": 1634741464154,
+          "exit_ns": 1634741480476
+        }
+      ],
+      "cam0": [
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1629958267111,
+          "channel": "cam0",
+          "in_cleanup": false,
+          "frame": 0,
+          "sensor_ns": 1797324229219541504,
+          "host_ns": 1629958384930,
+          "profile": 1,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 64921,
+            "gain_level": 16,
+            "sensor_timestamp": 177950319,
+            "frame_timestamp": 177982779,
+            "frame_counter": 0
+          },
+          "offer_ns": 1629959081272,
+          "accepted_ns": 1629959093145,
+          "exit_ns": 1629959106395
+        },
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1634750548174,
+          "channel": "cam0",
+          "in_cleanup": true,
+          "frame": 64,
+          "sensor_ns": 1797324234004388608,
+          "host_ns": 1634750672060,
+          "profile": 1,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 21758,
+            "gain_level": 16,
+            "sensor_timestamp": 182765502,
+            "frame_timestamp": 182776381,
+            "frame_counter": 64
+          },
+          "offer_ns": 1634752357496,
+          "accepted_ns": 1634752372922,
+          "exit_ns": 1634752387451
+        }
+      ],
+      "cam1": [
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1629959420954,
+          "channel": "cam1",
+          "in_cleanup": false,
+          "frame": 0,
+          "sensor_ns": 1797324229219541504,
+          "host_ns": 1629959506659,
+          "profile": 2,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 64921,
+            "gain_level": 16,
+            "sensor_timestamp": 177950319,
+            "frame_timestamp": 177982779,
+            "frame_counter": 0
+          },
+          "offer_ns": 1629960051226,
+          "accepted_ns": 1629960063067,
+          "exit_ns": 1629960075516
+        },
+        {
+          "group": "depth+cam0+cam1",
+          "enter_ns": 1634752640151,
+          "channel": "cam1",
+          "in_cleanup": true,
+          "frame": 64,
+          "sensor_ns": 1797324234004388608,
+          "host_ns": 1634752714016,
+          "profile": 2,
+          "domain": "Global Time",
+          "metadata": {
+            "actual_exposure": 21758,
+            "gain_level": 16,
+            "sensor_timestamp": 182765502,
+            "frame_timestamp": 182776381,
+            "frame_counter": 64
+          },
+          "offer_ns": 1634753080713,
+          "accepted_ns": 1634753089866,
+          "exit_ns": 1634753101259
+        }
+      ]
+    }
+  }
+}

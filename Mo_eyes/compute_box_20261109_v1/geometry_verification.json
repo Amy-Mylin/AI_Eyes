@@ -1,0 +1,237 @@
+{
+  "scope": "new_geometry_only_no_physical_assembly_or_thermal_claim",
+  "geometry": [
+    {
+      "name": "B01_base_dual_chamber",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 198497.54390987282,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 3.4614173421173243e-06
+    },
+    {
+      "name": "B02_lid",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 54842.36432841808,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 5.31454308302053e-07
+    },
+    {
+      "name": "B03_replaceable_open_service_frame",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3498.240000000009,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 6.10135196258937e-07
+    },
+    {
+      "name": "B04_battery_drawer",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 97279.19999999994,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 9.442720986839388e-07
+    },
+    {
+      "name": "B05_drawer_lock_bar",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3118.3129289885946,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 2.977034216934463e-05
+    },
+    {
+      "name": "B06_belt_mount_standoff",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 25845.79826709402,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 1.567547846977122e-05
+    },
+    {
+      "name": "E01_C1201_PCB_ASSUMED_thickness",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 12585.034694932778,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 4.354007117658516e-06
+    },
+    {
+      "name": "U01_NX_cooler_fan_complete_top_envelope",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 276500.0,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 4.321714053957792e-08
+    },
+    {
+      "name": "U02_bottom_SSD_wireless_envelope",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14080.000000000002,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 3.576278841550943e-08
+    },
+    {
+      "name": "U03_BATTERY_CANDIDATE_NOT_SELECTED",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 554580.9999999999,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 5.084689489655422e-08
+    },
+    {
+      "name": "U04_power_protection_reserved",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 14400.0,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 1.9073486328125e-07
+    },
+    {
+      "name": "U06_battery_disconnect_and_strain_relief",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 4320.0,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 0.0
+    },
+    {
+      "name": "B07_C1201_hole_mapped_cradle",
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 10091.913133880822,
+      "stl_watertight": true,
+      "stl_positive_volume": true,
+      "mesh_volume_delta_ratio": 5.662351047531099e-05
+    }
+  ],
+  "clearances": {
+    "top_stack_to_lid_inside_mm": 44.8,
+    "bottom_envelope_to_floor_mm": 2.0000000000000004,
+    "drawer_to_divider_mm": 0.7999999999999972,
+    "battery_outer_to_hot_chamber_separator_mm": 9.0,
+    "PCB_fixture_gap_mm": 0,
+    "cradle_to_SSD_assumed_mm": 0.8,
+    "nearest_post_edge_clearance_mm": 1.2,
+    "divider_air_gap_mm": 2,
+    "external_connector_service_depth_mm": 80.0
+  },
+  "sampled_removal_paths": [
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 0,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 5,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 20,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 50,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 90,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "drawer",
+      "direction": "+X",
+      "travel_mm": 170,
+      "base_overlap_mm3": 0.0,
+      "lock_removed": true,
+      "passed": true
+    },
+    {
+      "part": "lid",
+      "direction": "+Z",
+      "travel_mm": 0.2,
+      "base_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "part": "lid",
+      "direction": "+Z",
+      "travel_mm": 5,
+      "base_overlap_mm3": 0.0,
+      "passed": true
+    },
+    {
+      "part": "lid",
+      "direction": "+Z",
+      "travel_mm": 50,
+      "base_overlap_mm3": 0.0,
+      "passed": true
+    }
+  ],
+  "drawer_lock_interference_at_1mm_mm3": 331.2000000000047,
+  "contacts": [
+    {
+      "a": "base",
+      "b": "drawer_support_rails",
+      "minimum_distance_mm": 0.0
+    },
+    {
+      "a": "base",
+      "b": "belt_mount_standoff",
+      "minimum_distance_mm": 0.0
+    },
+    {
+      "a": "battery_pack",
+      "b": "drawer_floor",
+      "minimum_distance_mm": 0.0
+    },
+    {
+      "a": "PCB",
+      "b": "hole_mapped_cradle",
+      "minimum_distance_mm": 0.0
+    }
+  ],
+  "positive_volume_interferences": [],
+  "all_requested_geometric_checks_passed": true,
+  "carrier_mounting_proven": false,
+  "battery_retention_load_proven": false,
+  "thermal_safe": false,
+  "printable_does_not_mean_production_ready": true,
+  "file_sha256": {
+    "parameters.json": "d70d93592c20ae0488d1c5f47d748bca5a09f63efd9fb2b24a92dd1b946f94c9",
+    "build_compute_box.py": "13061ab803d510cc16931a0e9ec42d510ad17599a3cd64936703610087e67fea"
+  }
+}

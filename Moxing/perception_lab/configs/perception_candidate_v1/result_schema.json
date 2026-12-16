@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "perception_result.v1 local-file candidate",
+  "type": "object",
+  "required": ["schema_version", "label_schema_version", "run_id", "source_id", "frame_id", "source_file_sha256", "decoded_sequence", "source_timestamp_s", "time_domain", "timestamp_source", "capture_timestamp_ns", "clock_id", "received_monotonic_ns", "completed_monotonic_ns", "model_id", "checkpoint_sha256", "classes", "image_hw", "coordinate_space", "mask", "input_transform", "status", "status_reason", "result_age_ms", "timing_ms", "quality_accepted", "depth", "distance", "passability"],
+  "properties": {
+    "schema_version": {"const": "perception_result.v1"},
+    "label_schema_version": {"const": "pilot-v0.2"},
+    "source_timestamp_s": {"type": ["number", "null"]},
+    "capture_timestamp_ns": {"type": "null"},
+    "received_monotonic_ns": {"type": "integer"},
+    "completed_monotonic_ns": {"type": "integer"},
+    "coordinate_space": {"const": "image_pixels_top_left"},
+    "status": {"enum": ["valid", "stale", "error"]},
+    "quality_accepted": {"const": false},
+    "mask": {"type": ["object", "null"]},
+    "depth": {"const": {"available": false, "value": null, "reason": "not_measured"}},
+    "distance": {"const": {"available": false, "value": null, "reason": "not_measured"}},
+    "passability": {"const": {"available": false, "value": null, "reason": "not_measured"}}
+  }
+}

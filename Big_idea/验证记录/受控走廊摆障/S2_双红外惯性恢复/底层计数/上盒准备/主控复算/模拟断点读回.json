@@ -1,0 +1,174 @@
+{
+  "injected_hypotheses_only": true,
+  "real_usb_counters_known": false,
+  "results": {
+    "not_submitted": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "not_submitted",
+        "next_step": "核对惯性启动是否到达首次中断请求提交点。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "submit_failed": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "submit_failed",
+        "next_step": "核对中断请求提交返回码与接口占用。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "no_return": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "no_return",
+        "next_step": "核对目标端点、提交到停止的等待时间和设备状态。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "length": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "length",
+        "next_step": "对比实际非空长度与 SDK 期望长度，不改长度判据。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "before_check": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "before_check",
+        "next_step": "检查 USB 完成回调转发、调度器与运行标记。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "queue_reject": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "queue_reject",
+        "next_step": "核对队列明确拒绝的原因。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    },
+    "upper": {
+      "times": {
+        "request_s": 2.201998323,
+        "stop_s": 2.216743282,
+        "close_s": 3.447295889,
+        "exit_s": 11.447295889,
+        "exit_after_close_s": 8.0
+      },
+      "verdict": {
+        "code": "upper",
+        "next_step": "检查 SDK 上层分派、流状态与应用注册。"
+      },
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "cam0": 31,
+        "cam1": 31
+      },
+      "stop_within_limit": true,
+      "close_within_limit": true,
+      "powerdown_confirmed": true,
+      "diagnostic_only": true,
+      "permission": false
+    }
+  }
+}

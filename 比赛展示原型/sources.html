@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>比赛展示 · 素材来源</title><link rel="stylesheet" href="style.css"><style>article{max-width:900px;margin:auto;padding:38px 22px 70px}h1{margin-bottom:22px}article section{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:12px}article h2{color:var(--a)}article p{margin:10px 0;overflow-wrap:anywhere}code{color:#c2d8dc;overflow-wrap:anywhere}a{color:var(--a)}li{margin:8px 0}</style></head><body><article>
+<a href="index.html">← 返回佩戴观察台</a><h1>素材与接入说明</h1>
+<section><h2>01　佩戴实拍与同帧深度</h2>
+<p>来源为 2026 年 11 月 15 日约 14:42 开始的首次佩戴短试（UTC+8）。会话目录为 <code>Main_Control/integration/results/wearable_first_20261115/classroom_live_20261115T064209Z_62d5/</code>。</p>
+<p>事件选择器展示观察序号 3435、3439、3580。每项的彩色 JPG、原生 16 位深度 PNG 和 <code>events.jsonl</code> 属于同一条配对记录。主画面为佩戴相机实拍。右栏的框沿用深度原图坐标，数值为日志中中央近表面的镜头轴向深度。现场没有独立卷尺对照。</p>
+<p>3439 帧的椅背高亮采用存档内外参的事后投影，依据为 <code>review/first_walk_audio_audit.json</code> 和对应审核图。3580 帧的近点投在彩色图像视野外，画面保留原图。</p></section>
+<section><h2>02　提示与播放器</h2>
+<p>系统观察文字取自 <code>observation.text</code>。实际播报短句取自 <code>audio.text</code>，用 <code>sourceSeq</code> 对应观测。3439 帧有“停！”的起播及完成回执，佩戴者确认实际听见。3580 帧有起播及取消回执，3435 帧未见对应语音记录。读数表示设备写入链路耗时，声学延迟未测。</p>
+<p>打开页面后默认停在 3439 帧。底栏显示归档的 SDK 时间。切换事件只改变正在查看的记录，回执状态显示该事件最终保存的结果。日志默认收起。</p></section>
+<section><h2>03　局部高斯场景</h2>
+<p><code>Scene_Capture/captures/20261109_165408/</code> 来自 2026 年 11 月 9 日 16:54（UTC+8）的 Windows + D435i 室内移动采集，保留 112 组 RGB-D。右下角呈现该批次的历史渲染。点击可查看同轨迹点云／高斯短片。该批次与 11 月 15 日的佩戴画面独立，场景中不提供当前使用者位姿。</p></section>
+<section><h2>04　运行边界与后续接入</h2>
+<p>本页为离线关键帧展示。界面排版、标注颜色和交互为比赛原型设计。预载素材均来自已有记录。当前设备连接、当前路线和现场播放状态未接入；页面未生成模拟检测或播放回执。</p>
+<p>连接正式系统时，沿用现有大屏快照或教室运行器提供的同会话、同帧 RGB／深度、原观察时间、参考系和来源期限。给原生深度标注投影到彩色图时核对内外参和分辨率。语音订阅唯一播放器的事件与分段回执，按提示 ID、源帧和取消事件更新。设备状态来自实际心跳，过期即撤当前标注。高斯模块按实际采集批次读取本地资源，若要叠加位置或路线，另需同参考系的有效配准和位姿。</p>
+<p>对照实现位于 <code>AI_Visualization/View_Code/src/App.tsx</code>、<code>src/classroom.tsx</code> 与 <code>src/campus.tsx</code>。本目录独立分发，保留所有相对路径即可离线打开。</p></section>
+<a href="assets/sources.md">查看原文件、时间与素材制作记录 ↗</a>
+</article></body></html>

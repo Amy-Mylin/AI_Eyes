@@ -1,0 +1,13 @@
+{
+  "dev": [
+    "-5OCPnbrwJdu3jH70ieU7pUiFsOJQoeG",
+    "-PqSDmiEe2pXjmYHgxh4YEBsj0T5LU10",
+    "0xCqEk5hjEvrygxu26MZkieSv45D_gaJ",
+    "1rL8RTbI4jPqRkavZxrQbbM26iRfSLAH"
+  ],
+  "holdout": [
+    "5LlqRK-hWoDLSW5MmoLjKj6uQtZMKjb9",
+    "972O8sd5HpUbGeEE_UAb1g0z1OZUtfHl",
+    "EKbeaLhZkRlcXuugCGn-Qu9NE15COkF3"
+  ]
+}

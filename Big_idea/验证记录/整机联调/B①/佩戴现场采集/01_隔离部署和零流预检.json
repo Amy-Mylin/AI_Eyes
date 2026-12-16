@@ -1,0 +1,56 @@
+{
+  "local_start": "2026-12-16T08:09:01.790+08:00",
+  "local_end": "2026-12-16T08:09:15.403+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "host": {
+      "at": "2026-12-16T08:09:03.100+08:00",
+      "hostname": "ai-eyes",
+      "uid": 2002,
+      "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+      "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+      "arch": "aarch64",
+      "kernel": "6.8.12-1021-tegra",
+      "python": "3.12.3"
+    },
+    "compile_rc": 0,
+    "diagnostic": "",
+    "directory": "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216",
+    "memlock_bytes": [
+      2044436480,
+      2044436480
+    ],
+    "nofile": [
+      16384,
+      65535
+    ],
+    "shm_free": 8177565696,
+    "swap_lines": 1,
+    "streams_started": 0,
+    "binary": "bdbaf9865f5f837d83c6b19cac3e8857e3ea609d44cab6d7495959935111e292",
+    "manifest": {
+      "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/capture": "bdbaf9865f5f837d83c6b19cac3e8857e3ea609d44cab6d7495959935111e292",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1": "7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/run_1/protected_four.py": "e535517ea1c0537d7182d158e43aed5b44f2568d4f56821ed687788ffc9913a3",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/run_1/once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/run_1/stream_eval.py": "3498ec57fdbd00a7d2b86feb4f6e7d4195115bf34817b73580467cbe1debaeea",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_60s_20261215/imu_once": "961d9abd1498fe4539279cf9e0f7adec72fc5b30f072081f179ce35b76ccddf9",
+      "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/capture.cpp": "37050d5e15baec0c09530e366bb6bece4c1252918b942448e806627ee3ba4339",
+      "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/locked_ram.hpp": "a4345dda9c0fb8d15049d2c16af9328f1d1902e523bf5c50f2c699dc6116b71b",
+      "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/box.py": "350445357bd8d573a1a1e814a23981772e17fa49d2e72e5de396ee5325bedc57",
+      "/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/findings.py": "2626ee9a2438c2be40f5c12f9bfe899f3a87556a8f8c13214b082fc4b4b294b6",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/vio_replay": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/live.py": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/travel.py": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/wearer_heading.py": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0",
+      "/home/mylin/Desktop/A_Eyes_Online/motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+      "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine/config/rs_d455/estimator_config.yaml": "7129287034f1dc4b870c2a76dff885a9ff4eddc08206b7b6be418552f4eaaca2",
+      "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/vendor/engine/config/rs_d455/kalibr_imu_chain.yaml": "7a854b3d353667d57d3804d1b8915550a75dd8dc22216f608d6f3ce34afc0560"
+    },
+    "preflight_rc": 0,
+    "preflight": "{\"phase\": \"ready\", \"ready\": true, \"identity\": \"07003144218293b841250f99ae11663c6f0ce60094e0f3b05f61a50d3641150c\", \"message\": \"预检通过。请在本人和陪同者都就位后点击开始。\", \"limit_s\": 90, \"counts\": {\"left\": 0, \"right\": 0, \"gyro\": 0, \"accel\": 0}, \"elapsed_s\": 0, \"tracking\": \"unknown\", \"has_direction\": null, \"markers\": []}\n",
+    "err": ""
+  },
+  "stderr": ""
+}

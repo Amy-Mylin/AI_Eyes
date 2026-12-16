@@ -1,0 +1,624 @@
+[
+  {
+    "hz": 2.5,
+    "n": 26,
+    "stops": [],
+    "joined": [
+      34
+    ],
+    "passed": 0,
+    "sample": [
+      {
+        "seq": 9,
+        "now": 4.22,
+        "x": 0.0,
+        "z": 0.0,
+        "status": "可通行",
+        "proposal": "前方有障碍，准备从右侧绕。",
+        "reason": "提前告知",
+        "events": [
+          "前方有障碍，准备从右侧绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-1",
+        "stop": "已观测",
+        "budget": 1.025,
+        "net": 0.2749999999999999,
+        "span": 0.40000000000000036,
+        "forward": 0.5499999999998908,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0016238778856694294,
+        "angle_range_deg": [
+          -0.33837024184684344,
+          0.338298049164657
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 10,
+        "now": 4.619999999999999,
+        "x": 0.0,
+        "z": 0.24999999999999956,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销",
+          "现在向右前方绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-3",
+        "stop": "已观测",
+        "budget": 1.0249999999999992,
+        "net": 0.24999999999999947,
+        "span": 0.39999999999999947,
+        "forward": 0.5249999999998951,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0015074613672907433,
+        "angle_range_deg": [
+          -0.34552288645624407,
+          0.3454506937740576
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 12,
+        "now": 5.42,
+        "x": 0.28,
+        "z": 0.63,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 1.025,
+        "net": 0.23021728866442723,
+        "span": 0.40000000000000036,
+        "forward": 0.38000017646656614,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0014988422826794448,
+        "angle_range_deg": [
+          34.00727865461391,
+          34.75333855435607
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 27,
+        "now": 11.42,
+        "x": 0.8,
+        "z": 3.5,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "向左前方逐渐接回。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-5",
+        "stop": "已观测",
+        "budget": 1.025,
+        "net": 0.19999999999999993,
+        "span": 0.40000000000000036,
+        "forward": 0.3999999999999204,
+        "stable": true,
+        "plane": true,
+        "bound": 0.00152891058117794,
+        "angle_range_deg": [
+          -0.43804098029205735,
+          0.4379687876098709
+        ],
+        "along": true,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 29,
+        "now": 12.219999999999999,
+        "x": 0.4800000000000006,
+        "z": 3.8399999999999994,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 1.0249999999999986,
+        "net": 0.2334523505985743,
+        "span": 0.3999999999999986,
+        "forward": 0.33999979832377125,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0014785232629835326,
+        "angle_range_deg": [
+          -43.62720519861247,
+          -42.90145787595258
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 34,
+        "now": 14.219999999999999,
+        "x": 0.0,
+        "z": 4.57,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "模拟位置进入参考区且走向稳定",
+        "events": [],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 1.0249999999999986,
+        "net": 0.07999999999999997,
+        "span": 0.3999999999999986,
+        "forward": 0.219999999999958,
+        "stable": true,
+        "plane": false,
+        "bound": 0.07,
+        "angle_range_deg": [
+          -61.045011724481284,
+          61.04493953179911
+        ],
+        "along": true,
+        "joined": true,
+        "passed": false,
+        "permission": false
+      }
+    ]
+  },
+  {
+    "hz": 15,
+    "n": 175,
+    "stops": [],
+    "joined": [],
+    "passed": 0,
+    "sample": [
+      {
+        "seq": 49,
+        "now": 4.22,
+        "x": 0.0,
+        "z": 0.0,
+        "status": "可通行",
+        "proposal": "前方有障碍，准备从右侧绕。",
+        "reason": "提前告知",
+        "events": [
+          "前方有障碍，准备从右侧绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-1",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.19249999999999992,
+        "span": 0.28000000000000025,
+        "forward": 0.5499999999998908,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0017793766966216745,
+        "angle_range_deg": [
+          -0.5296580535305406,
+          0.5295858608483542
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 54,
+        "now": 4.553333329999999,
+        "x": 0.0,
+        "z": 0.20833333124999953,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销",
+          "现在向右前方绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-3",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.17499999999999993,
+        "span": 0.28000000000000025,
+        "forward": 0.5291666668748947,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0016738885720048251,
+        "angle_range_deg": [
+          -0.5480830280022226,
+          0.5480108353200361
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 62,
+        "now": 5.08666667,
+        "x": 0.17166666775,
+        "z": 0.47166666825,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.16740702218611486,
+        "span": 0.28000000000000025,
+        "forward": 0.43000010769077246,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0016438761707278555,
+        "angle_range_deg": [
+          35.224105342320726,
+          38.647826072726055
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 152,
+        "now": 11.08666667,
+        "x": 0.8,
+        "z": 3.333333335,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "向左前方逐渐接回。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-5",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.13999999999999907,
+        "span": 0.27999999999999936,
+        "forward": 0.3999999999999204,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0016655499574596687,
+        "angle_range_deg": [
+          -0.6816877702010654,
+          0.681615577518879
+        ],
+        "along": true,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 160,
+        "now": 11.62,
+        "x": 0.7200000000000006,
+        "z": 3.5849999999999995,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.1484082207965578,
+        "span": 0.27999999999999936,
+        "forward": 0.3849999495808838,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0016597077374787138,
+        "angle_range_deg": [
+          -52.17173515961308,
+          -23.711875539435862
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 199,
+        "now": 14.219999999999999,
+        "x": 0.0,
+        "z": 4.57,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "当前侧可继续",
+        "events": [],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.056000000000000515,
+        "span": 0.27999999999999936,
+        "forward": 0.219999999999958,
+        "stable": false,
+        "plane": false,
+        "bound": 0.07,
+        "angle_range_deg": [
+          -44.99999997722789,
+          44.99999997722789
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 223,
+        "now": 15.82,
+        "x": 0.0,
+        "z": 4.890000000000001,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "当前侧可继续",
+        "events": [],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.055999999999999626,
+        "span": 0.27999999999999936,
+        "forward": 0.15999999999996906,
+        "stable": false,
+        "plane": false,
+        "bound": 0.07,
+        "angle_range_deg": [
+          -44.99999997722789,
+          44.99999997722789
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      }
+    ]
+  },
+  {
+    "hz": 30,
+    "n": 349,
+    "stops": [],
+    "joined": [],
+    "passed": 0,
+    "sample": [
+      {
+        "seq": 97,
+        "now": 4.22,
+        "x": 0.0,
+        "z": 0.0,
+        "status": "可通行",
+        "proposal": "前方有障碍，准备从右侧绕。",
+        "reason": "提前告知",
+        "events": [
+          "前方有障碍，准备从右侧绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-1",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.19249999999999992,
+        "span": 0.28000000000000025,
+        "forward": 0.5499999999998908,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0017978642600512483,
+        "angle_range_deg": [
+          -0.5351609370925241,
+          0.5350887444103376
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 107,
+        "now": 4.553333329999999,
+        "x": 0.0,
+        "z": 0.20833333124999953,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销",
+          "现在向右前方绕。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-3",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.17499999999999993,
+        "span": 0.28000000000000025,
+        "forward": 0.5291666668748947,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0017641157946871925,
+        "angle_range_deg": [
+          -0.5776252482209192,
+          0.5775530555387327
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 122,
+        "now": 5.053333329999999,
+        "x": 0.16083333224999977,
+        "z": 0.45583333174999957,
+        "status": "可通行",
+        "proposal": "现在向右前方绕。",
+        "reason": "到点",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.16842439791260166,
+        "span": 0.28000000000000025,
+        "forward": 0.43500010186319216,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0016438761707278555,
+        "angle_range_deg": [
+          36.44100523730224,
+          38.79876493783641
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 302,
+        "now": 11.05333333,
+        "x": 0.8,
+        "z": 3.316666665,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "向左前方逐渐接回。"
+        ],
+        "error": null,
+        "current": "event-s1-slow-5",
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.13999999999999996,
+        "span": 0.27999999999999936,
+        "forward": 0.3999999999999213,
+        "stable": true,
+        "plane": true,
+        "bound": 0.0016897243398789053,
+        "angle_range_deg": [
+          -0.6915819812264297,
+          0.6915097885442433
+        ],
+        "along": true,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 317,
+        "now": 11.55333333,
+        "x": 0.7466666680000004,
+        "z": 3.55666666525,
+        "status": "可通行",
+        "proposal": "向左前方逐渐接回。",
+        "reason": "斜回及接续已核实",
+        "events": [
+          "撤销"
+        ],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.1405149257809365,
+        "span": 0.27999999999999936,
+        "forward": 0.38999996663723024,
+        "stable": false,
+        "plane": true,
+        "bound": 0.0017362845029755263,
+        "angle_range_deg": [
+          -53.54605679906359,
+          -10.393758437793828
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 397,
+        "now": 14.219999999999999,
+        "x": 0.0,
+        "z": 4.57,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "当前侧可继续",
+        "events": [],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.056000000000000515,
+        "span": 0.27999999999999936,
+        "forward": 0.219999999999958,
+        "stable": false,
+        "plane": false,
+        "bound": 0.07,
+        "angle_range_deg": [
+          -44.99999997722789,
+          44.99999997722789
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      },
+      {
+        "seq": 445,
+        "now": 15.82,
+        "x": 0.0,
+        "z": 4.890000000000001,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "当前侧可继续",
+        "events": [],
+        "error": null,
+        "current": null,
+        "stop": "已观测",
+        "budget": 0.8975,
+        "net": 0.056000000000000515,
+        "span": 0.27999999999999936,
+        "forward": 0.15999999999996906,
+        "stable": false,
+        "plane": false,
+        "bound": 0.07,
+        "angle_range_deg": [
+          -44.99999997722789,
+          44.99999997722789
+        ],
+        "along": false,
+        "joined": false,
+        "passed": false,
+        "permission": false
+      }
+    ]
+  }
+]

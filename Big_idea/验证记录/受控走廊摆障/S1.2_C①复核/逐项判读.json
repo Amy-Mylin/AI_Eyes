@@ -1,0 +1,288 @@
+{
+  "交付分叉": {
+    "越界采样": 64,
+    "越界却可通行": 0,
+    "同速直行采样": 48,
+    "同速直行不通": 0,
+    "开正常分叉": 14,
+    "开正常可通行": 14,
+    "关正常分叉": 14,
+    "关正常可通行": 14,
+    "开越界分叉": 21,
+    "开越界停步事件": 21,
+    "关越界分叉": 21,
+    "关越界停步事件": 21
+  },
+  "交付接回": [
+    [
+      "pace_15",
+      "0.2",
+      199,
+      14.219999999999999,
+      24.34204592642657,
+      "未知"
+    ],
+    [
+      "pace_15",
+      "0.35",
+      199,
+      14.219999999999999,
+      21.778604233161854,
+      "可通行"
+    ],
+    [
+      "pace_2.5",
+      "0.2",
+      34,
+      14.219999999999999,
+      25.192045926426566,
+      "未知"
+    ],
+    [
+      "pace_2.5",
+      "0.35",
+      34,
+      14.219999999999999,
+      22.43431851887614,
+      "可通行"
+    ],
+    [
+      "pace_30",
+      "0.2",
+      397,
+      14.219999999999999,
+      24.34204592642657,
+      "未知"
+    ],
+    [
+      "pace_30",
+      "0.35",
+      397,
+      14.219999999999999,
+      21.778604233161854,
+      "可通行"
+    ],
+    [
+      "pace_drop",
+      "0.2",
+      199,
+      14.219999999999999,
+      24.34204592642657,
+      "未知"
+    ],
+    [
+      "pace_drop",
+      "0.35",
+      199,
+      14.219999999999999,
+      21.778604233161854,
+      "可通行"
+    ],
+    [
+      "pace_irregular",
+      "0.2",
+      199,
+      14.219999999999999,
+      24.280975354672485,
+      "未知"
+    ],
+    [
+      "pace_irregular",
+      "0.35",
+      199,
+      14.219999999999999,
+      21.747773964518252,
+      "可通行"
+    ]
+  ],
+  "全程关闭": [
+    {
+      "name": "C02_right",
+      "profile": "2.5",
+      "frames": 26,
+      "reject": 11,
+      "first": 12,
+      "first_s": 5.42,
+      "first_status": "受阻",
+      "original_reject": 0,
+      "joins": [
+        34
+      ]
+    },
+    {
+      "name": "C02_right",
+      "profile": "15",
+      "frames": 151,
+      "reject": 73,
+      "first": 64,
+      "first_s": 5.22,
+      "first_status": "受阻",
+      "original_reject": 0,
+      "joins": [
+        199
+      ]
+    },
+    {
+      "name": "C02_right",
+      "profile": "30",
+      "frames": 301,
+      "reject": 156,
+      "first": 110,
+      "first_s": 4.65333333,
+      "first_status": "未知",
+      "original_reject": 0,
+      "joins": [
+        397
+      ]
+    },
+    {
+      "name": "C02_right",
+      "profile": "irregular",
+      "frames": 151,
+      "reject": 75,
+      "first": 64,
+      "first_s": 5.228,
+      "first_status": "受阻",
+      "original_reject": 0,
+      "joins": [
+        199
+      ]
+    },
+    {
+      "name": "C02_right",
+      "profile": "drop",
+      "frames": 121,
+      "reject": 61,
+      "first": 64,
+      "first_s": 5.22,
+      "first_status": "受阻",
+      "original_reject": 0,
+      "joins": [
+        199
+      ]
+    },
+    {
+      "name": "C06_stop_margin",
+      "profile": "2.5",
+      "frames": 7,
+      "reject": 3,
+      "first": 13,
+      "first_s": 5.819999999999999,
+      "first_status": "受阻",
+      "original_reject": 2,
+      "joins": []
+    },
+    {
+      "name": "C06_stop_margin",
+      "profile": "15",
+      "frames": 37,
+      "reject": 10,
+      "first": 76,
+      "first_s": 6.02,
+      "first_status": "受阻",
+      "original_reject": 6,
+      "joins": []
+    },
+    {
+      "name": "C06_stop_margin",
+      "profile": "30",
+      "frames": 73,
+      "reject": 20,
+      "first": 150,
+      "first_s": 5.98666667,
+      "first_status": "受阻",
+      "original_reject": 13,
+      "joins": []
+    },
+    {
+      "name": "C06_stop_margin",
+      "profile": "irregular",
+      "frames": 37,
+      "reject": 10,
+      "first": 76,
+      "first_s": 6.02,
+      "first_status": "受阻",
+      "original_reject": 7,
+      "joins": []
+    },
+    {
+      "name": "C06_stop_margin",
+      "profile": "drop",
+      "frames": 29,
+      "reject": 8,
+      "first": 76,
+      "first_s": 6.02,
+      "first_status": "受阻",
+      "original_reject": 4,
+      "joins": []
+    }
+  ],
+  "独立对照": {
+    "同速直行/15/1/ideal=False": true,
+    "真实转向/15/1/ideal=False": true,
+    "转向有偏差/15/1/ideal=False": false,
+    "同速直行/15/1/ideal=True": true,
+    "真实转向/15/1/ideal=True": true,
+    "转向有偏差/15/1/ideal=True": false,
+    "同速直行/15/-1/ideal=False": true,
+    "真实转向/15/-1/ideal=False": true,
+    "转向有偏差/15/-1/ideal=False": false,
+    "同速直行/15/-1/ideal=True": true,
+    "真实转向/15/-1/ideal=True": true,
+    "转向有偏差/15/-1/ideal=True": false,
+    "同速直行/30/1/ideal=False": true,
+    "真实转向/30/1/ideal=False": true,
+    "转向有偏差/30/1/ideal=False": false,
+    "同速直行/30/1/ideal=True": true,
+    "真实转向/30/1/ideal=True": true,
+    "转向有偏差/30/1/ideal=True": true,
+    "同速直行/30/-1/ideal=False": true,
+    "真实转向/30/-1/ideal=False": true,
+    "转向有偏差/30/-1/ideal=False": false,
+    "同速直行/30/-1/ideal=True": true,
+    "真实转向/30/-1/ideal=True": true,
+    "转向有偏差/30/-1/ideal=True": true,
+    "C06/维持/ideal=False": true,
+    "C06/突变/ideal=False": true,
+    "C06/突变且有偏差/ideal=False": false,
+    "C06/维持/ideal=True": true,
+    "C06/突变/ideal=True": true,
+    "C06/突变且有偏差/ideal=True": false,
+    "23.1秒/0.2/0.000": true,
+    "23.1秒/0.2/0.030": false,
+    "23.1秒/0.35/0.000": true,
+    "22.5秒/15/0.2/0.0": true,
+    "22.5秒/15/0.35/0.0": true,
+    "22.5秒/15/0.2/0.025": false,
+    "22.5秒/15/0.35/0.025": true,
+    "22.5秒/30/0.2/0.0": true,
+    "22.5秒/30/0.35/0.0": true,
+    "22.5秒/30/0.2/0.025": false,
+    "22.5秒/30/0.35/0.025": true,
+    "延后起播": true,
+    "先起播": true,
+    "到期": true,
+    "缩短": true,
+    "危险重现": true,
+    "失跟": true,
+    "暂停": true,
+    "结束": true,
+    "播放端取消": false,
+    "固定足位偏差": false
+  },
+  "不符合预期": [
+    "转向有偏差/15/1/ideal=False",
+    "转向有偏差/15/1/ideal=True",
+    "转向有偏差/15/-1/ideal=False",
+    "转向有偏差/15/-1/ideal=True",
+    "转向有偏差/30/1/ideal=False",
+    "转向有偏差/30/-1/ideal=False",
+    "C06/突变且有偏差/ideal=False",
+    "C06/突变且有偏差/ideal=True",
+    "23.1秒/0.2/0.030",
+    "22.5秒/15/0.2/0.025",
+    "22.5秒/30/0.2/0.025",
+    "播放端取消",
+    "固定足位偏差"
+  ]
+}

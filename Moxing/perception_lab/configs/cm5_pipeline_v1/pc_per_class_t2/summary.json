@@ -1,0 +1,116 @@
+{
+  "frames": 4,
+  "measured_seconds": 0.6139622000046074,
+  "throughput_file_replay_fps": 6.515059070362935,
+  "termination_reason": "completed",
+  "warmup_frames_excluded": 1,
+  "cold_first_excluded": true,
+  "latency": {
+    "read_ms": {
+      "p50": 1.0814499692060053,
+      "p95": 1.2331000092672184,
+      "p99": 1.2513400154421106,
+      "max": 1.2559000169858336
+    },
+    "decode_ms": {
+      "p50": 22.55119997425936,
+      "p95": 25.299729988910258,
+      "p99": 25.526985987089574,
+      "max": 25.583799986634403
+    },
+    "reference_resize_ms": {
+      "p50": 0.013150041922926903,
+      "p95": 0.016960021457634866,
+      "p99": 0.017392017762176692,
+      "max": 0.01750001683831215
+    },
+    "preprocess_ms": {
+      "p50": 4.106649983441457,
+      "p95": 4.6605249925050884,
+      "p99": 4.704744993941858,
+      "max": 4.715799994301051
+    },
+    "forward_ms": {
+      "p50": 26.98054997017607,
+      "p95": 27.87288001854904,
+      "p99": 27.941856026882306,
+      "max": 27.959100028965622
+    },
+    "restore_ms": {
+      "p50": 77.63475002138875,
+      "p95": 82.52660498546902,
+      "p99": 83.17980097897816,
+      "max": 83.34309997735545
+    },
+    "overlay_ms": {
+      "p50": 13.399649993516505,
+      "p95": 16.268779983511195,
+      "p99": 16.64447598042898,
+      "max": 16.738399979658425
+    },
+    "frame_ms": {
+      "p50": 144.73329999600537,
+      "p95": 157.38628998515196,
+      "p99": 158.95869798609056,
+      "max": 159.3517999863252
+    }
+  },
+  "peak_process_memory": {
+    "proc_status_kib": {},
+    "process_threads": null,
+    "ru_maxrss": null,
+    "windows_rss_bytes": 135258112,
+    "windows_peak_working_set_bytes": 160026624
+  },
+  "system_end": {
+    "process": {
+      "proc_status_kib": {},
+      "process_threads": null,
+      "ru_maxrss": null,
+      "windows_rss_bytes": 135258112,
+      "windows_peak_working_set_bytes": 160026624
+    },
+    "meminfo_kib": {},
+    "temperature_c": {},
+    "cpu_frequency_khz": {},
+    "load_average": null
+  },
+  "background_end": {
+    "note": "编写时主控发现两服务运行且尚未获停止许可。本脚本不管理服务，以起止状态和主控当次授权为准，不自动宣称隔离。",
+    "services_stopped_by_this_script": false,
+    "isolation_claimed": false,
+    "service_scope": "user; not-found/error does not mean stopped",
+    "units": {
+      "available": false
+    },
+    "throttled": {
+      "available": false
+    }
+  },
+  "pc_mask_comparison": [
+    {
+      "id": "X04",
+      "available": true,
+      "class_agreement_not_accuracy": 1.0
+    },
+    {
+      "id": "X05",
+      "available": true,
+      "class_agreement_not_accuracy": 1.0
+    },
+    {
+      "id": "X06",
+      "available": true,
+      "class_agreement_not_accuracy": 1.0
+    },
+    {
+      "id": "X14",
+      "available": true,
+      "class_agreement_not_accuracy": 1.0
+    }
+  ],
+  "statistics": "exact numeric samples bounded at100000; no image/output cache; JSONL capped, benchmark stops at budget",
+  "timing_scope": "frame_ms includes read/decode/reference resize/RGB-resize-normalize/forward/restore/optional overlay; logging, telemetry, optional first-save and PC-mask audit outside frame_ms but included in loop throughput",
+  "isolation_claimed": false,
+  "torch_imported": false
+}

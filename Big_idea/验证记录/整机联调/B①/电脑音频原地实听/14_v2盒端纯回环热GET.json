@@ -1,0 +1,1 @@
+{"mode": "same_host_loopback_without_tunnel", "sample_count": 16, "median_ms": 0.4017295, "max_ms": 0.531585, "same_socket": true, "samples_ms": [0.494757, 0.425454, 0.413583, 0.403025, 0.406704, 0.392209, 0.383123, 0.379539, 0.396946, 0.531585, 0.416527, 0.400434, 0.392051, 0.410608, 0.383604, 0.383604], "can_start": false, "live_verified": false, "requests": "GET only"}

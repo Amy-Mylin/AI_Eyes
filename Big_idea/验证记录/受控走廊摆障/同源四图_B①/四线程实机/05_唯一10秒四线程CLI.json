@@ -1,0 +1,372 @@
+{
+  "local_start": "2026-12-15T20:41:32.796+08:00",
+  "local_end": "2026-12-15T20:41:46.552+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "checks": true,
+    "package_sha256": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+    "argv": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "observe_four.py",
+      "run",
+      "--seconds",
+      "10",
+      "--opencv-threads",
+      "4",
+      "--marking-files",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/route_package.npz",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/route_catalog.json",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/query_request_B2.json"
+    ],
+    "load_only": true,
+    "actual_user_task": false,
+    "started_ns": 15895739524925,
+    "exit_checked_ns": 15908144435814,
+    "returncode": 1,
+    "timed_out": false,
+    "outer_kill": false,
+    "stderr_bytes": 0,
+    "stderr_labels": [],
+    "records": [
+      {
+        "session": "d33964465f2447cfa270b00ed3efbb54",
+        "background_ready": false
+      },
+      {
+        "seq": 1,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 9,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 51,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 54,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 58,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 66,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 82,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 85,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 88,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 91,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 94,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 99,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 112,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 116,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 123,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 126,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 135,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 138,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": null,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "session": "d33964465f2447cfa270b00ed3efbb54",
+        "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+        "origin": "device_rgbd",
+        "seconds": 10,
+        "output_authorized": false,
+        "movement_permission": false,
+        "live_actionable": false,
+        "errors": [],
+        "forced": false,
+        "opencv_threads": {
+          "kind": "threads",
+          "requested": 4,
+          "actual": 4
+        },
+        "start_ns": 15897164433615,
+        "limit_ns": 15907164433615,
+        "source": {
+          "schema": "b1.stationary.rgbd.v1",
+          "origin": "device_rgbd",
+          "session": "d33964465f2447cfa270b00ed3efbb54",
+          "epoch": 1,
+          "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+          "serial": "045322072127",
+          "profile_sha256": "284340dd0964f310decc3f4a8853280851df6651e830260d3c8dc47d4cc2fdb4",
+          "domain": "timestamp_domain.global_time",
+          "clock_id": "monotonic/02e1f2bd-f3e2-48b1-b238-25533b7de04d/d33964465f2447cfa270b00ed3efbb54",
+          "output_authorized": false,
+          "movement_permission": false,
+          "live_actionable": false
+        },
+        "requested_ns": 15907167564820,
+        "reason": "limit",
+        "cleanup": {
+          "kind": "cleanup",
+          "attempted": true,
+          "started": true,
+          "stopped": true,
+          "before": {
+            "Stereo Module": {
+              "global_time": 1.0,
+              "active": 0,
+              "emitter": 1.0
+            },
+            "RGB Camera": {
+              "global_time": 1.0,
+              "active": 0
+            }
+          },
+          "after": {
+            "Stereo Module": {
+              "global_time": 1.0,
+              "active": 0,
+              "emitter": 1.0
+            },
+            "RGB Camera": {
+              "global_time": 1.0,
+              "active": 0
+            }
+          },
+          "restored": true,
+          "error": null,
+          "stop_error": null,
+          "check_error": null,
+          "reason": "limit",
+          "start_ns": 15897164433615,
+          "opened_ns": 15897220459575,
+          "stop_request_ns": 15907170543709,
+          "stop_return_ns": 15907859188648,
+          "checked_ns": 15907860215321,
+          "stereo": {
+            "counts": {
+              "reject/offset_pending": 9,
+              "reject/exposure_time_mismatch": 2,
+              "reject/counter_or_time_reversed": 7,
+              "valid_pairs": 120,
+              "four_valid": 120,
+              "submitted": 16,
+              "sample_skips": 104,
+              "processed": 14
+            },
+            "joined": true
+          }
+        },
+        "exit_checked_ns": 15908060493748,
+        "exitcode": 0,
+        "exited": true,
+        "stop_return_minus_limit_ns": 694755033,
+        "stop_request_minus_limit_ns": 6110094,
+        "counts": {
+          "observation": 129,
+          "unknown": 31,
+          "reject": 9,
+          "reject/pair_skew": 5,
+          "reject/duplicate_or_regression": 4,
+          "clear": 98,
+          "withdraw": 9,
+          "withdraw/lost_evidence": 7,
+          "withdraw/pair_skew": 1,
+          "withdraw/limit": 1
+        },
+        "first_background_ready_seq": 9,
+        "max_age_ns": 103909424,
+        "max_processing_ns": 23241647,
+        "subscriber_failed": false,
+        "diagnostic_complete": false,
+        "task_selected": true,
+        "rgbd_complete": true,
+        "timing": {
+          "submissions": 16,
+          "records": 16,
+          "duplicates": 0,
+          "unverified": 0,
+          "reconciled": true,
+          "terminals": {
+            "delivered": 14,
+            "generation_processing": 2
+          },
+          "initializations": {
+            "first": 1,
+            "reused": 13,
+            "rebuild": 2
+          },
+          "deadline_counts": {
+            "within_near_deadline": 11,
+            "within_route_deadline": 14
+          },
+          "stages": {
+            "exposure_to_frameset": {
+              "n": 16,
+              "median_ms": 68.0799,
+              "p95_ms": 71.4914,
+              "max_ms": 71.4914
+            },
+            "frameset_to_offer": {
+              "n": 16,
+              "median_ms": 8.9056,
+              "p95_ms": 9.5278,
+              "max_ms": 9.5278
+            },
+            "exposure_to_offer": {
+              "n": 16,
+              "median_ms": 76.9113,
+              "p95_ms": 80.1991,
+              "max_ms": 80.1991
+            },
+            "offer_to_enqueue": {
+              "n": 16,
+              "median_ms": 0.201,
+              "p95_ms": 0.2339,
+              "max_ms": 0.2339
+            },
+            "queue": {
+              "n": 16,
+              "median_ms": 0.1125,
+              "p95_ms": 0.1383,
+              "max_ms": 0.1383
+            },
+            "initialization": {
+              "n": 3,
+              "median_ms": 47.647,
+              "p95_ms": 54.8087,
+              "max_ms": 54.8087
+            },
+            "calculation": {
+              "n": 16,
+              "median_ms": 329.07,
+              "p95_ms": 340.8644,
+              "max_ms": 340.8644
+            },
+            "feature": {
+              "n": 16,
+              "median_ms": 114.3647,
+              "p95_ms": 119.501,
+              "max_ms": 119.501
+            },
+            "after_feature": {
+              "n": 16,
+              "median_ms": 214.4422,
+              "p95_ms": 226.6151,
+              "max_ms": 226.6151
+            },
+            "result_wait": {
+              "n": 14,
+              "median_ms": 5.6122,
+              "p95_ms": 10.8775,
+              "max_ms": 10.8775
+            },
+            "transport": {
+              "n": 14,
+              "median_ms": 0.1673,
+              "p95_ms": 0.2468,
+              "max_ms": 0.2468
+            },
+            "age_at_parent": {
+              "n": 14,
+              "median_ms": 413.906,
+              "p95_ms": 475.507,
+              "max_ms": 475.507
+            },
+            "total": {
+              "n": 16,
+              "median_ms": 413.5382,
+              "p95_ms": 475.507,
+              "max_ms": 475.507
+            }
+          }
+        },
+        "pairing": {
+          "groups": 138,
+          "received_four": 138,
+          "matched_four": 120,
+          "paired_observations": 120,
+          "longest_continuous": 52,
+          "paired_fraction": 0.8695652173913043,
+          "last_paired": true,
+          "reasons": {
+            "offset_pending": 9,
+            "exposure_time_mismatch": 2,
+            "counter_or_time_reversed": 7
+          },
+          "route_selected": true,
+          "route_verification": "tested",
+          "joint_ratio": 0.0,
+          "same_group_delivered": 14,
+          "visual_results": 14,
+          "visual_only": 3,
+          "four_without_joint": 127,
+          "joint_computed": 11,
+          "joint_usable": 0,
+          "joint_confirmed": 0
+        },
+        "source_diagnostic_complete": true,
+        "joint_compute_complete": true,
+        "joint_usable_verified": false
+      }
+    ]
+  },
+  "stderr": ""
+}

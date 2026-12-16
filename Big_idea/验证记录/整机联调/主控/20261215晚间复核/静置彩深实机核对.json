@@ -1,0 +1,129 @@
+{
+  "input_sha256": {
+    "01_主机身份.json": "226cba8d1f7c0c5501443c2737acd8236964ce865b129d92fccc3f8fb89a13c8",
+    "02_占用权限与健康.json": "ae4f296846d43b24be82e915011526b7b9cddd93fa0a6920d3f13f60b27ef35a",
+    "03_私有目录与CLI静态预检.json": "eac8865fb36b4bcac4cd1c826337f431fd5aef724946091c1b7dddaa8ad30ca5",
+    "04_原SDK两路只读核对.json": "e53966f1edda6ee428a7b8907c5633a7006b2078157fc0ef0ec4173cc058a6d2",
+    "05_进程与盘温检查.json": "d4e7617e0b30b5e0df0145ca0d3042f6f9f4003277d829498e4a721dd7a02b10",
+    "06_唯一5秒CLI.json": "8e0d6a01ad311a5c4733f6604ae4df4a4e1d9bca2c4c2c338266e822cd6ff102",
+    "07_停止后SDK独立只读核对.json": "d2ae3139eb6d6c7403e4250b809e27ec67c68d9d0bbe4ef7bd72a097740745d3",
+    "08_盒端数值原件与目录.json": "630de0c9d50040ecf8a3c828c77bad74b073a22df22b6ee5476de8d8cae46afa",
+    "09_独立收尾.json": "03d49a1d781ed5679047bb7e7070382be668d74c5645c83739979779d8853e18"
+  },
+  "contents": {
+    "summary.json": "a050ba2082b4f9c24d2842af1f936c775b684499dab63759306b4f7e79d586d3",
+    "changes.jsonl": "399b9cb90f529faf03ca9bd5b5d2b840dbf65d089f750afad041670cf3fb6abc"
+  },
+  "streams": [
+    [
+      "Stereo Module",
+      "stream.depth",
+      "format.z16",
+      15,
+      640,
+      480,
+      0
+    ],
+    [
+      "RGB Camera",
+      "stream.color",
+      "format.rgb8",
+      15,
+      640,
+      480,
+      3
+    ]
+  ],
+  "counts": {
+    "reject": 1,
+    "reject/pair_skew": 1,
+    "observation": 63,
+    "unknown": 18,
+    "clear": 45,
+    "withdraw": 5,
+    "withdraw/lost_evidence": 5
+  },
+  "segments": [
+    {
+      "start": 2,
+      "end": 3,
+      "frames": 2,
+      "status": "unknown"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "frames": 3,
+      "status": "clear"
+    },
+    {
+      "start": 7,
+      "end": 9,
+      "frames": 3,
+      "status": "unknown"
+    },
+    {
+      "start": 10,
+      "end": 31,
+      "frames": 22,
+      "status": "clear"
+    },
+    {
+      "start": 32,
+      "end": 34,
+      "frames": 3,
+      "status": "unknown"
+    },
+    {
+      "start": 35,
+      "end": 40,
+      "frames": 6,
+      "status": "clear"
+    },
+    {
+      "start": 41,
+      "end": 43,
+      "frames": 3,
+      "status": "unknown"
+    },
+    {
+      "start": 44,
+      "end": 55,
+      "frames": 12,
+      "status": "clear"
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "frames": 3,
+      "status": "unknown"
+    },
+    {
+      "start": 59,
+      "end": 60,
+      "frames": 2,
+      "status": "clear"
+    },
+    {
+      "start": 61,
+      "end": 64,
+      "frames": 4,
+      "status": "unknown"
+    }
+  ],
+  "confirmed_background_fraction": 0.7143,
+  "longest_background_frames": 22,
+  "time_ms": {
+    "sample_age_max": 79.12521,
+    "processing_max": 11.9158,
+    "requested": 5004.649118,
+    "stopped": 5586.951518,
+    "exited_by": 5785.206288
+  },
+  "locks_released": true,
+  "no_streams_after": true,
+  "settings_restored": true,
+  "object_entry_confirmed": false,
+  "scope": "stationary_window_only",
+  "movement_permission": false
+}

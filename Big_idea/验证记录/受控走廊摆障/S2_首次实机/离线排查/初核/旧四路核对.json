@@ -1,0 +1,87 @@
+{
+  "input": "盒端文件备份/阶段二现场/development/20261214/20261214_A_236d5d7f.tar",
+  "files": {
+    "raw/capture.json": "1ecb6e2d91097b202a9960f5b02db053da899339ea42d6f3e722578d29d2e3c7",
+    "raw/calibration.json": "9360a7152440ba71e3336cc5f8f6333d5b5f6850be792f630192ca887bcbe909",
+    "raw/ready.json": "b48fd0c680d516d2721cfc4729975e7198b5bf0ffe99b909663dbc379574b875",
+    "raw/cam0.csv": "2947561228094ea231757f8f9f15a459a02eea1736a8966b3c9234ffdc389aa6",
+    "raw/cam1.csv": "79ef31049f64829a3912bf168f716c0909f05544295fcf6cd8ff4887c0a36fa8",
+    "raw/gyro.csv": "d742caba82114315285710adc587231398b7af68424e1e43b600298b848488d0",
+    "raw/accel.csv": "e7b5c358beb8494dc3c327a47012425bf8118c65c81fff43eb59e47109619e33"
+  },
+  "channels": {
+    "cam0": {
+      "count": 2108,
+      "first_from_ready_ms": -111.747176,
+      "discontinuities": 0,
+      "domains": [
+        "Global Time"
+      ]
+    },
+    "cam1": {
+      "count": 2108,
+      "first_from_ready_ms": -111.549777,
+      "discontinuities": 0,
+      "domains": [
+        "Global Time"
+      ]
+    },
+    "gyro": {
+      "count": 28175,
+      "first_from_ready_ms": -227.534036,
+      "discontinuities": 0,
+      "domains": [
+        "Global Time"
+      ]
+    },
+    "accel": {
+      "count": 35636,
+      "first_from_ready_ms": -299.567258,
+      "discontinuities": 0,
+      "domains": [
+        "Global Time"
+      ]
+    }
+  },
+  "calibration": {
+    "serial": "045322072127",
+    "firmware": "5.17.3.10",
+    "gyro_hz": 200,
+    "accel_hz": 250,
+    "emitter_enabled": 0.0
+  },
+  "published": [
+    2108,
+    2108,
+    28175,
+    35636
+  ],
+  "received": [
+    2108,
+    2108,
+    28175,
+    35636
+  ],
+  "writer": {
+    "accepted": 68027,
+    "attempted": 68027,
+    "capacity": 2630,
+    "chunk_files": 66,
+    "clock": "CLOCK_MONOTONIC",
+    "gap_count": 0,
+    "gap_index": "gaps.json",
+    "indexed_images": 4216,
+    "max_queue_wait_ns": 7119890,
+    "pair_limit": 1452,
+    "peak": 4,
+    "published_by_channel": [
+      2108,
+      2108,
+      28175,
+      35636
+    ],
+    "rejected": 0,
+    "timing_file": "writer_timing.csv",
+    "written": 68027
+  }
+}

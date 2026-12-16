@@ -1,0 +1,49 @@
+{
+  "archive": "固定足位采集与读回_本机核查版.zip",
+  "package_sha256": "04d06ba10cf683064376e7e1e092741e4b684ad21929ad724c671cfa8c4b7342",
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "offline": true,
+  "device_tested": false,
+  "files": {
+    "fixed_foot/record.py": "948f86aab544672e224dbaa23af63094f62ad84071abe8f0846bf3307627ab2f",
+    "fixed_foot/d435.py": "37fea4eeaaa910d2fcfdc054e0ef0ad57fab4e4300462a5d99d2a4d168f5d83a",
+    "fixed_foot/review.py": "86b8c85833b39f23834af11736913623747e1e03cd1b6b3c9624c56951531280",
+    "motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+    "motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab"
+  },
+  "sample_sha256": "1bfa08a562e189d338d568e01732cda79eaa4ab5aa6685231cefcc238eba56b3",
+  "plan": {
+    "offline": true,
+    "video": {
+      "depth": "z16",
+      "color": "rgb8",
+      "cam0": "y8",
+      "cam1": "y8"
+    },
+    "size": [
+      640,
+      480
+    ],
+    "fps": 15,
+    "streams": [
+      "depth",
+      "color",
+      "cam0",
+      "cam1",
+      "gyro",
+      "accel"
+    ],
+    "bytes_per_video_second": 32256000,
+    "guidance": false,
+    "device_opened": false
+  },
+  "usable_for_alignment": true,
+  "aligned": 32,
+  "identical": {
+    "timeline.jsonl": true,
+    "review.json": true,
+    "stereo.input": true
+  },
+  "validity": "isolated local plan and synthetic archive readback only"
+}

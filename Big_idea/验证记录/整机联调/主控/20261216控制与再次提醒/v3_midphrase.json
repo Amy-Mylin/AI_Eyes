@@ -1,0 +1,40 @@
+{
+  "version": "v3",
+  "case": "midphrase",
+  "zip_sha256": "67277d238682fa1034344a7a1934d0a1669f7ab99ce377ad8dcc1127d2410416",
+  "isolated": true,
+  "real_hardware": false,
+  "real_audio": false,
+  "real_app_js": true,
+  "chromium": true,
+  "start_requests": 1,
+  "keep_count": 131,
+  "injected_pause_at_s": 2.297,
+  "last_keep_s": 9.922,
+  "end": "ended",
+  "why": "limit",
+  "exit_code": 0,
+  "opens": 2,
+  "completed": 1,
+  "browser": {
+    "planned": 35,
+    "stopped": 2,
+    "contexts": 1,
+    "title": "本轮已结束",
+    "summary": "触发 2 段 · 浏览器输出时钟确认完成 1 段 · 本轮片段已撤销 · 盒端恢复未核回"
+  },
+  "errors": [],
+  "archive": {
+    "browser_totals": {
+      "ok": 130,
+      "http": 0,
+      "timeout": 1,
+      "network": 0,
+      "response": 0,
+      "terminal": 0
+    },
+    "largest_keep_gap_ms": 187,
+    "episode_count": 2,
+    "completed_count": 1
+  }
+}

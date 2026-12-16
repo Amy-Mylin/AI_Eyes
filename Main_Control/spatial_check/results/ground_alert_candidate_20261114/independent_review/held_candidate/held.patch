@@ -1,0 +1,15 @@
+--- a/Main_Control/spatial_check/recovery_runtime.py
++++ b/Main_Control/spatial_check/recovery_runtime.py
+@@ -141,6 +141,12 @@
+                 self.player.request(key,self.epoch,seq,deadline)
+                 self.active_phrase=key
+             else:
++                if reason=='held' and self.active_phrase=='blocked':
++                    # 当前帧只保持停步。已起播的遮挡动作词可用完上次真实危险的原期限。
++                    with self.player.lock:
++                        active=self.player.active_key
++                        if active and active[:2]==('blocked',self.epoch):
++                            return
+                 self.player.cancel('风险保持，撤普通描述',reset_segment=True)
+                 self.active_phrase=None
+             return

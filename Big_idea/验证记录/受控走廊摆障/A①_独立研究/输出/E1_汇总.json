@@ -1,0 +1,642 @@
+{
+ "snapshot": {
+  "__init__.py": "042a8bf1863695e3dbc86bc86e3eeb300e6f690eb8604527364329f1b053ac64",
+  "decision.py": "3ece0d179bd92d05f03fd9bd43cc7c482f1626365bb9a8253806ffea701c3399",
+  "depth_motion.py": "944b63bddecf99ad710a132e0d84a1168b1af67ab415a0d8e0e54c36a6f8c326",
+  "silent.py": "f445b05adfab9a4aa4bdeb8009d2fbf3dc0b67fc559cc31c0e923c098a832baa",
+  "space.py": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60",
+  "trend.py": "a421004dfc0f8535841850a0396cc69806033e8024eb3dfc369e152df1339492"
+ },
+ "conditions": {
+  "A_M6.8_S6.8": {
+   "condition": "A_M6.8_S6.8",
+   "config": {
+    "m": 6.8,
+    "s": 6.8
+   },
+   "frames": 151,
+   "rejected": 0,
+   "status": {
+    "可通行": 151
+   },
+   "reasons": {},
+   "runs": [],
+   "joins": [
+    199
+   ],
+   "end_matched": 151,
+   "depth_complete": 148,
+   "rejected_with_full_lateral_check": 0,
+   "stop_failures": {},
+   "side_failures": {},
+   "speed_basis": {
+    "最近深度前进分量下界": 151
+   },
+   "first_rejected": null
+  },
+  "B_M16.8_S16.8": {
+   "condition": "B_M16.8_S16.8",
+   "config": {
+    "m": 16.8,
+    "s": 16.8
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 26,
+    "受阻": 125
+   },
+   "reasons": {
+    "停步空间或复查不足": 151
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 0,
+   "depth_complete": 0,
+   "rejected_with_full_lateral_check": 151,
+   "stop_failures": {
+    "停步扫掠失败帧": 151,
+    "其中触墙": 46,
+    "其中触箱": 79,
+    "其中含缺证_地面": 62,
+    "其中含缺证_小腿": 62,
+    "其中含缺证_躯干": 75,
+    "其中含缺证_头部": 82
+   },
+   "side_failures": {},
+   "speed_basis": {
+    "无法约束近期前进速度": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -90.0,
+     90.0
+    ],
+    "depth_complete": false,
+    "end_matched": false,
+    "depth_z": [
+     -0.0242,
+     0.1158
+    ],
+    "speed": 0.0,
+    "basis": "无法约束近期前进速度",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -90.0,
+    "stop_detail": {
+     "cells": 190,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 0,
+     "缺证_头部": 5
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C_M6.8_S16.8": {
+   "condition": "C_M6.8_S16.8",
+   "config": {
+    "m": 6.8,
+    "s": 16.8
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 151
+   },
+   "reasons": {
+    "停步空间或复查不足": 151
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 151,
+   "depth_complete": 148,
+   "rejected_with_full_lateral_check": 0,
+   "stop_failures": {
+    "停步扫掠失败帧": 151,
+    "其中触墙": 0,
+    "其中触箱": 0,
+    "其中含缺证_地面": 0,
+    "其中含缺证_小腿": 0,
+    "其中含缺证_躯干": 123,
+    "其中含缺证_头部": 151
+   },
+   "side_failures": {},
+   "speed_basis": {
+    "最近深度前进分量下界": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -0.35,
+     0.35
+    ],
+    "depth_complete": true,
+    "end_matched": true,
+    "depth_z": [
+     0.0455,
+     0.0464
+    ],
+    "speed": 0.35,
+    "basis": "最近深度前进分量下界",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -0.35,
+    "stop_detail": {
+     "cells": 188,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 12,
+     "缺证_头部": 32
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "D_M16.8_S6.8": {
+   "condition": "D_M16.8_S6.8",
+   "config": {
+    "m": 16.8,
+    "s": 6.8
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 26,
+    "受阻": 125
+   },
+   "reasons": {
+    "停步空间或复查不足": 151
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 0,
+   "depth_complete": 0,
+   "rejected_with_full_lateral_check": 151,
+   "stop_failures": {
+    "停步扫掠失败帧": 151,
+    "其中触墙": 46,
+    "其中触箱": 79,
+    "其中含缺证_地面": 62,
+    "其中含缺证_小腿": 62,
+    "其中含缺证_躯干": 48,
+    "其中含缺证_头部": 1
+   },
+   "side_failures": {},
+   "speed_basis": {
+    "无法约束近期前进速度": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -90.0,
+     90.0
+    ],
+    "depth_complete": false,
+    "end_matched": false,
+    "depth_z": [
+     -0.0242,
+     0.1158
+    ],
+    "speed": 0.0,
+    "basis": "无法约束近期前进速度",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -90.0,
+    "stop_detail": {
+     "cells": 190,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 0,
+     "缺证_头部": 1
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "E_M6.8_S16.8_远回波20m": {
+   "condition": "E_M6.8_S16.8_远回波20m",
+   "config": {
+    "m": 6.8,
+    "s": 16.8,
+    "far": 20.0,
+    "variant": {
+     "free_max": 20.0
+    }
+   },
+   "frames": 151,
+   "rejected": 0,
+   "status": {
+    "可通行": 151
+   },
+   "reasons": {},
+   "runs": [],
+   "joins": [
+    199
+   ],
+   "end_matched": 151,
+   "depth_complete": 148,
+   "rejected_with_full_lateral_check": 0,
+   "stop_failures": {},
+   "side_failures": {},
+   "speed_basis": {
+    "最近深度前进分量下界": 151
+   },
+   "first_rejected": null
+  },
+  "F_M16.8_S16.8_远回波20m": {
+   "condition": "F_M16.8_S16.8_远回波20m",
+   "config": {
+    "m": 16.8,
+    "s": 16.8,
+    "far": 20.0,
+    "variant": {
+     "free_max": 20.0
+    }
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 26,
+    "受阻": 125
+   },
+   "reasons": {
+    "停步空间或复查不足": 151
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 0,
+   "depth_complete": 0,
+   "rejected_with_full_lateral_check": 151,
+   "stop_failures": {
+    "停步扫掠失败帧": 151,
+    "其中触墙": 46,
+    "其中触箱": 79,
+    "其中含缺证_地面": 62,
+    "其中含缺证_小腿": 62,
+    "其中含缺证_躯干": 48,
+    "其中含缺证_头部": 1
+   },
+   "side_failures": {},
+   "speed_basis": {
+    "无法约束近期前进速度": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -90.0,
+     90.0
+    ],
+    "depth_complete": false,
+    "end_matched": false,
+    "depth_z": [
+     -0.0242,
+     0.1158
+    ],
+    "speed": 0.0,
+    "basis": "无法约束近期前进速度",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -90.0,
+    "stop_detail": {
+     "cells": 190,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 0,
+     "缺证_头部": 1
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "G_M6.8_S16.8_无回波3m内无物": {
+   "condition": "G_M6.8_S16.8_无回波3m内无物",
+   "config": {
+    "m": 6.8,
+    "s": 16.8,
+    "variant": {
+     "negative_range": 3.0,
+     "negative_min_height": 0.0
+    }
+   },
+   "frames": 151,
+   "rejected": 50,
+   "status": {
+    "未知": 50,
+    "可通行": 101
+   },
+   "reasons": {
+    "无完整旁路": 46,
+    "停步后重新核对趋势": 4
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "无完整旁路",
+     "last": 98
+    }
+   ],
+   "joins": [
+    199
+   ],
+   "end_matched": 151,
+   "depth_complete": 148,
+   "rejected_with_full_lateral_check": 0,
+   "stop_failures": {},
+   "side_failures": {
+    "左:受阻:实见边缘至墙面已不足": 47,
+    "右:未知:None": 46,
+    "右:已观测:None": 1
+   },
+   "speed_basis": {
+    "最近深度前进分量下界": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "无完整旁路",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -0.35,
+     0.35
+    ],
+    "depth_complete": true,
+    "end_matched": true,
+    "depth_z": [
+     0.0455,
+     0.0464
+    ],
+    "speed": 0.35,
+    "basis": "最近深度前进分量下界",
+    "stop": "已观测",
+    "straight": "已观测",
+    "rejoined": false,
+    "sides": {
+     "左": {
+      "status": "受阻",
+      "reason": "实见边缘至墙面已不足"
+     },
+     "右": {
+      "status": "未知",
+      "reason": null
+     }
+    },
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "H_M6.8_S16.8_无回波不撤证": {
+   "condition": "H_M6.8_S16.8_无回波不撤证",
+   "config": {
+    "m": 6.8,
+    "s": 16.8,
+    "variant": {
+     "invalid_keeps": true
+    }
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 151
+   },
+   "reasons": {
+    "停步空间或复查不足": 101,
+    "无完整旁路": 50
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 151,
+   "depth_complete": 148,
+   "rejected_with_full_lateral_check": 0,
+   "stop_failures": {
+    "停步扫掠失败帧": 101,
+    "其中触墙": 0,
+    "其中触箱": 0,
+    "其中含缺证_地面": 0,
+    "其中含缺证_小腿": 0,
+    "其中含缺证_躯干": 72,
+    "其中含缺证_头部": 96
+   },
+   "side_failures": {
+    "左:受阻:实见边缘至墙面已不足": 50,
+    "右:未知:None": 22,
+    "右:未知:转入距离不足或旧路径已失效": 28
+   },
+   "speed_basis": {
+    "最近深度前进分量下界": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -0.35,
+     0.35
+    ],
+    "depth_complete": true,
+    "end_matched": true,
+    "depth_z": [
+     0.0455,
+     0.0464
+    ],
+    "speed": 0.35,
+    "basis": "最近深度前进分量下界",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -0.35,
+    "stop_detail": {
+     "cells": 188,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 12,
+     "缺证_头部": 32
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "I_M16.8_S16.8_无回波不撤证": {
+   "condition": "I_M16.8_S16.8_无回波不撤证",
+   "config": {
+    "m": 16.8,
+    "s": 16.8,
+    "variant": {
+     "invalid_keeps": true
+    }
+   },
+   "frames": 151,
+   "rejected": 151,
+   "status": {
+    "未知": 26,
+    "受阻": 125
+   },
+   "reasons": {
+    "停步空间或复查不足": 151
+   },
+   "runs": [
+    {
+     "first": 49,
+     "t": 4.2,
+     "reason": "停步空间或复查不足",
+     "last": 199
+    }
+   ],
+   "joins": [],
+   "end_matched": 0,
+   "depth_complete": 0,
+   "rejected_with_full_lateral_check": 151,
+   "stop_failures": {
+    "停步扫掠失败帧": 151,
+    "其中触墙": 46,
+    "其中触箱": 79,
+    "其中含缺证_地面": 62,
+    "其中含缺证_小腿": 62,
+    "其中含缺证_躯干": 75,
+    "其中含缺证_头部": 54
+   },
+   "side_failures": {},
+   "speed_basis": {
+    "无法约束近期前进速度": 151
+   },
+   "first_rejected": {
+    "seq": 49,
+    "t": 4.2,
+    "status": "未知",
+    "reason": "停步空间或复查不足",
+    "side": null,
+    "proposal": "停下，通路还没看清。",
+    "checked_deg": [
+     -90.0,
+     90.0
+    ],
+    "depth_complete": false,
+    "end_matched": false,
+    "depth_z": [
+     -0.0242,
+     0.1158
+    ],
+    "speed": 0.0,
+    "basis": "无法约束近期前进速度",
+    "stop": "未知",
+    "straight": "未知",
+    "rejoined": false,
+    "stop_dir_deg": -90.0,
+    "stop_detail": {
+     "cells": 190,
+     "blocked": 0,
+     "wall_blocked": 0,
+     "box_blocked": 0,
+     "缺证_地面": 0,
+     "缺证_小腿": 0,
+     "缺证_躯干": 0,
+     "缺证_头部": 5
+    },
+    "stop_hit": null,
+    "truth": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

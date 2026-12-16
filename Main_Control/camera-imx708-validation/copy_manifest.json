@@ -1,0 +1,2136 @@
+{
+  "verified_files": 354,
+  "verified_bytes": 333364226,
+  "source_and_copy_sha256_equal": true,
+  "code_paths_changed_and_verified_separately": [
+    "imx708_focus.py",
+    "dual_rgb_depth_check.py"
+  ],
+  "service_nito_dump_old_path_still_active_at_snapshot": true,
+  "files": [
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/sharpness-full.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/sharpness-full.log",
+      "bytes": 1442,
+      "sha256": "4a17f0eed8fd49181491fe1d7aa5fae0c8140fda531c6645d034c911b024d6cc"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/frame-04.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/frame-04.jpg",
+      "bytes": 45193,
+      "sha256": "7f790090eb833bc065f27a11e7a0a43f4d41b35aec92d9ba57759a3bac4167d8"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/frame-02.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/frame-02.jpg",
+      "bytes": 45186,
+      "sha256": "6298a25ec3fad601089179d09b39edd8faea01836d8cf564a735118bcc534317"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/raw-capture.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/raw-capture.log",
+      "bytes": 2063,
+      "sha256": "35fbbff454893e7da19f30404d1f5c7c61a60dd5ed36ad16703db32fe150e516"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb3.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb3.log",
+      "bytes": 1312,
+      "sha256": "5e9aff2b07cff31a7c44359f9c54282147f205ac761fb3a746d8b1e645377c24"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/movement.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/movement.log",
+      "bytes": 1451,
+      "sha256": "6cec85f511296fdcb37c9479cd2d4bbee59517c3e76a53da115ca707a733fb6e"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb5.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb5.log",
+      "bytes": 1312,
+      "sha256": "e7e7d43c052091a2653814342f5007b9dbb75c19445e116c0810e4c05174e35b"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-trial.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-trial.log",
+      "bytes": 1312,
+      "sha256": "037a172f9165c600301472ee50e6dd0692733715cbdc71b084ad81cd1094fed3"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/video-device.txt",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/video-device.txt",
+      "bytes": 3407,
+      "sha256": "d93b714037fd30c982ccabb003fd5febe95bbf29a007f7ce4293b12b6e8dde64"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/kernel-after-capture.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/kernel-after-capture.log",
+      "bytes": 130751,
+      "sha256": "e154e7d974f4f5d4a25e990fa9bd9f72c13e548829116ea2aad63a5c032eef29"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-fixed-10s.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-fixed-10s.log",
+      "bytes": 1312,
+      "sha256": "b76d454f83e424d1e1a2d70238bf1848da2d2d465cbc8cde6f18f6b262706e77"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus-run.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus-run.log",
+      "bytes": 3642,
+      "sha256": "c9c01a14e32af6f6c3cc41869c4ff355469a18c614c1c18cced3649cb903549f"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus-reopen.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus-reopen.log",
+      "bytes": 2824,
+      "sha256": "d3ec638bde682a4624030e9db8ac05d5611c3d0d294cd74d7fb3b72cf7f5db78"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb5-089.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb5-089.jpg",
+      "bytes": 82262,
+      "sha256": "96ccdf4041c0c7ce84c432baa97e378d8dfa9e569139ee470bdbaa0e52c7cc1f"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-black-119.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-black-119.jpg",
+      "bytes": 56644,
+      "sha256": "4ccfce39924802b75b055db4cd62aece3422a622187f589426255ace9ac829b1"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-trial-179.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-trial-179.jpg",
+      "bytes": 85885,
+      "sha256": "58c12e2e408e98d8e3447420b5a36d5a0b5bdc407dcd79747db89b72bcd2d722"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb0-089.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb0-089.jpg",
+      "bytes": 82689,
+      "sha256": "43ed48cbd7b00ec99760219278c25051638472bcfb2e4b9735773446edc97aa4"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb3-089.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb3-089.jpg",
+      "bytes": 84640,
+      "sha256": "5584fa0f240993bd0c1a7ab4eac5a674d134b402bd82b97097c2f408a89cd759"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/frame-00.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/frame-00.jpg",
+      "bytes": 45062,
+      "sha256": "5b8f8b1b6af914c713e34238bc736928b78a0bb82a52447b1ce196c407577783"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-mode0-29.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-mode0-29.jpg",
+      "bytes": 62661,
+      "sha256": "3df541590c0053730e1158f2ab2afc7e766f8e911d58cb0cf72c38ac654427fd"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-black.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-black.log",
+      "bytes": 1312,
+      "sha256": "314d10a6f34c0c3fd18274ab882f0118d2a47cb1a68df9bd1e9bf2ff5444a80f"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/movement-20s.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/movement-20s.avi",
+      "bytes": 18526928,
+      "sha256": "841b963e0dc274257a6c7e4321868be11c62d6965d9df9c7ed73171b4df08bf6"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/frame-03.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/frame-03.jpg",
+      "bytes": 45198,
+      "sha256": "6c1e68e1671615357a9c7b126cc4e7d5a159b80b95a9f4fb3180fa4bcdb557c8"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus-final.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus-final.log",
+      "bytes": 2823,
+      "sha256": "01aa09503f8cffaa6dbcae32613efba1d71de87eeb1fb6fc3e70542a2c1e0068"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-mode0.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-mode0.log",
+      "bytes": 1313,
+      "sha256": "cdcf2e97084b4b5f0f3eff606e90eae47eb927e4b544fc5d926cd1325f646c72"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/sharpness-full-29.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/sharpness-full-29.jpg",
+      "bytes": 1834802,
+      "sha256": "1a01eb8462c32a5e99462ff7dffb7a5b6505a0a65aa0153e29b7a2a653fb56a7"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-fixed-active-hashes.txt",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-fixed-active-hashes.txt",
+      "bytes": 226,
+      "sha256": "44dc84cdd74bd0e832939984bfb91df7dde3b3c965a2b05a2caf2313dbe63808"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/movement-repeat.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/movement-repeat.log",
+      "bytes": 1451,
+      "sha256": "f0b9dfb3d091c0b20fadf7f66321b43c99058666edd4613cc8426e0ddfb8fb22"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/settled-299.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/settled-299.jpg",
+      "bytes": 44885,
+      "sha256": "333a73bc1061f31c1bd7e4eabeab3e06cda5069715ab52e383e9e7752c1d2aa0"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-hotfix-119.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-hotfix-119.jpg",
+      "bytes": 82460,
+      "sha256": "e67b73b3a221f7ba63a29660b2c1e4d91ec0e948dc429184a46be080177b0e5f"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/first-10-frames.raw",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/first-10-frames.raw",
+      "bytes": 26542080,
+      "sha256": "165e2ee7983105bbda32094887368a63a90daf81094853b63b69c1c01ee65685"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-fixed-service.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-fixed-service.log",
+      "bytes": 21590,
+      "sha256": "e9ee2be233c879220f1062a91b17a802dd83ea9040f49b53802f013b44e97eb8"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/settled-298.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/settled-298.jpg",
+      "bytes": 44822,
+      "sha256": "cadf6d17dfa2b28d28816a5e1d974a0dd178940636977cd90d10be987ac50462"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/movement-repeat.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/movement-repeat.avi",
+      "bytes": 18159448,
+      "sha256": "34db39476e2dd568abad957f575ebfd4076e48af9f41fccd5f996040252a9907"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-wb0.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-wb0.log",
+      "bytes": 1312,
+      "sha256": "5dcc0129ab70355a5590897121f03960dd17b415839a94e1893e16a1d9cead7a"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-fixed-10s.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-fixed-10s.avi",
+      "bytes": 14081856,
+      "sha256": "1045fff35392aed90127b5eeacd288aafd6652f48dcf93d8828dbaa733d676ba"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/argus-first.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/argus-first.log",
+      "bytes": 1312,
+      "sha256": "d29a62dda12114e8fadfef45f243ef4d22be72170a00b251765b29076c9b2f6a"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/argus-settled.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/argus-settled.log",
+      "bytes": 1312,
+      "sha256": "7bfa1e820813abaaadd67c8cd8954578c7850959dd8aa9068d4917af2a07952d"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/color-hotfix.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/color-hotfix.log",
+      "bytes": 1312,
+      "sha256": "101ebf9182cb41967718bc96d9cb9cd4f3bae4f1f256545f7abfa85119b33959"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/frame-01.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/frame-01.jpg",
+      "bytes": 45098,
+      "sha256": "87134c5ec4c4b944335fa93406aac05cd9096fc6d64b8cefc644620ed348910c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0512.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0512.jpg",
+      "bytes": 755215,
+      "sha256": "9abf9313ad4fbe9998296573932c8b89806ef8af43f521986754910cc14900cd"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/before.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/before.jpg",
+      "bytes": 753906,
+      "sha256": "b495ce218f9dd98f6a337b1149e96ab275a0b1cc7a41a0346e308f829af89f9d"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0440.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0440.jpg",
+      "bytes": 804088,
+      "sha256": "8b931c32d7b1b415b9eb61c471f0826804efa0e764b04ca67ee2b8948bf0f52d"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focused.mp4",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focused.mp4",
+      "bytes": 12525475,
+      "sha256": "072944f78bbfed177caedcc1ed31c3ff0fd3e94dfa571f33388e609e834b4be2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0860.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0860.jpg",
+      "bytes": 586807,
+      "sha256": "46ce6a7b10d0e1b4d4aea2d0e482abb953951804ef72db1b149c691daf36d2dd"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0000.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0000.jpg",
+      "bytes": 632843,
+      "sha256": "719d4cee45abd0a9849044ce13bbe359c00d32d9083b224df7233fee3eb2b8c6"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0560.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0560.jpg",
+      "bytes": 671287,
+      "sha256": "b22731f918ebdfdbb08a6b840fde137714a054da033c4c48f8089e216701b4a2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/recording.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/recording.json",
+      "bytes": 95,
+      "sha256": "e295fb5c0e6a2a19068a7dad64c5bd3a4841f17472919e792b83a71346d5ec4a"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0380.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0380.jpg",
+      "bytes": 683217,
+      "sha256": "1cb119faaa72721b5fe0e20493a4fa817ac7a27db6ff5185f63173eaebb51a69"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/scan.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/scan.json",
+      "bytes": 3067,
+      "sha256": "870041de912ebb15f704d72ccf3daaa06b4018f273345f640d3b69b11d4b1f8c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/after.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/after.jpg",
+      "bytes": 900239,
+      "sha256": "f967264476a360354d22e320de056220fb3571ecde7a285e5388a5d7d93b15be"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focused.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focused.avi",
+      "bytes": 42605520,
+      "sha256": "d6d2a3d7fd49b7060ed186b8d1d3de016479474cf7fc63bfbe807d41ea3ed8f2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0740.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0740.jpg",
+      "bytes": 602463,
+      "sha256": "505347ceb5b48e120664152bf807d7dfe8b99dd2462f1b0bbc0d785f065ef708"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0800.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0800.jpg",
+      "bytes": 594032,
+      "sha256": "15908ea965083139ad635e00c84985e1ff35920626a0810aa46967aa0007b6ce"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0620.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0620.jpg",
+      "bytes": 637507,
+      "sha256": "cd86f80242ea461cbfb5f2f6df5b1c7786b2f9caa60ea77c6a96aa448d667ebf"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0500.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0500.jpg",
+      "bytes": 786768,
+      "sha256": "317686b73bbe34297b1619b61003c232da33f87cef32c66bce3bec89983f07ee"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/reopen-before.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/reopen-before.jpg",
+      "bytes": 605132,
+      "sha256": "938b111af50e91e37a956f170e55898ec2d0868bd7d66edb877c7dc05110be4c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0680.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0680.jpg",
+      "bytes": 613257,
+      "sha256": "92e4c5b384496768598e5c15473ae240f58d1c0ce9a2a04403860de9a9de98e1"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focused-20s-first.mp4",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focused-20s-first.mp4",
+      "bytes": 25046033,
+      "sha256": "84066984bc4fe6faa5d9270b1e23f8180dfb24dcf5dd6d07dac290adc26e63a3"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/reopen-after.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/reopen-after.jpg",
+      "bytes": 632400,
+      "sha256": "6fe3d131162653340d825df5a799c43f98a158aaaafa5bce9a6e44661b2ffda5"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/camera-imx708-validation/focus/focus-0320.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation/focus/focus-0320.jpg",
+      "bytes": 644421,
+      "sha256": "ff9909fb4d80870b82172e3579f34ed1ef0804bfad52ca05e4232ea8d9487cab"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/door-summary.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/door-summary.json",
+      "bytes": 810,
+      "sha256": "418b6b000aa305e0e0b6bd454d88ffee9fd6bd6d6f17ab1f0094242449b1036b"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/door-comparison.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/door-comparison.jpg",
+      "bytes": 236349,
+      "sha256": "e27f03629816182534702f84968a9e7861d8fc3a9e88a6cb399ce0719300fefa"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/door-review.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/door-review.py",
+      "bytes": 1890,
+      "sha256": "d1afcb3ad798b637ecd54436b62ef70a15ed90db7cf2d1fabe05e0ac38506185"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-105.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-105.jpg",
+      "bytes": 141995,
+      "sha256": "e0dd46997525ee45031c9cccd029549fc5e0689aae80773e8bad06829de36a65"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-045.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-045.png",
+      "bytes": 108112,
+      "sha256": "47ed8aff70ece6702d2d413225f75d5e0d3d45e67001d1f552df6fe24b74be81"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-120.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-120.jpg",
+      "bytes": 126909,
+      "sha256": "ede96eacc1c14eebe7d29f990b69838322813b95def4ed39d424ccba051f9ae8"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-090.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-090.jpg",
+      "bytes": 132004,
+      "sha256": "07d88a78f5a77b42ab038191d657f6656b5cd7486a6828d81d1fdcb4c881caa3"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-150.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-150.png",
+      "bytes": 101439,
+      "sha256": "b67261a7fbd66c9454c25ae840f2cc49033a7139e7e25f8860a93b94064852b6"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-090.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-090.png",
+      "bytes": 61356,
+      "sha256": "935fdee1aff4f918bd735128959b519babbef2a69d874732d527100e1ba15e17"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-075.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-075.jpg",
+      "bytes": 118415,
+      "sha256": "bd7c905c2a8960e310bab1455caf959681f85f8018967c9c4d0f1ebf30265cc0"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-030.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-030.jpg",
+      "bytes": 92119,
+      "sha256": "c9055c7a3e68a6c062744811ab17f481dc90ff7f884cdd5370f9dc9f17079021"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-120.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-120.png",
+      "bytes": 31566,
+      "sha256": "8ac13c1d03796696a90ec2fe03ed86ab39acb0d45cb929c2f523b8fa3f06c7e5"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-135.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-135.jpg",
+      "bytes": 114337,
+      "sha256": "4f298746ee5ecdd5552edf9f6501ef888ddd99286ccc82d68e95e53165c67ea1"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-060.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-060.jpg",
+      "bytes": 113294,
+      "sha256": "a141edeae27b32cb1cb6c9e1a71d400c2515ce18aced34b172f0eeb941ccaf11"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-135.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-135.png",
+      "bytes": 31091,
+      "sha256": "c8d673f0a3f039136ff5c213459a000a1f8bd72930507912cafa5288c75248a2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-150.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-150.jpg",
+      "bytes": 123008,
+      "sha256": "96a155d46881c57b986e4c507d3839898da902f667661210721a9877672f5cdc"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/result.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/result.json",
+      "bytes": 32879,
+      "sha256": "baf5c50ee66ffa177135d4fd1cb3dce4842a56f0556fd8069ca831abb866c0ed"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-060.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-060.png",
+      "bytes": 100641,
+      "sha256": "9c7717a351701b0b56311e15111eb35cee1a334fbb16ed71dd881bc45580a2e4"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-015.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-015.jpg",
+      "bytes": 97676,
+      "sha256": "4375cadd1be33303bab24b6ce2ec0d8d59c7a6f883562a8a0bc0870e97d5fe36"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-105.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-105.png",
+      "bytes": 61994,
+      "sha256": "04395a3fbef17f9a9e6e726e0e55088ffc23e2651f42f49d9d2c3bf85d49e3a7"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/paired.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/paired.avi",
+      "bytes": 10548704,
+      "sha256": "601807126a71fbeae659cb2b9d879750aa78aa2d3f1c21355ff99ef9c093a7dc"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-165.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-165.png",
+      "bytes": 101737,
+      "sha256": "3d02d343a96f39cdd08d75f037389f946b700094810225db1c9d689c8a2df3b3"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-015.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-015.png",
+      "bytes": 85711,
+      "sha256": "fd0e2ad007705fd00b1588718ed88d0e65a8fd784b2a087cc8a30547b909a218"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-045.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-045.jpg",
+      "bytes": 110128,
+      "sha256": "fbcaa203f432174c33d1ca3b0698c813cdfad2bc92c4f484cc61963748c6de9c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/pair-165.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/pair-165.jpg",
+      "bytes": 119009,
+      "sha256": "800a1ec6d2d3944983b407051da8372d42940f98deaf638c3affc06500621b05"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-075.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-075.png",
+      "bytes": 106444,
+      "sha256": "032ed93cbd98712d47d2485934fad15e764adc80efe23be3d86523d68952d529"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122846/depth-030.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122846/depth-030.png",
+      "bytes": 13005,
+      "sha256": "3985c334177575f136ce8251841dabbf7492b6f0113b64527e44e3e5ea5e22c4"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-105.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-105.jpg",
+      "bytes": 112362,
+      "sha256": "f09c1557c49ea71a9d913c4d1a7d355d1cc33687f83be56dad4b74da609771de"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-045.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-045.png",
+      "bytes": 100292,
+      "sha256": "b721b65eae4aa985e8d536a20de8ad78c1bf4c3d4608420290af1c8e426959c5"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-120.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-120.jpg",
+      "bytes": 112345,
+      "sha256": "89b9b742864653c6b9147d25a26a08349f9346e4befc1db67afc597c11c73c09"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-090.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-090.jpg",
+      "bytes": 114022,
+      "sha256": "5d57bcc2cfb67ddff343f214baeaafc79ae75feef2e792d9261976353d39769c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-150.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-150.png",
+      "bytes": 99809,
+      "sha256": "8abd29d7583b8ea99801c5c299860c169498c877f93ff40c714b1242a4afd327"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-090.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-090.png",
+      "bytes": 100455,
+      "sha256": "eba1e83069d39844ddcb4e86608fe284da4cc7a4df02b5d25ae2c7e1ef214d34"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-075.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-075.jpg",
+      "bytes": 112767,
+      "sha256": "296ef8b163724184755d38e3acdf15af064f8f89b9caebfd2308e7a4556022f0"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-030.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-030.jpg",
+      "bytes": 113315,
+      "sha256": "ed180c2b38e1a8355905537b9e2e7449a690780a3a8c511a43ceaa1d2c5a1e10"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-120.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-120.png",
+      "bytes": 98487,
+      "sha256": "d5cf6682457a4b8c44a6e470de90c757d94a2e404109a786e3053f4cda3fc9bd"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-135.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-135.jpg",
+      "bytes": 112659,
+      "sha256": "317749242f62f58c1b824f52de7b888abaac80633da7fd8ea55458993b8dab41"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-060.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-060.jpg",
+      "bytes": 112393,
+      "sha256": "6a9ab69f880cbf7fd76c770fc68ca55354cfea09964cb0f5cceb42e0eb20799d"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-135.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-135.png",
+      "bytes": 99707,
+      "sha256": "7af7a06af83ec76278f41b2651f1d01f8235f1c56574d654cf7c533b1b4d9c9a"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-150.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-150.jpg",
+      "bytes": 112023,
+      "sha256": "9d2aa93c624635925254b9d39ab1b8fd92016630617dbeda160179ce0f9e413f"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/result.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/result.json",
+      "bytes": 32939,
+      "sha256": "d8c832a314a0ffe5f44e0549ca287e30d2426460eb28903be72516eadab46956"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-060.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-060.png",
+      "bytes": 100885,
+      "sha256": "d090fce781dc78f3c1f2416d6d3d40c41c0b91556fa2435e249bde178c9e1b30"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-015.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-015.jpg",
+      "bytes": 105371,
+      "sha256": "8393fdfa90c5f5210e36ddbef3fea9247e7d621f2f59fd4cb54a598365748452"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-105.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-105.png",
+      "bytes": 100496,
+      "sha256": "c638b1c3d39d9dffcfb920c967faf1a5e0857103725c1e2247fdd0183242c8da"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/paired.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/paired.avi",
+      "bytes": 10068734,
+      "sha256": "f7dbd096828eb8393d990fffc3bc6bc9bc3844e7959060ce497b810ae031e53d"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-165.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-165.png",
+      "bytes": 101174,
+      "sha256": "85f5f09a7123baa5a4ba2dddee0d6980f6b886fad3bcfc627acb4ce33be65840"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-015.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-015.png",
+      "bytes": 99287,
+      "sha256": "bc88d087e8e0cf81b8fec06b55f069393db7792d921bdebe9e1a251aa0eb022c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-045.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-045.jpg",
+      "bytes": 113830,
+      "sha256": "74bb38c20e12988c5369b3dff45eebcffa1966bc88494281e2b0913bf99d4022"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/pair-165.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/pair-165.jpg",
+      "bytes": 112994,
+      "sha256": "1d79cc8ad695d3ce7badf0c0ba473d8301cd04ac250f36def6dacc3e5fd636dc"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-075.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-075.png",
+      "bytes": 99575,
+      "sha256": "6b2d6b148e30ccc09599896a4c59b5c0fd753dfede745bb5ef3016aa7d9887b2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-122952/depth-030.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-122952/depth-030.png",
+      "bytes": 100378,
+      "sha256": "ae72cb9bb2101d74a0981f0e7b7d8a09af91cd6981b05f2bae76df01e2c5929e"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-105.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-105.jpg",
+      "bytes": 123698,
+      "sha256": "9ffa2aa8c727b53b179ac39932cc2442642b6e23f0010bc507a9e3462f6172cb"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-045.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-045.png",
+      "bytes": 121166,
+      "sha256": "e5bb99817a3145236c30cd8ad8d21431b7b5a8499e1411a5136e86e74fa70883"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-120.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-120.jpg",
+      "bytes": 122681,
+      "sha256": "c0c0b4fb7caea57a77a44dd68028d7ce972ac29250993dbca7fd7c8ea4ca97ae"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-090.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-090.jpg",
+      "bytes": 123412,
+      "sha256": "95af96e6aafc9c1e595c73bb67323af479ee9409bd0588e3abaac032529c62bc"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-150.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-150.png",
+      "bytes": 120184,
+      "sha256": "50fae6f5ff13dcd361ce011cef9c72027793ebd698d1e4885b3bc5a2ce4c89cf"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-090.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-090.png",
+      "bytes": 121338,
+      "sha256": "c87e4401417ccbadf95e631b1530e424e7b5e73128ee40305e26cdff2bc18ac0"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-075.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-075.jpg",
+      "bytes": 122512,
+      "sha256": "11e8b73ac936b18c30af0ff77cdfd16d1734eb29f73d4e7cd2b1f113da2074ca"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-030.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-030.jpg",
+      "bytes": 125397,
+      "sha256": "30e8cb54c43e38399ff578a9eb8ba9d9b119cf1b740ce3db69c38a2d429f807e"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-120.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-120.png",
+      "bytes": 121304,
+      "sha256": "7eb08560845478b317dc124c18ed8eb699456f71033c1696fd7cad0d8a8ed5ac"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-135.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-135.jpg",
+      "bytes": 123215,
+      "sha256": "fbd70040b97a462f8e54b1ed880a50ea021bb0762e4fbed9d4287c6aae250897"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-060.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-060.jpg",
+      "bytes": 123455,
+      "sha256": "16a2a13289d5a3b39a0f110a9a64673afd22ba046b5c5550b8b25687a14aa7da"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-135.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-135.png",
+      "bytes": 121539,
+      "sha256": "9d25560b2b08930b7faa413b3757482b7611a9ad3dfb390146d4f142f4b7c9be"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-150.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-150.jpg",
+      "bytes": 122175,
+      "sha256": "de6d89b0e2b1452e71d7bff0c78b50ad5c76f5eae80da9e36285bed88555d734"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/result.json",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/result.json",
+      "bytes": 32885,
+      "sha256": "ecfbe41199c12d97602da68c38a36713cbda8d41b6e8e0e5aafe694989571332"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-060.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-060.png",
+      "bytes": 122495,
+      "sha256": "d8c1c6a9c26af3e77d913e2de5bd2903e2ed726865a27dff04fceedf8f4f15fd"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-015.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-015.jpg",
+      "bytes": 122476,
+      "sha256": "73899ab741fc1fc98717cf0af458b0b90aebcd069c203c1ae72bc561ff77846c"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-105.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-105.png",
+      "bytes": 121901,
+      "sha256": "7b62a5366b25c9f910d06d7ccec2247adf6d63b037de41c978439d23382c64fb"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/paired.avi",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/paired.avi",
+      "bytes": 11144428,
+      "sha256": "0ed04f8ed88e6218c592cdb63491da963f0229f1021242f8c7e594fba11ebb2b"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-165.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-165.png",
+      "bytes": 125913,
+      "sha256": "b189d229516fe848bfadbe2bf2b2b25d11eb80c603771ac1e2c19d592bc32ef2"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-015.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-015.png",
+      "bytes": 121289,
+      "sha256": "4ad39c90dd938b72e6efed2fd7b8d59a6fbcb47cd4a60fdefb45cf5e02a5bc79"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-045.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-045.jpg",
+      "bytes": 121406,
+      "sha256": "68fd241553500ccf8d162debaa6fe56e6a10000c4941a3acd31a51bd13cd17fe"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/pair-165.jpg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/pair-165.jpg",
+      "bytes": 127046,
+      "sha256": "53e14fe2ea7536875ce87029eaeeb07a665095a2e9e3a42b7b284e985e968aa9"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-075.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-075.png",
+      "bytes": 120558,
+      "sha256": "4dc464d7c5fd2bdf2181998195666b5dfcf06a470f5fb7954eee500deb99ea55"
+    },
+    {
+      "source": "/home/mylin/Desktop/Eyes/rgb-depth-check/20261109-123144/depth-030.png",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-123144/depth-030.png",
+      "bytes": 123737,
+      "sha256": "5a7592719ca198cb76db7181e33e67096e0aa5df37f8748e4123199446983b3d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/imx708-r39.2.1.deb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/packages/imx708-r39.2.1.deb",
+      "bytes": 12029940,
+      "sha256": "e0121a8ae477d66510414aea4e2dabcf2bcafc8dbcef422bd41d5318af9ba5d7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/imx708-r36-tuning-reference.deb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/packages/imx708-r36-tuning-reference.deb",
+      "bytes": 10208662,
+      "sha256": "8fb03cc076dd3f5f622c0dc9ab2ddbb77806ff4cbcb56b3c6e355d62387aeeff"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools-r39.2.1.zip",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/packages/iq-tools-r39.2.1.zip",
+      "bytes": 4547499,
+      "sha256": "cc3ac3cebd833f3aac161d929b5f6aa13fa5726e30165ea46e2f3cd22775946a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/verify-color.sh",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/setup_scripts/verify-color.sh",
+      "bytes": 936,
+      "sha256": "edd1697cd286452dd73ec1b7b166d60047777cef2dd07ce28ed89c0ac8743876"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/apply-iq-hotfix.sh",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/setup_scripts/apply-iq-hotfix.sh",
+      "bytes": 1386,
+      "sha256": "85f93255cbaa74d8f2fb3fac0703d862a3026ad4fcc59039a5cb28909e13e642"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/prepare-cam0.sh",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/setup_scripts/prepare-cam0.sh",
+      "bytes": 1833,
+      "sha256": "6ecd94c2f2cca428ac7a50310b2c2bc0eac8de50be5b22e27ff8aba303634842"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/Image",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/Image",
+      "bytes": 52484608,
+      "sha256": "66bc12a420ef2930621ce4158aea96e44221981409801664d0c1e3b37363b316"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/extlinux.conf",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/extlinux.conf",
+      "bytes": 853,
+      "sha256": "efbfaa50d6e58f2a4be346fc077a6a1013683f0f22b24b80f42c6cccda6ab49d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/imx708.ko",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/imx708.ko",
+      "bytes": 70352,
+      "sha256": "eaec0e6f98820d3114f3789f24cf3153cf6f744b711d696f831d50346625c74f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-respeaker-4-mic-lin-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-respeaker-4-mic-lin-array.dtbo",
+      "bytes": 2468,
+      "sha256": "280a94eecdd8b8c39308c0eaef12a9cbb79c1a3dde8bac36d1f3ae4895fc01a9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-dual-imx274-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-dual-imx274-overlay.dtbo",
+      "bytes": 5348,
+      "sha256": "ddd020ff588021868659c3dc8ec0d0edd5a9583e79b009523feab7006375c8a9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-dual-hawk-ar0234-e3653-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-dual-hawk-ar0234-e3653-overlay.dtbo",
+      "bytes": 11770,
+      "sha256": "49f55b12b6e36a6c059e98b00384b40e4fd0c89243af83ab9968f5cc4bb82658"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005.dtb",
+      "bytes": 142278,
+      "sha256": "6f60803dfe5b3e92dd1389905ec73f4d5971d177cbbc3a4433d535bd9b588e96"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-C.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-C.dtbo",
+      "bytes": 8864,
+      "sha256": "26aeab9d4f26ea6f19a3f9f9bf7f165e49e9cdd5a282d25f365553965252b095"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0004-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0004-nv-super.dtb",
+      "bytes": 216781,
+      "sha256": "58c36aba6d2367a05312a566f9aeaef5057c4511567d2646a93c367814f2e01e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-2Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-2Hawk-overlay.dtbo",
+      "bytes": 46214,
+      "sha256": "5bae617d6717f9a79c8ca60b2d3081aa0b2ca71c1a72e1bab12e0361cd3429f0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx708-dual.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx708-dual.dtbo",
+      "bytes": 10519,
+      "sha256": "be54076f94b1274106397e0ce971211b95aac0c4a506be5cb054109639dfa751"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-hdr40.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-hdr40.dtbo",
+      "bytes": 3814,
+      "sha256": "99ce39ddeea3049d98fa2994ca25f23c559d86fa1379417396925461dd5102ff"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-fe-pi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-fe-pi.dtbo",
+      "bytes": 3619,
+      "sha256": "72c95116f9b71f2f3f4347f061b75c889391a16dec8d4f139265d042e7ddcdb4"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-C.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-C.dtbo",
+      "bytes": 5717,
+      "sha256": "381819d6ea11b9066bbf66420c1cfeda834396af7e40f0985cab4f2b3a342b9a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-adafruit-uda1334a.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-adafruit-uda1334a.dtbo",
+      "bytes": 1220,
+      "sha256": "c2249ef1aa446548580060e1d7303aa33e0c2b7f19584c6536965e205ad07078"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-hdr40.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-hdr40.dtbo",
+      "bytes": 4655,
+      "sha256": "42c029b4ae918234c6a544175ffc0009ed1b53ffa55dedd6bf6cbe2cb94c42a1"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-respeaker-4-mic-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-respeaker-4-mic-array.dtbo",
+      "bytes": 2460,
+      "sha256": "5bd476591cf590a4d124a537b760a581a99cec2888b3a53e943898b519871f0c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-fe-pi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-fe-pi.dtbo",
+      "bytes": 3267,
+      "sha256": "b4c5064ac36fe0c28df9a893590611d31c98b2d402752bf3b6bdb7b842a83033"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-audio-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-audio-overlay.dtbo",
+      "bytes": 2177,
+      "sha256": "375bcdd3808750994d7b3d7dfc46bbf4fd7931b2473dd7d58220dcb0d3d29f72"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-adafruit-uda1334a.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-adafruit-uda1334a.dtbo",
+      "bytes": 1139,
+      "sha256": "6dd4aef5aa2442d71fc1fc31e6daf1bc4f09a6479b6b8e33c5edebade8eba01b"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-eCAM130A-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-eCAM130A-overlay.dtbo",
+      "bytes": 28479,
+      "sha256": "e0848b43e1f5517feb0ad95611dea94acced789894e605e2784da84d2d2344cd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-dual-imx274-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-dual-imx274-overlay.dtbo",
+      "bytes": 7531,
+      "sha256": "2e36f051089ab8722905f3d501b2bd2f632b29e54b4855417cd89f652f3aacaa"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0080+p3834-0000-qspi-nvme.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0080+p3834-0000-qspi-nvme.dtb",
+      "bytes": 255795,
+      "sha256": "aac70c34b2a03292c64df8e6f83a7d10ba1e94d4aaa3dc2eafa4088e3d9c8c50"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0008+p3834-0008-nv-safety.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0008+p3834-0008-nv-safety.dtb",
+      "bytes": 258382,
+      "sha256": "3a47360970ba6f7c9fe1015067069a06ba5df2843aa34d409272de393d138002"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0008.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0008.dtb",
+      "bytes": 146205,
+      "sha256": "057592ba1fecdb03a3203c4bf5490220a4fa9793e6ecb46583340cb24f036f16"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-hdr40.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-hdr40.dtbo",
+      "bytes": 4938,
+      "sha256": "8fcf8349afd10069014b587776bbac1f8de87c2545d8a1008b5f37e4e2449f54"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-nv-safety.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-nv-safety.dtb",
+      "bytes": 216274,
+      "sha256": "3c5fbb7a9e2e13a52ba810695400377b7a6011701b6e91e4b976088ed35cdf9b"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0004-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0004-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "cb39980b0bdce2079b05d25b49bfbb4be7828da0ff4ce838e2ea8e72a57593b3"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-camera-p3762-a00-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-camera-p3762-a00-overlay.dtbo",
+      "bytes": 46153,
+      "sha256": "98275d7939232476c2d76d2fe10df15ceb70d2b4b2ac9b5e668204be556e5efd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-dynamic.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-dynamic.dtbo",
+      "bytes": 67746,
+      "sha256": "72c713c9ca46bc1d2f9e77b315bab7d06c709892e2fdf770912d228bf80c1e54"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0004-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0004-nv.dtb",
+      "bytes": 210037,
+      "sha256": "441a7a34a68faec3b851f54f4cb520d84809cdecbfcae0cdf19b77f08ef30541"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-respeaker-4-mic-lin-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-respeaker-4-mic-lin-array.dtbo",
+      "bytes": 2518,
+      "sha256": "df83423d8cad67eb114d4fb9c6f4c42cffef5760673be30572378328c31d1a44"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-qspi-nvme.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-qspi-nvme.dtb",
+      "bytes": 254690,
+      "sha256": "f7a2d4f6db529b39ce657e602357a403944d14c2a5aeca021aa43a286cc393f7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-3Hawk-3Owl-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-3Hawk-3Owl-overlay.dtbo",
+      "bytes": 47529,
+      "sha256": "5ab3d711cd3b25e60725a529210d61135b26f4d93fd26835588b700efeb6e0c1"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-m2ke.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-m2ke.dtbo",
+      "bytes": 1525,
+      "sha256": "aeb18a1995c638ff8457e0f7d3ce1cbab923c60fb2473271eb95a0067d5caf3e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0008+p3834-0008-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0008+p3834-0008-nv.dtb",
+      "bytes": 257100,
+      "sha256": "60c04791d5cee274132bf0606e6231c015bbf06c2ec8683919ef452ef11c19c7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-dual.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-dual.dtbo",
+      "bytes": 15834,
+      "sha256": "ba6f3ef5cc5c3924ba6b93e3f90c1cd0e1fb96a7109925e1bca63dc5b5715832"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-ufs-provision.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-ufs-provision.dtbo",
+      "bytes": 429,
+      "sha256": "96468f008e0920a838541942fa46f96e58d3fdbc4543e1ae29c4e0ca6eec2c61"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-fe-pi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-fe-pi.dtbo",
+      "bytes": 3319,
+      "sha256": "eac7e5f2633999d8b4e29b1f982dfd5d0149ed75f7fca5eb7700837c4929d05f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv.dtb",
+      "bytes": 210045,
+      "sha256": "197433ba6e3d7893161fa52ff61a1a879bcac5a9f7e1321612cc3bc6ca89c4b2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0050+p3834-0005-qspi-nvme.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0050+p3834-0005-qspi-nvme.dtb",
+      "bytes": 255651,
+      "sha256": "ad18d2ad72b806fb3db2f5edf3d399d2654ec94517bf2660e1a1943dc6fa82df"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-A.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-A.dtbo",
+      "bytes": 5717,
+      "sha256": "465e06d3c4716b035b910370d06b2d9920e39d6295adc726db9d4eb53e4ac590"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-nv-safety.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-nv-safety.dtb",
+      "bytes": 223712,
+      "sha256": "4e197dcdaec618b0113986278f16301b674979e8976c2c4696608a1fe9426231"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-dual.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-dual.dtbo",
+      "bytes": 8860,
+      "sha256": "b9fe6b893b0bca24faf5ff0cfd7f772bde56f0404b2a94949875de9db05b534e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-imx185-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-imx185-overlay.dtbo",
+      "bytes": 4899,
+      "sha256": "f2906b2c03ea0c695ff4b578d0371c01f9be9496de2d7ca1ca85667268ab512d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0003-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0003-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "f391146fddfb735e52a1845834eec2856bbc41fc54ad73881b0996bb99cca5e5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0008-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0008-nv.dtb",
+      "bytes": 257092,
+      "sha256": "5c8c3277c3c20035b42fc46f3e93e91fba12c3f64b900b9758fa782150387c21"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-eCAM130A-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-eCAM130A-overlay.dtbo",
+      "bytes": 28196,
+      "sha256": "7641535cb27f1e3d1c0fe5d3ff93719d419f07f90d8c0c3fa0f32d7bc5388a97"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-e3333-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-e3333-overlay.dtbo",
+      "bytes": 14377,
+      "sha256": "22979d6c83c0b09b9f8d7b69fc6c624e3e97a3092756018eaec8e7e44a5490fb"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0001-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0001-nv-super.dtb",
+      "bytes": 210057,
+      "sha256": "cea93fd5aa2cd1ef37da0b8b9a0a5eb4c9abc3315bd98a7e3fa55e9d181812d9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-android-dummy-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-android-dummy-overlay.dtbo",
+      "bytes": 272,
+      "sha256": "0d12e8e9b5031bca2b87b16e17813939ede3c3b8638ef2c538cf043d596788ff"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-imx219.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-imx219.dtbo",
+      "bytes": 12183,
+      "sha256": "1a1efcf52847c2eaa7c256eee410fbf96dddbe1c8c333bc91a399a60d7732692"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-nv.dtb",
+      "bytes": 216769,
+      "sha256": "151f4bc02c2cb113bbb285e7a9166a5f605d851f844409a45359b8545aabff2e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-nv.dtb",
+      "bytes": 213840,
+      "sha256": "ebee9f34b12629efc4477b22f99681432bb05d681c252e6c7927b7f5f4bd44fe"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008.dtb",
+      "bytes": 143966,
+      "sha256": "0e447e09dd9e7c09b4153a1b77ec7fd37914a273101eed92a3e2193d57342f7c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-m2kb.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-m2kb.dtbo",
+      "bytes": 1566,
+      "sha256": "f3afb3439c60344ba1dd8d1c74c56e13f5ee3885f7cb26384d4da71536d8faf9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0000.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0000.dtbo",
+      "bytes": 727,
+      "sha256": "b7cce121dc4458834ff1f8b06465a8ea829b2cffe4012503d297fcb9d68d326f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-android.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-android.dtbo",
+      "bytes": 2855,
+      "sha256": "f534c43e1d1ffea8b06d21b2d90e8aa6ed1d6d09a452e6801b5eb54bea4825b5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-taylor-high.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-taylor-high.dtb",
+      "bytes": 142286,
+      "sha256": "21c52345f851440f46f67eeb5a984fbe0465a079185d210df78eb9460a955824"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-3Hawk-3Owl-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-3Hawk-3Owl-overlay.dtbo",
+      "bytes": 46154,
+      "sha256": "a28bc51ffdf8cdc78041494418049c6848a81764ae3ea44d580d42754cfaa4ba"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0001.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0001.dtbo",
+      "bytes": 822,
+      "sha256": "ee9203be1c4e6b244cb402477e278b63da9e66e826ab811fe5d19d014c0ed0d6"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0089+p3834-0008-qspi-ufs.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0089+p3834-0008-qspi-ufs.dtb",
+      "bytes": 255704,
+      "sha256": "b853c2dbff71dcdebcba58dda5e4280df172ccb03199622387a8f8508bc332d7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-dcb-p3767-0000-hdmi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-dcb-p3767-0000-hdmi.dtbo",
+      "bytes": 8849,
+      "sha256": "c5e92426148f9b69ad3dfdf8e501002074f958c101cb41c1d1740a75e2a19f1c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0000-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0000-nv.dtb",
+      "bytes": 213648,
+      "sha256": "6c2669b36f0cf28187a97000dc5fb85e44fb1e097299d6da7c66f4a261114024"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-overlay.dtbo",
+      "bytes": 45006,
+      "sha256": "bf21dc932327b7b20d549f01caa44d6711d1d6cb602201898e9e30273eb74a3f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0003-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0003-nv.dtb",
+      "bytes": 210037,
+      "sha256": "dde50766617efcf13aceda7e0636d43a02960ad0524bf6989d3da46ea2315cfd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra-optee.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra-optee.dtbo",
+      "bytes": 461,
+      "sha256": "f7659371d5b63093278cb5f6905847319504b23476cae3cfb83ce05787ea4904"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-super.dtb",
+      "bytes": 210057,
+      "sha256": "5a923611e1dcc88b20a633c3800296c868828172acbaf38ec470adc25816ca4a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0008-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0008-nv.dtb",
+      "bytes": 216961,
+      "sha256": "a087c6ee71584df2fb0959a8340a47cc27e4996b15a7ebb68eb0d46d3cf388a0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-xxxx-dynamic.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-xxxx-dynamic.dtbo",
+      "bytes": 1580,
+      "sha256": "c40389a2c2afa355c34e3bbb8c8a9a76274d513698640f6d7839a676be906791"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0080+p3834-0008-qspi-nvme.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0080+p3834-0008-qspi-nvme.dtb",
+      "bytes": 255701,
+      "sha256": "8109e9cab328925d0fda2ffcdff40a7b108961b184f17c84c4e0896a0c858409"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-adafruit-uda1334a.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-adafruit-uda1334a.dtbo",
+      "bytes": 1491,
+      "sha256": "e2cd02d2dc2d77b644166d1bfd74a952ca8c2f494732d005a8ef27d0ef7406c4"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-m2ke.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-m2ke.dtbo",
+      "bytes": 1605,
+      "sha256": "1cfa2f278c2268cccd9ae4df3a951ad1dd14d9a6edb60df6f9ab42bfc4535560"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-respeaker-4-mic-lin-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-respeaker-4-mic-lin-array.dtbo",
+      "bytes": 2820,
+      "sha256": "67c5836e48270b5f2451de4ab84dc176f2310ed88211d9aca30103ab440388d6"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-imx390-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-imx390-overlay.dtbo",
+      "bytes": 3722,
+      "sha256": "3c64c0cbfdae5fe3f44691ff67952e985463bdcf4a672aa92856fc4805cf7b53"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-dynamic.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-dynamic.dtbo",
+      "bytes": 70984,
+      "sha256": "7ae32202346c2e16032f6478354e84a04b6081af5df75841c7c5021647d87ce8"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-1Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-1Hawk-overlay.dtbo",
+      "bytes": 46238,
+      "sha256": "8aaf75155c5d33c0eec99936c5af9e91555b004e2ca0446c558aed0eb104a62a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-4Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-4Hawk-overlay.dtbo",
+      "bytes": 46166,
+      "sha256": "31eaa63b35152433c9ed47fd925bd6dac4662f8dbf97c219f053d22004139ab7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-4Owl-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-p3762-a00-4Owl-overlay.dtbo",
+      "bytes": 46222,
+      "sha256": "670b0658cd4295b79a59c87bb1a18525dbe1e2619f8d0c84f95ce438b562d8ed"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-adafruit-sph0645lm4h.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-audio-adafruit-sph0645lm4h.dtbo",
+      "bytes": 1143,
+      "sha256": "9322d95c45a0dbdf60be0839a3651311fdc4e2c085b62e71d26c3f584aaeac3b"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-respeaker-4-mic-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-respeaker-4-mic-array.dtbo",
+      "bytes": 2812,
+      "sha256": "83607674377a041b2f57580320bcd5bf65cb7d3ca2631aa48d3339504b6c544c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-4Owl-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-4Owl-overlay.dtbo",
+      "bytes": 47597,
+      "sha256": "4dd617840d2c865cb53d67390c1415c4c6a6251abb87f45980f2d118e2185f0d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-android.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-android.dtbo",
+      "bytes": 809,
+      "sha256": "18abb6cbe0a230d82771d23726027c3d6bf732bdcfcce39fc7188ca825c9df8d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-csi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-csi.dtbo",
+      "bytes": 876,
+      "sha256": "a756b279344c3d7ba0646e4c387d9b4d900460c8335d2cb15d18b67af8302ab7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-dual-hawk-ar0234-p3762-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-dual-hawk-ar0234-p3762-overlay.dtbo",
+      "bytes": 11305,
+      "sha256": "da5edd6c0a3a5fa2fa07e132a90df75220462ad46d638d4a315da2a5e168e4c1"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-pcie-no-tra.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-pcie-no-tra.dtbo",
+      "bytes": 1441,
+      "sha256": "8cf4de176c997dab9774058c523eaa3a47e009a954711df8c830163b4d34405a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-m2ke.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-m2ke.dtbo",
+      "bytes": 1949,
+      "sha256": "1a5e903681bf86111fbe7fe483628e7aadd16c9608f07815d899b10c7d8e0714"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-pcie-disable-in-uefi-dynamic.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-pcie-disable-in-uefi-dynamic.dtbo",
+      "bytes": 395,
+      "sha256": "c72ba2841d3e9e8a6d950a78155494f449cceb0f32496d15fb53e48cf8d22ee9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-A.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-A.dtbo",
+      "bytes": 8974,
+      "sha256": "2b9325fac4fe5654e87dbd90c9ccb9824ec3660888e1ed19b91ce8ffc20bd446"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3701-0004.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3701-0004.dtbo",
+      "bytes": 442,
+      "sha256": "f333abf04fd9c4c6779f4225bc4ac8c6286321420c1dd1bfb79180856feeed86"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-m2ke.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-m2ke.dtbo",
+      "bytes": 1605,
+      "sha256": "a6f5cdfefb0837738e07d0fb2856112d679a7cb7773402c711811f73c187541e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-4Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-4Hawk-overlay.dtbo",
+      "bytes": 47541,
+      "sha256": "c0145e2e1bff27184d6946d75e8cc448447b343d6ef0379687320a61f4092e5f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000.dtb",
+      "bytes": 142298,
+      "sha256": "15e274bef322e2203b5bd85d6882e5f253cfa4ae00b6cb855b426fd1f0c42212"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-imx185-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-imx185-overlay.dtbo",
+      "bytes": 3386,
+      "sha256": "b543c4aeee21a8c62167e6af3bd7049af11c2f30712be935e73cf3f7b54dd1e9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-nv.dtb",
+      "bytes": 221278,
+      "sha256": "d07ec0819339963b513f68ecbd14117c13045d37cee91e2cafb727c57693fbed"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-imx390-addr-0x21-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-imx390-addr-0x21-overlay.dtbo",
+      "bytes": 2986,
+      "sha256": "c2415e614a961fcbf5e7946ab48424ed024ffa3a13aed29ad1b215d1e3922601"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0004.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0004.dtbo",
+      "bytes": 1225,
+      "sha256": "372dac980179c23e86577fd937f9492287f9968bae0852a59a77a828c258a5a2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-respeaker-4-mic-array.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-respeaker-4-mic-array.dtbo",
+      "bytes": 2510,
+      "sha256": "f723274934eb1953e3b3ea62a67db7f686114619a7f974878bc50edb38189e15"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-camera-dual-imx274-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3971-0000+p3701-0008-camera-dual-imx274-overlay.dtbo",
+      "bytes": 20518,
+      "sha256": "bb230989b89625215f1d14b5026774d86ddaaa8d24864da6a3b4328b2e85c3d9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0001-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0001-nv.dtb",
+      "bytes": 210045,
+      "sha256": "aa3d4cfffcf16e80a7b569fc91fdcaf91f56ef32c17dab6cff0d8e2e39ebe383"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0003.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-as-p3767-0003.dtbo",
+      "bytes": 1225,
+      "sha256": "b60b6a21f1d8c976112d7f827fd29fbfb15643c71bb580d5677357e0852e77c7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-imx390-addr-0x21-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-imx390-addr-0x21-overlay.dtbo",
+      "bytes": 3734,
+      "sha256": "f9efd6fd319c484482062c87660bf0420294382c47198303418bd789151e4e86"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-csi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000-csi.dtbo",
+      "bytes": 2414,
+      "sha256": "f83bf619a496bef42226959e04279ee8ea4c70cf7339afb706b9e6ec3fe1f9a0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-hdr20.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002+p3701-0008-hdr20.dtbo",
+      "bytes": 1362,
+      "sha256": "00cfb3382db7e9db2f07e5bac119032093af9c29b14ee5bf42de255a85fd4322"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-ftpm.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-ftpm.dtbo",
+      "bytes": 374,
+      "sha256": "867441133927706348396886aaaeca8908c2eacefeb3144e326789c83e0a3f35"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-imx390-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-imx390-overlay.dtbo",
+      "bytes": 2974,
+      "sha256": "1b1d02ff32973e87cc28a9f29c5d014febbc1e754da198c060f416d8d380cdbf"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-adafruit-sph0645lm4h.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-audio-adafruit-sph0645lm4h.dtbo",
+      "bytes": 1224,
+      "sha256": "59d004d3fb79d730baa3ef81d52f23886121609bf0476d8ed042618af51d6a01"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-e3333-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-e3333-overlay.dtbo",
+      "bytes": 14772,
+      "sha256": "e8a49affc63a6d3b6a169317e48c5b2a124d226c3f096821a3ac727dea4bf549"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-adafruit-sph0645lm4h.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3509-a02-audio-adafruit-sph0645lm4h.dtbo",
+      "bytes": 1495,
+      "sha256": "252ed23fb405a521cfb27c00a3048b3cf64b4f57b5199f801c86e29d2b95edbb"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-taylor-low.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-nv-taylor-low.dtb",
+      "bytes": 142286,
+      "sha256": "bc17fd2b627d3cb0c356326f3e8a7cce36f34ba42fe18c91e6632cf2d7ce5559"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-imx477.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx219-imx477.dtbo",
+      "bytes": 11925,
+      "sha256": "64aae2c8261c5118fd40cab27ed0ee7087a5a3c6f5b60c51176525dd6c9126e2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-dual-4lane.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-camera-p3768-imx477-dual-4lane.dtbo",
+      "bytes": 8998,
+      "sha256": "a5edfe98e1454e0f95e237253b63e5c2a86ddc9f11f6da0b46d96ce534d5f167"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "58762f477f73e0fb5ad2dd3f1c123e834d6d39ad02f985fe469b8880604207cc"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0000.dtb",
+      "bytes": 146205,
+      "sha256": "81e6de796971fd45c45cd06f30b41cfa4a213b2507d2257795049e8e2df0681a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0004-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0004-nv.dtb",
+      "bytes": 216769,
+      "sha256": "79338e338e2b02c72b11507cb8921700c0b0a3394f08de4999be51739f7787a0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-camera-e3331-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-camera-e3331-overlay.dtbo",
+      "bytes": 3134,
+      "sha256": "4b00085532defd4229925ca3947c609a236dff22e6c559fc0b2d8d53f23196e2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-2Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-2Hawk-overlay.dtbo",
+      "bytes": 47589,
+      "sha256": "c81649827d1d3dc37a63a03ae5400d8de59e4c62402a351b574b5c2983ef85be"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-carveouts.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-carveouts.dtbo",
+      "bytes": 1317,
+      "sha256": "e3325fbaf94d4cb8a4f613d9e767c2db43e4bb81ac75ab5a1aaea0ec7d98fee4"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0005-nv.dtb",
+      "bytes": 210037,
+      "sha256": "316df3a6c703a2a39e68039fe19ea12a8b69a18ee974445d12912d6df145d042"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3767-0000+p3768-0000-csi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3767-0000+p3768-0000-csi.dtbo",
+      "bytes": 1048,
+      "sha256": "f2a43f1f44b0cef1e69bf7fc1e588c60d39ed58a4cd7535d3adb2a1dbfea1fd5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-csi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3971-0000+p3834-xxxx-csi.dtbo",
+      "bytes": 3909,
+      "sha256": "3bf969a5ce749e4ba3790d0544861f19e6ac612353171f020dfd68ba0a820fbf"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-dynamic.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3768-0000+p3767-0000-dynamic.dtbo",
+      "bytes": 2775,
+      "sha256": "bdf56198759a6d8c45e2a44eabc77ab1ab602560e5355d9404f3f2ecaedbd82c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0000-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0000-nv.dtb",
+      "bytes": 256962,
+      "sha256": "908dbe190e85e6c29fac1101255959e120fa8a798d63870a917486e7cee0e865"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-e3331-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-e3331-overlay.dtbo",
+      "bytes": 2988,
+      "sha256": "1ea2142dbc69ec51cbe7ce8a969c60c5d40b523f59c5c41cc972817831fa99d4"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0008-as-p5767-0000.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p4071-0000+p3834-0008-as-p5767-0000.dtbo",
+      "bytes": 458,
+      "sha256": "badf762146df6cd385b6b665d4264b606bd83e6e2fe0df45fdfff6c66499164a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-1Hawk-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-1Hawk-overlay.dtbo",
+      "bytes": 47613,
+      "sha256": "4260e78c09ffc33e9a3f35051ebf65c1a545ca334fe5c05559409ada304bab05"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-qspi-nv-safety.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra264-p3740-0002+p3834-0008-qspi-nv-safety.dtb",
+      "bytes": 256048,
+      "sha256": "4b3465202fa2fea25cf263e47040deac7ee7b4b0ba254bca2b18ecb433be2120"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-0002-p3701-0008-csi.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-0002-p3701-0008-csi.dtbo",
+      "bytes": 2330,
+      "sha256": "d9d28b17b993ee4d85759c7983203ecd8181e4d265dc9d067991e7faf26ca88a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-camera-p3762-a00-overlay.dtbo",
+      "bytes": 46389,
+      "sha256": "3a4d90db84fa1fec3774e23ec15a6aa4fbe3d13b8a01903901b31eb9190a8079"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3740-camera-p3783-a00-overlay.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3740-camera-p3783-a00-overlay.dtbo",
+      "bytes": 46069,
+      "sha256": "50e8c510e34d484e4193a79f18de688b84e211837bd6ba1d93b4cf1949741b27"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0005-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/tegra234-p3737-0000+p3701-0005-nv.dtb",
+      "bytes": 216781,
+      "sha256": "14824cd64558a4659ba366387452fdeeeeeed3bab2b59a278eddbfaead1be736"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0004-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0004-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "cb39980b0bdce2079b05d25b49bfbb4be7828da0ff4ce838e2ea8e72a57593b3"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0004-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0004-nv.dtb",
+      "bytes": 210037,
+      "sha256": "441a7a34a68faec3b851f54f4cb520d84809cdecbfcae0cdf19b77f08ef30541"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0000-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0000-nv.dtb",
+      "bytes": 210045,
+      "sha256": "197433ba6e3d7893161fa52ff61a1a879bcac5a9f7e1321612cc3bc6ca89c4b2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0003-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0003-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "f391146fddfb735e52a1845834eec2856bbc41fc54ad73881b0996bb99cca5e5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0001-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0001-nv-super.dtb",
+      "bytes": 210057,
+      "sha256": "cea93fd5aa2cd1ef37da0b8b9a0a5eb4c9abc3315bd98a7e3fa55e9d181812d9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0003-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0003-nv.dtb",
+      "bytes": 210037,
+      "sha256": "dde50766617efcf13aceda7e0636d43a02960ad0524bf6989d3da46ea2315cfd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0000-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0000-nv-super.dtb",
+      "bytes": 210057,
+      "sha256": "5a923611e1dcc88b20a633c3800296c868828172acbaf38ec470adc25816ca4a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0001-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0001-nv.dtb",
+      "bytes": 210045,
+      "sha256": "aa3d4cfffcf16e80a7b569fc91fdcaf91f56ef32c17dab6cff0d8e2e39ebe383"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0005-nv-super.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0005-nv-super.dtb",
+      "bytes": 209893,
+      "sha256": "58762f477f73e0fb5ad2dd3f1c123e834d6d39ad02f985fe469b8880604207cc"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0005-nv.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/boot/arducam/dts/dtb/tegra234-p3768-0000+p3767-0005-nv.dtb",
+      "bytes": 210037,
+      "sha256": "316df3a6c703a2a39e68039fe19ea12a8b69a18ee974445d12912d6df145d042"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/var/nvidia/nvcam/settings/imx708_IMX708.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/var/nvidia/nvcam/settings/imx708_IMX708.nito",
+      "bytes": 958476,
+      "sha256": "c863671943906a32e4934dd64b3327aeebb7a5f5262152e00e65685dae38250b"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/config-by-pin.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/config-by-pin.py",
+      "bytes": 3001,
+      "sha256": "94cd7fbe925b22fc7bac35f79fc4f36ffbb3359b8085b742d12e70bfaae0660a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/jetson-io.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/jetson-io.py",
+      "bytes": 19699,
+      "sha256": "cb5fe7ec067aded13dedfefeb412e1f0aaee71c3f238d0fb5c0c8e8d2b9c64d1"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/config-by-hardware.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/config-by-hardware.py",
+      "bytes": 3906,
+      "sha256": "e8d679e64da01a4538ad9ec3389e29a4c7157f3e2b0d3a3160c835ddfc18654f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/config-by-function.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/config-by-function.py",
+      "bytes": 5877,
+      "sha256": "395087fbb47e08084191c35382c5768b4f6ab47c2e5a38bd4625a0734ec439da"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Utils/dtc.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Utils/dtc.py",
+      "bytes": 4492,
+      "sha256": "c59759c6f209f515a245c454a1447bf4b4e83992f5112611736849bbc81355c8"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Utils/fio.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Utils/fio.py",
+      "bytes": 1579,
+      "sha256": "d9aba4113706d5fb58406b445503a8c921b020f6fb07187ce5670cf0ad6482e0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Utils/__init__.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Utils/syscall.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Utils/syscall.py",
+      "bytes": 1521,
+      "sha256": "6a70c9f26b8ffdc53af8f5eebbdd7faec8d26807658ed6d18ef609e6f47af920"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/board.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/board.py",
+      "bytes": 16403,
+      "sha256": "a62e4fb35b8eff23920a6557c1ad427b6300cdc9f23b2445fd5bbd32634e2b63"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/io.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/io.py",
+      "bytes": 5898,
+      "sha256": "6be234eceb8b3f37a604a0dc6456f3f152ab5aa2b5c2da49d65538add08c18d3"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/__init__.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/header_def.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/header_def.py",
+      "bytes": 1384,
+      "sha256": "ca248ba83d6b6cc85eeb220ca9f5018c40f01ef2b90e386d630129ba34271ad3"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/header.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/header.py",
+      "bytes": 16161,
+      "sha256": "7d57563135ff52afd0045fe34f06f7fde319847a8d092ba5b884d9e941e2ddb6"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Jetson/pmx.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Jetson/pmx.py",
+      "bytes": 6296,
+      "sha256": "f3cb8bcaf8f868e2ee5f4f941ec812f96de7c1bfc7c8f47a48919eba4634bfaa"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/csi122.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/csi122.py",
+      "bytes": 2978,
+      "sha256": "41e7bdd4174e4d4099ef394ea892438d074ea23fda51a33295b397252866e18e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/hdr40.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/hdr40.py",
+      "bytes": 1930,
+      "sha256": "a8b03189013a8f0cd55e90644175d43e059aa3491f76240590e1bac698050d58"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/m2kb.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/m2kb.py",
+      "bytes": 2202,
+      "sha256": "191b24f9ae737abec0aef7c6effc34b30929982a1ff1f13d263da15c0d03b00a"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/csi22.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/csi22.py",
+      "bytes": 1808,
+      "sha256": "adedf2c38f7c3e0e01063b9700a9ce8a72eb4ace29e44d77f546165d46f0b5e8"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/m2ke.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/m2ke.py",
+      "bytes": 2124,
+      "sha256": "d5d8f3b86f89da111f3e311cf9d3a7d44bb4ff1397354e42d7ffa94c9f7ad926"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/csi-nano.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/csi-nano.py",
+      "bytes": 1618,
+      "sha256": "478d3791ecaefac06ebbe464fbaf0c5f05165ef5e0a8657b2b489a20d1e071ca"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/__init__.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/__init__.py",
+      "bytes": 1857,
+      "sha256": "91ca283d47d195b648cd74d30430c7ed98d0e1a3715f07459579f87b66e825be"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/hdr30.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/hdr30.py",
+      "bytes": 1692,
+      "sha256": "dea22982404fafd0458998fe61724e945ebf5cd201c3c6fd148813e6626a34c5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/hdr20.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/hdr20.py",
+      "bytes": 1732,
+      "sha256": "317eafb1bed1063187a4b6c7dbf9084af8ab90eee512b890921c2dea020937f7"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/csi-agx.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/csi-agx.py",
+      "bytes": 3151,
+      "sha256": "c161a68e78810f587b922a959c9f6ff7b90750d4d1f282683a4e4285e9c10586"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Headers/csi-tx1tx2.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Headers/csi-tx1tx2.py",
+      "bytes": 3186,
+      "sha256": "d7cf155f3eba019020239f678d684ca7b082acf9b594c374bb034c3c9506146c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Linux/pinctrl.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Linux/pinctrl.py",
+      "bytes": 1378,
+      "sha256": "b5f99b7d15914cdef9d7c795f0af016e6608e57f696cfd428d98e0e8186145cd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Linux/extlinux.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Linux/extlinux.py",
+      "bytes": 4002,
+      "sha256": "3f360b78c7ae5b625e70b677cf204782e3bb94b14b991fb57023257f2f360069"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Linux/__init__.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Linux/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Linux/debugfs.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Linux/debugfs.py",
+      "bytes": 1350,
+      "sha256": "a68a30d506136d6e8f1ca472999a6dcefca879fc77854eefe86fc14ef3a13b56"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/extracted/opt/arducam/jetson-io/Linux/dt.py",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/extracted/opt/arducam/jetson-io/Linux/dt.py",
+      "bytes": 1901,
+      "sha256": "1b9073ed547aa2407915a5ef1946dff3d98d9437b87e3b9d165df215f83b6cc8"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/readme.txt",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/readme.txt",
+      "bytes": 254,
+      "sha256": "535c671609d3b9d1b55f3ab44afaa255cd99c95ce0e402c173a6e1379c0a4df0"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/NVIDIA_Jetson_Customer_IQ_Migration_Tools.pdf",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/NVIDIA_Jetson_Customer_IQ_Migration_Tools.pdf",
+      "bytes": 514006,
+      "sha256": "0f3f7c73b83d9befc3258a21ed9919d0f94e3a395e940a38f96f7d09da7529e9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix_installer.sh",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix_installer.sh",
+      "bytes": 18502,
+      "sha256": "bc2769134202d29c6348561bd8d117244ab924386d42b680db6d82fc5c961209"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix_installer.ps1",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix_installer.ps1",
+      "bytes": 25607,
+      "sha256": "e8a9dd4bc9e82e16bf9ee4f13d8e4ae2469e315740179cc065a379b3ec55dbea"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix.tbz2",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/camera_hotfix/camera_hotfix.tbz2",
+      "bytes": 3898915,
+      "sha256": "aa4ab59b9a6cdb5292e093943049722fa1846c5d2de9af39bf549f1c09016bb8"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/windows/nvcfg2nito.exe",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/windows/nvcfg2nito.exe",
+      "bytes": 99328,
+      "sha256": "6b0cb83205d716323c938606e9c3939c859b411b50f273b0ba688d36ee911429"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/Samples/binaryCfg/r39.2.1/sample_binary_0.cfg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/Samples/binaryCfg/r39.2.1/sample_binary_0.cfg",
+      "bytes": 383108,
+      "sha256": "6f9e3cd50deb9042c1933ed9a6a629c90268b6489f5dd02f73701ff69328f9b2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/Samples/binaryCfg/r39.2.1/sample_binary_1.cfg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/Samples/binaryCfg/r39.2.1/sample_binary_1.cfg",
+      "bytes": 383108,
+      "sha256": "6371d7acd1fdda4a954ff28a61e53224c0ea14da37c1e1b50ba34e59114e4bfd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/windows/r39.2.1/nvm_cam_tuning_l4t_cfg2nito.dll",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/windows/r39.2.1/nvm_cam_tuning_l4t_cfg2nito.dll",
+      "bytes": 400384,
+      "sha256": "efad4e95665a040c6efc784fced27957d8de4508f418304c8281525a9ba1d2bd"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/TuningFiles/r39.2.1/template.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-tools/Jetson_customer_iq_migration_tools/tuning/NITO_Tools/TuningFiles/r39.2.1/template.nito",
+      "bytes": 958476,
+      "sha256": "ff6a2d1a4ef707f6e5034249e466530043e65dbdf439cadfac0729c703839757"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/imx274_li.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/imx274_li.nito",
+      "bytes": 958476,
+      "sha256": "0e960ca87308cc71406601678e9d7825c50f2257b76b043143649d74aaf77eb1"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/imx219.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/imx219.nito",
+      "bytes": 958476,
+      "sha256": "8a1aeaed2c924dd8ddb2f5df093c60f9789688aa84ffa54eb5fc26780e60f08b"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/imx477.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/imx477.nito",
+      "bytes": 958476,
+      "sha256": "5679382c24fc35301aa3b60d6dc6b6a1611ae68f371ec2e060c122ab208ff046"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/template.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/template.nito",
+      "bytes": 958476,
+      "sha256": "ff6a2d1a4ef707f6e5034249e466530043e65dbdf439cadfac0729c703839757"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/e3331.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/e3331.nito",
+      "bytes": 958476,
+      "sha256": "ed08257bf078548fdfdc0cf4f92110faf741196322f30a5f2b4e3e6c3d4697dc"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/ar0234.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/ar0234.nito",
+      "bytes": 958476,
+      "sha256": "ea3e138bc5dcb5af97e0c01845ae1a70aa2a829488f64567bd6b4ce7ec8d6ad2"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/imx185.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/imx185.nito",
+      "bytes": 958476,
+      "sha256": "458010490e16628d05bf99d9dbef375e329532a781600db7f757382d3187020f"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/imx390.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/imx390.nito",
+      "bytes": 958476,
+      "sha256": "7cb13c614e68221f6ec28128536defbf177e2b6fb1ffafd6a5cb083d84c41727"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/var/nvidia/nvcam/settings/e3333.nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/var/nvidia/nvcam/settings/e3333.nito",
+      "bytes": 958476,
+      "sha256": "abda6e0bb0f8466afcc91d196d1f6b961a1affc4c6b1dc051e58f144c1d973d6"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/usr/sbin/nvcfg2nito",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/usr/sbin/nvcfg2nito",
+      "bytes": 854624,
+      "sha256": "6675a3022373d9f13ea3de0f60dfa5569a8b0db9e3f770ab08da738c818b6a8c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/usr/share/doc/camera_hotfix/Tegra_Software_License_Agreement-Tegra-Linux.txt",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/usr/share/doc/camera_hotfix/Tegra_Software_License_Agreement-Tegra-Linux.txt",
+      "bytes": 22749,
+      "sha256": "828f46b4982622a4558a96f21f531dc5cf36d1d942255cd886be56bad3797aa4"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/usr/share/doc/camera_hotfix/LICENSE.libnvscf",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/usr/share/doc/camera_hotfix/LICENSE.libnvscf",
+      "bytes": 22878,
+      "sha256": "0a4a464613586603c4c95b3fec79d13e4ccd7de8a2c961d6d03d53eb6087f89d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/usr/lib/aarch64-linux-gnu/nvidia/libnvscf.so",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/usr/lib/aarch64-linux-gnu/nvidia/libnvscf.so",
+      "bytes": 12206648,
+      "sha256": "bd4f82c502563f5b793ec6e4eb0ec8179c1a20d06317c0c7b7138a398d29127c"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/iq-hotfix-files/usr/lib/aarch64-linux-gnu/nvidia/libnvm_cam_tuning_l4t_cfg2nito.so",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts/iq-hotfix-files/usr/lib/aarch64-linux-gnu/nvidia/libnvm_cam_tuning_l4t_cfg2nito.so",
+      "bytes": 1117440,
+      "sha256": "04b5db05eb54dc9ff6b55270b5ffe99634aaa36ebe168f3bf4b98a401e5b5dd9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/merged.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/merged.dtb",
+      "bytes": 216761,
+      "sha256": "9e75bba6ac4772c228db7610d60ea7171d00227c0754cba25f715fc8b2a6663d"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/binary_0.cfg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/binary_0.cfg",
+      "bytes": 383108,
+      "sha256": "e356e89d77a8b7df389a3c7d6fd3f009c07e19b386ecf9b7dd9618d81b12cf78"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/black-test-not-applied.isp",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/black-test-not-applied.isp",
+      "bytes": 352,
+      "sha256": "26825ef8be51ed160aa8b3b751b65bc475d1700e761ee1b71f9217ebc53e3152"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/wb-check.sh",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/wb-check.sh",
+      "bytes": 408,
+      "sha256": "415a56d51c1cff0386072b067035fa5e71980a2ef64ef9c3116c6d5df3ac15b5"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/dual.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/dual.dtbo",
+      "bytes": 10519,
+      "sha256": "be54076f94b1274106397e0ce971211b95aac0c4a506be5cb054109639dfa751"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/extlinux.imx708.conf",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/extlinux.imx708.conf",
+      "bytes": 1574,
+      "sha256": "81e96662fbe38cd2add8711cf7e9d19abb5220704647ac04d35ae3acf6748321"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/extlinux.active.conf",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/extlinux.active.conf",
+      "bytes": 1574,
+      "sha256": "81e96662fbe38cd2add8711cf7e9d19abb5220704647ac04d35ae3acf6748321"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/cam0.dtbo",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/cam0.dtbo",
+      "bytes": 10615,
+      "sha256": "33ce3a84c207ac4542a5a913b8791f4689141556f7aa6aac2dae963483dc1188"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/binary_1.cfg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/binary_1.cfg",
+      "bytes": 383108,
+      "sha256": "cc37f763f72d11d5ead5f3759f2eb669aae264852a00e9f3dd89d2fa8f8fd30e"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/base.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/base.dtb",
+      "bytes": 208381,
+      "sha256": "6d5158d3149f4d68ed71d7c33b47493b2929907f7aa32448796f68568a77eb06"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/opencv-install.log",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/opencv-install.log",
+      "bytes": 2618,
+      "sha256": "828638cd725f517719684d37fc88c443da762f13a5db1cc42baa7182d3ec2565"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/binary_2.cfg",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/binary_2.cfg",
+      "bytes": 383108,
+      "sha256": "d91e81534b3eb68043feb3e1b367d7349034cc45df7920e7acd0923f9c6bc9d9"
+    },
+    {
+      "source": "/home/mylin/Downloads/peizhi/camera-imx708/review/c1201-imx708-cam0.dtb",
+      "destination": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/config_review/c1201-imx708-cam0.dtb",
+      "bytes": 218521,
+      "sha256": "6cc876679dc6b069f1409b92aead8f9c97d2d3b015cb56c407d31cd4c5a216f0"
+    }
+  ]
+}

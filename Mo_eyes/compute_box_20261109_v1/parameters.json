@@ -1,0 +1,217 @@
+{
+  "revision": "20261109-v1-148Wh-envelope-study",
+  "units": "mm",
+  "purpose": "参数化布局及配合样件，非生产或整机装配验收",
+  "coordinate_system": "X沿腰横向，Y从贴身后板向外，Z向上；PCB平行XY；电池沿+X侧抽",
+  "sources": {
+    "input": "../眼镜硬件尺寸与结构设计主方案.md",
+    "carrier": "https://www.hckdigi.com/doc/c1201/01-Specification/specs.html",
+    "cached_carrier": "sources/C1201_specs.html"
+  },
+  "known_components": {
+    "carrier_xy": [
+      100.0,
+      79.0
+    ],
+    "carrier_name": "HCK-C1201",
+    "module_xy": [
+      69.6,
+      45.0
+    ],
+    "module_name": "Jetson Orin NX 16GB",
+    "carrier_mount_hole_xy": [
+      [
+        3.8,
+        17.1
+      ],
+      [
+        89.9,
+        17.1
+      ],
+      [
+        95.9,
+        17.1
+      ],
+      [
+        3.8,
+        75.2
+      ],
+      [
+        89.9,
+        75.2
+      ],
+      [
+        95.9,
+        75.2
+      ]
+    ],
+    "carrier_mount_hole_diameter": 2.7,
+    "carrier_hole_datum": "原厂安装图左下为(0,0)，X右Y上，XY按图纸坐标映射；实发板朝向仍须对照",
+    "carrier_hole_source": "../历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_install_mounthole_view.png",
+    "carrier_mass_g": null,
+    "battery_model": null,
+    "battery_capacity_Wh": null,
+    "battery_mass_g": null,
+    "kit_mass_g": null
+  },
+  "ASSUMPTION": {
+    "carrier_pcb_thickness": 1.6,
+    "bottom_components_from_pcb_bottom_including_ssd": 8.0,
+    "bottom_component_to_floor_clearance": 2.0,
+    "complete_top_stack_from_pcb_top_including_NX_connector_heatsink_fan": 35.0,
+    "top_air_clearance": 8.0,
+    "battery_pack_xyz": [
+      73,
+      107,
+      71
+    ],
+    "battery_pack_note": "VB155 3581B原厂外包络对照，148.308Wh；非已选电池。接头另预留，尺寸/质量存在版本差异须核铭牌。",
+    "battery_cavity_x_extra": 6.0,
+    "battery_cavity_y_extra": 10.0,
+    "electronics_x_side_clearance": 6.0,
+    "electronics_y_body_side_clearance": 6.0,
+    "connector_unknown_zone_from_pcb_outer_y_edge": 32.0,
+    "shell_wall": 2.4,
+    "shell_floor": 2.4,
+    "lid_thickness": 2.4,
+    "separator_total": 6.0,
+    "separator_wall_each": 2.0,
+    "drawer_fit_gap": 0.8,
+    "drawer_wall": 1.2,
+    "drawer_floor": 1.6,
+    "drawer_pack_clearance_x_each": 1.0,
+    "drawer_y_extra_over_pack": 10.0,
+    "body_standoff_y": 8.0,
+    "belt_mount_max_rear_extent": 12.0,
+    "service_front_free_working_space": 80.0,
+    "power_protection_envelope_xyz": [
+      40,
+      30,
+      12
+    ]
+  },
+  "interfaces": [
+    {
+      "name": "DC5521 9–19V",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": [
+        16,
+        28,
+        14
+      ],
+      "ASSUMPTION_cable_bend_radius": 18,
+      "required_unplug_travel": 25,
+      "note": "电流/极性/成品电池输出保护未核"
+    },
+    {
+      "name": "USB-A USB3给现役D435i",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": [
+        18,
+        38,
+        12
+      ],
+      "ASSUMPTION_cable_bend_radius": 20,
+      "required_unplug_travel": 35,
+      "note": "3USB3+1USB2能力，镜像实际启用另核；32mm内部端区不足以吞下所有直插插头，允许向外穿服务面板"
+    },
+    {
+      "name": "USB-C OTG刷机",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": [
+        14,
+        30,
+        10
+      ],
+      "ASSUMPTION_cable_bend_radius": 15,
+      "required_unplug_travel": 30,
+      "note": "通过可拆服务板及拆盖访问，不假造口坐标"
+    },
+    {
+      "name": "HDMI-A维护显示",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": [
+        24,
+        42,
+        16
+      ],
+      "ASSUMPTION_cable_bend_radius": 25,
+      "required_unplug_travel": 40,
+      "note": "维护使用，不要求日常佩戴插线"
+    },
+    {
+      "name": "12pin功能/Recovery",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_tool_free_domain_xyz": [
+        40,
+        30,
+        25
+      ],
+      "required_unplug_travel": null,
+      "note": "拆盖后主板上方整体可达，尚未证明针脚不被散热器挡住"
+    },
+    {
+      "name": "RGB/音频/控制成品接口",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": null,
+      "note": "保留服务面与止拉；XVF3800四麦板/5W喇叭不默认装盒，未确定件不可写成0体积/0质量"
+    },
+    {
+      "name": "SC0874 J20 CSI及可能的延长板",
+      "actual_connector_coordinate": null,
+      "ASSUMPTION_plug_xyz": [
+        45,
+        30,
+        18
+      ],
+      "note": "预留端区；原排线不能直接认定适合头腰距离，延长件未选"
+    }
+  ],
+  "sweeps": {
+    "top_stack_heights": [
+      25,
+      35,
+      45,
+      55
+    ],
+    "battery_scenarios_xyz": [
+      [
+        72,
+        112,
+        53.8
+      ],
+      [
+        73,
+        107,
+        71
+      ],
+      [
+        80,
+        140,
+        75
+      ]
+    ]
+  },
+  "energy_scenarios": {
+    "whole_system_average_W": [
+      25,
+      35,
+      45
+    ],
+    "hours": 2,
+    "conversion_efficiency": 0.9,
+    "usable_fraction": 0.9,
+    "retained_fraction_factor": 0.8333333333333334,
+    "formula": "required_nameplate_Wh=P*t/(eta*usable*retained_factor)",
+    "note": "20%额外工作能量仅本版比较情景，未冻结；eta=.9、可用=.9均待实测"
+  },
+  "battery_candidate": {
+    "model": "SmallRig VB155 3581B",
+    "status": "集成条件尚不明确，未选购",
+    "capacity_Wh": 148.308,
+    "dimensions_source": "sources/VB155_3581B.pdf",
+    "mass_g_en": 804,
+    "mass_g_de_conflicting": 840,
+    "purchased": false
+  }
+}

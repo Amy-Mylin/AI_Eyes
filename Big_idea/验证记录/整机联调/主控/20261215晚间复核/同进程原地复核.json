@@ -1,0 +1,75 @@
+{
+  "live": {
+    "counts": {
+      "reject": 1,
+      "reject/pair_skew": 1,
+      "observation": 63,
+      "unknown": 24,
+      "clear": 39,
+      "withdraw": 6,
+      "withdraw/lost_evidence": 6
+    },
+    "receiver": {
+      "reject": 1,
+      "observation": 63,
+      "background_reconfirmed": 6,
+      "withdraw": 6,
+      "closed": 1
+    },
+    "longest_clear": 16,
+    "background_start_seq": [
+      4,
+      23,
+      29,
+      36,
+      49,
+      61
+    ],
+    "max_processing_ms": 9.027733,
+    "max_age_ms": 79.66867,
+    "stop_request_ms": 5006.567264,
+    "stop_return_ms": 5519.989713,
+    "settings_restored": true,
+    "real_near_event": false,
+    "played": false,
+    "files": {
+      "b1_preflight.json": "0b25ad06b8f20f1ffe207cb49aa40a302f84ded54ba0313d43d959df6ae1d448",
+      "b2_preflight.json": "b37c10f2d7c737a3867cafd4cd53610701dea4881c5e4c5b769162d917eae36b",
+      "changes.jsonl": "3e0c5ecd62d39cd3ea9741c97403ef379d0e5a45d295d7cbeb5931262f6586ff",
+      "postcheck_sdk.json": "47a06bfea8a8445c05baab6ae59c28cf701cdd7e722e1f4c64a1a58530ecdf79",
+      "precheck_sdk.json": "47a06bfea8a8445c05baab6ae59c28cf701cdd7e722e1f4c64a1a58530ecdf79",
+      "result.json": "4b6566a5f56606ec18dd7088e4a10a1144672213c3697e21c0545fef30721264",
+      "summary.json": "6a27128a6d503025419676764a8ec7751524d9117aa6dedd1cbedd42417aaae8"
+    }
+  },
+  "synthetic": {
+    "frames": 44,
+    "sha256": "2835d782ca086664c37f4fd30e9e5679866dac437a03ffff12c4c0852cfa7b2d",
+    "cases": [
+      {
+        "seq": 10,
+        "blocks": 26,
+        "handed_bytes": 48480,
+        "total_bytes": 48480,
+        "complete": true,
+        "elapsed_ms": 1014.04064,
+        "cancel_reason": "lost_evidence"
+      },
+      {
+        "seq": 42,
+        "blocks": 4,
+        "handed_bytes": 7680,
+        "total_bytes": 48480,
+        "complete": false,
+        "elapsed_ms": null,
+        "cancel_reason": "aborted"
+      }
+    ]
+  },
+  "changes": [
+    "verify_paced.py",
+    "manifest.json"
+  ],
+  "real_hearing_confirmed": false,
+  "movement_permission": false
+}

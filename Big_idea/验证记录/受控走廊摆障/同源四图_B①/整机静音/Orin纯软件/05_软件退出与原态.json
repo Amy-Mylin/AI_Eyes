@@ -1,0 +1,64 @@
+{
+  "local_start": "2026-12-15T21:02:35.472+08:00",
+  "local_end": "2026-12-15T21:02:36.065+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T21:02:36.930+08:00",
+    "hostname": "ai-eyes",
+    "uid": 2002,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+    "arch": "aarch64",
+    "kernel": "6.8.12-1021-tegra",
+    "python": "3.12.3",
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "locks": [
+      {
+        "inode": 14580218,
+        "mode": "0o600",
+        "locked": false
+      },
+      {
+        "inode": 139584,
+        "mode": "0o600",
+        "locked": false
+      }
+    ],
+    "free_bytes": 60191412224,
+    "private_root": true,
+    "libraries": {
+      "libgstapp.so": "9a3b3ef85f602ec8c448eee2064bc4183a905c986e75b94e8f93f7bcec63b583",
+      "libgstcoreelements.so": "10758b2979f3e3d1b8ea3d88389880d65be37d471bbb79023ae47ae5ba954c49"
+    },
+    "existing_gi": true,
+    "related_processes": 0,
+    "video_in_use": 0,
+    "audio_in_use": 4,
+    "environment_same": {
+      "service": true,
+      "locks": true,
+      "libraries": true,
+      "boot": true,
+      "uid": true,
+      "video_in_use": true,
+      "audio_in_use": true
+    },
+    "package": "dfe584bda96d11cad534609178ad62c1ed4a38ffa77c206bdc447457e1b493b7",
+    "files_unchanged": true,
+    "private_items": {
+      "b1.zip": 67922,
+      "player.src": 5443,
+      "joined.py": 11761,
+      "b2.zip": 25338,
+      "silent_four.zip": 109066,
+      "bound.py": 6654,
+      "fixture.src": 5645,
+      "silent_four.py": 14809
+    }
+  },
+  "stderr": ""
+}

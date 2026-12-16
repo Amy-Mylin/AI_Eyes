@@ -1,0 +1,80 @@
+{
+  "schema": "orin-fakesink-check.v1",
+  "mode": "muted_only",
+  "module_root": "/home/mylin/Desktop/A_Eyes_Online",
+  "cache_dir": "/home/mylin/Desktop/Eyes/online_realtime/models/local_voice",
+  "deps_dir": "/home/mylin/Desktop/Eyes/online_realtime/deps",
+  "modules": {
+    "gi": true,
+    "sherpa_onnx": true,
+    "aiohttp": true,
+    "cv2": true,
+    "numpy": true,
+    "scipy": true
+  },
+  "files": {
+    "conversation.py": true,
+    "media.py": true,
+    "voice_prompts.py": true,
+    "config.py": true,
+    "guidance_priority.py": true,
+    "local_speech.py": true,
+    "camera_source.py": true,
+    "front_surface.py": true,
+    "manifest.json": true,
+    "guidance_stop.pcm": true
+  },
+  "ready_to_try_import": true,
+  "audio_device_opened": false,
+  "camera_started": false,
+  "microphone_started": false,
+  "network_connected": false,
+  "credential_read": false,
+  "real_event_received": false,
+  "live_actionable": false,
+  "movement_permission": false,
+  "run": {
+    "status": "passed_muted_fakesink",
+    "actual_conversation": "/home/mylin/Desktop/A_Eyes_Online/conversation.py",
+    "actual_player": "/home/mylin/Desktop/A_Eyes_Online/media.py",
+    "stop_manifest_sha256": "07345da356c240d0788b44eff964885fb9aade0633f8bdf3a97f449777be225c",
+    "stop_pcm_sha256": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+    "stop_bytes": 48480,
+    "alarm": {
+      "accepted": true,
+      "state": "queued",
+      "audio_device_started": false,
+      "wearer_heard": null
+    },
+    "cancel_scope": "guidance_event",
+    "old_ordinary_accepted": false,
+    "notice_types": [
+      "interrupt"
+    ],
+    "adapter_trace": [
+      {
+        "type": "queued",
+        "event_id": "fixture-stop",
+        "source": "test_fixture",
+        "deadline_ms": 1400,
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled",
+        "event_id": "fixture-stop",
+        "reason": "source_revoked",
+        "device_stopped": null,
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ],
+    "output_kind": "GStreamer fakesink",
+    "producer_role": "test_fixture",
+    "device_started": false,
+    "earphone_heard": null,
+    "live_actionable": false,
+    "movement_permission": false
+  },
+  "status": "passed_muted_fakesink"
+}

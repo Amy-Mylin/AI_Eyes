@@ -1,0 +1,57 @@
+{
+  "scope": "single_static_imu_window_only",
+  "metadata_sha256": "a261999182b844d06845ee1e6860590e9b1e00c72bead902f61787b36a04eed1",
+  "same_host_boot_and_port": true,
+  "enumeration": [
+    2,
+    3
+  ],
+  "operator_communication_utc8": {
+    "unplug_confirmed_timer_started": "22:17:37",
+    "replug_requested_after": "22:18:22",
+    "replug_confirmed_by": "22:19:06",
+    "device_power_continuity_measured": false
+  },
+  "before_launch_error_no_capture": true,
+  "application_callback_entries": 4515,
+  "in_window_samples": 4512,
+  "streams": {
+    "gyro": {
+      "n": 1986,
+      "hz": 200.2799,
+      "first_ms": 91.5197,
+      "end_gap_ms": 3.3432,
+      "max_sensor_ms": 5.04907,
+      "max_host_ms": 15.16292,
+      "missed_frame_numbers": 0,
+      "norm_min_mean_max": [
+        0.0,
+        0.005206,
+        0.015102
+      ]
+    },
+    "accel": {
+      "n": 2526,
+      "hz": 252.8875,
+      "first_ms": 24.3318,
+      "end_gap_ms": 3.8515,
+      "max_sensor_ms": 4.00146,
+      "max_host_ms": 14.10848,
+      "missed_frame_numbers": 0,
+      "norm_min_mean_max": [
+        7.84983,
+        9.568641,
+        9.951436
+      ]
+    }
+  },
+  "run_times_ms": {
+    "start_return_ns": 1.223,
+    "stop_request_ns": 10004.993,
+    "stop_return_ns": 10026.531,
+    "close_return_ns": 10933.937
+  },
+  "global_time": true,
+  "original_status_restored": true,
+  "with_infrared_tested_in_this_window": false
+}

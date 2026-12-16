@@ -1,0 +1,60 @@
+{
+  "W": 201.8,
+  "D": 121.8,
+  "H": 96.2,
+  "base_H": 93.8,
+  "e0": 2.4,
+  "e1": 114.4,
+  "b0": 120.4,
+  "b1": 199.4,
+  "pcb_bottom": 12.4,
+  "pcb_top": 14.0,
+  "kit_top": 49.0,
+  "pack_xyz": [
+    73,
+    107,
+    71
+  ],
+  "top_stack": 35.0,
+  "frame_outer_xyz": [
+    209.00000000000003,
+    136.4,
+    96.2
+  ],
+  "pcb_origin": [
+    8.4,
+    8.4,
+    12.4
+  ],
+  "battery_origin": [
+    123.4,
+    7.399999999999999,
+    4.800000000000001
+  ],
+  "drawer_origin": [
+    121.2,
+    2.3999999999999986,
+    3.2
+  ],
+  "drawer_size": [
+    77.4,
+    117.0,
+    74.19999999999999
+  ],
+  "drawer_side_clearance": 0.8,
+  "drawer_upper_opening_clearance": 0.8,
+  "PCB_fixture_gap": 0,
+  "carrier_cradle_floor_clearance_to_SSD": 0.8,
+  "carrier_support_post_diameter": 4.8,
+  "nearest_post_pitch": 6.0,
+  "external_cable_working_space_mm": 80.0,
+  "carrier_mounting_passed": false,
+  "battery_retention_passed": false,
+  "thermal_passed": false,
+  "production_release": false,
+  "assembled_max_envelope_xyz": [
+    209.00000000000003,
+    136.4,
+    96.2
+  ]
+}

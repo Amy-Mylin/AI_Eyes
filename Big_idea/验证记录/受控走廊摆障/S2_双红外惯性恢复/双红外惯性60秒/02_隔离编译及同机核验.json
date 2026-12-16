@@ -1,0 +1,116 @@
+{
+  "local_start": "2026-12-15T22:27:02.268+08:00",
+  "local_end": "2026-12-15T22:27:13.829+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "compile_rc": 0,
+    "compile_log": "",
+    "source": {
+      "four.cpp": "a6b18e196b4dbed964003e36e001a7e588ddda8b6788d96048e094aca56030f7",
+      "window.hpp": "f999a27df8b0115a600660b0bf08462d4f1eed144166e0aa13086783960879c4",
+      "protected_four.py": "49e4551c7e99adf3356502955a957b2016d6f8bf9bfccad2e21fe01748eceaf3",
+      "stream_eval.py": "fbc4437422483f4c5ba2ce4ea310644c9ce8759414b9bee0b0bccfeb71cf61b2",
+      "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+      "before.json": "6d7ff0b123849ea9046c3fc032bafa02e60e97a8dddaa1015cd9fc9566bdd449"
+    },
+    "setup": {
+      "at": "2026-12-15T22:27:03.636+08:00",
+      "hostname": "ai-eyes",
+      "uid": 2002,
+      "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+      "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+      "arch": "aarch64",
+      "kernel": "6.8.12-1021-tegra",
+      "python": "3.12.3",
+      "usb": {
+        "idVendor": "8086",
+        "idProduct": "0b3a",
+        "serial": "047423052069",
+        "speed": "5000",
+        "busnum": "2",
+        "devnum": "3",
+        "dev": "189:130",
+        "product": "Intel(R) RealSense(TM) Depth Camera 435i",
+        "bcdDevice": "5113",
+        "port": "2-1",
+        "node": "/dev/bus/usb/002/003",
+        "uid": 0,
+        "gid": 0,
+        "mode": "0o664",
+        "port_inode": 63303,
+        "node_inode": 1111,
+        "rdev": 48514,
+        "read": true,
+        "write": false
+      },
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "locks": [
+        {
+          "path": "/home/mylin/Desktop/Eyes/corridor/fixed_foot/capture.lock",
+          "inode": 14580218,
+          "free": true
+        },
+        {
+          "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock",
+          "inode": 139584,
+          "free": true
+        }
+      ],
+      "free_bytes": 60189802496,
+      "fuser": {
+        "nodes": [
+          "/dev/bus/usb/002/003",
+          "/dev/video5",
+          "/dev/video3",
+          "/dev/video1",
+          "/dev/video4",
+          "/dev/video2",
+          "/dev/video0",
+          "/dev/hidraw0"
+        ],
+        "free": true,
+        "code": 1
+      },
+      "acl": [
+        "user::rw-",
+        "group::rw-",
+        "other::r--"
+      ],
+      "disk_state": "live",
+      "ext4_errors": 0,
+      "aer": {
+        "aer_dev_nonfatal": 0,
+        "aer_dev_correctable": 0,
+        "aer_dev_fatal": 0
+      },
+      "ntp": "yes",
+      "environment_ok": true
+    },
+    "private": "/home/mylin/Desktop/Eyes/corridor/ir_imu_60s_20261215",
+    "sdk": "7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd",
+    "command": [
+      "/usr/bin/g++",
+      "-std=c++17",
+      "-O2",
+      "-I",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/include",
+      "-I",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/third-party/json/include",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_60s_20261215/four.cpp",
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1",
+      "-Wl,-rpath,/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release",
+      "-pthread",
+      "-ldl",
+      "-o",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_60s_20261215/imu_once"
+    ],
+    "binary_sha256": "961d9abd1498fe4539279cf9e0f7adec72fc5b30f072081f179ce35b76ccddf9",
+    "linked": "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58",
+    "aarch64": true,
+    "run_ticket": false
+  },
+  "stderr": ""
+}

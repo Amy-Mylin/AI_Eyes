@@ -1,0 +1,14 @@
+{
+  "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "box_sha256": "3cba3effe7646b2f909586160d9f26a8c488b7003de927178fc5bb26a65131ba",
+  "source": {
+    "box.py": "3cba3effe7646b2f909586160d9f26a8c488b7003de927178fc5bb26a65131ba",
+    "link.py": "738ce94d800d489dbc11f61e358a85991aa376c403a7f7a63e35f1ec3d1686ab",
+    "server.py": "300eceaae3952d192f92c584f581a0bd52efc1f94d18a6e009f3fb51573fc975",
+    "index.html": "3cbebccc3f0a9f32274f0c09f93adce586cb2929a40a76e3b00fa5bf32e1b161",
+    "test_local.py": "c2125940f639ebb72e404b958efa4fdd18bd3130a5ddaa4bb13793f73ae21d0e"
+  },
+  "package_sha256": "04d06ba10cf683064376e7e1e092741e4b684ad21929ad724c671cfa8c4b7342",
+  "prepared": "2026-12-15T16:22:52.118962+08:00",
+  "url": "http://127.0.0.1:18625/"
+}

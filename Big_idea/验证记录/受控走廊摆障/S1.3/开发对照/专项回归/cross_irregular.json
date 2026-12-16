@@ -1,0 +1,6962 @@
+[
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -0.02433909491004531,
+   2.518350315821579
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19891030424974782,
+   "dx": -0.02435836125294184,
+   "dz": 0.1974132198557088,
+   "residual_m": 0.02175912769436503,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.122767176,
+    -0.256437043,
+    -0.36539546,
+    -0.013808759
+   ],
+   "latest_rad": -0.8897710152426224,
+   "latest_m": 0.031354061937809534,
+   "latest_speed": 0.7465252842335794,
+   "tail_speed": 0.7200700630985158,
+   "heading_baseline_m": 0.19891030424974782,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5650004987424391,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.564475315888898,
+   "lateral_span_m": 0.02435983613534487,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.019258731239643723,
+      0.02035983756681503
+     ],
+     "left": [
+      -0.02457214969660204,
+      -0.024076300623132818
+     ],
+     "right": [
+      -0.024620709375551275,
+      -0.024036610814699433
+     ]
+    },
+    "x": [
+     -0.02457214969660204,
+     -0.024076300623132818
+    ],
+    "z": [
+     0.019258731239643723,
+     0.02035983756681503
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -0.02435983613534487,
+     0.019740202214241442
+    ],
+    "lower_speed": 0.7340777686594956,
+    "directions": [
+     -0.9060349720557529,
+     -0.8688400162832393
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.44611310652787645,
+   "checked_range": [
+    -0.9060349720557529,
+    -0.013808759
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "停步空间或复查不足"
+     },
+     "deadline_mono_ms": 5662,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4662,
+      "valid_until_mono_ms": 5141,
+      "state_id": "16",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.02433909491004531,
+    2.518350315821579
+   ],
+   "end": [
+    -0.7307290537186433,
+    3.071992326596039
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 48,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.02433909491004531,
+     2.518350315821579
+    ],
+    "end": [
+     -0.02433909491004531,
+     3.795850315821579
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "turn",
+  "step": 0,
+  "wall_edge": 1.5564158240307315,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -0.07537875157457756,
+   2.559710739508561
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.18878937591930686,
+   "dx": -0.0753985632521441,
+   "dz": 0.17307941853240028,
+   "residual_m": 0.04472286072014175,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    -0.832829221,
+    -0.410839675,
+    -0.219906879
+   ],
+   "latest_rad": -0.8897710152426245,
+   "latest_m": 0.06569422501255337,
+   "latest_speed": 0.7465252842335603,
+   "tail_speed": 0.6831745532256132,
+   "heading_baseline_m": 0.18878937591930686,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.550522975203597,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5453357395779643,
+   "lateral_span_m": 0.07539949279987712,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.04081513642043433,
+      0.04188868865390383
+     ],
+     "left": [
+      -0.05133899274361842,
+      -0.050785019487449845
+     ],
+     "right": [
+      -0.051278141368550356,
+      -0.050756677195726185
+     ]
+    },
+    "x": [
+     -0.051278141368550356,
+     -0.050785019487449845
+    ],
+    "z": [
+     0.04081513642043433,
+     0.04188868865390383
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -0.05103965666453225,
+     0.041360423686982006
+    ],
+    "lower_speed": 0.7403819901878624,
+    "directions": [
+     -0.898526201126177,
+     -0.8811011811570266
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8419621820630885,
+   "checked_range": [
+    -0.898526201126177,
+    0.785398163
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.07537875157457756,
+    2.559710739508561
+   ],
+   "end": [
+    -0.7775916647929345,
+    3.118641213279126
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 48,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.07537875157457756,
+     2.559710739508561
+    ],
+    "end": [
+     -0.07537875157457756,
+     3.837210739508561
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "turn",
+  "step": 1,
+  "wall_edge": 1.6074558240307315,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -0.10843852918683132,
+   2.5865010139421747
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19108156202265983,
+   "dx": -0.1084586940925364,
+   "dz": 0.15731775176616658,
+   "residual_m": 0.03940744584037087,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    -0.889771015,
+    -0.603592916,
+    -0.32530903
+   ],
+   "latest_rad": -0.8897710152426167,
+   "latest_m": 0.04255194120131314,
+   "latest_speed": 0.7465252842335589,
+   "tail_speed": 0.6741806373319434,
+   "heading_baseline_m": 0.19108156202265983,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5438621807859431,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5329385140129279,
+   "lateral_span_m": 0.10845927041213088,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026282639662661644,
+      0.027331213453119396
+     ],
+     "left": [
+      -0.033325305675360406,
+      -0.032792327355467776
+     ],
+     "right": [
+      -0.03342018544204173,
+      -0.032938625340171335
+     ]
+    },
+    "x": [
+     -0.033325305675360406,
+     -0.032938625340171335
+    ],
+    "z": [
+     0.026282639662661644,
+     0.027331213453119396
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -0.03305977761225376,
+     0.026790274433613703
+    ],
+    "lower_speed": 0.7392879596403217,
+    "directions": [
+     -0.9030027434535749,
+     -0.87816953923881
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8442004532267875,
+   "checked_range": [
+    -0.9030027434535749,
+    0.785398163
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.10843852918683132,
+    2.5865010139421747
+   ],
+   "end": [
+    -0.8131464740104722,
+    3.1422824120677686
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 44,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.10843852918683132,
+     2.5865010139421747
+    ],
+    "end": [
+     -0.10843852918683132,
+     3.8640010139421745
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     14,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "turn",
+  "step": 2,
+  "wall_edge": 1.6405158240307316,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   2.1001498664754727e-05,
+   2.529964175544067
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20902707958539862,
+   "dx": 1.7351557682221492e-06,
+   "dz": 0.20902707957819677,
+   "residual_m": 3.980184530900037e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.301105155458235e-06,
+   "latest_m": 0.03135406193780969,
+   "latest_speed": 0.746525284233583,
+   "tail_speed": 0.7465252842335638,
+   "heading_baseline_m": 0.3299641756312343,
+   "heading_span_s": 0.4419999999999993,
+   "window_net_m": 0.5760891756312346,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.576089175611386,
+   "lateral_span_m": 4.782176826562123e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.03079104553478107,
+      0.03189843375934931
+     ],
+     "left": [
+      -0.00023085299429981276,
+      0.00023088783564828574
+     ],
+     "right": [
+      -0.0003202962354325045,
+      0.0003202866747606947
+     ]
+    },
+    "x": [
+     -0.00023085299429981276,
+     0.00023088783564828574
+    ],
+    "z": [
+     0.03079104553478107,
+     0.03189843375934931
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     2.602733651935196e-07,
+     0.031354061936729405
+    ],
+    "lower_speed": 0.7331201317805204,
+    "directions": [
+     -0.007497266329719243,
+     0.007498397807693166
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.007497832068706205,
+   "checked_range": [
+    -0.007497266329719243,
+    0.007498397807693166
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.1001498664754727e-05,
+    2.529964175544067
+   ],
+   "end": [
+    -0.006707731995945346,
+    3.4274389518723813
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 177,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.53273888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.1001498664754727e-05,
+     2.529964175544067
+    ],
+    "end": [
+     2.1001498664754727e-05,
+     3.807464175544067
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "straight",
+  "step": 0,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   2.1546833334787098e-05,
+   2.595658400554357
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20902707958539818,
+   "dx": 1.7351557682482378e-06,
+   "dz": 0.20902707957819633,
+   "residual_m": 3.221752636310453e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.30110515702752e-06,
+   "latest_m": 0.06569422501255354,
+   "latest_speed": 0.7465252842335622,
+   "tail_speed": 0.7465252842335649,
+   "heading_baseline_m": 0.3956584006437879,
+   "heading_span_s": 0.5299999999999994,
+   "window_net_m": 0.581283400643788,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5812834006237604,
+   "lateral_span_m": 4.825294634608346e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.06515428626868847,
+      0.06628333193041236
+     ],
+     "left": [
+      -0.00023097517225978415,
+      0.00023105564661718425
+     ],
+     "right": [
+      -0.000321008578817894,
+      0.00032119708992639495
+     ]
+    },
+    "x": [
+     -0.00023097517225978415,
+     0.00023105564661718425
+    ],
+    "z": [
+     0.06515428626868847,
+     0.06628333193041236
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     5.453346700323713e-07,
+     0.0656942250102901
+    ],
+    "lower_speed": 0.740389616689641,
+    "directions": [
+     -0.0035450346847574797,
+     0.0035462698045065784
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.003545652244632029,
+   "checked_range": [
+    -0.0035450346847574797,
+    0.0035462698045065784
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.1546833334787098e-05,
+    2.595658400554357
+   ],
+   "end": [
+    -0.003160115132090633,
+    3.4931527609974395
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049994,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.1546833334787098e-05,
+     2.595658400554357
+    ],
+    "end": [
+     2.1546833334787098e-05,
+     3.873158400554357
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "straight",
+  "step": 1,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   2.190006147335918e-05,
+   2.6382103417542035
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853973,
+   "dx": 1.7351557682804285e-06,
+   "dz": 0.20902707957819544,
+   "residual_m": 3.0662090084262087e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.301105157694712e-06,
+   "latest_m": 0.0425519412013126,
+   "latest_speed": 0.7465252842335494,
+   "tail_speed": 0.7465252842335627,
+   "heading_baseline_m": 0.4382103418451005,
+   "heading_span_s": 0.5869999999999997,
+   "window_net_m": 0.5846478418451003,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5846478418249568,
+   "lateral_span_m": 4.85322321484849e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.042009834700900583,
+      0.043094317545200767
+     ],
+     "left": [
+      -0.0002311150355129854,
+      0.0002311150355129854
+     ],
+     "right": [
+      -0.0003218611079247591,
+      0.00032198518795767406
+     ]
+    },
+    "x": [
+     -0.0002311150355129854,
+     0.0002311150355129854
+    ],
+    "z": [
+     0.042009834700900583,
+     0.043094317545200767
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     3.5322813857208146e-07,
+     0.04255194119984651
+    ],
+    "lower_speed": 0.7370146438754439,
+    "directions": [
+     -0.0055013952223642824,
+     0.0055013952223642824
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.0055013952223642824,
+   "checked_range": [
+    -0.0055013952223642824,
+    0.0055013952223642824
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "current": null,
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.190006147335918e-05,
+    2.6382103417542035
+   ],
+   "end": [
+    -0.004915577244764677,
+    3.5356967602129177
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    28,
+    15,
+    0
+   ],
+   "frame": 3,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.8,
+   "expires_s": 45.0,
+   "through_s": 9.67773888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.190006147335918e-05,
+     2.6382103417542035
+    ],
+    "end": [
+     2.190006147335918e-05,
+     3.9157103417542034
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "straight",
+  "step": 2,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -0.00914266612533153,
+   2.528595262693617
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2078601818898487,
+   "dx": -0.009161932468228063,
+   "dz": 0.20765816672774662,
+   "residual_m": 0.00783283477205926,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.044091666,
+    -0.088601906,
+    -0.126267275,
+    -0.006426298
+   ],
+   "latest_rad": -0.29658480434410367,
+   "latest_m": 0.031354061937809485,
+   "latest_speed": 0.7465252842335782,
+   "tail_speed": 0.7434558613883772,
+   "heading_baseline_m": 0.2078601818898487,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5747932372693971,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5747202627609358,
+   "lateral_span_m": 0.009163407350631092,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.029457561658086107,
+      0.030521024435735455
+     ],
+     "left": [
+      -0.009311398554892047,
+      -0.008854472194709029
+     ],
+     "right": [
+      -0.00942882421568303,
+      -0.008825309701379513
+     ]
+    },
+    "x": [
+     -0.009311398554892047,
+     -0.008854472194709029
+    ],
+    "z": [
+     0.029457561658086107,
+     0.030521024435735455
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -0.009163407350631092,
+     0.02998514908627925
+    ],
+    "lower_speed": 0.7323701221747333,
+    "directions": [
+     -0.30615699541598757,
+     -0.2823594234488772
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.14986534870799378,
+   "checked_range": [
+    -0.30615699541598757,
+    -0.006426298
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.00914266612533153,
+    2.528595262693617
+   ],
+   "end": [
+    -0.27964608816950176,
+    3.3843605042537033
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 172,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.53273888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -0.00914266612533153,
+     2.528595262693617
+    ],
+    "end": [
+     -0.00914266612533153,
+     3.8060952626936166
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 0,
+  "wall_edge": 1.1062289985622478,
+  "true_angle_deg": -16.99353317492115,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -0.04586566325351475,
+   2.583066839519733
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20172354784489835,
+   "dx": -0.04588547493108129,
+   "dz": 0.19643551854357222,
+   "residual_m": 0.02547239890026311,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.229475827,
+    -0.462997744,
+    -0.588606744,
+    -0.103866827
+   ],
+   "latest_rad": -0.5931779097933597,
+   "latest_m": 0.06569422501255362,
+   "latest_speed": 0.7465252842335632,
+   "tail_speed": 0.7241892925237661,
+   "heading_baseline_m": 0.20172354784489835,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5705397458981247,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5686918395891363,
+   "lateral_span_m": 0.04588640447881431,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.053971747942074266,
+      0.055048092953096095
+     ],
+     "left": [
+      -0.03699474686076898,
+      -0.03656261267341088
+     ],
+     "right": [
+      -0.037016751540907,
+      -0.036476007060305626
+     ]
+    },
+    "x": [
+     -0.03699474686076898,
+     -0.03656261267341088
+    ],
+    "z": [
+     0.053971747942074266,
+     0.055048092953096095
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -0.03672299712818322,
+     0.05447157682611614
+    ],
+    "lower_speed": 0.7407987771185596,
+    "directions": [
+     -0.6008916041895516,
+     -0.5862887984698675
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.24851238859477578,
+   "checked_range": [
+    -0.6008916041895516,
+    -0.103866827
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.04586566325351475,
+    2.583066839519733
+   ],
+   "end": [
+    -0.5532925273500763,
+    3.323353424291556
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 200,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -0.04586566325351475,
+     2.583066839519733
+    ],
+    "end": [
+     -0.04586566325351475,
+     3.860566839519733
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 1,
+  "wall_edge": 1.3823533743502028,
+  "true_angle_deg": -33.9870663498423,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -0.07892544086576862,
+   2.609857113953346
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19716858113473473,
+   "dx": -0.0789456057714737,
+   "dz": 0.18067385177733808,
+   "residual_m": 0.03140792813243726,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.411949482,
+    -0.713737107,
+    -0.871704688,
+    -0.2539819
+   ],
+   "latest_rad": -0.8897710152426265,
+   "latest_m": 0.04255194120131295,
+   "latest_speed": 0.7465252842335555,
+   "tail_speed": 0.7038779884683101,
+   "heading_baseline_m": 0.19716858113473473,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5618679684384243,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5562946140240994,
+   "lateral_span_m": 0.07894618209106818,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026175682802882072,
+      0.027287713500665056
+     ],
+     "left": [
+      -0.03325090036439782,
+      -0.032798814995729564
+     ],
+     "right": [
+      -0.033332307914826,
+      -0.03277071770649842
+     ]
+    },
+    "x": [
+     -0.03325090036439782,
+     -0.032798814995729564
+    ],
+    "z": [
+     0.026175682802882072,
+     0.027287713500665056
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -0.03305977761225387,
+     0.02679027443361326
+    ],
+    "lower_speed": 0.7362003544778157,
+    "directions": [
+     -0.9038984815901202,
+     -0.8768616779598952
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.3249582907950601,
+   "checked_range": [
+    -0.9038984815901202,
+    -0.2539819
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4807,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4807,
+      "valid_until_mono_ms": 5287,
+      "state_id": "18",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4807,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 18,
+    "until_ms": 5287
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.07892544086576862,
+    2.609857113953346
+   ],
+   "end": [
+    -0.7841309375066539,
+    3.165007055417346
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=32 col=9",
+   "cells": 52,
+   "hit": [
+    32,
+    9,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     -0.07892544086576862,
+     2.609857113953346
+    ],
+    "end": [
+     -0.07892544086576862,
+     3.887357113953346
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 189,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 2,
+  "wall_edge": 1.611002929592128,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -0.02433909491004531,
+   2.518350315821579
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19891030424974782,
+   "dx": -0.02435836125294184,
+   "dz": 0.1974132198557088,
+   "residual_m": 0.02175912769436503,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.122767176,
+    -0.256437043,
+    -0.36539546,
+    -0.013808759
+   ],
+   "latest_rad": -0.8897710152426224,
+   "latest_m": 0.031354061937809534,
+   "latest_speed": 0.7465252842335794,
+   "tail_speed": 0.7200700630985158,
+   "heading_baseline_m": 0.19891030424974782,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5650004987424391,
+   "relative_bound_m": 0.0015316681217006117,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.564475315888898,
+   "lateral_span_m": 0.02435983613534487,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.019258731239643723,
+      0.02035983756681503
+     ],
+     "left": [
+      -0.02457214969660204,
+      -0.024076300623132818
+     ],
+     "right": [
+      -0.024620709375551275,
+      -0.024036610814699433
+     ]
+    },
+    "x": [
+     -0.02457214969660204,
+     -0.024076300623132818
+    ],
+    "z": [
+     0.019258731239643723,
+     0.02035983756681503
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -0.02435983613534487,
+     0.019740202214241442
+    ],
+    "lower_speed": 0.7340777686594956,
+    "directions": [
+     -0.9060349720557529,
+     -0.8688400162832393
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.44611310652787645,
+   "checked_range": [
+    -0.9060349720557529,
+    -0.013808759
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "停步空间或复查不足"
+     },
+     "deadline_mono_ms": 5662,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4662,
+      "valid_until_mono_ms": 5141,
+      "state_id": "16",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.02433909491004531,
+    2.518350315821579
+   ],
+   "end": [
+    -0.7307290537186433,
+    3.071992326596039
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 48,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.02433909491004531,
+     2.518350315821579
+    ],
+    "end": [
+     -0.02433909491004531,
+     3.795850315821579
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "turn",
+  "step": 0,
+  "wall_edge": 1.5564158240307315,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -0.07537875157457756,
+   2.559710739508561
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.18878937591930686,
+   "dx": -0.0753985632521441,
+   "dz": 0.17307941853240028,
+   "residual_m": 0.04472286072014175,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    -0.832829221,
+    -0.410839675,
+    -0.219906879
+   ],
+   "latest_rad": -0.8897710152426245,
+   "latest_m": 0.06569422501255337,
+   "latest_speed": 0.7465252842335603,
+   "tail_speed": 0.6831745532256132,
+   "heading_baseline_m": 0.18878937591930686,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.550522975203597,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5453357395779643,
+   "lateral_span_m": 0.07539949279987712,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.04081513642043433,
+      0.04188868865390383
+     ],
+     "left": [
+      -0.05133899274361842,
+      -0.050785019487449845
+     ],
+     "right": [
+      -0.051278141368550356,
+      -0.050756677195726185
+     ]
+    },
+    "x": [
+     -0.051278141368550356,
+     -0.050785019487449845
+    ],
+    "z": [
+     0.04081513642043433,
+     0.04188868865390383
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -0.05103965666453225,
+     0.041360423686982006
+    ],
+    "lower_speed": 0.7403819901878624,
+    "directions": [
+     -0.898526201126177,
+     -0.8811011811570266
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8419621820630885,
+   "checked_range": [
+    -0.898526201126177,
+    0.785398163
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.07537875157457756,
+    2.559710739508561
+   ],
+   "end": [
+    -0.7775916647929345,
+    3.118641213279126
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 48,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.07537875157457756,
+     2.559710739508561
+    ],
+    "end": [
+     -0.07537875157457756,
+     3.837210739508561
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "turn",
+  "step": 1,
+  "wall_edge": 1.6074558240307315,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -0.10843852918683132,
+   2.5865010139421747
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19108156202265983,
+   "dx": -0.1084586940925364,
+   "dz": 0.15731775176616658,
+   "residual_m": 0.03940744584037087,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    -0.889771015,
+    -0.603592916,
+    -0.32530903
+   ],
+   "latest_rad": -0.8897710152426167,
+   "latest_m": 0.04255194120131314,
+   "latest_speed": 0.7465252842335589,
+   "tail_speed": 0.6741806373319434,
+   "heading_baseline_m": 0.19108156202265983,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5438621807859431,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5329385140129279,
+   "lateral_span_m": 0.10845927041213088,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026282639662661644,
+      0.027331213453119396
+     ],
+     "left": [
+      -0.033325305675360406,
+      -0.032792327355467776
+     ],
+     "right": [
+      -0.03342018544204173,
+      -0.032938625340171335
+     ]
+    },
+    "x": [
+     -0.033325305675360406,
+     -0.032938625340171335
+    ],
+    "z": [
+     0.026282639662661644,
+     0.027331213453119396
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -0.03305977761225376,
+     0.026790274433613703
+    ],
+    "lower_speed": 0.7392879596403217,
+    "directions": [
+     -0.9030027434535749,
+     -0.87816953923881
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8442004532267875,
+   "checked_range": [
+    -0.9030027434535749,
+    0.785398163
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.10843852918683132,
+    2.5865010139421747
+   ],
+   "end": [
+    -0.8131464740104722,
+    3.1422824120677686
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=31 col=9",
+   "cells": 44,
+   "hit": [
+    31,
+    9,
+    1
+   ],
+   "frame": 4
+  },
+  "straight": [
+   {
+    "start": [
+     -0.10843852918683132,
+     2.5865010139421747
+    ],
+    "end": [
+     -0.10843852918683132,
+     3.8640010139421745
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     14,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "turn",
+  "step": 2,
+  "wall_edge": 1.6405158240307316,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   2.1001498664754727e-05,
+   2.529964175544067
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20902707958539862,
+   "dx": 1.7351557682221492e-06,
+   "dz": 0.20902707957819677,
+   "residual_m": 3.980184530900037e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.301105155458235e-06,
+   "latest_m": 0.03135406193780969,
+   "latest_speed": 0.746525284233583,
+   "tail_speed": 0.7465252842335638,
+   "heading_baseline_m": 0.3299641756312343,
+   "heading_span_s": 0.4419999999999993,
+   "window_net_m": 0.5760891756312346,
+   "relative_bound_m": 0.0015745163625374376,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.576089175611386,
+   "lateral_span_m": 4.782176826562123e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.03079104553478107,
+      0.03189843375934931
+     ],
+     "left": [
+      -0.00023085299429981276,
+      0.00023088783564828574
+     ],
+     "right": [
+      -0.0003202962354325045,
+      0.0003202866747606947
+     ]
+    },
+    "x": [
+     -0.00023085299429981276,
+     0.00023088783564828574
+    ],
+    "z": [
+     0.03079104553478107,
+     0.03189843375934931
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     2.602733651935196e-07,
+     0.031354061936729405
+    ],
+    "lower_speed": 0.7331201317805204,
+    "directions": [
+     -0.007497266329719243,
+     0.007498397807693166
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.007497832068706205,
+   "checked_range": [
+    -0.007497266329719243,
+    0.007498397807693166
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.1001498664754727e-05,
+    2.529964175544067
+   ],
+   "end": [
+    -0.006707731995945346,
+    3.4274389518723813
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 177,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.53273888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.1001498664754727e-05,
+     2.529964175544067
+    ],
+    "end": [
+     2.1001498664754727e-05,
+     3.807464175544067
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "straight",
+  "step": 0,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   2.1546833334787098e-05,
+   2.595658400554357
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20902707958539818,
+   "dx": 1.7351557682482378e-06,
+   "dz": 0.20902707957819633,
+   "residual_m": 3.221752636310453e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.30110515702752e-06,
+   "latest_m": 0.06569422501255354,
+   "latest_speed": 0.7465252842335622,
+   "tail_speed": 0.7465252842335649,
+   "heading_baseline_m": 0.3956584006437879,
+   "heading_span_s": 0.5299999999999994,
+   "window_net_m": 0.581283400643788,
+   "relative_bound_m": 0.0015745190725700443,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5812834006237604,
+   "lateral_span_m": 4.825294634608346e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.06515428626868847,
+      0.06628333193041236
+     ],
+     "left": [
+      -0.00023097517225978415,
+      0.00023105564661718425
+     ],
+     "right": [
+      -0.000321008578817894,
+      0.00032119708992639495
+     ]
+    },
+    "x": [
+     -0.00023097517225978415,
+     0.00023105564661718425
+    ],
+    "z": [
+     0.06515428626868847,
+     0.06628333193041236
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     5.453346700323713e-07,
+     0.0656942250102901
+    ],
+    "lower_speed": 0.740389616689641,
+    "directions": [
+     -0.0035450346847574797,
+     0.0035462698045065784
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.003545652244632029,
+   "checked_range": [
+    -0.0035450346847574797,
+    0.0035462698045065784
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.1546833334787098e-05,
+    2.595658400554357
+   ],
+   "end": [
+    -0.003160115132090633,
+    3.4931527609974395
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049994,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.1546833334787098e-05,
+     2.595658400554357
+    ],
+    "end": [
+     2.1546833334787098e-05,
+     3.873158400554357
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "straight",
+  "step": 1,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   2.190006147335918e-05,
+   2.6382103417542035
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853973,
+   "dx": 1.7351557682804285e-06,
+   "dz": 0.20902707957819544,
+   "residual_m": 3.0662090084262087e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    8.301e-06
+   ],
+   "latest_rad": 8.301105157694712e-06,
+   "latest_m": 0.0425519412013126,
+   "latest_speed": 0.7465252842335494,
+   "tail_speed": 0.7465252842335627,
+   "heading_baseline_m": 0.4382103418451005,
+   "heading_span_s": 0.5869999999999997,
+   "window_net_m": 0.5846478418451003,
+   "relative_bound_m": 0.0015490450450636156,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5846478418249568,
+   "lateral_span_m": 4.85322321484849e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.042009834700900583,
+      0.043094317545200767
+     ],
+     "left": [
+      -0.0002311150355129854,
+      0.0002311150355129854
+     ],
+     "right": [
+      -0.0003218611079247591,
+      0.00032198518795767406
+     ]
+    },
+    "x": [
+     -0.0002311150355129854,
+     0.0002311150355129854
+    ],
+    "z": [
+     0.042009834700900583,
+     0.043094317545200767
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     3.5322813857208146e-07,
+     0.04255194119984651
+    ],
+    "lower_speed": 0.7370146438754439,
+    "directions": [
+     -0.0055013952223642824,
+     0.0055013952223642824
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.0055013952223642824,
+   "checked_range": [
+    -0.0055013952223642824,
+    0.0055013952223642824
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "current": null,
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    2.190006147335918e-05,
+    2.6382103417542035
+   ],
+   "end": [
+    -0.004915577244764677,
+    3.5356967602129177
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    28,
+    15,
+    0
+   ],
+   "frame": 3,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.8,
+   "expires_s": 45.0,
+   "through_s": 9.67773888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     2.190006147335918e-05,
+     2.6382103417542035
+    ],
+    "end": [
+     2.190006147335918e-05,
+     3.9157103417542034
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "straight",
+  "step": 2,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": -0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -0.00914266612533153,
+   2.528595262693617
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2078601818898487,
+   "dx": -0.009161932468228063,
+   "dz": 0.20765816672774662,
+   "residual_m": 0.00783283477205926,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.044091666,
+    -0.088601906,
+    -0.126267275,
+    -0.006426298
+   ],
+   "latest_rad": -0.29658480434410367,
+   "latest_m": 0.031354061937809485,
+   "latest_speed": 0.7465252842335782,
+   "tail_speed": 0.7434558613883772,
+   "heading_baseline_m": 0.2078601818898487,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5747932372693971,
+   "relative_bound_m": 0.0015819602279123894,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5747202627609358,
+   "lateral_span_m": 0.009163407350631092,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.029457561658086107,
+      0.030521024435735455
+     ],
+     "left": [
+      -0.009311398554892047,
+      -0.008854472194709029
+     ],
+     "right": [
+      -0.00942882421568303,
+      -0.008825309701379513
+     ]
+    },
+    "x": [
+     -0.009311398554892047,
+     -0.008854472194709029
+    ],
+    "z": [
+     0.029457561658086107,
+     0.030521024435735455
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -0.009163407350631092,
+     0.02998514908627925
+    ],
+    "lower_speed": 0.7323701221747333,
+    "directions": [
+     -0.30615699541598757,
+     -0.2823594234488772
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.14986534870799378,
+   "checked_range": [
+    -0.30615699541598757,
+    -0.006426298
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.00914266612533153,
+    2.528595262693617
+   ],
+   "end": [
+    -0.27964608816950176,
+    3.3843605042537033
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 172,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.53273888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -0.00914266612533153,
+     2.528595262693617
+    ],
+    "end": [
+     -0.00914266612533153,
+     3.8060952626936166
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 0,
+  "wall_edge": 1.1062289985622478,
+  "true_angle_deg": -16.99353317492115,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -0.04586566325351475,
+   2.583066839519733
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向右前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20172354784489835,
+   "dx": -0.04588547493108129,
+   "dz": 0.19643551854357222,
+   "residual_m": 0.02547239890026311,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.229475827,
+    -0.462997744,
+    -0.588606744,
+    -0.103866827
+   ],
+   "latest_rad": -0.5931779097933597,
+   "latest_m": 0.06569422501255362,
+   "latest_speed": 0.7465252842335632,
+   "tail_speed": 0.7241892925237661,
+   "heading_baseline_m": 0.20172354784489835,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5705397458981247,
+   "relative_bound_m": 0.0015819602279123894,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5686918395891363,
+   "lateral_span_m": 0.04588640447881431,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.053971747942074266,
+      0.055048092953096095
+     ],
+     "left": [
+      -0.03699474686076898,
+      -0.03656261267341088
+     ],
+     "right": [
+      -0.037016751540907,
+      -0.036476007060305626
+     ]
+    },
+    "x": [
+     -0.03699474686076898,
+     -0.03656261267341088
+    ],
+    "z": [
+     0.053971747942074266,
+     0.055048092953096095
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -0.03672299712818322,
+     0.05447157682611614
+    ],
+    "lower_speed": 0.7407987771185596,
+    "directions": [
+     -0.6008916041895516,
+     -0.5862887984698675
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.24851238859477578,
+   "checked_range": [
+    -0.6008916041895516,
+    -0.103866827
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.04586566325351475,
+    2.583066839519733
+   ],
+   "end": [
+    -0.5532925273500763,
+    3.323353424291556
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 200,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -0.04586566325351475,
+     2.583066839519733
+    ],
+    "end": [
+     -0.04586566325351475,
+     3.860566839519733
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 1,
+  "wall_edge": 1.3823533743502028,
+  "true_angle_deg": -33.9870663498423,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -0.07892544086576862,
+   2.609857113953346
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "left_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19716858113473473,
+   "dx": -0.0789456057714737,
+   "dz": 0.18067385177733808,
+   "residual_m": 0.03140792813243726,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -0.411949482,
+    -0.713737107,
+    -0.871704688,
+    -0.2539819
+   ],
+   "latest_rad": -0.8897710152426265,
+   "latest_m": 0.04255194120131295,
+   "latest_speed": 0.7465252842335555,
+   "tail_speed": 0.7038779884683101,
+   "heading_baseline_m": 0.19716858113473473,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5618679684384243,
+   "relative_bound_m": 0.001577069199706751,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5562946140240994,
+   "lateral_span_m": 0.07894618209106818,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026175682802882072,
+      0.027287713500665056
+     ],
+     "left": [
+      -0.03325090036439782,
+      -0.032798814995729564
+     ],
+     "right": [
+      -0.033332307914826,
+      -0.03277071770649842
+     ]
+    },
+    "x": [
+     -0.03325090036439782,
+     -0.032798814995729564
+    ],
+    "z": [
+     0.026175682802882072,
+     0.027287713500665056
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -0.03305977761225387,
+     0.02679027443361326
+    ],
+    "lower_speed": 0.7362003544778157,
+    "directions": [
+     -0.9038984815901202,
+     -0.8768616779598952
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.3249582907950601,
+   "checked_range": [
+    -0.9038984815901202,
+    -0.2539819
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4807,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4807,
+      "valid_until_mono_ms": 5287,
+      "state_id": "18",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4807,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "left_wall"
+    ],
+    "source_seq": 18,
+    "until_ms": 5287
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -0.07892544086576862,
+    2.609857113953346
+   ],
+   "end": [
+    -0.7841309375066539,
+    3.165007055417346
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=32 col=9",
+   "cells": 52,
+   "hit": [
+    32,
+    9,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     -0.07892544086576862,
+     2.609857113953346
+    ],
+    "end": [
+     -0.07892544086576862,
+     3.887357113953346
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 189,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": -1,
+  "branch": "gradual",
+  "step": 2,
+  "wall_edge": 1.611002929592128,
+  "true_angle_deg": -50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   0.024337346409220747,
+   2.518350332719704
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19891030424974765,
+   "dx": 0.024358224188138308,
+   "dz": 0.1974132367677699,
+   "residual_m": 0.021759127694365003,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.122766482,
+    0.256436349,
+    0.013808065,
+    0.365394766
+   ],
+   "latest_rad": 0.8897703209385706,
+   "latest_m": 0.031354061937809624,
+   "latest_speed": 0.7465252842335816,
+   "tail_speed": 0.7200700630985157,
+   "heading_baseline_m": 0.19891030424974765,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5650004987424387,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5644753327987548,
+   "lateral_span_m": 0.02435982242963669,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.019257637122429117,
+      0.02035713047711951
+     ],
+     "left": [
+      0.024102362666958532,
+      0.024588227575354393
+     ],
+     "right": [
+      0.02397842904252756,
+      0.024510509947808456
+     ]
+    },
+    "x": [
+     0.024102362666958532,
+     0.024510509947808456
+    ],
+    "z": [
+     0.019257637122429117,
+     0.02035713047711951
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     0.02435982242963669,
+     0.019740219127369674
+    ],
+    "lower_speed": 0.7345461807463044,
+    "directions": [
+     0.8694389481435817,
+     0.9048427470861815
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.44551734104309076,
+   "checked_range": [
+    0.013808065,
+    0.9048427470861815
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "停步空间或复查不足"
+     },
+     "deadline_mono_ms": 5662,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4662,
+      "valid_until_mono_ms": 5141,
+      "state_id": "16",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.024337346409220747,
+    2.518350332719704
+   ],
+   "end": [
+    0.6280337407558974,
+    3.1824714914346046
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=33 col=30",
+   "cells": 85,
+   "hit": [
+    33,
+    30,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     0.024337346409220747,
+     2.518350332719704
+    ],
+    "end": [
+     0.024337346409220747,
+     3.795850332719704
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "turn",
+  "step": 0,
+  "wall_edge": 1.5564158240307315,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   0.07537697435703106,
+   2.5597107918437167
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.18878937591930736,
+   "dx": 0.07539844308238501,
+   "dz": 0.1730794708818868,
+   "residual_m": 0.04472286072014158,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    0.832828526,
+    0.41083898,
+    0.219906185
+   ],
+   "latest_rad": 0.8897703209385716,
+   "latest_m": 0.06569422501255358,
+   "latest_speed": 0.7465252842335627,
+   "tail_speed": 0.6831745532256137,
+   "heading_baseline_m": 0.18878937591930736,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5505229752035973,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5453357919252153,
+   "lateral_span_m": 0.075399450377447,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.040803684408388996,
+      0.04188140357513692
+     ],
+     "left": [
+      0.05069369910689314,
+      0.051159540118485225
+     ],
+     "right": [
+      0.05081611881921322,
+      0.05130992890997488
+     ]
+    },
+    "x": [
+     0.05081611881921322,
+     0.051159540118485225
+    ],
+    "z": [
+     0.040803684408388996,
+     0.04188140357513692
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     0.05103962794781031,
+     0.04136045912401265
+    ],
+    "lower_speed": 0.7405760016350814,
+    "directions": [
+     0.881487031657468,
+     0.897534428923135
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8414662959615675,
+   "checked_range": [
+    -0.785398163,
+    0.897534428923135
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.07537697435703106,
+    2.5597107918437167
+   ],
+   "end": [
+    0.6012974920261289,
+    3.2869754335627186
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=34 col=30",
+   "cells": 98,
+   "hit": [
+    34,
+    30,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     0.07537697435703106,
+     2.5597107918437167
+    ],
+    "end": [
+     0.07537697435703106,
+     3.8372107918437166
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "turn",
+  "step": 1,
+  "wall_edge": 1.6074558240307315,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   0.10843673336868087,
+   2.586501089230861
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19108156202265988,
+   "dx": 0.10845858486615838,
+   "dz": 0.1573178270694391,
+   "residual_m": 0.03940744584037076,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    0.889770321,
+    0.603592222,
+    0.325308336
+   ],
+   "latest_rad": 0.889770320938575,
+   "latest_m": 0.04255194120131294,
+   "latest_speed": 0.7465252842335554,
+   "tail_speed": 0.6741806373319439,
+   "heading_baseline_m": 0.19108156202265988,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5438621807859431,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5329385893139449,
+   "lateral_span_m": 0.10845920938909681,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026290468270101286,
+      0.02734356964291962
+     ],
+     "left": [
+      0.03290248366896087,
+      0.03343145668902814
+     ],
+     "right": [
+      0.03282941809064088,
+      0.033287874117809424
+     ]
+    },
+    "x": [
+     0.03290248366896087,
+     0.033287874117809424
+    ],
+    "z": [
+     0.026290468270101286,
+     0.02734356964291962
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     0.033059759011649814,
+     0.026790297387144335
+    ],
+    "lower_speed": 0.7388781713671984,
+    "directions": [
+     0.8774078141669891,
+     0.9023113682734728
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8438547656367363,
+   "checked_range": [
+    -0.785398163,
+    0.9023113682734728
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.10843673336868087,
+    2.586501089230861
+   ],
+   "end": [
+    0.597023874219198,
+    3.339354896948878
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=35 col=30",
+   "cells": 102,
+   "hit": [
+    35,
+    30,
+    1
+   ],
+   "frame": 6
+  },
+  "straight": [
+   {
+    "start": [
+     0.10843673336868087,
+     2.586501089230861
+    ],
+    "end": [
+     0.10843673336868087,
+     3.864001089230861
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     17,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "turn",
+  "step": 2,
+  "wall_edge": 1.6405158240307316,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -2.2758063033316544e-05,
+   2.5299641755288755
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853983,
+   "dx": -1.8802841157550338e-06,
+   "dz": 0.20902707957694133,
+   "residual_m": 2.5162281159210086e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409205206732e-06,
+   "latest_m": 0.03135406193780966,
+   "latest_speed": 0.7465252842335823,
+   "tail_speed": 0.7465252842335632,
+   "heading_baseline_m": 0.3299641756312341,
+   "heading_span_s": 0.4419999999999993,
+   "window_net_m": 0.5760891756312341,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5760891756079263,
+   "lateral_span_m": 5.1821578732522135e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.03079099619213732,
+      0.03189584599589157
+     ],
+     "left": [
+      -0.0002486993063928189,
+      0.00024876060209422235
+     ],
+     "right": [
+      -0.00022756069584994876,
+      0.00022761913346514007
+     ]
+    },
+    "x": [
+     -0.00022756069584994876,
+     0.00022761913346514007
+    ],
+    "z": [
+     0.03079099619213732,
+     0.03189584599589157
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -2.8204261737219127e-07,
+     0.03135406193654111
+    ],
+    "lower_speed": 0.7331189569556692,
+    "directions": [
+     -0.007390360204280709,
+     0.0073922579805771665
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.007391309092428938,
+   "checked_range": [
+    -0.007390360204280709,
+    0.0073922579805771665
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.2758063033316544e-05,
+    2.5299641755288755
+   ],
+   "end": [
+    -0.006655545968359025,
+    3.4274396660714324
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 177,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049994,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.532738889157141,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.2758063033316544e-05,
+     2.5299641755288755
+    ],
+    "end": [
+     -2.2758063033316544e-05,
+     3.8074641755288754
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "straight",
+  "step": 0,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -2.3349009469712777e-05,
+   2.5956584005387713
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853983,
+   "dx": -1.8802841157544782e-06,
+   "dz": 0.20902707957694133,
+   "residual_m": 2.5275997822761386e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409205166482e-06,
+   "latest_m": 0.06569422501255365,
+   "latest_speed": 0.7465252842335636,
+   "tail_speed": 0.7465252842335643,
+   "heading_baseline_m": 0.3956584006437877,
+   "heading_span_s": 0.5299999999999994,
+   "window_net_m": 0.5812834006437878,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5812834006202698,
+   "lateral_span_m": 5.22888205275879e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.06515579601928412,
+      0.06628253092052372
+     ],
+     "left": [
+      -0.00024891935602888715,
+      0.00024902530932346956
+     ],
+     "right": [
+      -0.00023067118254038732,
+      0.00023078588673097755
+     ]
+    },
+    "x": [
+     -0.00023067118254038732,
+     0.00023078588673097755
+    ],
+    "z": [
+     0.06515579601928412,
+     0.06628253092052372
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -5.909464363962336e-07,
+     0.06569422500989575
+    ],
+    "lower_speed": 0.7404067729464098,
+    "directions": [
+     -0.0035402870184471765,
+     0.003542047456646522
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.003541167237546849,
+   "checked_range": [
+    -0.0035402870184471765,
+    0.003542047456646522
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.3349009469712777e-05,
+    2.5956584005387713
+   ],
+   "end": [
+    -0.0032007499711205283,
+    3.493152776077208
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157138,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.3349009469712777e-05,
+     2.5956584005387713
+    ],
+    "end": [
+     -2.3349009469712777e-05,
+     3.873158400538771
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "straight",
+  "step": 1,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -2.3731781593265532e-05,
+   2.6382103417383624
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853974,
+   "dx": -1.88028411575253e-06,
+   "dz": 0.20902707957694044,
+   "residual_m": 1.5026302112469333e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409204647712e-06,
+   "latest_m": 0.042551941201312754,
+   "latest_speed": 0.746525284233552,
+   "tail_speed": 0.7465252842335632,
+   "heading_baseline_m": 0.4382103418451005,
+   "heading_span_s": 0.5869999999999997,
+   "window_net_m": 0.5846478418451003,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5846478418214462,
+   "lateral_span_m": 5.25914657809892e-06,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.04201006426618292,
+      0.043093137589872654
+     ],
+     "left": [
+      -0.00024919612127694,
+      0.0002492704361081177
+     ],
+     "right": [
+      -0.00023389358724079656,
+      0.00023397573827876883
+     ]
+    },
+    "x": [
+     -0.00023389358724079656,
+     0.00023397573827876883
+    ],
+    "z": [
+     0.04201006426618292,
+     0.043093137589872654
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -3.827721235527548e-07,
+     0.04255194119959116
+    ],
+    "lower_speed": 0.7370186713365375,
+    "directions": [
+     -0.005567503279216334,
+     0.005569458727085689
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.005568481003151011,
+   "checked_range": [
+    -0.005567503279216334,
+    0.005569458727085689
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "current": null,
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.3731781593265532e-05,
+    2.6382103417383624
+   ],
+   "end": [
+    -0.005020540160174432,
+    3.535696431828915
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 179,
+   "weakest": [
+    28,
+    15,
+    0
+   ],
+   "frame": 3,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.8,
+   "expires_s": 45.0,
+   "through_s": 9.67773888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.3731781593265532e-05,
+     2.6382103417383624
+    ],
+    "end": [
+     -2.3731781593265532e-05,
+     3.9157103417383623
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "straight",
+  "step": 2,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   0.009140910511402475,
+   2.5285952690407973
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20786018188984848,
+   "dx": 0.009161788290320036,
+   "dz": 0.20765817308886314,
+   "residual_m": 0.007832834772059188,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.044090972,
+    0.088601212,
+    0.006425603,
+    0.126266581
+   ],
+   "latest_rad": 0.29658411004005264,
+   "latest_m": 0.031354061937809534,
+   "latest_speed": 0.7465252842335794,
+   "tail_speed": 0.7434558613883769,
+   "heading_baseline_m": 0.20786018188984848,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5747932372693967,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5747202691198481,
+   "lateral_span_m": 0.009163386531818418,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.029448274459216606,
+      0.030514995154860003
+     ],
+     "left": [
+      0.008851985013061281,
+      0.009443707462315487
+     ],
+     "right": [
+      0.00886162334710594,
+      0.009300861883548173
+     ]
+    },
+    "x": [
+     0.00886162334710594,
+     0.009300861883548173
+    ],
+    "z": [
+     0.029448274459216606,
+     0.030514995154860003
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     0.009163386531818418,
+     0.02998515544846292
+    ],
+    "lower_speed": 0.732207405970412,
+    "directions": [
+     0.28262843003275473,
+     0.3059223104746891
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.14974835373734455,
+   "checked_range": [
+    0.006425603,
+    0.3059223104746891
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.009140910511402475,
+    2.5285952690407973
+   ],
+   "end": [
+    0.014907849519122298,
+    3.4260767409467534
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 162,
+   "weakest": [
+    27,
+    16,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.532738889157141,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     0.009140910511402475,
+     2.5285952690407973
+    ],
+    "end": [
+     0.009140910511402475,
+     3.806095269040797
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 0,
+  "wall_edge": 1.1062289985622478,
+  "true_angle_deg": 16.99353317492115,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   0.04586386981974055,
+   2.583066871363826
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2017235478448986,
+   "dx": 0.04588533854509451,
+   "dz": 0.19643555040199612,
+   "residual_m": 0.02547239890026302,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.229475132,
+    0.46299705,
+    0.103866132,
+    0.58860605
+   ],
+   "latest_rad": 0.5931772154893105,
+   "latest_m": 0.06569422501255374,
+   "latest_speed": 0.7465252842335646,
+   "tail_speed": 0.7241892925237658,
+   "heading_baseline_m": 0.2017235478448986,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5705397458981247,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5686918714453246,
+   "lateral_span_m": 0.045886345840156495,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.05397558997601859,
+      0.05505714263394079
+     ],
+     "left": [
+      0.03639983811207226,
+      0.036995082522519374
+     ],
+     "right": [
+      0.0364826342151896,
+      0.03701393437715561
+     ]
+    },
+    "x": [
+     0.0364826342151896,
+     0.036995082522519374
+    ],
+    "z": [
+     0.05397558997601859,
+     0.05505714263394079
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     0.03672295930833808,
+     0.05447160232302872
+    ],
+    "lower_speed": 0.7403255957164088,
+    "directions": [
+     0.5852042910942828,
+     0.6008626398796274
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.2484982539398137,
+   "checked_range": [
+    0.103866132,
+    0.6008626398796274
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.04586386981974055,
+    2.583066871363826
+   ],
+   "end": [
+    0.13891620168765145,
+    3.4757300292985223
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 172,
+   "weakest": [
+    27,
+    16,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     0.04586386981974055,
+     2.583066871363826
+    ],
+    "end": [
+     0.04586386981974055,
+     3.860566871363826
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 1,
+  "wall_edge": 1.3823533743502028,
+  "true_angle_deg": 33.9870663498423,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   0.07892362883139048,
+   2.6098571687509704
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19716858113473493,
+   "dx": 0.07894548032886799,
+   "dz": 0.1806739065895484,
+   "residual_m": 0.03140792813243721,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.411948787,
+    0.713736412,
+    0.253981206,
+    0.871703994
+   ],
+   "latest_rad": 0.8897703209385767,
+   "latest_m": 0.04255194120131303,
+   "latest_speed": 0.7465252842335569,
+   "tail_speed": 0.7038779884683107,
+   "heading_baseline_m": 0.19716858113473493,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5618679684384245,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5562946688340542,
+   "lateral_span_m": 0.07894610485180642,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.02617421336591974,
+      0.027288279093932388
+     ],
+     "left": [
+      0.03281618217642501,
+      0.03335105823722051
+     ],
+     "right": [
+      0.03269027580746553,
+      0.03325935157706594
+     ]
+    },
+    "x": [
+     0.03281618217642501,
+     0.03325935157706594
+    ],
+    "z": [
+     0.02617421336591974,
+     0.027288279093932388
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     0.03305975901164993,
+     0.026790297387144335
+    ],
+    "lower_speed": 0.7364224489922913,
+    "directions": [
+     0.8771117428678524,
+     0.9040492753608728
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.32503403468043635,
+   "checked_range": [
+    0.253981206,
+    0.9040492753608728
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4807,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4807,
+      "valid_until_mono_ms": 5287,
+      "state_id": "18",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4807,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 18,
+    "until_ms": 5287
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.07892362883139048,
+    2.6098571687509704
+   ],
+   "end": [
+    0.6099900067208482,
+    3.3333727195689
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=35 col=30",
+   "cells": 101,
+   "hit": [
+    35,
+    30,
+    1
+   ],
+   "frame": 6
+  },
+  "straight": [
+   {
+    "start": [
+     0.07892362883139048,
+     2.6098571687509704
+    ],
+    "end": [
+     0.07892362883139048,
+     3.8873571687509703
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 189,
+    "weakest": [
+     28,
+     16,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": false,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 2,
+  "wall_edge": 1.611002929592128,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   0.024337346409220747,
+   2.518350332719704
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19891030424974765,
+   "dx": 0.024358224188138308,
+   "dz": 0.1974132367677699,
+   "residual_m": 0.021759127694365003,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.122766482,
+    0.256436349,
+    0.013808065,
+    0.365394766
+   ],
+   "latest_rad": 0.8897703209385706,
+   "latest_m": 0.031354061937809624,
+   "latest_speed": 0.7465252842335816,
+   "tail_speed": 0.7200700630985157,
+   "heading_baseline_m": 0.19891030424974765,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5650004987424387,
+   "relative_bound_m": 0.0015741010491178342,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5644753327987548,
+   "lateral_span_m": 0.02435982242963669,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.019257637122429117,
+      0.02035713047711951
+     ],
+     "left": [
+      0.024102362666958532,
+      0.024588227575354393
+     ],
+     "right": [
+      0.02397842904252756,
+      0.024510509947808456
+     ]
+    },
+    "x": [
+     0.024102362666958532,
+     0.024510509947808456
+    ],
+    "z": [
+     0.019257637122429117,
+     0.02035713047711951
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     0.02435982242963669,
+     0.019740219127369674
+    ],
+    "lower_speed": 0.7345461807463044,
+    "directions": [
+     0.8694389481435817,
+     0.9048427470861815
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.44551734104309076,
+   "checked_range": [
+    0.013808065,
+    0.9048427470861815
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "停步空间或复查不足"
+     },
+     "deadline_mono_ms": 5662,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4662,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4662,
+      "valid_until_mono_ms": 5141,
+      "state_id": "16",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.024337346409220747,
+    2.518350332719704
+   ],
+   "end": [
+    0.6280337407558974,
+    3.1824714914346046
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=33 col=30",
+   "cells": 85,
+   "hit": [
+    33,
+    30,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     0.024337346409220747,
+     2.518350332719704
+    ],
+    "end": [
+     0.024337346409220747,
+     3.795850332719704
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "turn",
+  "step": 0,
+  "wall_edge": 1.5564158240307315,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   0.07537697435703106,
+   2.5597107918437167
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.18878937591930736,
+   "dx": 0.07539844308238501,
+   "dz": 0.1730794708818868,
+   "residual_m": 0.04472286072014158,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    0.832828526,
+    0.41083898,
+    0.219906185
+   ],
+   "latest_rad": 0.8897703209385716,
+   "latest_m": 0.06569422501255358,
+   "latest_speed": 0.7465252842335627,
+   "tail_speed": 0.6831745532256137,
+   "heading_baseline_m": 0.18878937591930736,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5505229752035973,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5453357919252153,
+   "lateral_span_m": 0.075399450377447,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.040803684408388996,
+      0.04188140357513692
+     ],
+     "left": [
+      0.05069369910689314,
+      0.051159540118485225
+     ],
+     "right": [
+      0.05081611881921322,
+      0.05130992890997488
+     ]
+    },
+    "x": [
+     0.05081611881921322,
+     0.051159540118485225
+    ],
+    "z": [
+     0.040803684408388996,
+     0.04188140357513692
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     0.05103962794781031,
+     0.04136045912401265
+    ],
+    "lower_speed": 0.7405760016350814,
+    "directions": [
+     0.881487031657468,
+     0.897534428923135
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8414662959615675,
+   "checked_range": [
+    -0.785398163,
+    0.897534428923135
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.07537697435703106,
+    2.5597107918437167
+   ],
+   "end": [
+    0.6012974920261289,
+    3.2869754335627186
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=34 col=30",
+   "cells": 98,
+   "hit": [
+    34,
+    30,
+    1
+   ],
+   "frame": 5
+  },
+  "straight": [
+   {
+    "start": [
+     0.07537697435703106,
+     2.5597107918437167
+    ],
+    "end": [
+     0.07537697435703106,
+     3.8372107918437166
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "turn",
+  "step": 1,
+  "wall_edge": 1.6074558240307315,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   0.10843673336868087,
+   2.586501089230861
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19108156202265988,
+   "dx": 0.10845858486615838,
+   "dz": 0.1573178270694391,
+   "residual_m": 0.03940744584037076,
+   "still": false,
+   "reliable": false,
+   "angles": [
+    0.0,
+    -0.785398163,
+    0.785398163,
+    0.889770321,
+    0.603592222,
+    0.325308336
+   ],
+   "latest_rad": 0.889770320938575,
+   "latest_m": 0.04255194120131294,
+   "latest_speed": 0.7465252842335554,
+   "tail_speed": 0.6741806373319439,
+   "heading_baseline_m": 0.19108156202265988,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5438621807859431,
+   "relative_bound_m": 0.07,
+   "plane_check": false,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5329385893139449,
+   "lateral_span_m": 0.10845920938909681,
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.026290468270101286,
+      0.02734356964291962
+     ],
+     "left": [
+      0.03290248366896087,
+      0.03343145668902814
+     ],
+     "right": [
+      0.03282941809064088,
+      0.033287874117809424
+     ]
+    },
+    "x": [
+     0.03290248366896087,
+     0.033287874117809424
+    ],
+    "z": [
+     0.026290468270101286,
+     0.02734356964291962
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     0.033059759011649814,
+     0.026790297387144335
+    ],
+    "lower_speed": 0.7388781713671984,
+    "directions": [
+     0.8774078141669891,
+     0.9023113682734728
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.8438547656367363,
+   "checked_range": [
+    -0.785398163,
+    0.9023113682734728
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-3",
+   "events": [],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4662,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 16,
+    "until_ms": 5141
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.10843673336868087,
+    2.586501089230861
+   ],
+   "end": [
+    0.597023874219198,
+    3.339354896948878
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=35 col=30",
+   "cells": 102,
+   "hit": [
+    35,
+    30,
+    1
+   ],
+   "frame": 6
+  },
+  "straight": [
+   {
+    "start": [
+     0.10843673336868087,
+     2.586501089230861
+    ],
+    "end": [
+     0.10843673336868087,
+     3.864001089230861
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     17,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "turn",
+  "step": 2,
+  "wall_edge": 1.6405158240307316,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   -2.2758063033316544e-05,
+   2.5299641755288755
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853983,
+   "dx": -1.8802841157550338e-06,
+   "dz": 0.20902707957694133,
+   "residual_m": 2.5162281159210086e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409205206732e-06,
+   "latest_m": 0.03135406193780966,
+   "latest_speed": 0.7465252842335823,
+   "tail_speed": 0.7465252842335632,
+   "heading_baseline_m": 0.3299641756312341,
+   "heading_span_s": 0.4419999999999993,
+   "window_net_m": 0.5760891756312341,
+   "relative_bound_m": 0.0015751719997096117,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5760891756079263,
+   "lateral_span_m": 5.1821578732522135e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.03079099619213732,
+      0.03189584599589157
+     ],
+     "left": [
+      -0.0002486993063928189,
+      0.00024876060209422235
+     ],
+     "right": [
+      -0.00022756069584994876,
+      0.00022761913346514007
+     ]
+    },
+    "x": [
+     -0.00022756069584994876,
+     0.00022761913346514007
+    ],
+    "z": [
+     0.03079099619213732,
+     0.03189584599589157
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     -2.8204261737219127e-07,
+     0.03135406193654111
+    ],
+    "lower_speed": 0.7331189569556692,
+    "directions": [
+     -0.007390360204280709,
+     0.0073922579805771665
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.007391309092428938,
+   "checked_range": [
+    -0.007390360204280709,
+    0.0073922579805771665
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.2758063033316544e-05,
+    2.5299641755288755
+   ],
+   "end": [
+    -0.006655545968359025,
+    3.4274396660714324
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 177,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049994,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.532738889157141,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.2758063033316544e-05,
+     2.5299641755288755
+    ],
+    "end": [
+     -2.2758063033316544e-05,
+     3.8074641755288754
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "straight",
+  "step": 0,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   -2.3349009469712777e-05,
+   2.5956584005387713
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853983,
+   "dx": -1.8802841157544782e-06,
+   "dz": 0.20902707957694133,
+   "residual_m": 2.5275997822761386e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409205166482e-06,
+   "latest_m": 0.06569422501255365,
+   "latest_speed": 0.7465252842335636,
+   "tail_speed": 0.7465252842335643,
+   "heading_baseline_m": 0.3956584006437877,
+   "heading_span_s": 0.5299999999999994,
+   "window_net_m": 0.5812834006437878,
+   "relative_bound_m": 0.0015752339405851249,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5812834006202698,
+   "lateral_span_m": 5.22888205275879e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.06515579601928412,
+      0.06628253092052372
+     ],
+     "left": [
+      -0.00024891935602888715,
+      0.00024902530932346956
+     ],
+     "right": [
+      -0.00023067118254038732,
+      0.00023078588673097755
+     ]
+    },
+    "x": [
+     -0.00023067118254038732,
+     0.00023078588673097755
+    ],
+    "z": [
+     0.06515579601928412,
+     0.06628253092052372
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     -5.909464363962336e-07,
+     0.06569422500989575
+    ],
+    "lower_speed": 0.7404067729464098,
+    "directions": [
+     -0.0035402870184471765,
+     0.003542047456646522
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.003541167237546849,
+   "checked_range": [
+    -0.0035402870184471765,
+    0.003542047456646522
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.3349009469712777e-05,
+    2.5956584005387713
+   ],
+   "end": [
+    -0.0032007499711205283,
+    3.493152776077208
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 180,
+   "weakest": [
+    27,
+    15,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157138,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.3349009469712777e-05,
+     2.5956584005387713
+    ],
+    "end": [
+     -2.3349009469712777e-05,
+     3.873158400538771
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     27,
+     15,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "straight",
+  "step": 1,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   -2.3731781593265532e-05,
+   2.6382103417383624
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2090270795853974,
+   "dx": -1.88028411575253e-06,
+   "dz": 0.20902707957694044,
+   "residual_m": 1.5026302112469333e-17,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    -8.995e-06
+   ],
+   "latest_rad": -8.995409204647712e-06,
+   "latest_m": 0.042551941201312754,
+   "latest_speed": 0.746525284233552,
+   "tail_speed": 0.7465252842335632,
+   "heading_baseline_m": 0.4382103418451005,
+   "heading_span_s": 0.5869999999999997,
+   "window_net_m": 0.5846478418451003,
+   "relative_bound_m": 0.0015523074816992137,
+   "plane_check": true,
+   "stable": true,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5846478418214462,
+   "lateral_span_m": 5.25914657809892e-06,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.04201006426618292,
+      0.043093137589872654
+     ],
+     "left": [
+      -0.00024919612127694,
+      0.0002492704361081177
+     ],
+     "right": [
+      -0.00023389358724079656,
+      0.00023397573827876883
+     ]
+    },
+    "x": [
+     -0.00023389358724079656,
+     0.00023397573827876883
+    ],
+    "z": [
+     0.04201006426618292,
+     0.043093137589872654
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     -3.827721235527548e-07,
+     0.04255194119959116
+    ],
+    "lower_speed": 0.7370186713365375,
+    "directions": [
+     -0.005567503279216334,
+     0.005569458727085689
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.005568481003151011,
+   "checked_range": [
+    -0.005567503279216334,
+    0.005569458727085689
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "current": null,
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    -2.3731781593265532e-05,
+    2.6382103417383624
+   ],
+   "end": [
+    -0.005020540160174432,
+    3.535696431828915
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 179,
+   "weakest": [
+    28,
+    15,
+    0
+   ],
+   "frame": 3,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049992,
+   "last_s": 1.8,
+   "expires_s": 45.0,
+   "through_s": 9.67773888915714,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     -2.3731781593265532e-05,
+     2.6382103417383624
+    ],
+    "end": [
+     -2.3731781593265532e-05,
+     3.9157103417383623
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 220,
+    "weakest": [
+     28,
+     15,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "straight",
+  "step": 2,
+  "wall_edge": 0.8347586112049994,
+  "true_angle_deg": 0.0,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 16,
+  "t": 4.6419999999999995,
+  "now": 4.661999999999999,
+  "center": [
+   0.009140910511402475,
+   2.5285952690407973
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.361999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.20786018188984848,
+   "dx": 0.009161788290320036,
+   "dz": 0.20765817308886314,
+   "residual_m": 0.007832834772059188,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.044090972,
+    0.088601212,
+    0.006425603,
+    0.126266581
+   ],
+   "latest_rad": 0.29658411004005264,
+   "latest_m": 0.031354061937809534,
+   "latest_speed": 0.7465252842335794,
+   "tail_speed": 0.7434558613883769,
+   "heading_baseline_m": 0.20786018188984848,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5747932372693967,
+   "relative_bound_m": 0.0015634743378112124,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5747202691198481,
+   "lateral_span_m": 0.009163386531818418,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.029448274459216606,
+      0.030514995154860003
+     ],
+     "left": [
+      0.008851985013061281,
+      0.009443707462315487
+     ],
+     "right": [
+      0.00886162334710594,
+      0.009300861883548173
+     ]
+    },
+    "x": [
+     0.00886162334710594,
+     0.009300861883548173
+    ],
+    "z": [
+     0.029448274459216606,
+     0.030514995154860003
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.6419999999999995,
+    "dt": 0.04199999999999893,
+    "pose_delta": [
+     0.009163386531818418,
+     0.02998515544846292
+    ],
+    "lower_speed": 0.732207405970412,
+    "directions": [
+     0.28262843003275473,
+     0.3059223104746891
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.14974835373734455,
+   "checked_range": [
+    0.006425603,
+    0.3059223104746891
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.009140910511402475,
+    2.5285952690407973
+   ],
+   "end": [
+    0.014907849519122298,
+    3.4260767409467534
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 162,
+   "weakest": [
+    27,
+    16,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.532738889157141,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     0.009140910511402475,
+     2.5285952690407973
+    ],
+    "end": [
+     0.009140910511402475,
+     3.806095269040797
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.618453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 0,
+  "wall_edge": 1.1062289985622478,
+  "true_angle_deg": 16.99353317492115,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 17,
+  "t": 4.7299999999999995,
+  "now": 4.749999999999999,
+  "center": [
+   0.04586386981974055,
+   2.583066871363826
+  ],
+  "status": "可通行",
+  "reason": "偏出趋势",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "observation_lost"
+  ],
+  "side": null,
+  "proposal": "向左前方调整。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.449999999999999,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.2017235478448986,
+   "dx": 0.04588533854509451,
+   "dz": 0.19643555040199612,
+   "residual_m": 0.02547239890026302,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.229475132,
+    0.46299705,
+    0.103866132,
+    0.58860605
+   ],
+   "latest_rad": 0.5931772154893105,
+   "latest_m": 0.06569422501255374,
+   "latest_speed": 0.7465252842335646,
+   "tail_speed": 0.7241892925237658,
+   "heading_baseline_m": 0.2017235478448986,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5705397458981247,
+   "relative_bound_m": 0.001573023303380394,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5686918714453246,
+   "lateral_span_m": 0.045886345840156495,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.05397558997601859,
+      0.05505714263394079
+     ],
+     "left": [
+      0.03639983811207226,
+      0.036995082522519374
+     ],
+     "right": [
+      0.0364826342151896,
+      0.03701393437715561
+     ]
+    },
+    "x": [
+     0.0364826342151896,
+     0.036995082522519374
+    ],
+    "z": [
+     0.05397558997601859,
+     0.05505714263394079
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6419999999999995,
+    "to_s": 4.7299999999999995,
+    "dt": 0.08800000000000008,
+    "pose_delta": [
+     0.03672295930833808,
+     0.05447160232302872
+    ],
+    "lower_speed": 0.7403255957164088,
+    "directions": [
+     0.5852042910942828,
+     0.6008626398796274
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.2484982539398137,
+   "checked_range": [
+    0.103866132,
+    0.6008626398796274
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [],
+   "current": "event-s1-edge-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": null,
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.04586386981974055,
+    2.583066871363826
+   ],
+   "end": [
+    0.13891620168765145,
+    3.4757300292985223
+   ],
+   "status": "已观测",
+   "reason": "完整扫掠有依据",
+   "cells": 172,
+   "weakest": [
+    27,
+    16,
+    0
+   ],
+   "frame": 2,
+   "progress_speed_m_s": 0.35,
+   "remaining_m": 1.3022586112049996,
+   "last_s": 1.4,
+   "expires_s": 45.0,
+   "through_s": 9.620738889157142,
+   "issue_before_s": 40.12926111084286
+  },
+  "straight": [
+   {
+    "start": [
+     0.04586386981974055,
+     2.583066871363826
+    ],
+    "end": [
+     0.04586386981974055,
+     3.860566871363826
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 198,
+    "weakest": [
+     27,
+     16,
+     0
+    ],
+    "frame": 2,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.4,
+    "expires_s": 45.0,
+    "through_s": 10.706453174871427,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 1,
+  "wall_edge": 1.3823533743502028,
+  "true_angle_deg": 33.9870663498423,
+  "previous_event": "event-s1-edge-1"
+ },
+ {
+  "seq": 18,
+  "t": 4.787,
+  "now": 4.8069999999999995,
+  "center": [
+   0.07892362883139048,
+   2.6098571687509704
+  ],
+  "status": "受阻",
+  "reason": "停步空间或复查不足",
+  "risk_id": [
+   "edge",
+   "sim-Z16",
+   1,
+   "right_wall"
+  ],
+  "side": null,
+  "proposal": "停下，前方受阻。",
+  "rejoined": false,
+  "passed": false,
+  "stop_budget_m": 0.8975,
+  "trend": {
+   "from_s": 4.507,
+   "span_s": 0.28000000000000025,
+   "net_m": 0.19716858113473493,
+   "dx": 0.07894548032886799,
+   "dz": 0.1806739065895484,
+   "residual_m": 0.03140792813243721,
+   "still": false,
+   "reliable": true,
+   "angles": [
+    0.411948787,
+    0.713736412,
+    0.253981206,
+    0.871703994
+   ],
+   "latest_rad": 0.8897703209385767,
+   "latest_m": 0.04255194120131303,
+   "latest_speed": 0.7465252842335569,
+   "tail_speed": 0.7038779884683107,
+   "heading_baseline_m": 0.19716858113473493,
+   "heading_span_s": 0.28000000000000025,
+   "window_net_m": 0.5618679684384245,
+   "relative_bound_m": 0.0016381732263041143,
+   "plane_check": true,
+   "stable": false,
+   "zone_stable": false,
+   "window_s": 0.7999999999999998,
+   "forward_m": 0.5562946688340542,
+   "lateral_span_m": 0.07894610485180642,
+   "plane_ids": [
+    0,
+    1
+   ],
+   "depth_step": {
+    "surfaces": {
+     "end": [
+      0.02617421336591974,
+      0.027288279093932388
+     ],
+     "left": [
+      0.03281618217642501,
+      0.03335105823722051
+     ],
+     "right": [
+      0.03269027580746553,
+      0.03325935157706594
+     ]
+    },
+    "x": [
+     0.03281618217642501,
+     0.03325935157706594
+    ],
+    "z": [
+     0.02617421336591974,
+     0.027288279093932388
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.7299999999999995,
+    "to_s": 4.787,
+    "dt": 0.057000000000000384,
+    "pose_delta": [
+     0.03305975901164993,
+     0.026790297387144335
+    ],
+    "lower_speed": 0.7364224489922913,
+    "directions": [
+     0.8771117428678524,
+     0.9040492753608728
+    ]
+   },
+   "position_pair_error_m": 0.07,
+   "at_rest": false,
+   "uncertainty_rad": 0.32503403468043635,
+   "checked_range": [
+    0.253981206,
+    0.9040492753608728
+   ]
+  },
+  "progress_speed_m_s": 0.35,
+  "output": {
+   "old": "event-s1-edge-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-edge-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-edge-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4766,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-edge-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "expired"
+     },
+     "deadline_mono_ms": 5766,
+     "simulated_ack": {
+      "id": "event-s1-edge-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-edge-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-edge"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4807,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-edge-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4807,
+      "valid_until_mono_ms": 5287,
+      "state_id": "18",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-edge-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-edge-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-edge-3",
+    "identity": [
+     "edge",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4807,
+    "cause": [
+     "edge",
+     "sim-Z16",
+     1,
+     "right_wall"
+    ],
+    "source_seq": 18,
+    "until_ms": 5287
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  "stop": {
+   "start": [
+    0.07892362883139048,
+    2.6098571687509704
+   ],
+   "end": [
+    0.6099900067208482,
+    3.3333727195689
+   ],
+   "status": "受阻",
+   "reason": "身体扫掠遇障碍网格 row=35 col=30",
+   "cells": 101,
+   "hit": [
+    35,
+    30,
+    1
+   ],
+   "frame": 6
+  },
+  "straight": [
+   {
+    "start": [
+     0.07892362883139048,
+     2.6098571687509704
+    ],
+    "end": [
+     0.07892362883139048,
+     3.8873571687509703
+    ],
+    "status": "已观测",
+    "reason": "完整扫掠有依据",
+    "cells": 189,
+    "weakest": [
+     28,
+     16,
+     0
+    ],
+    "frame": 3,
+    "progress_speed_m_s": 0.35,
+    "remaining_m": 1.6822586112049993,
+    "last_s": 1.8,
+    "expires_s": 45.0,
+    "through_s": 10.763453174871426,
+    "issue_before_s": 39.04354682512857
+   }
+  ],
+  "ideal": true,
+  "sign": 1,
+  "branch": "gradual",
+  "step": 2,
+  "wall_edge": 1.611002929592128,
+  "true_angle_deg": 50.98059952476345,
+  "previous_event": "event-s1-edge-1"
+ }
+]

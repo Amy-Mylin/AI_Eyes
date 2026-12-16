@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小鹿 · 实时看景对话</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><a class="brand" href="/">小鹿<span>LIVE LAB</span></a><div class="tag" id="config">检查配置中</div></header>
+<section class="intro"><div class="eyebrow">在你的电脑上，先聊一会儿</div><h1>听你说，也看你眼前。</h1><p>用电脑摄像头看景，和小鹿自然交流。你可以继续追问，也可以随时打断。</p></section>
+<div class="layout"><section class="camera-card">
+<div class="view"><video id="video" autoplay muted playsinline></video><div class="empty" id="empty"><div class="camera-icon">◉</div><p>你的视角，从这里开始</p><span>点击下方按钮，开启电脑摄像头</span></div><div class="view-label"><i id="camDot"></i><span id="camState">摄像头未开启</span></div></div>
+<div class="camera-tools"><label>摄像头<select id="cameras"><option value="">系统默认摄像头</option></select></label><button id="preview" class="secondary">开启摄像头</button></div>
+<label class="vision"><input type="checkbox" id="vision" checked><span>看景对话<small>每次开口时发一张当前画面；关闭后仅语音聊天。</small></span></label>
+<p class="privacy">开启对话后，你的语音和所选画面会发送给阿里云千问。原始音视频不保存在本机；本地只记录对话文字和运行状态。</p>
+</section><section class="chat-card">
+<div class="chat-head"><div><h2>对话</h2><span id="model">千问实时多模态</span></div><span id="status" class="status">待开始</span></div>
+<div id="messages" class="messages" aria-live="polite"><div class="welcome"><span>你好，我是小鹿。</span><p>可以聊聊今天，也可以问我：<br>“画面中央是什么？”<br>“它是什么颜色？”</p></div></div>
+<div class="meter"><div class="bars" id="bars">▂ ▃ ▅ ▃ ▂</div><span id="hint">摄像头和麦克风由你启动</span><span id="latency"></span></div>
+<div class="actions"><button id="start" class="primary">开始对话</button><button id="cancel" class="secondary" disabled>打断回答</button><button id="end" class="end" disabled>结束</button></div>
+<p id="notice" role="status">建议佩戴耳机，减少扬声器声音被麦克风再次收录。</p>
+</section></div><footer><span>仅供联网体验试验 · 电脑摄像头与麦克风</span><span>结束会话会关闭摄像头、麦克风和云端连接</span></footer>
+</main><script type="module" src="/app.js"></script></body></html>

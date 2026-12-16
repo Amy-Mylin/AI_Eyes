@@ -1,0 +1,1985 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-04",
+  "title": "眼镜硬件尺寸主参数",
+  "units": {
+    "linear": "mm",
+    "mass": "g",
+    "angle": "deg",
+    "voltage": "V",
+    "power": "W",
+    "energy": "Wh",
+    "time": "s",
+    "torque": "kgf·cm where explicitly named"
+  },
+  "master_document": "E:/AI_Eyes/Mo_eyes/眼镜硬件尺寸与结构设计主方案.md",
+  "authority_and_update_policy": {
+    "selected_hardware": [
+      "D430_MODULE",
+      "D4_BOARD_V3",
+      "SC0874_WIDE_BOARD",
+      "ORIN_NX_16GB",
+      "HCK_C1201"
+    ],
+    "purpose": "稳定存储已选器件尺寸，供后续外型/CAD读取；本轮不新增外型、不迁移旧CAD、不代表实机验收",
+    "new_measurements": "更新对应device.measured及来源/日期/实发版次，保留原厂nominal/min/max，不用零代替未知",
+    "design_facts_separation": "设备事实和design_envelope、旧快照分开；快照不得覆盖器件公差",
+    "cad_consumer_integration": "尚未自动接入",
+    "legacy_scripts": "现有glasses/compute_box脚本仍读取各自旧parameters.json；本轮未refactor或修改它们",
+    "initial_import_script_note": "checks/build_dimension_master.py仅用于本次首次导入，不是后续维护器；不得用旧快照覆盖后续主数据或实测。",
+    "versioning": "更新尺寸/数值/证据时同步本JSON data_revision、updated_at与主文档数据版本/日期；schema_version仅在结构格式变化时修改。后续CAD记录data_revision及主JSON哈希。"
+  },
+  "coordinate_conventions": {
+    "device_local": "命名轴仅表示该器件图纸尺寸方向；只有明确原点/方向的孔/光轴数组才可使用，不能当全局pose或标定外参",
+    "preferred_glasses_right_handed": {
+      "X": "佩戴者右",
+      "Y": "前方",
+      "Z": "上",
+      "purpose": "未来新建模约定，本轮未迁移旧模型/外参"
+    },
+    "legacy_layout_glasses": {
+      "x": "佩戴者右",
+      "y": "耳后",
+      "z": "上",
+      "classification": "历史布局标签，不宣称相机/IMU标定右手系",
+      "position_label_mapping_to_preferred": "[x,-y,z]",
+      "mapping_matrix_determinant": -1,
+      "proper_rigid_rotation": false,
+      "warning": "只改位置标签不足以迁移模型；法向、三角面绕序、连接器姿态与物理外参须完整处理并复核，不能直接覆盖旧CAD"
+    },
+    "legacy_compute_box": {
+      "X": "沿腰横向",
+      "Y": "离贴身后板向外",
+      "Z": "上",
+      "classification": "局部CAD笛卡尔，物理左右安装方向待统一，不未经核对标记物理handedness"
+    }
+  },
+  "evidence_classes": {
+    "factory_spec": "原厂图/表名义/公差",
+    "derived_factory_dimensions": "已标尺寸算术推导",
+    "official_STEP_crosscheck": "原厂简化STEP几何，非实测",
+    "design_assumption": "工程占位/旧情景",
+    "unknown": "null，未取得",
+    "measured": "仅真实量测且带日期/实发版次/方法可填"
+  },
+  "source_registry": {
+    "SRC_INPUT": {
+      "path": "E:/AI_Eyes/Big_idea/20261104_已选硬件结构设计输入.md",
+      "sha256": "0a417193eb9145e9cc3cc2d06fdc95c2763c7105b8f69dd4ab5263139ec125a5",
+      "bytes": 17283,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_MECHANICAL_JSON": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/mechanical_sources.json",
+      "sha256": "a88ea06e87d0967b53228f18b19160590b1c8e656cdd6a5d9684138df928857d",
+      "bytes": 17230,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_MECHANICAL_REPORT": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/机械输入核对.md",
+      "sha256": "1bcc38c83ecab3a7510390e73c101b32f2d551f2a8b687ef6f03eb485fdf10cd",
+      "bytes": 10465,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_D400": {
+      "path": "E:/AI_Eyes/Big_idea/设计图/20261103_NX16_SC0874_D430接线/核查资料/D400_2025-10_rev021.pdf",
+      "sha256": "d0156b43a82da64e809c6ae45a5b5d41f34d8697363534ed81f2e4407f38eaa4",
+      "bytes": 5536987,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04",
+      "document_number": "337029-017",
+      "cover_revision": "021",
+      "cover_date": "October 2025"
+    },
+    "SRC_SC_WIDE_DRAWING": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/SC0874_wide_mechanical.pdf",
+      "sha256": "c5f87a9b48d63857fb3d9c0a3deeec797325c56d198c80bcb77a2062e6925b92",
+      "bytes": 946851,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_SC_WIDE_STEP": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/Camera_module_3_wide_model_simple.stp",
+      "sha256": "b13715ed4fac37ef8357ffddf824cfafe923e55aa849941c5508986cc625c994",
+      "bytes": 29900214,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_SC_STEP_PROBE": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/SC0874_STEP_probe.json",
+      "sha256": "2c950e6756adb9e99d6f48b8392fa8571e1eec0238247b1309965d00866e7b4c",
+      "bytes": 1832740,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_C1201_SPEC": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_specs.html",
+      "sha256": "774dad2d862bd74fc564fd6f675752b17b866e6d21e40755d7d88527c50b9f82",
+      "bytes": 37191,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_C1201_INSTALL": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_installation.html",
+      "sha256": "125069b0febe70c12d89d89742399c21bb13bec29ce47d404c4febd744d6bc54",
+      "bytes": 29967,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_C1201_HOLES": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_install_mounthole.png",
+      "sha256": "e0a39a21448051272b2cd968c87d66fb83f1f2606e7fa7dfd68487373b51a758",
+      "bytes": 23692,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_C1201_TOP": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_top.png",
+      "sha256": "c3f15b47b4b56f2eb86adf87202723ec991d8069d873bd5700eb445a13a940b4",
+      "bytes": 160201,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_C1201_BOTTOM": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/C1201_bottom.png",
+      "sha256": "3f665a82b2d541056d9e5ecbf1e0d14e758d15919375e2eb82a328aa341fa0ee",
+      "bytes": 34436,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_HSF100": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/HSF100.pdf",
+      "sha256": "610619c5b08cc6bf8330f3612cf33e0c619491e269481fdfbf7b51168635d79e",
+      "bytes": 797472,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SRC_IMU": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/librealsense_d435i.md",
+      "sha256": "82db42432d700f2d8294b88979ad2a2f3c72d84936c5a9bd2295757c8bc303d0",
+      "bytes": 4341,
+      "kind": "现有本地来源",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_GLASSES_PARAMETERS": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/glasses/parameters.json",
+      "sha256": "d9f7be12d0a08ac12568d397af712264e575eab8385d6aa6d3ee8f0e218500aa",
+      "bytes": 8096,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_GLASSES_GEOMETRY": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/glasses/checks/geometry_verification.json",
+      "sha256": "c91a567c7132695287833c7845b424caad43bcf120377171135c89a3745142a3",
+      "bytes": 1981,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_GLASSES_ANALYSIS": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/glasses/checks/engineering_analysis.json",
+      "sha256": "0fc81ea79bfb58a81cc835b9d35fc161215a648ebe97f8d72c1ccff98660b006",
+      "bytes": 46384,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_A_ROUTE": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/glasses/exports/A/fpc_route.json",
+      "sha256": "f28757cd9e10152837b09cca61c4de0b403c07da31119ac232b6189a871b87ff",
+      "bytes": 2997,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_B_ROUTE": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/glasses/exports/B/fpc_route.json",
+      "sha256": "761b5b9c86cff1ff8f7715a903b3b673a7754ee1e2f21b3c89d13617825adcd3",
+      "bytes": 2250,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_BOX_PARAMETERS": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/compute_box/parameters.json",
+      "sha256": "eceb035655d592e31b40d4e6eb81c05335cde8eee6827bc40161b14f1d0fbf68",
+      "bytes": 4237,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_BOX_LAYOUT": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/compute_box/derived_layout.json",
+      "sha256": "3b3cde75033cf76e4331f41f713c81e7713f31d054aa004d2f4acf8f8706eb8c",
+      "bytes": 1123,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    },
+    "SNAP_BOX_GEOMETRY": {
+      "path": "E:/AI_Eyes/Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/compute_box/geometry_verification.json",
+      "sha256": "985d14f148597e9b3386a77bea86af68c14e15a39d651120b951642bd1e6ac81",
+      "bytes": 6534,
+      "kind": "历史设计快照",
+      "checked_at": "2026-11-04"
+    }
+  },
+  "devices": {
+    "D430_MODULE": {
+      "name": "RealSense D430完整光机",
+      "status": {
+        "selection": "已选定",
+        "availability": "未据选型确认到货",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "D430",
+        "material_code": "954010",
+        "manufacturer_part_number": "82635DSAWGPRQ",
+        "revision": "实发待核"
+      },
+      "local_frame": {
+        "axes": {
+          "width": "70.7mm方向，p134光学正视图横向",
+          "height": "14mm方向，正视图竖向",
+          "depth": "10.53mm方向，背部至镜头前部"
+        },
+        "origin": "尺寸包络基准不等于光学原点；光学横向相对基准另列",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "width": 70.7,
+          "height": 14,
+          "depth": 10.53
+        },
+        "min": {
+          "width": 70.5,
+          "height": 13.8,
+          "depth": 10.33
+        },
+        "max": {
+          "width": 70.9,
+          "height": 14.2,
+          "depth": 10.73
+        },
+        "design_envelope": {
+          "width": 70.9,
+          "height": 14.2,
+          "depth": 10.73,
+          "basis": "原厂上限裸光机包络；不含新增线/配接件/支架/壳/装配间隙"
+        },
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_D400",
+            "pages": [
+              48
+            ]
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": 14,
+        "min": 12.6,
+        "max": 15.4,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_INPUT",
+            "note": "手册名义质量±10%口径，范围由14×0.9/1.1推导"
+          }
+        ],
+        "note": "仅光机，不是整副眼镜"
+      },
+      "holes": {
+        "source": {
+          "source_id": "SRC_D400",
+          "pages": [
+            108,
+            134
+          ]
+        },
+        "absolute_center_coordinates": null,
+        "end_features": {
+          "screw": "M1.6",
+          "fork_width": 1.8,
+          "hole_diameter": 1.8,
+          "feature_tolerance": 0.1
+        },
+        "rear_location_features": {
+          "round_hole_diameter": 1.05,
+          "slot_width": 1.05,
+          "tolerance": 0.05,
+          "center_spacing": 34
+        },
+        "note": "34mm为底部定位特征间距，不是端部螺钉孔距；完整孔原点/坐标未补造"
+      },
+      "optical_centers": {
+        "unit": "mm",
+        "coordinate_origin": "STEREO L横向中心为u=0，仅横向关系",
+        "u_direction": "p134光学正视图向右",
+        "center_u": {
+          "STEREO_L": 0,
+          "STEREO_R": -50,
+          "PROJECTOR": -29
+        },
+        "projector_to_STEREO_L_tolerance": 0.3,
+        "absolute_optical_XYZ": null,
+        "depth_XY_origin": "left imager中心，底部圆定位孔与其同中心线，间距8mm",
+        "depth_zero_reference": {
+          "source_page": 88,
+          "from_lens_front_mm": -3.2,
+          "from_module_back_mm": 7.5
+        },
+        "sources": [
+          {
+            "source_id": "SRC_D400",
+            "pages": [
+              88,
+              90,
+              134
+            ]
+          }
+        ]
+      },
+      "connectors": [
+        {
+          "id": "depth_50pin",
+          "part_number": "20708-050E",
+          "contacts": 50,
+          "location": "光学正面图投射器与图右STEREO L之间偏下",
+          "long_axis": "沿器件width",
+          "mating_direction": "接头安装面法向",
+          "absolute_center": null,
+          "mated_stack_envelope": null,
+          "source": {
+            "source_id": "SRC_D400",
+            "pages": [
+              55,
+              134
+            ]
+          }
+        }
+      ],
+      "thermal_mount_constraints": [
+        "完整刚性光机，不拆双目重排；隔离镜架挠曲",
+        "按孔+叉或中夹原厂指导；一定位一允差仅可列工程方案，未经样件验证",
+        "原厂M1.6条件扭矩1.6kgf·cm；不直接用于未验证打印螺纹",
+        "中夹方案除夹持区各侧至少0.2mm间隙；前罩与最高器件建议至少0.3mm气隙",
+        "背面相机/投射器区域导热；集成后OEM深度标定和质量复验未执行"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        },
+        {
+          "source_id": "SRC_D400",
+          "pages": [
+            48,
+            55,
+            88,
+            90,
+            104,
+            107,
+            108,
+            109,
+            110,
+            134
+          ]
+        }
+      ],
+      "unknowns": [
+        "实发修订",
+        "接头绝对XYZ与配接包络",
+        "端部安装中心的完整基准坐标",
+        "实测热/质量/实际光学标定"
+      ],
+      "optics": {
+        "unit": "deg",
+        "output_mode_fov": {
+          "HD_16_9": {
+            "H": 87,
+            "V": 58,
+            "D": 95
+          },
+          "VGA_4_3": {
+            "H": 75,
+            "V": 62,
+            "D": 89
+          }
+        },
+        "mechanical_clearance_cone": {
+          "stereo": {
+            "H": 91.2,
+            "V": 65.5,
+            "D": 100.6
+          },
+          "projector": {
+            "H": 100.4,
+            "V": 69,
+            "D": 110.4
+          },
+          "axis_inclination_tolerance": 1
+        },
+        "rule": "模式输出视场用于覆盖分析；开口按机械通光锥、姿态、壳厚与装配偏差复核，不混用",
+        "sources": [
+          {
+            "source_id": "SRC_INPUT"
+          },
+          {
+            "source_id": "SRC_D400",
+            "pages": [
+              134
+            ]
+          }
+        ]
+      }
+    },
+    "D4_BOARD_V3": {
+      "name": "RealSense Vision Processor D4 Board V3",
+      "status": {
+        "selection": "已选定",
+        "availability": "未据选型确认到货",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "D4 Board V3",
+        "material_code": "99A2NX",
+        "manufacturer_part_number": "82635DSASICBDIF",
+        "revision": "V3；实发标签待核"
+      },
+      "local_frame": {
+        "axes": {
+          "length": "p137元件面图长轴；USB-C在图左短边",
+          "height": "16mm板平面短轴，原图向上",
+          "thickness": "板及器件总厚，元件面与背面之间"
+        },
+        "origin": "原图AA/AB基准；不是眼镜世界中心",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "length": 72.4,
+          "height": 16,
+          "thickness": 3.94
+        },
+        "min": {
+          "length": 72.2,
+          "height": 15.8,
+          "thickness": 3.74
+        },
+        "max": {
+          "length": 72.6,
+          "height": 16.2,
+          "thickness": 4.14
+        },
+        "design_envelope": {
+          "length": 72.6,
+          "height": 16.2,
+          "thickness": 4.14,
+          "basis": "表列上限；新增USB插头、互连配接/热层/壳另计"
+        },
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_D400",
+            "pages": [
+              51
+            ]
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated",
+        "separate_PCB_drawing": {
+          "length": 72,
+          "length_tolerance": 0.1,
+          "thickness": 0.8,
+          "thickness_tolerance": 0.1,
+          "source": {
+            "source_id": "SRC_D400",
+            "pages": [
+              137
+            ]
+          },
+          "note": "PCB本体不能代替表列完整器件包络"
+        }
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": 3.96,
+        "min": 3.56,
+        "max": 4.36,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_D400",
+            "pages": [
+              51
+            ]
+          }
+        ],
+        "note": null
+      },
+      "holes": {
+        "source": {
+          "source_id": "SRC_D400",
+          "pages": [
+            137
+          ]
+        },
+        "absolute_center_coordinates": null,
+        "features": "板边四叉形安装特征；完整基准需保留原图，不从包络四角猜孔"
+      },
+      "optical_centers": null,
+      "connectors": [
+        {
+          "id": "usb_device",
+          "type": "USB Type-C",
+          "location": "p137图左短边",
+          "direction": "原图长轴向左外出",
+          "center": null,
+          "plug_envelope": null
+        },
+        {
+          "id": "depth_50pin",
+          "part_number": "20709-050E",
+          "location": "p137上长边靠图右半",
+          "long_axis": "沿length",
+          "center": null,
+          "drawing_datum_dimensions": {
+            "AB_to_depth_CL": 51.95,
+            "AB_to_depth_CL_tolerance": 0.08,
+            "AB_to_RGB_CL": 68.41,
+            "AB_to_RGB_CL_tolerance": 0.08,
+            "depth_CL_to_RGB_CL_vertical": 8.24,
+            "depth_CL_to_RGB_CL_vertical_tolerance": 0.08,
+            "description": "dimensions relative to drawing AA/AB, not translated to wearer or bounding-box origin"
+          }
+        },
+        {
+          "id": "rgb_original_socket",
+          "location": "p137图右短边",
+          "long_axis": "沿height",
+          "center": null,
+          "compatibility_note": "不代表SC0874可接入D4"
+        }
+      ],
+      "thermal_mount_constraints": [
+        "非元件背面通过电绝缘导热材料接散热结构；实际局部焊点与压缩量待核",
+        "元件壳温与皮肤接触温度分别验证",
+        "移到镜腿后不能继承默认相机-IMU物理关系；SDK预置extrinsics和实际输出变换需核，IMUcal只处理内参，应用层外参需建立和验证"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        },
+        {
+          "source_id": "SRC_D400",
+          "pages": [
+            51,
+            55,
+            63,
+            103,
+            137
+          ]
+        },
+        {
+          "source_id": "SRC_IMU"
+        }
+      ],
+      "unknowns": [
+        "实发PCB/IMU芯片批次",
+        "USB和互连配接堆高",
+        "完整孔/座坐标转换",
+        "IMU物理原点/轴/外参"
+      ],
+      "IMU": {
+        "present": true,
+        "chip_local_origin_and_axes": null,
+        "physical_camera_transform": null,
+        "measured": null,
+        "source": {
+          "source_id": "SRC_IMU"
+        }
+      },
+      "electrical": {
+        "USB_VBUS_V": {
+          "min": 4.75,
+          "nominal": 5,
+          "max": 5.25
+        },
+        "max_current_A": 0.7,
+        "actual_average_power_W": null,
+        "source": {
+          "source_id": "SRC_D400",
+          "pages": [
+            63
+          ]
+        },
+        "note": "最大电流不等于实测平均功耗"
+      }
+    },
+    "SC0874_WIDE_BOARD": {
+      "name": "Raspberry Pi Camera Module 3 Wide完整原板",
+      "status": {
+        "selection": "已选复用基线",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "Camera Module 3 Wide",
+        "sku": "SC0874",
+        "sensor": "IMX708",
+        "focus": "AF",
+        "revision": "完整Wide原板，实发PCB修订未测"
+      },
+      "local_frame": {
+        "axes": {
+          "width_u": "正面机械图从左到右，25mm",
+          "height_v": "正面机械图从下边向上，23.862mm",
+          "depth": "完整镜头/板/背面连接器厚度"
+        },
+        "origin": "官方正面机械图左下角(u,v)=(0,0)；厚度基准另按侧图",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "width_u": 25,
+          "height_v": 24,
+          "depth": 12.4
+        },
+        "min": null,
+        "max": null,
+        "design_envelope": {
+          "width_u": 25,
+          "height_v": 24,
+          "depth": 12.4,
+          "basis": "结构输入的完整原板保守基线；不含AF动态/插拔操作区"
+        },
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_INPUT"
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated",
+        "nominal_note": "约值/完整保守基线，不声称已测或公差上限",
+        "drawing_variant": {
+          "width_u": 25,
+          "height_v": 23.862,
+          "depth": 12,
+          "source": {
+            "source_id": "SRC_SC_WIDE_DRAWING",
+            "pages": [
+              1
+            ]
+          }
+        },
+        "simplified_STEP_variant": {
+          "width_u": 25,
+          "height_v": 23.861999511719,
+          "total_depth": 11.4,
+          "source": {
+            "source_id": "SRC_SC_WIDE_STEP"
+          },
+          "probe": {
+            "source_id": "SRC_SC_STEP_PROBE"
+          },
+          "may_shrink_master_envelope": false
+        }
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": 4,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_INPUT"
+          }
+        ],
+        "note": "4g约值；旧快照±10%质量情景不是原厂公差"
+      },
+      "holes": {
+        "unit": "mm",
+        "origin": "官方正面图左下角，u向右/v向上",
+        "diameter": 2.2,
+        "centers_uv": [
+          [
+            2,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            2,
+            14.5
+          ],
+          [
+            23,
+            14.5
+          ]
+        ],
+        "sources": [
+          {
+            "source_id": "SRC_SC_WIDE_DRAWING",
+            "pages": [
+              1
+            ]
+          },
+          {
+            "source_id": "SRC_SC_STEP_PROBE"
+          }
+        ]
+      },
+      "optical_centers": {
+        "origin": "同安装孔u/v基准",
+        "lens_axis_uv": [
+          12.5,
+          14.4
+        ],
+        "optical_axis_depth": null,
+        "source": {
+          "source_id": "SRC_SC_WIDE_DRAWING",
+          "pages": [
+            1
+          ]
+        }
+      },
+      "connectors": [
+        {
+          "id": "original_board_FFC",
+          "type": "原板15pin相机FFC座",
+          "location": "板背面v大端",
+          "exit_direction": "+v，沿u横跨板宽",
+          "center_XYZ": null,
+          "release_and_bend_envelope": null,
+          "source": {
+            "source_id": "SRC_SC_WIDE_DRAWING",
+            "pages": [
+              1
+            ]
+          }
+        }
+      ],
+      "thermal_mount_constraints": [
+        "固定完整PCB，保留AF和翻锁/抽插空间，不压镜筒",
+        "独立RGB链/目标系统驱动/调焦/长线未验证",
+        "不能用Sensor Assembly的小封装替代该完整原板"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        },
+        {
+          "source_id": "SRC_SC_WIDE_DRAWING",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "source_id": "SRC_SC_WIDE_STEP"
+        },
+        {
+          "source_id": "SRC_SC_STEP_PROBE"
+        }
+      ],
+      "unknowns": [
+        "完整实物最大厚度/质量",
+        "AF动态净空",
+        "实际FFC插头、线弯/维护域",
+        "目标C1201驱动及采集链"
+      ],
+      "optics": {
+        "fov_deg": {
+          "H": 102,
+          "V": 67,
+          "D": 120
+        },
+        "AF_dynamic_clearance": null,
+        "source": {
+          "source_id": "SRC_INPUT"
+        }
+      }
+    },
+    "ORIN_NX_16GB": {
+      "name": "NVIDIA Jetson Orin NX 16GB模组",
+      "status": {
+        "selection": "已选定",
+        "availability": "套件交付/实物标签待核",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "Jetson Orin NX",
+        "memory_GB": 16,
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "模组长边69.6mm",
+          "width": "模组短边45mm",
+          "thickness": "模组本体厚度，未取得"
+        },
+        "origin": "模组尺寸局部原点待机械图，不等于载板或散热总成原点",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "length": 69.6,
+          "width": 45,
+          "thickness": null
+        },
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_INPUT"
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [
+        "主要模型与电池在腰盒",
+        "模组平面尺寸不能代替完整开发套件；NX/连接座/散热风扇需同一高度基准",
+        "功率档位不等于整机平均耗电"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确核心标签/批次",
+        "本体最大高度/固定孔",
+        "完整散热总成实测高度/质量"
+      ]
+    },
+    "HCK_C1201": {
+      "name": "隐溪HCK-C1201载板",
+      "status": {
+        "selection": "已选定",
+        "availability": "卖家称新载板；实发版次待核",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "HCK-C1201",
+        "manufacturer": "隐溪科技",
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "width_X": "厂家安装图水平方向100mm，图中向右",
+          "height_Y": "厂家安装图竖方向79mm，图中向上",
+          "thickness": "PCB本体厚度；未知"
+        },
+        "origin": "厂家安装图左下角，X右Y上；不能直接推定人体坐标",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "width_X": 100,
+          "height_Y": 79,
+          "thickness": null
+        },
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_C1201_SPEC"
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": {
+        "unit": "mm",
+        "origin": "厂家安装图左下角，X右Y上",
+        "screw": "M2.5",
+        "diameter": 2.7,
+        "centers_XY": [
+          [
+            3.8,
+            17.1
+          ],
+          [
+            3.8,
+            75.2
+          ],
+          [
+            89.9,
+            17.1
+          ],
+          [
+            89.9,
+            75.2
+          ],
+          [
+            95.9,
+            17.1
+          ],
+          [
+            95.9,
+            75.2
+          ]
+        ],
+        "evidence": "原图标注算术推导：X3.8/100-10.1/100-4.1，Y17.1/79-3.8",
+        "source": {
+          "source_id": "SRC_C1201_HOLES"
+        },
+        "actual_revision_match_required": true
+      },
+      "optical_centers": null,
+      "connectors": [
+        {
+          "id": "dc",
+          "type": "DC5521",
+          "input_V": [
+            9,
+            19
+          ],
+          "center_XYZ": null,
+          "polarity": null
+        },
+        {
+          "id": "usb_host",
+          "types": "3×USB-A可USB3/2，另1×USB-A仅USB2；镜像启用另核",
+          "center_XYZ": null
+        },
+        {
+          "id": "recovery_otg",
+          "type": "USB Type-C OTG",
+          "center_XYZ": null
+        },
+        {
+          "id": "display",
+          "type": "HDMI Type-A",
+          "center_XYZ": null
+        },
+        {
+          "id": "storage",
+          "types": [
+            "M.2 2230 Key M PCIe x2",
+            "M.2 2280 Key M PCIe x4"
+          ],
+          "actual_SSD_length": null,
+          "center_XYZ": null
+        },
+        {
+          "id": "maintenance",
+          "types": [
+            "12pin Recovery等功能针",
+            "4pin风扇",
+            "RJ45",
+            "M.2 Key E"
+          ],
+          "center_XYZ": null
+        }
+      ],
+      "thermal_mount_constraints": [
+        "板底SSD/无线、顶面NX/散热、端口插头和Recovery操作域需保留",
+        "实际厚度和双面件高未知，旧盒体1.6/8/35mm不成为器件事实"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        },
+        {
+          "source_id": "SRC_C1201_SPEC"
+        },
+        {
+          "source_id": "SRC_C1201_INSTALL"
+        },
+        {
+          "source_id": "SRC_C1201_HOLES"
+        },
+        {
+          "source_id": "SRC_C1201_TOP"
+        },
+        {
+          "source_id": "SRC_C1201_BOTTOM"
+        }
+      ],
+      "unknowns": [
+        "PCB实发修订",
+        "PCB厚度",
+        "双面件高/总装高/质量",
+        "精确接口XYZ/插头工作域",
+        "厂家STEP"
+      ]
+    },
+    "SSD_256GB": {
+      "name": "256GB M.2固态",
+      "status": {
+        "selection": "容量已作为套件目标，准确型号未定",
+        "availability": "卖家报价项，交付待核",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ],
+      "capacity": {
+        "value": 256,
+        "unit": "GB",
+        "status": "套件目标/卖家报价项，非已验收容量"
+      },
+      "interface_target": "NVMe待协议核实",
+      "supported_by_carrier_only": [
+        "2230 PCIe x2",
+        "2280 PCIe x4"
+      ],
+      "actual_form_factor": null
+    },
+    "NX_COOLING_ASSEMBLY": {
+      "name": "NX套件散热器与风扇总成",
+      "status": {
+        "selection": "套件组成，准确版本未定",
+        "availability": "照片可见风扇，尺寸未测",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [
+        "按从PCB顶面起完整NX/连接座/散热/风扇的统一高度计算，不重复加风扇",
+        "真实进排风方向、风道净空和质量待测"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "INTERNAL_50PIN_ACTUAL": {
+      "name": "D430-D4实际内部50针互连",
+      "status": {
+        "selection": "未选定",
+        "availability": "候选短线长度/端头待核",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [
+        {
+          "ends": [
+            "D430 20708配套端",
+            "D4 20709配套端"
+          ],
+          "actual_parts": null,
+          "actual_center_span_mm": null,
+          "rigid_end_mm": null,
+          "end_orientation": null
+        }
+      ],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ],
+      "reference_device_id": "HSF100_REFERENCE"
+    },
+    "USB3_EXISTING": {
+      "name": "已有头腰USB3数据线",
+      "status": {
+        "selection": "已选复用",
+        "availability": "已有资产，实际线/插头待测",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [
+        {
+          "required_D4_end": "USB-C设备口配套插头",
+          "required_host_end": "主机实际USB3口配套",
+          "actual_plug_envelopes": null
+        }
+      ],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间",
+        "实际5Gbps能力/总长/外径/软硬/自然弯曲半径",
+        "插入后突出和止拉"
+      ],
+      "additional_purchase_quantity": 0
+    },
+    "RGB_CAPTURE_BRIDGE": {
+      "name": "SC0874独立RGB采集/延长配套",
+      "status": {
+        "selection": "未定",
+        "availability": "驱动、桥接与成品长线未闭合",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [
+        "不接D4原RGB口；不把裸CSI任意拉到腰盒",
+        "任何新增板/插头须有实物尺寸再回填外型"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "XVF3800_TEST": {
+      "name": "ReSpeaker XVF3800 USB四麦板",
+      "status": {
+        "selection": "已有测试资产，非最终镜腿件",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "model": "ReSpeaker XVF3800 USB四麦开发板",
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "SPEAKER_4OHM_5W_TEST": {
+      "name": "4Ω/5W扬声器",
+      "status": {
+        "selection": "已有测试资产，非最终近耳件",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ],
+      "electrical_rating": {
+        "impedance_ohm": 4,
+        "power_W": 5,
+        "note": "不是热耗/质量/近耳声学通过"
+      }
+    },
+    "ESP32S3_TEST": {
+      "name": "ESP32-S3控制开发件",
+      "status": {
+        "selection": "已有测试资产，最终板未定",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "chip_family": "ESP32-S3",
+        "actual_board": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "BUTTON_TEST": {
+      "name": "轻触按钮",
+      "status": {
+        "selection": "已有测试资产，最终机械件未定",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "VIBRATION_TEST": {
+      "name": "带驱动振动模块",
+      "status": {
+        "selection": "已有测试资产，最终机械件未定",
+        "availability": "已有资产",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "BATTERY_UNSELECTED": {
+      "name": "随身盒电池与匹配供电",
+      "status": {
+        "selection": "未定",
+        "availability": "无已冻结型号",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [
+        "电池位于随身计算盒",
+        "不将旧100×60×30占位、90Wh或旧腰盒质量当已选电池",
+        "输出/保护/接头与C1201 9–19V匹配待核"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ],
+      "capacity_Wh": null,
+      "target": {
+        "whole_system_runtime_h_min": 2,
+        "reserve_required": true,
+        "actual_average_power_W": null,
+        "source": {
+          "source_id": "SRC_INPUT"
+        }
+      }
+    },
+    "POWER_ADAPTER_BENCH": {
+      "name": "套件航嘉市电适配器",
+      "status": {
+        "selection": "台架套件件，准确型号未核",
+        "availability": "照片/输入有描述，铭牌未核",
+        "integration": "整机集成未验证"
+      },
+      "identity": {
+        "manufacturer_part_number": null,
+        "revision": null
+      },
+      "local_frame": {
+        "axes": {
+          "length": "待实物定义",
+          "width": "待实物定义",
+          "thickness": "待实物定义"
+        },
+        "origin": null,
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated"
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [],
+      "thermal_mount_constraints": [
+        "用于台架市电供电，不放入随身盒代替电池",
+        "额定电压/电流/极性及插头实测待核"
+      ],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_INPUT"
+        }
+      ],
+      "unknowns": [
+        "准确型号/版次",
+        "设备局部尺寸/最大包络",
+        "质量",
+        "连接器/固定/操作空间"
+      ]
+    },
+    "HSF100_REFERENCE": {
+      "name": "Cocom HSF100专用互连参考",
+      "status": {
+        "selection": "参考未选",
+        "availability": "原厂资料参考，未确认购买/国内到货",
+        "integration": "资料参考，未证明A/B可装配或信号通过"
+      },
+      "identity": {
+        "model": "HSF100 / HSF-100",
+        "document": "CCE-HSF100-V2",
+        "revision": "A",
+        "drawing_date": "2026-06-15",
+        "technical_reference": "V3.0 PCB0306A"
+      },
+      "local_frame": {
+        "axes": {
+          "length": "线缆展开纵向",
+          "width": "带宽横向",
+          "thickness": "带面法向"
+        },
+        "origin": "A/B接头中心与两外缘分别定义；不是设备世界位置",
+        "handedness": "此处为尺寸/图纸基准，不自动构成相机或IMU标定坐标"
+      },
+      "dimensions": {
+        "unit": "mm",
+        "nominal": {
+          "overall_length": 100,
+          "connector_center_span": 95,
+          "width": 12.5,
+          "flex_thickness": 0.2,
+          "rigid_end_length_each": 5,
+          "flex_between_rigid": 90
+        },
+        "min": null,
+        "max": null,
+        "design_envelope": null,
+        "measured": null,
+        "sources": [
+          {
+            "source_id": "SRC_HSF100",
+            "pages": [
+              1
+            ]
+          }
+        ],
+        "note": "named dimensions use device-local directions, never implicit world XYZ; envelope excludes added assembly clearance unless stated",
+        "end_stack": {
+          "rigid_additional_thickness": 0.8,
+          "end_board_total_thickness": 1.0,
+          "end_board_tolerance": 0.2,
+          "A_side_height": 1.6,
+          "B_side_height": 1.7,
+          "fully_mated_height": null
+        }
+      },
+      "mass": {
+        "unit": "g",
+        "nominal": null,
+        "min": null,
+        "max": null,
+        "measured": null,
+        "sources": [],
+        "note": null
+      },
+      "holes": null,
+      "optical_centers": null,
+      "connectors": [
+        {
+          "end": "A",
+          "part": "20708-050E-01",
+          "label": "Vision Board Side",
+          "mates": "D4板20709-050E"
+        },
+        {
+          "end": "B",
+          "part": "20709-050E-01",
+          "label": "Camera Side",
+          "mates": "D430模块20708-050E"
+        }
+      ],
+      "thermal_mount_constraints": [],
+      "measured": null,
+      "sources": [
+        {
+          "source_id": "SRC_HSF100",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "unknowns": [
+        "实际购买线是否HSF100",
+        "配接高度/端部受力",
+        "三维扭转疲劳/信号整链",
+        "国内可执行供应与交期"
+      ],
+      "bend_constraints": {
+        "vendor_bend_radius_mm": 5,
+        "vendor_flexibility_statement": "Fully Flexible 360° in X,Y,Z",
+        "dynamic_twist_limit_deg": null,
+        "cycle_life": null,
+        "connector_peel_load_limit": null,
+        "layout_rule": "端部5mm刚性区不能进入弯曲弧；先按R≥5mm研究，实物验证三维路径",
+        "custom_max_length_claim_mm": 200,
+        "custom_supply_confirmed": false
+      }
+    }
+  },
+  "bare_head_device_mass_subtotal": {
+    "device_ids": [
+      "D430_MODULE",
+      "D4_BOARD_V3",
+      "SC0874_WIDE_BOARD"
+    ],
+    "nominal_g": 21.96,
+    "measured": null,
+    "note": "14+3.96+4，仅三件裸器件名义小计；不含线/插头/支架/热件/壳/音频/鼻托，绝非眼镜总重"
+  },
+  "design_snapshots": {
+    "A": {
+      "parameter_source_id": "SNAP_GLASSES_PARAMETERS",
+      "route_source_id": "SNAP_A_ROUTE",
+      "geometry_source_id": "SNAP_GLASSES_GEOMETRY",
+      "analysis_source_id": "SNAP_GLASSES_ANALYSIS",
+      "kind": "旧条件设计快照，非器件事实/非用户外型冻结",
+      "layout_summary": "左固定D4侧舱、右前SC0874",
+      "conditional_fpc_centerline_mm": 93.62700799222485,
+      "conditional_fpc_with_8mm_slack_mm": 101.62700799222485,
+      "FPC_reference_span_mm": 95,
+      "exact_connector_coordinates_verified": false,
+      "assembly_release": false,
+      "part_count": 28,
+      "hard_collision_count_in_limited_check": 0,
+      "unresolved_intersection_count": 3,
+      "mass_mid_scenario_g": 66.49258193356279,
+      "mass_is_measured": false,
+      "mass_note": "旧CAD体积/假设密度/未定器件质量情景；不是产品实重",
+      "frame_nominal_probe_mm": {
+        "target_width": 150,
+        "height": 46
+      },
+      "note": "实际镜圈宽151、侧舱外宽/FFC高等以原快照派生结果为准，均非新主设备尺寸；28部件不代表产品完成"
+    },
+    "B": {
+      "parameter_source_id": "SNAP_GLASSES_PARAMETERS",
+      "route_source_id": "SNAP_B_ROUTE",
+      "geometry_source_id": "SNAP_GLASSES_GEOMETRY",
+      "analysis_source_id": "SNAP_GLASSES_ANALYSIS",
+      "kind": "旧条件设计快照，非器件事实/非用户外型冻结",
+      "layout_summary": "D4近贴D430后部，USB按原图变换向旧世界-x",
+      "conditional_fpc_centerline_mm": 74.1106179025673,
+      "conditional_fpc_with_8mm_slack_mm": 82.1106179025673,
+      "FPC_reference_span_mm": 95,
+      "exact_connector_coordinates_verified": false,
+      "assembly_release": false,
+      "part_count": 28,
+      "hard_collision_count_in_limited_check": 0,
+      "unresolved_intersection_count": 4,
+      "mass_mid_scenario_g": 66.40548266367051,
+      "mass_is_measured": false,
+      "mass_note": "旧CAD体积/假设密度/未定器件质量情景；不是产品实重",
+      "frame_nominal_probe_mm": {
+        "target_width": 150,
+        "height": 46
+      },
+      "note": "实际镜圈宽151、侧舱外宽/FFC高等以原快照派生结果为准，均非新主设备尺寸；28部件不代表产品完成"
+    },
+    "compute_box": {
+      "parameter_source_id": "SNAP_BOX_PARAMETERS",
+      "derived_source_id": "SNAP_BOX_LAYOUT",
+      "geometry_source_id": "SNAP_BOX_GEOMETRY",
+      "body_envelope_mm": {
+        "width": 188.8,
+        "depth": 121.8,
+        "height": 59.4
+      },
+      "with_handle_and_belt_mount_mm": [
+        196.00000000000003,
+        136.4,
+        59.4
+      ],
+      "assumptions_only": {
+        "PCB_thickness": 1.6,
+        "bottom_components_including_SSD": 8,
+        "complete_top_stack_including_NX_and_cooler_and_fan": 35,
+        "battery_block": [
+          60,
+          100,
+          30
+        ]
+      },
+      "battery_capacity_Wh": null,
+      "whole_system_mass_g": null,
+      "production_release": false,
+      "note": "箱体和黄色件是旧布局情景，不能写回实际器件nominal/max；量测后需另版重建"
+    }
+  },
+  "validation_status": {
+    "JSON_parse_checked": true,
+    "source_paths_checked": true,
+    "source_hashes_recorded": true,
+    "physical_measurements": false,
+    "CAD_automatically_reads_this_file": false,
+    "master_document_consistency": "2026-11-04已人工核对关键表/状态/坐标口径，本地链接存在；外部网页未刷新"
+  },
+  "data_revision": "v1.0"
+}

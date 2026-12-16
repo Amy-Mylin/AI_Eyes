@@ -1,0 +1,445 @@
+{
+ "name": "measured_empty_ideal",
+ "ideal": true,
+ "pose": [
+  [
+   0.9996138621663374,
+   0.027787165470744495,
+   -2.710505431213761e-20,
+   0.0
+  ],
+  [
+   0.027786619377880864,
+   -0.9995942170536651,
+   0.006269371293752702,
+   0.835
+  ],
+  [
+   -0.0001742080575370418,
+   0.0062669504523029055,
+   0.9999803472986761,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "first": null,
+ "frames": [
+  {
+   "sdk": 7,
+   "t": 0.0,
+   "file": "00001.png",
+   "masked_sha": "d26cd43035495d748d2ae55a108701394f75d84286cf0115d5c2e577c3eaa4fe",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 1,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 1,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 13,
+   "t": 0.40120458984375,
+   "file": "00003.png",
+   "masked_sha": "5ffd1eacd26acc0a55210a81f391f18f12841364e729ab4603a4a149cc347b83",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 19,
+   "t": 0.80202099609375,
+   "file": "00005.png",
+   "masked_sha": "ca677dea24f55d7a6be55f878fcdee7dd3f6e77edce01c7ed017c972fe72bfc6",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 25,
+   "t": 1.20207958984375,
+   "file": "00007.png",
+   "masked_sha": "d5236b533e37c4337753f6a78fc753b144dadd86de77ac9a32a4a2b584bf1c42",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 32,
+   "t": 1.667901123046875,
+   "file": "00009.png",
+   "masked_sha": "625836020adc10ceb80189d46ccb396b11025a6d97d154cb781e6f6f258c54ad",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 38,
+   "t": 2.06713818359375,
+   "file": "00011.png",
+   "masked_sha": "98185416c32960801130fa2c03e7ba4e5eba4f9b58f64822469a011a54fb6e4b",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 44,
+   "t": 2.466663330078125,
+   "file": "00013.png",
+   "masked_sha": "b9ddcc1f837002f725ab02a7b4223da559f09377d68eae9af5e64ad3288bf0f5",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 50,
+   "t": 2.865909423828125,
+   "file": "00015.png",
+   "masked_sha": "8a10c1f5e5103d6e97786ee9c054e249bfa5e7f6f0d56166e26946acb57f8ebf",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 56,
+   "t": 3.26540185546875,
+   "file": "00017.png",
+   "masked_sha": "af6af375fd5a70d50086a1a0a2f7c145d90162c7eac70c61d4c1742380ac91e9",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 62,
+   "t": 3.66469140625,
+   "file": "00019.png",
+   "masked_sha": "dcae895935468dd56b6e56408cebb320c9a302768daf07cb355a203340e102f5",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 68,
+   "t": 4.064315673828125,
+   "file": "00021.png",
+   "masked_sha": "03994da10d74fa74b4a1bddfb200835410273de7e3051148cbec382898ae4e2a",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  },
+  {
+   "sdk": 74,
+   "t": 4.464417724609375,
+   "file": "00023.png",
+   "masked_sha": "389dae04274782f7bdaa1d116fb8cf54c46cb77283fddbed25423dddca180753",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ ],
+ "changes": [],
+ "receipts": {
+  "7": {},
+  "13": {},
+  "19": {},
+  "25": {},
+  "32": {},
+  "38": {},
+  "44": {},
+  "50": {},
+  "56": {},
+  "62": {},
+  "68": {},
+  "74": {}
+ },
+ "permission": false
+}

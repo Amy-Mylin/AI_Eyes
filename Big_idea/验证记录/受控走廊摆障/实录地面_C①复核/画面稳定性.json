@@ -1,0 +1,293 @@
+{
+ "corners": 146,
+ "worst_median": 0.0273359976708889,
+ "worst_p90": 0.1833905279636383,
+ "rows": [
+  {
+   "depth_sdk": 30,
+   "ir": 28,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.0,
+   "p90": 0.0,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 36,
+   "ir": 34,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.011234696954488754,
+   "p90": 0.04104018211364746,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 42,
+   "ir": 40,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.012756720185279846,
+   "p90": 0.050018876791000366,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 48,
+   "ir": 46,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.01100829802453518,
+   "p90": 0.04303320124745369,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 54,
+   "ir": 52,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.013407882302999496,
+   "p90": 0.05201985314488411,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 60,
+   "ir": 58,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.012359598651528358,
+   "p90": 0.053720321506261826,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 66,
+   "ir": 64,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.014275193214416504,
+   "p90": 0.05953056365251541,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 72,
+   "ir": 70,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.011675425805151463,
+   "p90": 0.05609481781721115,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 78,
+   "ir": 76,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.0119657963514328,
+   "p90": 0.04978121817111969,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 85,
+   "ir": 83,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.013622241094708443,
+   "p90": 0.060275860130786896,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 91,
+   "ir": 89,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.014417089521884918,
+   "p90": 0.06528055667877197,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 130.0
+  },
+  {
+   "depth_sdk": 113,
+   "ir": 111,
+   "offset_ms": 0.0,
+   "retained": 146,
+   "median": 0.014614410698413849,
+   "p90": 0.09408968687057495,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 119,
+   "ir": 117,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.017159048467874527,
+   "p90": 0.06706395745277405,
+   "caster_intensity": 36.0,
+   "floor_intensity": 124.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 126,
+   "ir": 124,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.01989130489528179,
+   "p90": 0.08466243743896484,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 132,
+   "ir": 130,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.019262757152318954,
+   "p90": 0.0900203064084053,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 138,
+   "ir": 136,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.01796228438615799,
+   "p90": 0.10249941796064377,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 144,
+   "ir": 142,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.02005619741976261,
+   "p90": 0.11388187855482101,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 151,
+   "ir": 149,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.019148534163832664,
+   "p90": 0.13030783832073212,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 157,
+   "ir": 155,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.02073601447045803,
+   "p90": 0.14616939425468445,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 129.0
+  },
+  {
+   "depth_sdk": 163,
+   "ir": 161,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.022821564227342606,
+   "p90": 0.1201559528708458,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 168,
+   "ir": 166,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.023224176838994026,
+   "p90": 0.15430600941181183,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 174,
+   "ir": 172,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.025691233575344086,
+   "p90": 0.16849105060100555,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 180,
+   "ir": 178,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.0273359976708889,
+   "p90": 0.1664132922887802,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 186,
+   "ir": 184,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.025909405201673508,
+   "p90": 0.1833905279636383,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 192,
+   "ir": 190,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.024746298789978027,
+   "p90": 0.16789089143276215,
+   "caster_intensity": 36.0,
+   "floor_intensity": 123.0,
+   "E3e_intensity": 128.0
+  },
+  {
+   "depth_sdk": 198,
+   "ir": 196,
+   "offset_ms": 0.0,
+   "retained": 145,
+   "median": 0.026642702519893646,
+   "p90": 0.18060535192489624,
+   "caster_intensity": 36.0,
+   "floor_intensity": 122.5,
+   "E3e_intensity": 128.0
+  }
+ ]
+}

@@ -1,0 +1,1275 @@
+[
+  {
+    "synthetic": true,
+    "simulated_completed_after_seq": null,
+    "old": [
+      {
+        "seq": 1,
+        "status": "unknown",
+        "why": "积累三组独立新观察",
+        "events": []
+      },
+      {
+        "seq": 2,
+        "status": "unknown",
+        "why": "积累三组独立新观察",
+        "events": []
+      },
+      {
+        "seq": 3,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 4,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 5,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 6,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 7,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 8,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 9,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 10,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "open",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 11,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 12,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 13,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 14,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 15,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 16,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 17,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 18,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 19,
+        "status": "unknown",
+        "why": "近物不再有足够支持",
+        "events": [
+          [
+            "cancel",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 20,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 21,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 22,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 23,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 24,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 25,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 26,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 27,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 28,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 29,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "open",
+            "event-near-b12178a3fdb9-12"
+          ]
+        ]
+      },
+      {
+        "seq": 30,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-12"
+          ]
+        ]
+      },
+      {
+        "seq": 31,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-12"
+          ]
+        ]
+      },
+      {
+        "seq": 32,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-12"
+          ]
+        ]
+      }
+    ],
+    "candidate": [
+      {
+        "seq": 1,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 565000000
+      },
+      {
+        "seq": 2,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 630000000
+      },
+      {
+        "seq": 3,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 695000000
+      },
+      {
+        "seq": 4,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 760000000
+      },
+      {
+        "seq": 5,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 825000000
+      },
+      {
+        "seq": 6,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 890000000
+      },
+      {
+        "seq": 7,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 955000000
+      },
+      {
+        "seq": 8,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 1,
+        "deadline_ns": 1020000000
+      },
+      {
+        "seq": 9,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 2,
+        "deadline_ns": 1085000000
+      },
+      {
+        "seq": 10,
+        "status": "blocked",
+        "proposal": "open",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 3,
+        "deadline_ns": 1150000000
+      },
+      {
+        "seq": 11,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 4,
+        "deadline_ns": 1215000000
+      },
+      {
+        "seq": 12,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 5,
+        "deadline_ns": 1280000000
+      },
+      {
+        "seq": 13,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 6,
+        "deadline_ns": 1345000000
+      },
+      {
+        "seq": 14,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 7,
+        "deadline_ns": 1410000000
+      },
+      {
+        "seq": 15,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 8,
+        "deadline_ns": 1475000000
+      },
+      {
+        "seq": 16,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 9,
+        "deadline_ns": 1540000000
+      },
+      {
+        "seq": 17,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 10,
+        "deadline_ns": 1605000000
+      },
+      {
+        "seq": 18,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 11,
+        "deadline_ns": 1670000000
+      },
+      {
+        "seq": 19,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1735000000
+      },
+      {
+        "seq": 20,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1800000000
+      },
+      {
+        "seq": 21,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1865000000
+      },
+      {
+        "seq": 22,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1930000000
+      },
+      {
+        "seq": 23,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1995000000
+      },
+      {
+        "seq": 24,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2060000000
+      },
+      {
+        "seq": 25,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2125000000
+      },
+      {
+        "seq": 26,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2190000000
+      },
+      {
+        "seq": 27,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 1,
+        "deadline_ns": 2255000000
+      },
+      {
+        "seq": 28,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 2,
+        "deadline_ns": 2320000000
+      },
+      {
+        "seq": 29,
+        "status": "blocked",
+        "proposal": "open",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 3,
+        "deadline_ns": 2385000000
+      },
+      {
+        "seq": 30,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 4,
+        "deadline_ns": 2450000000
+      },
+      {
+        "seq": 31,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 5,
+        "deadline_ns": 2515000000
+      },
+      {
+        "seq": 32,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 6,
+        "deadline_ns": 2580000000
+      }
+    ],
+    "summary": {
+      "frames": 32,
+      "status": {
+        "unknown": 8,
+        "clear": 7,
+        "blocked": 17
+      },
+      "background": [
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24
+      ],
+      "opens": [
+        10,
+        29
+      ],
+      "ids": [
+        "synthetic-test:7:10",
+        "synthetic-test:7:29"
+      ],
+      "refresh": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        30,
+        31,
+        32
+      ],
+      "withdrawals": [
+        {
+          "reason": "lost_evidence",
+          "at_ns": 391000000,
+          "seq": 6,
+          "last_seq": 5,
+          "candidate_id": null,
+          "cancel_pending": false
+        },
+        {
+          "reason": "lost_evidence",
+          "at_ns": 1236000000,
+          "seq": 19,
+          "last_seq": 18,
+          "candidate_id": "synthetic-test:7:10",
+          "cancel_pending": true
+        },
+        {
+          "reason": "lost_evidence",
+          "at_ns": 1626000000,
+          "seq": 25,
+          "last_seq": 24,
+          "candidate_id": null,
+          "cancel_pending": false
+        }
+      ],
+      "rejects": []
+    }
+  },
+  {
+    "synthetic": true,
+    "simulated_completed_after_seq": 16,
+    "old": [
+      {
+        "seq": 1,
+        "status": "unknown",
+        "why": "积累三组独立新观察",
+        "events": []
+      },
+      {
+        "seq": 2,
+        "status": "unknown",
+        "why": "积累三组独立新观察",
+        "events": []
+      },
+      {
+        "seq": 3,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 4,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 5,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 6,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 7,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 8,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 9,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 10,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "open",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 11,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 12,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 13,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 14,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 15,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 16,
+        "status": "blocked",
+        "why": "仅静音夹具",
+        "events": [
+          [
+            "refresh",
+            "event-near-b12178a3fdb9-2"
+          ]
+        ]
+      },
+      {
+        "seq": 17,
+        "status": "blocked",
+        "why": "等待新段",
+        "events": []
+      },
+      {
+        "seq": 18,
+        "status": "blocked",
+        "why": "等待新段",
+        "events": []
+      },
+      {
+        "seq": 19,
+        "status": "unknown",
+        "why": "近物不再有足够支持",
+        "events": []
+      },
+      {
+        "seq": 20,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 21,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 22,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 23,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 24,
+        "status": "clear",
+        "why": "连续三组观察中中央可见表面均在告警距离之外",
+        "events": []
+      },
+      {
+        "seq": 25,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 26,
+        "status": "unknown",
+        "why": "中央近物证据或远背景反证不足",
+        "events": []
+      },
+      {
+        "seq": 27,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 28,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 29,
+        "status": "blocked",
+        "why": "生产端未接收",
+        "events": []
+      },
+      {
+        "seq": 30,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 31,
+        "status": "blocked",
+        "why": "等待连续三次近物",
+        "events": []
+      },
+      {
+        "seq": 32,
+        "status": "blocked",
+        "why": "生产端未接收",
+        "events": []
+      }
+    ],
+    "candidate": [
+      {
+        "seq": 1,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 565000000
+      },
+      {
+        "seq": 2,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 630000000
+      },
+      {
+        "seq": 3,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 695000000
+      },
+      {
+        "seq": 4,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 760000000
+      },
+      {
+        "seq": 5,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 825000000
+      },
+      {
+        "seq": 6,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 890000000
+      },
+      {
+        "seq": 7,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 955000000
+      },
+      {
+        "seq": 8,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 1,
+        "deadline_ns": 1020000000
+      },
+      {
+        "seq": 9,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 2,
+        "deadline_ns": 1085000000
+      },
+      {
+        "seq": 10,
+        "status": "blocked",
+        "proposal": "open",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 3,
+        "deadline_ns": 1150000000
+      },
+      {
+        "seq": 11,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 4,
+        "deadline_ns": 1215000000
+      },
+      {
+        "seq": 12,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 5,
+        "deadline_ns": 1280000000
+      },
+      {
+        "seq": 13,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 6,
+        "deadline_ns": 1345000000
+      },
+      {
+        "seq": 14,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 7,
+        "deadline_ns": 1410000000
+      },
+      {
+        "seq": 15,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 8,
+        "deadline_ns": 1475000000
+      },
+      {
+        "seq": 16,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:10",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 9,
+        "deadline_ns": 1540000000
+      },
+      {
+        "seq": 17,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": true,
+        "streak": 10,
+        "deadline_ns": 1605000000
+      },
+      {
+        "seq": 18,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": true,
+        "streak": 11,
+        "deadline_ns": 1670000000
+      },
+      {
+        "seq": 19,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": true,
+        "streak": 0,
+        "deadline_ns": 1735000000
+      },
+      {
+        "seq": 20,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": true,
+        "streak": 0,
+        "deadline_ns": 1800000000
+      },
+      {
+        "seq": 21,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1865000000
+      },
+      {
+        "seq": 22,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1930000000
+      },
+      {
+        "seq": 23,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 1995000000
+      },
+      {
+        "seq": 24,
+        "status": "clear",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": true,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2060000000
+      },
+      {
+        "seq": 25,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2125000000
+      },
+      {
+        "seq": 26,
+        "status": "unknown",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 0,
+        "deadline_ns": 2190000000
+      },
+      {
+        "seq": 27,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 1,
+        "deadline_ns": 2255000000
+      },
+      {
+        "seq": 28,
+        "status": "blocked",
+        "proposal": null,
+        "candidate_id": null,
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 2,
+        "deadline_ns": 2320000000
+      },
+      {
+        "seq": 29,
+        "status": "blocked",
+        "proposal": "open",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 3,
+        "deadline_ns": 2385000000
+      },
+      {
+        "seq": 30,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 4,
+        "deadline_ns": 2450000000
+      },
+      {
+        "seq": 31,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 5,
+        "deadline_ns": 2515000000
+      },
+      {
+        "seq": 32,
+        "status": "blocked",
+        "proposal": "refresh",
+        "candidate_id": "synthetic-test:7:29",
+        "background_ready": false,
+        "completed_suppression": false,
+        "streak": 6,
+        "deadline_ns": 2580000000
+      }
+    ],
+    "summary": {
+      "frames": 32,
+      "status": {
+        "unknown": 8,
+        "clear": 7,
+        "blocked": 17
+      },
+      "background": [
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24
+      ],
+      "opens": [
+        10,
+        29
+      ],
+      "ids": [
+        "synthetic-test:7:10",
+        "synthetic-test:7:29"
+      ],
+      "refresh": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        30,
+        31,
+        32
+      ],
+      "withdrawals": [
+        {
+          "reason": "lost_evidence",
+          "at_ns": 391000000,
+          "seq": 6,
+          "last_seq": 5,
+          "candidate_id": null,
+          "cancel_pending": false
+        },
+        {
+          "reason": "lost_evidence",
+          "at_ns": 1236000000,
+          "seq": 19,
+          "last_seq": 18,
+          "candidate_id": null,
+          "cancel_pending": false
+        },
+        {
+          "reason": "lost_evidence",
+          "at_ns": 1626000000,
+          "seq": 25,
+          "last_seq": 24,
+          "candidate_id": null,
+          "cancel_pending": false
+        }
+      ],
+      "rejects": []
+    }
+  }
+]

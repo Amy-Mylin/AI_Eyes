@@ -1,0 +1,171 @@
+{
+  "simulation_only": true,
+  "hardware": false,
+  "same_boundary_receipt_and_csv": true,
+  "same_normal": true,
+  "normal": {
+    "depth": 17,
+    "color": 17,
+    "cam0": 17,
+    "cam1": 17,
+    "gyro": 226,
+    "accel": 282
+  },
+  "normal_usable": true,
+  "boundary": {
+    "cap": {
+      "counts": {
+        "depth": 7,
+        "color": 0,
+        "cam0": 6,
+        "cam1": 6,
+        "gyro": 0,
+        "accel": 1
+      },
+      "gaps": [
+        {
+          "channel": "depth",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        },
+        {
+          "channel": "cam0",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        },
+        {
+          "channel": "cam1",
+          "seq": 6,
+          "frame": 0,
+          "prev": 4,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 323333376
+        }
+      ],
+      "ready_ns": null,
+      "completed": false,
+      "finished_by": "failed",
+      "queue_peak": 5,
+      "errors": [
+        "TimeoutError(\"六路未共同就绪 {'color': {'count': 0, 'domain': None}, 'gyro': {'count': 0, 'domain': None}, 'accel': {'count': 1, 'domain': 'Global Time'}}\")"
+      ],
+      "max_writer_lag_ns": 0,
+      "stop_requested_ns": 35001000000,
+      "closed_ns": 35001000000,
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ]
+    },
+    "csv": {
+      "depth": "c3e3ff4a5ede672c0689989f23cfb113bc879c6950df594e52cf1fa87b49a9e8",
+      "color": "17081d9c7fa25377fa8b031712f74961910c1d86d18607c34d6df1c6b4245790",
+      "cam0": "7657f530322e3ba03f7ba26134862e889f8dcb3b1ecf45cc7563738794ff6eb0",
+      "cam1": "f6e3d24c7431e695f6f07421806baa7327353fa098b1b1301c4c7ba7dffca9d9",
+      "gyro": "5b0171ca110415280cb024fb655880ef2d90a0d91e91b6eea6fa45fb35cc6d9b",
+      "accel": "aa5c99a0383dc708473c4cce3c8c297c6b4351f04b08f3ec2af56e356d0f7bbf"
+    },
+    "usable": false
+  },
+  "overflow": [
+    "RuntimeError('写盘队列溢出')",
+    "写盘队列溢出"
+  ],
+  "partial_start_cleanup": [
+    [
+      "depth+cam0+cam1",
+      "stop"
+    ],
+    [
+      "gyro+accel",
+      "stop"
+    ],
+    [
+      "color",
+      "close"
+    ],
+    [
+      "depth+cam0+cam1",
+      "close"
+    ],
+    [
+      "gyro+accel",
+      "close"
+    ]
+  ],
+  "callback_during_close": {
+    "depth": 0,
+    "color": 1,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 0
+  },
+  "writer_error": [
+    "ValueError('帧类型或尺寸不匹配 depth')"
+  ],
+  "inputs_unchanged": 19,
+  "scripts": {
+    "check.py": "559aa58b3cdda486d8d173ad29ca655f108dda004f1520c6afe1ad608a6518f3",
+    "queue_trace.py": "5adef4998c2ec7ac22ecf0ee16ec5da27ab2021364df76375fbffd3de99e9981"
+  },
+  "outputs": {
+    "旧四路核对": "716f71413d0899ec3ba7a30a63c7aa9d96b59b25b9d925759691a28a6533bfd0",
+    "未到达": "00cd5bbd194c16e620546b415d77f49485c8a5dd433d241e5b9ed4d5121ea941",
+    "尾部待写": "b8b0ca8c690fe168fc8cb577d10a20845be947c33583b71247d7af3276bd432c",
+    "正常六路": "1a39d689338f735e19c1551827782ab1ef6d582cb32ecf5acece1489ffab634e",
+    "队列溢出": "3a1f5f1a8fc68e9eb0a082f83b6a62f18fe6d4baf8512bb0d2133d3f290fce36",
+    "彩色启动异常": "4cd8707eab2bc8f857c608b56151a5125d45130a6f416c8bae1eb49215ff275a",
+    "关闭中回调": "f468e0ec93ff1709d316589673971321384c052d0b19110277c899f2e663e1a2",
+    "出队后拒写": "1345f0859c743c8058d8c1d09e03754005bce004f524f5bf52342e165fb69a8d"
+  }
+}

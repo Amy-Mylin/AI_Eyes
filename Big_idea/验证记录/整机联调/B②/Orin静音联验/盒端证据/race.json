@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "actual_conversation": "/home/mylin/Desktop/A_Eyes_Online/conversation.py",
+  "conversation_sha256": "5d881853570f5e3db91ee027dc588e0c19125323f8ba6faf77612f537f59bc93",
+  "cases": [
+    {
+      "switched": false,
+      "failed": false,
+      "outcome": {
+        "accepted": true,
+        "state": "queued",
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      "old_player_actions": [
+        [
+          "clear",
+          "old-ordinary"
+        ],
+        [
+          "push",
+          "guidance_fixture-stop",
+          200
+        ],
+        [
+          "finish",
+          "guidance_fixture-stop"
+        ],
+        [
+          "clear",
+          "guidance_fixture-stop"
+        ]
+      ],
+      "new_player_actions": [],
+      "pending_after": false,
+      "active_after": false
+    },
+    {
+      "switched": false,
+      "failed": true,
+      "outcome": {
+        "accepted": false,
+        "reason": "OUTPUT_UNAVAILABLE"
+      },
+      "old_player_actions": [
+        [
+          "clear",
+          "old-ordinary"
+        ],
+        [
+          "clear",
+          null
+        ]
+      ],
+      "new_player_actions": [],
+      "pending_after": false,
+      "active_after": false
+    },
+    {
+      "switched": true,
+      "failed": false,
+      "outcome": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "old_player_actions": [
+        [
+          "clear",
+          "old-ordinary"
+        ]
+      ],
+      "new_player_actions": [],
+      "pending_after": false,
+      "active_after": false
+    },
+    {
+      "switched": true,
+      "failed": true,
+      "outcome": {
+        "accepted": false,
+        "reason": "OUTPUT_UNAVAILABLE"
+      },
+      "old_player_actions": [
+        [
+          "clear",
+          "old-ordinary"
+        ]
+      ],
+      "new_player_actions": [],
+      "pending_after": false,
+      "active_after": false
+    }
+  ],
+  "output_kind": "memory_fake",
+  "audio_device_opened": false,
+  "real_event_received": false,
+  "earphone_heard": null,
+  "live_actionable": false,
+  "movement_permission": false
+}

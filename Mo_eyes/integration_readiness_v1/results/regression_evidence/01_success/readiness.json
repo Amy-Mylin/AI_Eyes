@@ -1,0 +1,139 @@
+{
+  "schema": "glasses-design-readiness.v1",
+  "tool_version": "1.1.0",
+  "check_design_sha256": "2fe5b6ecd839f03734ca5abd1e4cc3620d2771c3d44b8a13caba2a45e3b968ca",
+  "run_id": "89643f55-c8b4-45f3-9ef3-9be25cc3808b",
+  "generated_at_utc": "2026-11-09T16:29:40.628007+00:00",
+  "input_path": "E:\\AI_Eyes\\Mo_eyes\\integration_readiness_v1\\results\\regression_evidence\\live_input.json",
+  "evidence_kind": "synthetic_fixture",
+  "run_type": "synthetic_fixture",
+  "input_version": "synthetic-test-1",
+  "input_sha256": "bcff203bc7055139eb3f03c82e0534d9904fdab7dba2617d376b6c36376e234b",
+  "source_hashes": [
+    {
+      "id": "r1_front",
+      "path": "front.svg",
+      "declared_sha256": "90c2de54d776a5175bca1b88bac4e74e91fee7e0242a6789820fe3f169bbe9cd",
+      "actual_sha256": "90c2de54d776a5175bca1b88bac4e74e91fee7e0242a6789820fe3f169bbe9cd",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "front"
+    },
+    {
+      "id": "r1_top",
+      "path": "top.svg",
+      "declared_sha256": "8bb705aadf83ee8333cff4d02bde711c85df633498fc93d613aa43e3a0340eb2",
+      "actual_sha256": "8bb705aadf83ee8333cff4d02bde711c85df633498fc93d613aa43e3a0340eb2",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "top"
+    },
+    {
+      "id": "r1_left",
+      "path": "left.svg",
+      "declared_sha256": "ec1828258f725dd7e0c6d76f7c15e3a68ee7eccb3d759aaaa9d3c93bc19cec20",
+      "actual_sha256": "ec1828258f725dd7e0c6d76f7c15e3a68ee7eccb3d759aaaa9d3c93bc19cec20",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "left"
+    },
+    {
+      "id": "r1_right",
+      "path": "right.svg",
+      "declared_sha256": "1d5abbdd9562fbd91be9049cec9a1a703d9e807895346eb64df526df0a135729",
+      "actual_sha256": "1d5abbdd9562fbd91be9049cec9a1a703d9e807895346eb64df526df0a135729",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "right"
+    },
+    {
+      "id": "r1_rear",
+      "path": "rear.svg",
+      "declared_sha256": "ab41c1f6d95d58b6a8e51b54df27b37cea0adb5e052615cb1d49385f0e2beecc",
+      "actual_sha256": "ab41c1f6d95d58b6a8e51b54df27b37cea0adb5e052615cb1d49385f0e2beecc",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "rear"
+    }
+  ],
+  "executed_checks": [
+    "json_parse",
+    "input_validation_started",
+    "input_schema_and_references",
+    "source_sha256",
+    "r1_five_views",
+    "numeric_and_unknowns",
+    "head_mass_and_center",
+    "three_point_vertical_support_if_complete",
+    "conditional_axis_mass_probes",
+    "approvals_and_missing_items"
+  ],
+  "software_status": "passed",
+  "design_status": "awaiting_physical_validation",
+  "physical_status": "not_tested",
+  "manufacturing_release": false,
+  "balance_verified": false,
+  "wearing_verified": false,
+  "failure_reasons": [],
+  "missing_items": [],
+  "mass": {
+    "known_head_subtotal_g": 100,
+    "known_head_part_ids": [
+      "synthetic_body"
+    ],
+    "missing_head_mass_ids": [],
+    "known_center_subset_g": 100,
+    "known_center_subset_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "listed_head_masses_complete": true,
+    "listed_head_centers_complete": true,
+    "all_components_included_documented": true,
+    "assembly_mass_complete": true,
+    "assembly_center_complete": true,
+    "assembly_total_g": 100,
+    "assembly_center_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evidence_level": "conditional",
+    "note": "小计不代表整副总重；有来源的完整清单与全部头部质量才能给总重条件估计，三维重心还需全部部件中心。"
+  },
+  "support": {
+    "status": "conditional_result",
+    "model": "three_vertical_point_reactions",
+    "point_order": [
+      "nose",
+      "left_ear",
+      "right_ear"
+    ],
+    "assumptions": [
+      "刚体静力、重力沿-Z、三接触点仅提供+Z竖直反力",
+      "线力按给定矢量和作用点计入力矩；若有水平分量，另需未建模的水平约束",
+      "鼻托与双耳真实接触面积、夹持和摩擦未建模"
+    ],
+    "reactions_n": [
+      0.49033249999999995,
+      0.24516625,
+      0.24516625
+    ],
+    "negative_reaction_points": [],
+    "horizontal_force_unbalanced_n": [
+      0.0,
+      0.0
+    ],
+    "conditional": true
+  },
+  "analysis_probes": [],
+  "approvals": {
+    "appearance_confirmed": false,
+    "formal_cad_authorized": false
+  },
+  "pending_approvals": [
+    "appearance_confirmed",
+    "formal_cad_authorized"
+  ]
+}

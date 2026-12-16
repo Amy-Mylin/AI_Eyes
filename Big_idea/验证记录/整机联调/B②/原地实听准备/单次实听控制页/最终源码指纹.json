@@ -1,0 +1,38 @@
+[
+  {
+    "name": "app.js",
+    "sha256": "046eefcae0ac84f780c56ab2ae43ce0cd621997eac7ab24df9a932a6605eb256"
+  },
+  {
+    "name": "bridge.py",
+    "sha256": "14a6519327af4191cb94db2a00e79ff9c67ab8e769c6fc4520450d0f5fd966c1"
+  },
+  {
+    "name": "index.html",
+    "sha256": "63c38ca27ac12eab070a7b27631b2a4cf1f66a45f9073e4aa5942005af9e5e43"
+  },
+  {
+    "name": "once_worker.py",
+    "sha256": "a1f726d1e9878be513fb1436fb4e8304a4771167741e86e2b96d4b6ef4a504b4"
+  },
+  {
+    "name": "server.py",
+    "sha256": "f42af384bd611e1fd9a17f8f3a21719395013d35bb4ec3011416c8b07d5296d5"
+  },
+  {
+    "name": "style.css",
+    "sha256": "affc8c2b1c97d6b459377fecf50cea021f91067ac1d9bb1d2fb0f5008c5238e1"
+  },
+  {
+    "name": "verify_bridge.py",
+    "sha256": "e713d5f6aa50821f740d1ba236da086cecda1cb946157c880a4f2eba1d60aaeb"
+  },
+  {
+    "name": "verify_click.cjs",
+    "sha256": "f13c20c1eed275b44be566644b0e8028c9aa6700108f8cab122a878a8d0b9667"
+  },
+  {
+    "name": "verify.py",
+    "sha256": "94d596556507f0fc3f523191cbcc2f732a5b2b5c75320c8a27eea5c0d8111bb6"
+  }
+]

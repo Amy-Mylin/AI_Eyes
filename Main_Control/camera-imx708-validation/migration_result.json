@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-10",
+  "module": "/home/mylin/Desktop/Eyes/camera-imx708-validation",
+  "configuration_source": "/home/mylin/Downloads/peizhi/camera-imx708",
+  "copied_file_count_sha_verified": 354,
+  "copied_bytes_sha_verified": 333364226,
+  "old_module_root_and_old_dual_removed_verified_files": 141,
+  "old_non_config_peizhi_removed_verified_files": 215,
+  "active_service": "Environment=NVCAMERA_NITO_PATH=CONFIG NVCAMERA_NITO_DUMP_PATH=/home/mylin/Desktop/Eyes/camera-imx708-validation/.cache/nito_dump\nActiveState=active",
+  "config_source_matches_system_copy": true,
+  "active_system_files_sha256": {
+    "/var/nvidia/nvcam/settings/camera_overrides.isp": "dd355969fe8e423835e7d9286fc8ebba2c9c9c46bb0b7f2a8bd1e995e62cebd7",
+    "/var/nvidia/nvcam/settings/imx708_IMX708.nito": "c863671943906a32e4934dd64b3327aeebb7a5f5262152e00e65685dae38250b",
+    "/boot/extlinux/extlinux.conf": "81e96662fbe38cd2add8711cf7e9d19abb5220704647ac04d35ae3acf6748321",
+    "/boot/dtb/c1201-imx708-cam0.dtb": "6cc876679dc6b069f1409b92aead8f9c97d2d3b015cb56c407d31cd4c5a216f0",
+    "/etc/systemd/system/nvargus-daemon.service.d/imx708-tuning.conf": "041fe27d28a3db3c45f29048adaf291ee1f8c3f0b4321354ce30b6b31144d945"
+  },
+  "color_before_service_change": {
+    "frames": 8,
+    "shape": [
+      1296,
+      2304,
+      3
+    ],
+    "elapsed_seconds": 0.6125213370000893,
+    "mean_absolute_frame_change": 6.886955299604195,
+    "settings_path": "/home/mylin/Downloads/peizhi/camera-imx708/focus-capture.json",
+    "settings_sha256": "e44a7a51b23836cfcc62ebfb7384dbd1744f2e644601017425ab766cb55b67ad",
+    "first_sha256": "df4bb629d986c209253d1f49d0d5369f509aa91a505c3d299c7fd02c2f3fc8d9",
+    "last_sha256": "ec6ec9bb7bd3ff8d96bd4cf3dc08e5c65bde8a934e5344374df899d448d96060",
+    "device_action": "SC0874 RGB only; 8 frames; no focus motor write or service restart"
+  },
+  "color_after_service_change": {
+    "frames": 8,
+    "shape": [
+      1296,
+      2304,
+      3
+    ],
+    "elapsed_seconds": 0.5977533639998001,
+    "mean_absolute_frame_change": 8.92742470600423,
+    "settings_path": "/home/mylin/Downloads/peizhi/camera-imx708/focus-capture.json",
+    "settings_sha256": "e44a7a51b23836cfcc62ebfb7384dbd1744f2e644601017425ab766cb55b67ad",
+    "first_sha256": "7041de05acc31b69a815f20973fb083021b0de40f8027e94349c89e4463370ed",
+    "last_sha256": "46f29d4d0bb507186632c8ea1d5c24972cf6ddd44fcdba2dbd0b4f6eede4af1b",
+    "device_action": "SC0874 RGB only; 8 frames; no focus motor write or service restart"
+  },
+  "dual_before_cleanup": {
+    "rgb_frames": 244,
+    "depth_frames": 180,
+    "paired": 180,
+    "overlap_seconds": 11.927256593000038,
+    "valid_frames": 180,
+    "median_valid_percent": 83.59749348958333,
+    "median_arrival_gap_ms": 13.931785000067975,
+    "p95_arrival_gap_ms": 22.354364099805935,
+    "scale_m": 0.0010000000474974513,
+    "folder": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261109-234050"
+  },
+  "dual_after_cleanup": {
+    "rgb_frames": 244,
+    "depth_frames": 180,
+    "paired": 180,
+    "overlap_seconds": 11.91998202600007,
+    "valid_frames": 180,
+    "median_valid_percent": 83.49169921875,
+    "median_arrival_gap_ms": 14.224673499938945,
+    "p95_arrival_gap_ms": 21.914190899815367,
+    "scale_m": 0.0010000000474974513,
+    "folder": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check/20261110-003020"
+  },
+  "new_paths_only": {
+    "focus_app": "/home/mylin/Desktop/Eyes/camera-imx708-validation/app/imx708_focus.py",
+    "dual_app": "/home/mylin/Desktop/Eyes/camera-imx708-validation/app/dual_rgb_depth_check.py",
+    "color_smoke_app": "/home/mylin/Desktop/Eyes/camera-imx708-validation/app/color_smoke.py",
+    "initial_camera_evidence": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/initial_validation",
+    "historical_dual_evidence": "/home/mylin/Desktop/Eyes/camera-imx708-validation/results/rgb-depth-check",
+    "archived_setup_files": "/home/mylin/Desktop/Eyes/camera-imx708-validation/artifacts",
+    "nito_dump": "/home/mylin/Desktop/Eyes/camera-imx708-validation/.cache/nito_dump"
+  },
+  "not_tested": [
+    "新的连续长期稳定",
+    "SC0874多光源精确色彩",
+    "跨相机逐像素配准",
+    "最终眼镜集成"
+  ]
+}

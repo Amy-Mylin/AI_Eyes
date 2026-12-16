@@ -1,0 +1,15 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D06.png",
+  "objects": [
+    {
+      "id": "chair",
+      "class_id": 10,
+      "bbox": [
+        901,
+        151,
+        1003,
+        285
+      ]
+    }
+  ]
+}

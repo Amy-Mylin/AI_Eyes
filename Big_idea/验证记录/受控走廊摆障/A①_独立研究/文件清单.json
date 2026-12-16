@@ -1,0 +1,288 @@
+{
+ "created": "2026-12-15",
+ "python": "3.11.9",
+ "numpy": "2.4.6",
+ "opencv": "5.0.0",
+ "scipy": "1.17.1",
+ "matplotlib": "3.11.0",
+ "system": "Windows-10-10.0.26200-SP0",
+ "note": "P1_对照.json 中 X3/X4 的 P1ω20 条目为窗口插值修正前结果，以 P1_对照_X3_X4.json 为准；X1/X2/X5/X6 修正前后逐项一致（P1_对照_X1_X2_X5_X6.json）",
+ "files": {
+  "E1_尽头墙分解.py": {
+   "bytes": 5808,
+   "sha256": "24cb484a2f318bf543cd300a19bd2cc95789faa85b088b50c8d0fe3646a37cd2"
+  },
+  "E3_真实深度帧间波动.py": {
+   "bytes": 6502,
+   "sha256": "cda76283e4680f2861104e48dcec62272c74577afd166299d56ef75cd3a8c5f8"
+  },
+  "E3c_真实地面虚假占用.py": {
+   "bytes": 4201,
+   "sha256": "9b47861ba6c56aca8b95e57f76d27148c17589f7a6a14b4a08cb0a2a30abc020"
+  },
+  "E3d_真实深度送入原网格.py": {
+   "bytes": 5668,
+   "sha256": "6e0040aa3d5566e0eb77885e91168fb700edd64f739a7becd653fd43f78818a9"
+  },
+  "E3e_地面噪声修正验证.py": {
+   "bytes": 5453,
+   "sha256": "1b95b0b946e5f900040ab45e94f50bb6f9321e8694f8701517b2a261e00904d0"
+  },
+  "E4_真实VIO与IMU.py": {
+   "bytes": 10448,
+   "sha256": "3913bc720d727eb82ad53e313160066f5c0476e3fb00175acdaa5642876810f0"
+  },
+  "E4b_IMU步态判别.py": {
+   "bytes": 4559,
+   "sha256": "50186c1eadfffcbb0ad5c9206f371b6d78c36a74566f91fdb68efd660ca779c3"
+  },
+  "E4c_头部摆动与短窗方向.py": {
+   "bytes": 3467,
+   "sha256": "5a90f49875aacfd0f47b9d64389f7d73559acd94331f06f017acac6c090fd3d8"
+  },
+  "E5_原地启动分区.py": {
+   "bytes": 4704,
+   "sha256": "1806dc159a5e420e0250a46b34dc52022876ded37bccc8bba266e920b69a4829"
+  },
+  "P1_对照.py": {
+   "bytes": 14049,
+   "sha256": "7b910ac171bffac425a5323719d55bfb04ccefc604162a00c6bc5f4a38110bdd"
+  },
+  "共用.py": {
+   "bytes": 12054,
+   "sha256": "bca1eb13e3b8237307f8ae27feca272c70fe5f4a00d9fd3ac20b5e75ce45a1a4"
+  },
+  "原型P1.py": {
+   "bytes": 18220,
+   "sha256": "f8ecfc3ea0ad19df4faede3d0dfc4b27f0bd78e4db7b2344631ab6582a61d289"
+  },
+  "图1_各层证据.py": {
+   "bytes": 2180,
+   "sha256": "f41d64ddfbfd94d0695a8cc3d20df4d1fb02cc8910cc144e70092854066bfeb8"
+  },
+  "图2_决策时证据.py": {
+   "bytes": 2578,
+   "sha256": "b55a254def7528bc4e469252f2c10f996b4e5540ef8f68c208f4b1e8131d60e9"
+  },
+  "图4_量级对照.py": {
+   "bytes": 2129,
+   "sha256": "75bbd437cca0e4131c38877a3b2bdb308eb30e70bac7877c730dc5e5d82fbb7d"
+  },
+  "基线_S1.3/corridor/__init__.py": {
+   "bytes": 129,
+   "sha256": "042a8bf1863695e3dbc86bc86e3eeb300e6f690eb8604527364329f1b053ac64"
+  },
+  "基线_S1.3/corridor/decision.py": {
+   "bytes": 18099,
+   "sha256": "3ece0d179bd92d05f03fd9bd43cc7c482f1626365bb9a8253806ffea701c3399"
+  },
+  "基线_S1.3/corridor/depth_motion.py": {
+   "bytes": 4793,
+   "sha256": "944b63bddecf99ad710a132e0d84a1168b1af67ab415a0d8e0e54c36a6f8c326"
+  },
+  "基线_S1.3/corridor/silent.py": {
+   "bytes": 11164,
+   "sha256": "f445b05adfab9a4aa4bdeb8009d2fbf3dc0b67fc559cc31c0e923c098a832baa"
+  },
+  "基线_S1.3/corridor/space.py": {
+   "bytes": 11411,
+   "sha256": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60"
+  },
+  "基线_S1.3/corridor/trend.py": {
+   "bytes": 9310,
+   "sha256": "a421004dfc0f8535841850a0396cc69806033e8024eb3dfc369e152df1339492"
+  },
+  "研究报告.md": {
+   "bytes": 44393,
+   "sha256": "29fe264a83ae873ec8b4e1c8c2b40c4107f6153ab83199c25ee9351f9d79d974"
+  },
+  "输出/E1_A_M6.8_S6.8.jsonl": {
+   "bytes": 62792,
+   "sha256": "53873b4c81aa8ab898e284aa4380f41eed91c4e24ec726cf21055a93bfc6f92e"
+  },
+  "输出/E1_A_M6.8_S6.8_ever_free.npz": {
+   "bytes": 2812,
+   "sha256": "4bcc93c152b549baa23e999aa70ee1045bc01598bf135e26e111c9e3165e9a32"
+  },
+  "输出/E1_A_M6.8_S6.8_seq54.npz": {
+   "bytes": 4257,
+   "sha256": "4058d4b439876c19c488755085b0bf0815079412d528904165325e4a1e8d7c48"
+  },
+  "输出/E1_B_M16.8_S16.8.jsonl": {
+   "bytes": 90567,
+   "sha256": "723d7b9a93b24f215ce625163f68644a7c8d15a43ada8a440308f9deb9e14d79"
+  },
+  "输出/E1_B_M16.8_S16.8_ever_free.npz": {
+   "bytes": 3058,
+   "sha256": "d2ba67a7e54f67facdbad6014343ac256fe3fa0d9b2325f12139825d1972a7aa"
+  },
+  "输出/E1_B_M16.8_S16.8_seq54.npz": {
+   "bytes": 4857,
+   "sha256": "9dc06f206a3e6b1d935036e38c7d899a5d1bf19fb9317f1a7719e2dd03fa5eec"
+  },
+  "输出/E1_C_M6.8_S16.8.jsonl": {
+   "bytes": 90422,
+   "sha256": "4161aea8ba3bdcc903ef87a943f1598f7fc3f86d032302f1810abbf8ea9ef1ac"
+  },
+  "输出/E1_C_M6.8_S16.8_ever_free.npz": {
+   "bytes": 3058,
+   "sha256": "d2ba67a7e54f67facdbad6014343ac256fe3fa0d9b2325f12139825d1972a7aa"
+  },
+  "输出/E1_C_M6.8_S16.8_seq54.npz": {
+   "bytes": 4857,
+   "sha256": "9dc06f206a3e6b1d935036e38c7d899a5d1bf19fb9317f1a7719e2dd03fa5eec"
+  },
+  "输出/E1_D_M16.8_S6.8.jsonl": {
+   "bytes": 90527,
+   "sha256": "51cd302c32f337b1d3c62f9e8dce3ff5035a49b92927c3462a4eb9c64cd403fd"
+  },
+  "输出/E1_D_M16.8_S6.8_ever_free.npz": {
+   "bytes": 2812,
+   "sha256": "4bcc93c152b549baa23e999aa70ee1045bc01598bf135e26e111c9e3165e9a32"
+  },
+  "输出/E1_D_M16.8_S6.8_seq54.npz": {
+   "bytes": 4253,
+   "sha256": "4d411dcaa17e1539003afb482b78b20ab1d96b8a470210217316057b441078a5"
+  },
+  "输出/E1_E_M6.8_S16.8_远回波20m.jsonl": {
+   "bytes": 62792,
+   "sha256": "53873b4c81aa8ab898e284aa4380f41eed91c4e24ec726cf21055a93bfc6f92e"
+  },
+  "输出/E1_E_M6.8_S16.8_远回波20m_ever_free.npz": {
+   "bytes": 2878,
+   "sha256": "0f581b9775635be7da5643d5b2c432ea8499410ac2ac56e956c4e88704168ac9"
+  },
+  "输出/E1_E_M6.8_S16.8_远回波20m_seq54.npz": {
+   "bytes": 4395,
+   "sha256": "8aeace6aaadf31a8d241842a5dd79a098bd6b2f39d4f270e76257d8ded0945a7"
+  },
+  "输出/E1_F_M16.8_S16.8_远回波20m.jsonl": {
+   "bytes": 90527,
+   "sha256": "51cd302c32f337b1d3c62f9e8dce3ff5035a49b92927c3462a4eb9c64cd403fd"
+  },
+  "输出/E1_F_M16.8_S16.8_远回波20m_ever_free.npz": {
+   "bytes": 2878,
+   "sha256": "0f581b9775635be7da5643d5b2c432ea8499410ac2ac56e956c4e88704168ac9"
+  },
+  "输出/E1_F_M16.8_S16.8_远回波20m_seq54.npz": {
+   "bytes": 4391,
+   "sha256": "0c06d85af3ea9703e6d20b3bad67895c4453fbae8e34e507b789795dcbc1a59b"
+  },
+  "输出/E1_G_M6.8_S16.8_无回波3m内无物.jsonl": {
+   "bytes": 63360,
+   "sha256": "16bbbaf95486b15adcc59cf48f8ee839b85771979deb7bef20990b540c027771"
+  },
+  "输出/E1_G_M6.8_S16.8_无回波3m内无物_ever_free.npz": {
+   "bytes": 2917,
+   "sha256": "9b29628f06d28308cb837f42ed9ca92bc98de6b70994a51016d77691446cd3f7"
+  },
+  "输出/E1_G_M6.8_S16.8_无回波3m内无物_seq54.npz": {
+   "bytes": 4727,
+   "sha256": "ce3774d66913586c4089e974c7354d96657def2f9708ae01514e93b479d8e26d"
+  },
+  "输出/E1_H_M6.8_S16.8_无回波不撤证.jsonl": {
+   "bytes": 87111,
+   "sha256": "7b59a24d69c339316bc1e5baf0ab74edcc9fb8ff8cbbb0a7f00d746b3f97e1b5"
+  },
+  "输出/E1_H_M6.8_S16.8_无回波不撤证_ever_free.npz": {
+   "bytes": 3058,
+   "sha256": "d2ba67a7e54f67facdbad6014343ac256fe3fa0d9b2325f12139825d1972a7aa"
+  },
+  "输出/E1_H_M6.8_S16.8_无回波不撤证_seq54.npz": {
+   "bytes": 4857,
+   "sha256": "9dc06f206a3e6b1d935036e38c7d899a5d1bf19fb9317f1a7719e2dd03fa5eec"
+  },
+  "输出/E1_I_M16.8_S16.8_无回波不撤证.jsonl": {
+   "bytes": 90541,
+   "sha256": "a9958ca985d9c118a44409025ae3f7a95cf8f5db230eb135b07ae1ffa1a224bd"
+  },
+  "输出/E1_I_M16.8_S16.8_无回波不撤证_ever_free.npz": {
+   "bytes": 3058,
+   "sha256": "d2ba67a7e54f67facdbad6014343ac256fe3fa0d9b2325f12139825d1972a7aa"
+  },
+  "输出/E1_I_M16.8_S16.8_无回波不撤证_seq54.npz": {
+   "bytes": 4857,
+   "sha256": "9dc06f206a3e6b1d935036e38c7d899a5d1bf19fb9317f1a7719e2dd03fa5eec"
+  },
+  "输出/E1_汇总.json": {
+   "bytes": 13919,
+   "sha256": "058ce30d9a60a847b2919783bfdac4aa1ecfb43c88731489fdb38b4f5520357d"
+  },
+  "输出/E3_分区帧间波动.json": {
+   "bytes": 1257,
+   "sha256": "ec0a3567baf3f0cdc6a45790d0028f6abe9eba21740e19133a562f761bcad746"
+  },
+  "输出/E3_白墙深度诊断.png": {
+   "bytes": 1293970,
+   "sha256": "0b7fdfcf1c63041322832fa9fc6558cdaafb3c1d2be1a56f6a60a62c49bada42"
+  },
+  "输出/E3_真实深度帧间波动.json": {
+   "bytes": 14022,
+   "sha256": "ecebd6267aa366299b5c7a4c2f7421d2a82a5ba45e6f485101a7b93801c81e97"
+  },
+  "输出/E3c_真实地面虚假占用.json": {
+   "bytes": 5666,
+   "sha256": "66b109530a04a73f34e7ae4b73dc783f826207dd0ced8192efb8e0ca6bec269d"
+  },
+  "输出/E3d_真实深度送入原网格.json": {
+   "bytes": 7526,
+   "sha256": "a2cb40c922c87ad84b9ccd420338ac4e4371735a3c6d95186092ccde849e6cc5"
+  },
+  "输出/E3e_地面噪声修正验证.json": {
+   "bytes": 11211,
+   "sha256": "31effdd5f8d00d4427d3d3305aea122d73e19d70cb5480b270a8d6f9367b73da"
+  },
+  "输出/E3f_障碍高度阈值扫描.json": {
+   "bytes": 875,
+   "sha256": "909c3438edf84a8b95949d411858736d4bfd7bb9b9347757c3c5d8b581dc8ad4"
+  },
+  "输出/E4_真实VIO与IMU.json": {
+   "bytes": 4097,
+   "sha256": "56b472e36880dc75207fdf2c440fb376e48c48bfbe9073c7335e68c348955afc"
+  },
+  "输出/E4b_IMU步态判别.json": {
+   "bytes": 1292,
+   "sha256": "662e41d83d54a4e90119f4191690e2f915cd0625f063fe81b8503dbfe2d13350"
+  },
+  "输出/E4c_头部摆动与短窗方向.json": {
+   "bytes": 630,
+   "sha256": "e0507a9d47eb9317efb40f96eb5149f6cf37f9bad93e91de17fd872f1d2b74db"
+  },
+  "输出/E5_原地启动分区.json": {
+   "bytes": 5318,
+   "sha256": "c71ed32fb713c53497c22c24d823b14a424a0bbaa635482b7cf63354669e433f"
+  },
+  "输出/P1_对照.json": {
+   "bytes": 2010367,
+   "sha256": "f6faf1df844aa1bc5d9d961984726daa09c4dd7c6d52f03c092b6c81bf79fb0e"
+  },
+  "输出/P1_对照_X1_X2_X5_X6.json": {
+   "bytes": 1968849,
+   "sha256": "50ac836ea50397f30b88f6d82782abea56ceb8ad60d995bf561c93ee15146829"
+  },
+  "输出/P1_对照_X3_X4.json": {
+   "bytes": 79451,
+   "sha256": "f2bd31533828561f34bf21e1ccc18dc515b285ac9d61395d8059f6b98e9d0bd3"
+  },
+  "输出/P1b_对照.json": {
+   "bytes": 650689,
+   "sha256": "2aad04a88ce8ec0890965a57f801f1c4a939219d5f81c2eb487b8c4a71cf4d9e"
+  },
+  "输出/图1_各层证据.png": {
+   "bytes": 127531,
+   "sha256": "533f0042cb0140778cc7068e98406e76598b7bc36df9ab51225437b09bb89534"
+  },
+  "输出/图2_决策时证据.png": {
+   "bytes": 108523,
+   "sha256": "d536009cecdc1cbb4b22cb30aab45aa113b627ebbd711662d7f70c1f40cbf8be"
+  },
+  "输出/图3_真实深度原网格.png": {
+   "bytes": 143831,
+   "sha256": "e1bc594cb1af5e1f47b2df4e69457a7d5db5c02c99664561102457e3587061f7"
+  },
+  "输出/图4_量级对照.png": {
+   "bytes": 71454,
+   "sha256": "903eb85f827846d1d860c729ea0976e819a0fb9af4f1cf408c87309fba8bc1ed"
+  }
+ }
+}

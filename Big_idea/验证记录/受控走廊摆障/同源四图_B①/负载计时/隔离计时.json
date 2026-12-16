@@ -1,0 +1,1110 @@
+{
+  "offline_checks": true,
+  "runs": [
+    {
+      "threads": {
+        "kind": "threads",
+        "requested": 1,
+        "actual": 1
+      },
+      "summary": {
+        "submissions": 2,
+        "records": 2,
+        "duplicates": 0,
+        "unverified": 0,
+        "reconciled": true,
+        "terminals": {
+          "delivered": 2
+        },
+        "initializations": {
+          "first": 1,
+          "reused": 1
+        },
+        "deadline_counts": {
+          "within_near_deadline": 2,
+          "within_route_deadline": 2
+        },
+        "stages": {
+          "exposure_to_frameset": {
+            "n": 2,
+            "median_ms": 32.0,
+            "p95_ms": 32.0,
+            "max_ms": 32.0
+          },
+          "frameset_to_offer": {
+            "n": 2,
+            "median_ms": 7.5,
+            "p95_ms": 15.0,
+            "max_ms": 15.0
+          },
+          "exposure_to_offer": {
+            "n": 2,
+            "median_ms": 39.5,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "offer_to_enqueue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "queue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "initialization": {
+            "n": 1,
+            "median_ms": 32.0,
+            "p95_ms": 32.0,
+            "max_ms": 32.0
+          },
+          "calculation": {
+            "n": 2,
+            "median_ms": 62.0,
+            "p95_ms": 62.0,
+            "max_ms": 62.0
+          },
+          "feature": {
+            "n": 2,
+            "median_ms": 62.0,
+            "p95_ms": 62.0,
+            "max_ms": 62.0
+          },
+          "after_feature": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "result_wait": {
+            "n": 2,
+            "median_ms": 23.5,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "transport": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "age_at_parent": {
+            "n": 2,
+            "median_ms": 141.0,
+            "p95_ms": 188.0,
+            "max_ms": 188.0
+          },
+          "total": {
+            "n": 2,
+            "median_ms": 141.0,
+            "p95_ms": 188.0,
+            "max_ms": 188.0
+          }
+        }
+      },
+      "timing": [
+        {
+          "seq": 1,
+          "session": "simulated-1",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385348499000000,
+          "received_ns": 385348546000000,
+          "read_ns": 385348531000000,
+          "deadline_ns": 385349399000000,
+          "init": "first",
+          "enqueued_ns": 385348546000000,
+          "taken_ns": 385348546000000,
+          "init_begin_ns": 385348546000000,
+          "init_end_ns": 385348578000000,
+          "compute_begin_ns": 385348578000000,
+          "feature_begin_ns": 385348578000000,
+          "feature_count": 0,
+          "feature_end_ns": 385348640000000,
+          "compute_end_ns": 385348640000000,
+          "produced_ns": 385348640000000,
+          "polled_ns": 385348687000000,
+          "terminal": "delivered",
+          "ended_ns": 385348687000000,
+          "near_deadline_ns": 385348999000000,
+          "near_withdrawn_ns": null,
+          "pipe_read_ns": 385348687000000,
+          "parent_ns": 385348687000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 15000000,
+            "exposure_to_offer": 47000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "initialization": 32000000,
+            "calculation": 62000000,
+            "feature": 62000000,
+            "after_feature": 0,
+            "result_wait": 47000000,
+            "transport": 0,
+            "age_at_parent": 188000000,
+            "total": 188000000
+          }
+        },
+        {
+          "seq": 9,
+          "session": "simulated-1",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385349046000000,
+          "received_ns": 385349078000000,
+          "read_ns": 385349078000000,
+          "deadline_ns": 385349946000000,
+          "init": "reused",
+          "enqueued_ns": 385349078000000,
+          "taken_ns": 385349078000000,
+          "compute_begin_ns": 385349078000000,
+          "feature_begin_ns": 385349078000000,
+          "feature_count": 0,
+          "feature_end_ns": 385349140000000,
+          "compute_end_ns": 385349140000000,
+          "produced_ns": 385349140000000,
+          "polled_ns": 385349140000000,
+          "terminal": "delivered",
+          "ended_ns": 385349140000000,
+          "near_deadline_ns": 385349546000000,
+          "near_withdrawn_ns": 385349468000000,
+          "pipe_read_ns": 385349140000000,
+          "parent_ns": 385349140000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 0,
+            "exposure_to_offer": 32000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "calculation": 62000000,
+            "feature": 62000000,
+            "after_feature": 0,
+            "result_wait": 0,
+            "transport": 0,
+            "age_at_parent": 94000000,
+            "total": 94000000
+          }
+        }
+      ],
+      "synthetic_only": true,
+      "near": {
+        "observation": 14,
+        "unknown": 2,
+        "blocked": 12,
+        "open": 1,
+        "refresh": 9,
+        "withdraw": 1,
+        "withdraw/limit": 1
+      },
+      "pairing": {
+        "groups": 14,
+        "received_four": 14,
+        "matched_four": 14,
+        "paired_observations": 14,
+        "longest_continuous": 14,
+        "paired_fraction": 1.0,
+        "last_paired": true,
+        "reasons": {},
+        "route_selected": true,
+        "route_verification": "tested",
+        "joint_ratio": 0.0,
+        "same_group_delivered": 2,
+        "visual_results": 2,
+        "visual_only": 0,
+        "four_without_joint": 12,
+        "joint_computed": 2,
+        "joint_usable": 0,
+        "joint_confirmed": 0
+      },
+      "cli_success_inferred": false
+    },
+    {
+      "threads": {
+        "kind": "threads",
+        "requested": 2,
+        "actual": 2
+      },
+      "summary": {
+        "submissions": 2,
+        "records": 2,
+        "duplicates": 0,
+        "unverified": 0,
+        "reconciled": true,
+        "terminals": {
+          "delivered": 2
+        },
+        "initializations": {
+          "first": 1,
+          "reused": 1
+        },
+        "deadline_counts": {
+          "within_near_deadline": 2,
+          "within_route_deadline": 2
+        },
+        "stages": {
+          "exposure_to_frameset": {
+            "n": 2,
+            "median_ms": 32.0,
+            "p95_ms": 32.0,
+            "max_ms": 32.0
+          },
+          "frameset_to_offer": {
+            "n": 2,
+            "median_ms": 16.0,
+            "p95_ms": 16.0,
+            "max_ms": 16.0
+          },
+          "exposure_to_offer": {
+            "n": 2,
+            "median_ms": 48.0,
+            "p95_ms": 48.0,
+            "max_ms": 48.0
+          },
+          "offer_to_enqueue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "queue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "initialization": {
+            "n": 1,
+            "median_ms": 31.0,
+            "p95_ms": 31.0,
+            "max_ms": 31.0
+          },
+          "calculation": {
+            "n": 2,
+            "median_ms": 46.5,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "feature": {
+            "n": 2,
+            "median_ms": 46.5,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "after_feature": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "result_wait": {
+            "n": 2,
+            "median_ms": 39.0,
+            "p95_ms": 62.0,
+            "max_ms": 62.0
+          },
+          "transport": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "age_at_parent": {
+            "n": 2,
+            "median_ms": 149.0,
+            "p95_ms": 188.0,
+            "max_ms": 188.0
+          },
+          "total": {
+            "n": 2,
+            "median_ms": 149.0,
+            "p95_ms": 188.0,
+            "max_ms": 188.0
+          }
+        }
+      },
+      "timing": [
+        {
+          "seq": 1,
+          "session": "simulated-2",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385349905000000,
+          "received_ns": 385349953000000,
+          "read_ns": 385349937000000,
+          "deadline_ns": 385350805000000,
+          "init": "first",
+          "enqueued_ns": 385349953000000,
+          "taken_ns": 385349953000000,
+          "init_begin_ns": 385349953000000,
+          "init_end_ns": 385349984000000,
+          "compute_begin_ns": 385349984000000,
+          "feature_begin_ns": 385349984000000,
+          "feature_count": 0,
+          "feature_end_ns": 385350031000000,
+          "compute_end_ns": 385350031000000,
+          "produced_ns": 385350031000000,
+          "polled_ns": 385350093000000,
+          "terminal": "delivered",
+          "ended_ns": 385350093000000,
+          "near_deadline_ns": 385350405000000,
+          "near_withdrawn_ns": null,
+          "pipe_read_ns": 385350093000000,
+          "parent_ns": 385350093000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 16000000,
+            "exposure_to_offer": 48000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "initialization": 31000000,
+            "calculation": 47000000,
+            "feature": 47000000,
+            "after_feature": 0,
+            "result_wait": 62000000,
+            "transport": 0,
+            "age_at_parent": 188000000,
+            "total": 188000000
+          }
+        },
+        {
+          "seq": 9,
+          "session": "simulated-2",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385350452000000,
+          "received_ns": 385350500000000,
+          "read_ns": 385350484000000,
+          "deadline_ns": 385351352000000,
+          "init": "reused",
+          "enqueued_ns": 385350500000000,
+          "taken_ns": 385350500000000,
+          "compute_begin_ns": 385350500000000,
+          "feature_begin_ns": 385350500000000,
+          "feature_count": 0,
+          "feature_end_ns": 385350546000000,
+          "compute_end_ns": 385350546000000,
+          "produced_ns": 385350546000000,
+          "polled_ns": 385350562000000,
+          "terminal": "delivered",
+          "ended_ns": 385350562000000,
+          "near_deadline_ns": 385350952000000,
+          "near_withdrawn_ns": 385350875000000,
+          "pipe_read_ns": 385350562000000,
+          "parent_ns": 385350562000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 16000000,
+            "exposure_to_offer": 48000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "calculation": 46000000,
+            "feature": 46000000,
+            "after_feature": 0,
+            "result_wait": 16000000,
+            "transport": 0,
+            "age_at_parent": 110000000,
+            "total": 110000000
+          }
+        }
+      ],
+      "synthetic_only": true,
+      "near": {
+        "observation": 14,
+        "unknown": 2,
+        "blocked": 12,
+        "open": 1,
+        "refresh": 9,
+        "withdraw": 1,
+        "withdraw/limit": 1
+      },
+      "pairing": {
+        "groups": 14,
+        "received_four": 14,
+        "matched_four": 14,
+        "paired_observations": 14,
+        "longest_continuous": 14,
+        "paired_fraction": 1.0,
+        "last_paired": true,
+        "reasons": {},
+        "route_selected": true,
+        "route_verification": "tested",
+        "joint_ratio": 0.0,
+        "same_group_delivered": 2,
+        "visual_results": 2,
+        "visual_only": 0,
+        "four_without_joint": 12,
+        "joint_computed": 2,
+        "joint_usable": 0,
+        "joint_confirmed": 0
+      },
+      "cli_success_inferred": false
+    },
+    {
+      "threads": {
+        "kind": "threads",
+        "requested": 4,
+        "actual": 4
+      },
+      "summary": {
+        "submissions": 2,
+        "records": 2,
+        "duplicates": 0,
+        "unverified": 0,
+        "reconciled": true,
+        "terminals": {
+          "delivered": 2
+        },
+        "initializations": {
+          "first": 1,
+          "reused": 1
+        },
+        "deadline_counts": {
+          "within_near_deadline": 2,
+          "within_route_deadline": 2
+        },
+        "stages": {
+          "exposure_to_frameset": {
+            "n": 2,
+            "median_ms": 32.0,
+            "p95_ms": 32.0,
+            "max_ms": 32.0
+          },
+          "frameset_to_offer": {
+            "n": 2,
+            "median_ms": 8.0,
+            "p95_ms": 16.0,
+            "max_ms": 16.0
+          },
+          "exposure_to_offer": {
+            "n": 2,
+            "median_ms": 40.0,
+            "p95_ms": 48.0,
+            "max_ms": 48.0
+          },
+          "offer_to_enqueue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "queue": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "initialization": {
+            "n": 1,
+            "median_ms": 31.0,
+            "p95_ms": 31.0,
+            "max_ms": 31.0
+          },
+          "calculation": {
+            "n": 2,
+            "median_ms": 47.0,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "feature": {
+            "n": 2,
+            "median_ms": 47.0,
+            "p95_ms": 47.0,
+            "max_ms": 47.0
+          },
+          "after_feature": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "result_wait": {
+            "n": 2,
+            "median_ms": 39.0,
+            "p95_ms": 63.0,
+            "max_ms": 63.0
+          },
+          "transport": {
+            "n": 2,
+            "median_ms": 0.0,
+            "p95_ms": 0.0,
+            "max_ms": 0.0
+          },
+          "age_at_parent": {
+            "n": 2,
+            "median_ms": 141.5,
+            "p95_ms": 189.0,
+            "max_ms": 189.0
+          },
+          "total": {
+            "n": 2,
+            "median_ms": 141.5,
+            "p95_ms": 189.0,
+            "max_ms": 189.0
+          }
+        }
+      },
+      "timing": [
+        {
+          "seq": 1,
+          "session": "simulated-4",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385351311000000,
+          "received_ns": 385351359000000,
+          "read_ns": 385351343000000,
+          "deadline_ns": 385352211000000,
+          "init": "first",
+          "enqueued_ns": 385351359000000,
+          "taken_ns": 385351359000000,
+          "init_begin_ns": 385351359000000,
+          "init_end_ns": 385351390000000,
+          "compute_begin_ns": 385351390000000,
+          "feature_begin_ns": 385351390000000,
+          "feature_count": 0,
+          "feature_end_ns": 385351437000000,
+          "compute_end_ns": 385351437000000,
+          "produced_ns": 385351437000000,
+          "polled_ns": 385351500000000,
+          "terminal": "delivered",
+          "ended_ns": 385351500000000,
+          "near_deadline_ns": 385351811000000,
+          "near_withdrawn_ns": null,
+          "pipe_read_ns": 385351500000000,
+          "parent_ns": 385351500000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 16000000,
+            "exposure_to_offer": 48000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "initialization": 31000000,
+            "calculation": 47000000,
+            "feature": 47000000,
+            "after_feature": 0,
+            "result_wait": 63000000,
+            "transport": 0,
+            "age_at_parent": 189000000,
+            "total": 189000000
+          }
+        },
+        {
+          "seq": 9,
+          "session": "simulated-4",
+          "epoch": 1,
+          "generation": 0,
+          "observed_ns": 385351874000000,
+          "received_ns": 385351906000000,
+          "read_ns": 385351906000000,
+          "deadline_ns": 385352774000000,
+          "init": "reused",
+          "enqueued_ns": 385351906000000,
+          "taken_ns": 385351906000000,
+          "compute_begin_ns": 385351906000000,
+          "feature_begin_ns": 385351906000000,
+          "feature_count": 0,
+          "feature_end_ns": 385351953000000,
+          "compute_end_ns": 385351953000000,
+          "produced_ns": 385351953000000,
+          "polled_ns": 385351968000000,
+          "terminal": "delivered",
+          "ended_ns": 385351968000000,
+          "near_deadline_ns": 385352374000000,
+          "near_withdrawn_ns": 385352281000000,
+          "pipe_read_ns": 385351968000000,
+          "parent_ns": 385351968000000,
+          "within_route_deadline": true,
+          "within_near_deadline": true,
+          "elapsed_ns": {
+            "exposure_to_frameset": 32000000,
+            "frameset_to_offer": 0,
+            "exposure_to_offer": 32000000,
+            "offer_to_enqueue": 0,
+            "queue": 0,
+            "calculation": 47000000,
+            "feature": 47000000,
+            "after_feature": 0,
+            "result_wait": 15000000,
+            "transport": 0,
+            "age_at_parent": 94000000,
+            "total": 94000000
+          }
+        }
+      ],
+      "synthetic_only": true,
+      "near": {
+        "observation": 14,
+        "unknown": 2,
+        "blocked": 12,
+        "open": 1,
+        "refresh": 9,
+        "withdraw": 1,
+        "withdraw/limit": 1
+      },
+      "pairing": {
+        "groups": 14,
+        "received_four": 14,
+        "matched_four": 14,
+        "paired_observations": 14,
+        "longest_continuous": 14,
+        "paired_fraction": 1.0,
+        "last_paired": true,
+        "reasons": {},
+        "route_selected": true,
+        "route_verification": "tested",
+        "joint_ratio": 0.0,
+        "same_group_delivered": 2,
+        "visual_results": 2,
+        "visual_only": 0,
+        "four_without_joint": 12,
+        "joint_computed": 2,
+        "joint_usable": 0,
+        "joint_confirmed": 0
+      },
+      "cli_success_inferred": false
+    }
+  ],
+  "endings": {
+    "stop": [
+      "stop_processing",
+      "pending_replaced",
+      "stop_pending"
+    ],
+    "generation": [
+      "generation_processing",
+      "pending_replaced",
+      "generation_pending"
+    ],
+    "timeout": [
+      "expired",
+      "delivered"
+    ]
+  },
+  "fault_rows": {
+    "stop": [
+      {
+        "seq": 1,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 10034000000,
+        "received_ns": 10066000000,
+        "read_ns": 10066000000,
+        "deadline_ns": 10934000000,
+        "init": "first",
+        "enqueued_ns": 10066000000,
+        "taken_ns": 10066000000,
+        "init_begin_ns": 10066000000,
+        "init_end_ns": 10066000000,
+        "compute_begin_ns": 10066000000,
+        "compute_end_ns": 11122000000,
+        "expiry_stage": "after_compute",
+        "error_class": "TimeoutError",
+        "terminal": "stop_processing",
+        "ended_ns": 11122000000
+      },
+      {
+        "seq": 9,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 10562000000,
+        "received_ns": 10594000000,
+        "read_ns": 10594000000,
+        "deadline_ns": 11462000000,
+        "init": "not_started",
+        "enqueued_ns": 10594000000,
+        "terminal": "pending_replaced",
+        "ended_ns": 11122000000
+      },
+      {
+        "seq": 17,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 11090000000,
+        "received_ns": 11122000000,
+        "read_ns": 11122000000,
+        "deadline_ns": 11990000000,
+        "init": "not_started",
+        "enqueued_ns": 11122000000,
+        "terminal": "stop_pending",
+        "ended_ns": 11122000000
+      }
+    ],
+    "generation": [
+      {
+        "seq": 1,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 10034000000,
+        "received_ns": 10066000000,
+        "read_ns": 10066000000,
+        "deadline_ns": 10934000000,
+        "init": "first",
+        "enqueued_ns": 10066000000,
+        "taken_ns": 10066000000,
+        "init_begin_ns": 10066000000,
+        "init_end_ns": 10066000000,
+        "compute_begin_ns": 10066000000,
+        "compute_end_ns": 11122000000,
+        "expiry_stage": "after_compute",
+        "error_class": "TimeoutError",
+        "terminal": "generation_processing",
+        "ended_ns": 11122000000
+      },
+      {
+        "seq": 9,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 10562000000,
+        "received_ns": 10594000000,
+        "read_ns": 10594000000,
+        "deadline_ns": 11462000000,
+        "init": "not_started",
+        "enqueued_ns": 10594000000,
+        "terminal": "pending_replaced",
+        "ended_ns": 11122000000
+      },
+      {
+        "seq": 17,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 11090000000,
+        "received_ns": 11122000000,
+        "read_ns": 11122000000,
+        "deadline_ns": 11990000000,
+        "init": "not_started",
+        "enqueued_ns": 11122000000,
+        "terminal": "generation_pending",
+        "ended_ns": 11122000000
+      }
+    ],
+    "timeout": [
+      {
+        "seq": 1,
+        "session": "test",
+        "epoch": 1,
+        "generation": 0,
+        "observed_ns": 10034000000,
+        "received_ns": 10066000000,
+        "read_ns": 10066000000,
+        "deadline_ns": 10934000000,
+        "init": "first",
+        "enqueued_ns": 10066000000,
+        "taken_ns": 10066000000,
+        "init_begin_ns": 10066000000,
+        "init_end_ns": 10066000000,
+        "compute_begin_ns": 10066000000,
+        "compute_end_ns": 10976000000,
+        "expiry_stage": "after_compute",
+        "error_class": "TimeoutError",
+        "produced_ns": 10976000000,
+        "polled_ns": 10976000000,
+        "terminal": "expired",
+        "ended_ns": 10976000000,
+        "near_deadline_ns": null,
+        "near_withdrawn_ns": null,
+        "parent_ns": 10976000000,
+        "within_route_deadline": false,
+        "within_near_deadline": false,
+        "elapsed_ns": {
+          "exposure_to_frameset": 32000000,
+          "frameset_to_offer": 0,
+          "exposure_to_offer": 32000000,
+          "offer_to_enqueue": 0,
+          "queue": 0,
+          "initialization": 0,
+          "calculation": 910000000,
+          "result_wait": 0,
+          "transport": 0,
+          "age_at_parent": 942000000,
+          "total": 942000000
+        }
+      },
+      {
+        "seq": 3,
+        "session": "test",
+        "epoch": 1,
+        "generation": 1,
+        "observed_ns": 11076000000,
+        "received_ns": 11108000000,
+        "read_ns": 11108000000,
+        "deadline_ns": 11976000000,
+        "init": "rebuild",
+        "enqueued_ns": 11108000000,
+        "taken_ns": 11108000000,
+        "init_begin_ns": 11108000000,
+        "init_end_ns": 11108000000,
+        "compute_begin_ns": 11108000000,
+        "compute_end_ns": 11108000000,
+        "produced_ns": 11108000000,
+        "polled_ns": 11108000000,
+        "terminal": "delivered",
+        "ended_ns": 11108000000,
+        "near_deadline_ns": null,
+        "near_withdrawn_ns": null,
+        "parent_ns": 11108000000,
+        "within_route_deadline": true,
+        "within_near_deadline": false,
+        "elapsed_ns": {
+          "exposure_to_frameset": 32000000,
+          "frameset_to_offer": 0,
+          "exposure_to_offer": 32000000,
+          "offer_to_enqueue": 0,
+          "queue": 0,
+          "initialization": 0,
+          "calculation": 0,
+          "result_wait": 0,
+          "transport": 0,
+          "age_at_parent": 32000000,
+          "total": 32000000
+        }
+      }
+    ]
+  },
+  "near_clear_replay": true,
+  "old_audio_output": false,
+  "rgbd_only": {
+    "d00d_叠箱": {
+      "origin": "recorded_rgbd",
+      "frames": 75,
+      "status": {
+        "unknown": 2,
+        "blocked": 73
+      },
+      "opens": [
+        3159
+      ],
+      "refresh_count": 70,
+      "withdrawals": 1,
+      "stereo_attached": false
+    },
+    "d00d_变化": {
+      "origin": "recorded_rgbd",
+      "frames": 151,
+      "status": {
+        "unknown": 111,
+        "blocked": 40
+      },
+      "opens": [
+        3524,
+        3561
+      ],
+      "refresh_count": 34,
+      "withdrawals": 2,
+      "stereo_attached": false
+    },
+    "d00d_空地": {
+      "origin": "recorded_rgbd",
+      "frames": 75,
+      "status": {
+        "unknown": 75
+      },
+      "opens": [],
+      "refresh_count": 0,
+      "withdrawals": 0,
+      "stereo_attached": false
+    },
+    "62d5": {
+      "origin": "recorded_rgbd",
+      "frames": 26,
+      "status": {
+        "unknown": 10,
+        "blocked": 16
+      },
+      "opens": [
+        3441,
+        3451
+      ],
+      "refresh_count": 10,
+      "withdrawals": 2,
+      "stereo_attached": false
+    }
+  },
+  "queue": {
+    "synthetic": true,
+    "submitted": 4,
+    "pending_drops": 2,
+    "measured_before_release": 25,
+    "near_fresh": 23,
+    "processed_ir_frames": [
+      101,
+      125
+    ],
+    "published_seq": [
+      25
+    ],
+    "expired_not_delivered": true,
+    "stop_pending_discarded": true,
+    "late_callback_after_stop": false
+  },
+  "processes": {
+    "normal": {
+      "simulated": true,
+      "reason": "limit",
+      "forced": false,
+      "exited": true,
+      "diagnostic_complete": false,
+      "errors": [],
+      "observations": 15,
+      "available": 2
+    },
+    "cancel": {
+      "simulated": true,
+      "reason": "aborted",
+      "forced": false,
+      "exited": true,
+      "diagnostic_complete": false,
+      "errors": [],
+      "observations": 7,
+      "available": 1
+    },
+    "missing": {
+      "simulated": true,
+      "reason": "limit",
+      "forced": false,
+      "exited": true,
+      "diagnostic_complete": false,
+      "errors": [],
+      "observations": 15,
+      "available": 0
+    },
+    "hung": {
+      "simulated": true,
+      "reason": "limit",
+      "forced": true,
+      "exited": true,
+      "diagnostic_complete": false,
+      "errors": [
+        "cleanup_unverified"
+      ],
+      "observations": 0,
+      "available": 0
+    }
+  },
+  "references": {
+    "stereo_only": {
+      "counts": {
+        "valid_pairs": 24,
+        "submitted": 3,
+        "sample_skips": 21,
+        "processed": 3
+      },
+      "feature_counts": [
+        451,
+        467,
+        414
+      ],
+      "statuses": [
+        "seen",
+        "seen",
+        "confirmed",
+        "withdraw"
+      ]
+    },
+    "sparse_stereo": {
+      "counts": {
+        "valid_pairs": 3,
+        "submitted": 3,
+        "processed": 3,
+        "expired_history_reset": 1
+      },
+      "feature_counts": [
+        451,
+        467,
+        406
+      ],
+      "statuses": [
+        "seen",
+        "seen",
+        "withdraw",
+        "seen",
+        "withdraw"
+      ]
+    }
+  },
+  "paired": {
+    "split": {
+      "groups": 16,
+      "received_four": 16,
+      "matched_four": 6,
+      "paired_observations": 6,
+      "longest_continuous": 6,
+      "paired_fraction": 0.375,
+      "last_paired": false,
+      "reasons": {
+        "pair_skew": 10
+      },
+      "route_selected": true,
+      "route_verification": "tested",
+      "joint_ratio": 0.0,
+      "same_group_delivered": 1,
+      "visual_results": 1,
+      "visual_only": 1,
+      "four_without_joint": 16,
+      "joint_computed": 0,
+      "joint_usable": 0,
+      "joint_confirmed": 0
+    },
+    "only_first": {
+      "groups": 15,
+      "received_four": 15,
+      "matched_four": 1,
+      "paired_observations": 1,
+      "longest_continuous": 1,
+      "paired_fraction": 0.06666666666666667,
+      "last_paired": false,
+      "reasons": {
+        "offset_no_sensor_timestamp": 14
+      },
+      "route_selected": false,
+      "route_verification": "not_tested",
+      "joint_ratio": null,
+      "same_group_delivered": null,
+      "visual_results": null,
+      "visual_only": null,
+      "four_without_joint": null,
+      "joint_computed": null,
+      "joint_usable": null,
+      "joint_confirmed": null
+    },
+    "common": {
+      "groups": 15,
+      "received_four": 15,
+      "matched_four": 15,
+      "paired_observations": 15,
+      "longest_continuous": 15,
+      "paired_fraction": 1.0,
+      "last_paired": true,
+      "reasons": {},
+      "route_selected": true,
+      "route_verification": "tested",
+      "joint_ratio": 0.5,
+      "same_group_delivered": 2,
+      "visual_results": 2,
+      "visual_only": 0,
+      "four_without_joint": 13,
+      "joint_computed": 2,
+      "joint_usable": 1,
+      "joint_confirmed": 0
+    }
+  },
+  "tested_hardware": false
+}

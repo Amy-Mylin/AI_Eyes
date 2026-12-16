@@ -1,0 +1,21 @@
+{
+  "local_start": "2026-12-15T22:57:34.742+08:00",
+  "local_end": "2026-12-15T22:58:38.623+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "code": 0,
+    "elapsed_s": 62.673969979,
+    "source_sha256": "cda6efbff4cb87f6260a9eeaa7377b9ab81ad43062438699b348129e98deac9d",
+    "launch": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_parallel.py",
+      "run"
+    ],
+    "stdout": "{\"scope\": \"B2_Orin_concurrent_archived_only\", \"hardware_started\": false, \"first_original_host_ns\": 1438549191111, \"origin_ns\": 3047521969857, \"workers\": {\"vio\": {\"pid\": 13398, \"rc\": 0, \"remaining\": []}, \"route\": {\"pid\": 13399, \"rc\": 0, \"remaining\": []}}, \"ready\": {\"vio\": {\"pid\": 13398, \"ready_ns\": 3045108761105, \"clock_bracket_ns\": 2016}, \"route\": {\"pid\": 13399, \"ready_ns\": 3045711670364, \"clock_bracket_ns\": 1888}}, \"finished_ns\": 3106349317176, \"route\": {\"raw_pairs_fed\": 858, \"sample_submitted\": 108, \"sample_skipped\": 750, \"queue_dropped\": 0, \"processed_results\": 108, \"status_counts\": {\"unlocated\": 59, \"wrong_segment\": 3, \"seen\": 9, \"confirmed\": 29, \"approaching\": 7, \"ambiguous\": 1}, \"latency_ms\": {\"median\": 332.927, \"p95\": 694.766, \"max\": 826.877}, \"timeout_revoke\": false, \"input_sha256\": {\"package\": \"f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9\", \"catalog\": \"e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7\", \"request\": \"8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca\", \"capture_index\": \"d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c\", \"capture_manifest\": \"66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f\", \"runner\": \"94f0c8e15ec0a3a97fd36a155f2c77704aa02d33e7f83471a494c4cf12df7f1c\", \"memory_module\": \"6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3\"}, \"route_id\": \"recorded_6dc91a23f2f8384d\", \"route_revision\": \"32b5153e873841b4f750e89b891af418a51f91ba86534c5d89f58da16e5c8c4a\"}, \"vio_supply_count\": 1716, \"route_supply_count\": 858, \"exit_validation\": {\"vio\": {\"pid\": 13398, \"rc\": 0, \"remaining\": []}, \"route\": {\"pid\": 13399, \"rc\": 0, \"remaining\": []}}, \"temp_removed\": true}\n",
+    "stderr": "",
+    "output": "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2_parallel"
+  },
+  "stderr": ""
+}

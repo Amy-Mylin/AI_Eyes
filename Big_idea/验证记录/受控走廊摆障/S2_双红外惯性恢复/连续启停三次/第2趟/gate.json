@@ -1,0 +1,15 @@
+{
+  "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+  "port": "2-1",
+  "bus": 2,
+  "address": 3,
+  "port_inode": 63303,
+  "node": "/dev/bus/usb/002/003",
+  "node_inode": 1111,
+  "rdev": 48514,
+  "uid": 0,
+  "gid": 0,
+  "mode": 436,
+  "library": "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1",
+  "parent": 10505
+}

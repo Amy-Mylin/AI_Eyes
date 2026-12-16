@@ -1,0 +1,47 @@
+{
+  "page": 200,
+  "samples": [
+    {
+      "sequence": 1,
+      "checked_unix_s": 1797380130.1600964,
+      "observed": "2026-12-16T08:15:46.0254421+08:00",
+      "phase": "checking",
+      "ready": false,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    },
+    {
+      "sequence": 2,
+      "checked_unix_s": 1797380152.8826005,
+      "observed": "2026-12-16T08:15:54.0991434+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    },
+    {
+      "sequence": 3,
+      "checked_unix_s": 1797380175.2365205,
+      "observed": "2026-12-16T08:16:16.1850901+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    }
+  ],
+  "two_ready": true,
+  "ticket": false,
+  "process": 74956
+}

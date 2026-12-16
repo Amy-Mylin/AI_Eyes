@@ -1,0 +1,56 @@
+{
+  "evidence_kind": "synthetic_fixture",
+  "stages": [
+    {
+      "stage": "success",
+      "exit_code": 0,
+      "transition_result": "initial_success",
+      "run_id": "89643f55-c8b4-45f3-9ef3-9be25cc3808b",
+      "software_status": "passed",
+      "design_status": "awaiting_physical_validation",
+      "tool_version": "1.1.0",
+      "check_design_sha256": "2fe5b6ecd839f03734ca5abd1e4cc3620d2771c3d44b8a13caba2a45e3b968ca",
+      "generated_at_utc": "2026-11-09T16:29:40.628007+00:00",
+      "evidence_kind": "synthetic_fixture",
+      "mass_present": true,
+      "mass_note": "小计不代表整副总重；有来源的完整清单与全部头部质量才能给总重条件估计，三维重心还需全部部件中心。",
+      "manufacturing_release": false,
+      "balance_verified": false,
+      "wearing_verified": false
+    },
+    {
+      "stage": "malformed_record",
+      "exit_code": 1,
+      "transition_result": "prior_success_revoked",
+      "run_id": "8482534d-eca5-4e2e-99c6-86d55433b9e0",
+      "software_status": "failed",
+      "design_status": "invalid_input",
+      "tool_version": "1.1.0",
+      "check_design_sha256": "2fe5b6ecd839f03734ca5abd1e4cc3620d2771c3d44b8a13caba2a45e3b968ca",
+      "generated_at_utc": "2026-11-09T16:29:40.698571+00:00",
+      "evidence_kind": "synthetic_fixture",
+      "mass_present": false,
+      "mass_note": null,
+      "manufacturing_release": false,
+      "balance_verified": false,
+      "wearing_verified": false
+    },
+    {
+      "stage": "recovered",
+      "exit_code": 0,
+      "transition_result": "success_restored",
+      "run_id": "107551c3-806a-44a6-a8f2-aed8b120793e",
+      "software_status": "passed",
+      "design_status": "awaiting_physical_validation",
+      "tool_version": "1.1.0",
+      "check_design_sha256": "2fe5b6ecd839f03734ca5abd1e4cc3620d2771c3d44b8a13caba2a45e3b968ca",
+      "generated_at_utc": "2026-11-09T16:29:40.768726+00:00",
+      "evidence_kind": "synthetic_fixture",
+      "mass_present": true,
+      "mass_note": "小计不代表整副总重；有来源的完整清单与全部头部质量才能给总重条件估计，三维重心还需全部部件中心。",
+      "manufacturing_release": false,
+      "balance_verified": false,
+      "wearing_verified": false
+    }
+  ]
+}

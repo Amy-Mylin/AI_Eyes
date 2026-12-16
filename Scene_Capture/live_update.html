@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>三态现场更新 v1</title>
+<style>body{margin:0;background:#111;color:white;font:18px system-ui}#info{position:fixed;top:8px;left:10px;background:#10231deb;padding:10px;max-width:800px;white-space:pre-line;z-index:2}#reset{position:fixed;bottom:20px;left:360px;font:20px system-ui;padding:12px;z-index:3}#begin{position:fixed;bottom:20px;left:20px;font:22px system-ui;padding:12px;z-index:3}#rgb{position:fixed;right:10px;top:10px;width:400px;z-index:2}canvas{display:block;width:100vw;height:100vh}</style>
+<div id="info">等待同源三态帧</div><button id="begin">准备好了，开始移动步骤</button><button id="reset" hidden>相机已放稳，清空旧图重新准备</button><img id="rgb">
+<script type="importmap">{"imports":{"three":"./gpu_view/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three';
+import {sameFrame} from './live_frame_binding.mjs';
+const renderer=new T.WebGLRenderer({powerPreference:'high-performance',preserveDrawingBuffer:true});renderer.setSize(1280,720);document.body.append(renderer.domElement);
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(44,1280/720,.05,10);camera.up.set(0,-1,0);camera.lookAt(0,0,1);
+const info=document.querySelector('#info'),rgb=document.querySelector('#rgb'),begin=document.querySelector('#begin'),reset=document.querySelector('#reset');
+begin.onclick=async()=>{const response=await fetch('/begin',{method:'POST'});if(response.ok)begin.disabled=true;else info.textContent='等待PREVIEW后再点击';};
+reset.onclick=async()=>{await fetch('/reset',{method:'POST'});};
+let objects=[],lastVersion=-1,rgbUrl=null;window.liveFrames=0;window.lastStatus=null;
+function clear(){for(const obj of objects){scene.remove(obj);obj.geometry.dispose();obj.material.dispose()}objects=[];renderer.render(scene,camera);if(rgbUrl)URL.revokeObjectURL(rgbUrl);rgbUrl=null;rgb.removeAttribute('src');window.currentVisualPoints=0}
+function addLayer(data,size){if(!data.length)return;const buffer=new T.InterleavedBuffer(data,6),geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.InterleavedBufferAttribute(buffer,3,0));geometry.setAttribute('color',new T.InterleavedBufferAttribute(buffer,3,3));const obj=new T.Points(geometry,new T.PointsMaterial({size,vertexColors:true,sizeAttenuation:false}));scene.add(obj);objects.push(obj)}
+async function poll(){try{
+ const statusResponse=await fetch('/status.json',{cache:'no-store'});if(!statusResponse.ok)throw Error('状态暂不可用');const s=await statusResponse.json();
+ if(s.status==='STOPPED'){clear();lastVersion=s.version;}
+ else if(s.version!==lastVersion){
+  const names=['current','historical_unknown','confirmed_interval'];
+  const responses=await Promise.all([...names.map(n=>fetch('/live.bin?layer='+n,{cache:'no-store'})),fetch('/rgb.jpg',{cache:'no-store'})]);
+  if(!sameFrame(s,responses)){
+   throw Error('状态、几何或彩色版本不一致；等待下一轮');
+  }
+  const arrays=await Promise.all(responses.slice(0,3).map(async r=>new Float32Array(await r.arrayBuffer())));
+  const rgbBlob=await responses[3].blob();clear();
+  if(s.status!=='STOPPED'){
+   arrays.forEach((data,i)=>addLayer(data,i===2?4:3));renderer.render(scene,camera);
+   if(rgbBlob.size){rgbUrl=URL.createObjectURL(rgbBlob);rgb.src=rgbUrl}
+   window.currentVisualPoints=s.current_points||0;
+  }
+  lastVersion=s.version;window.liveFrames++;
+  fetch('/shown',{method:'POST',body:JSON.stringify({version:s.version,source_frame:s.frame_id,shown_epoch:Date.now()/1000})});
+ }
+ begin.disabled=s.status!=='PREVIEW'||s.source==='replay';reset.hidden=s.status!=='FROZEN'||s.source==='replay';
+ const phase=s.phase_elapsed_s;
+ const action=s.source==='replay'?'原始文件历史回放；不提示现场动作':phase===null?'准备阶段可调整相机；放稳后点击开始':phase<18?'保持相机固定，将测试物体缓慢移到旁边':phase<33?'物体停稳，保持不动':phase<48?'将物体移回原处':'保持相机和物体静止';
+ const statusText=s.status==='FROZEN'?'位姿或输入失效：当前表面与清空已冻结，可重置参考':s.status==='STOPPED'?'采集结束；当前表面与清空已失效':s.status==='PREVIEW'?'准备阶段仅显示本帧':s.status==='LIVE'?'固定参考持续更新':'等待可靠参考';
+ info.textContent=`${s.status} · epoch ${s.epoch} · 源帧 ${s.frame_id??'无'} · 版本 ${s.version}\n${statusText}；${action}\n绿 当前 ${s.current_points||0}　橙 历史未知 ${s.historical_unknown_points||0}　红 当前清空 ${s.confirmed_interval_points||0}\n源开始后 ${s.source_elapsed_s?.toFixed(1)??'未知'} 秒；原时间戳 ${s.original_depth_timestamp_ms??'无'} ms（${s.original_timestamp_domain?.depth||'unknown'}）；输出时间不是新观测`;
+ window.lastStatus=s;
+ }catch(e){clear();window.lastStatus=null;info.textContent='服务未连接或同帧版本未对齐；已撤销旧有效画面：'+e.message;}setTimeout(poll,100)}poll();
+function draw(){renderer.render(scene,camera);requestAnimationFrame(draw)}draw();
+window.startRecording=async()=>{const canvas=document.createElement('canvas');canvas.width=1280;canvas.height=720;const ctx=canvas.getContext('2d');let active=true;function composite(){if(!active)return;ctx.drawImage(renderer.domElement,0,0);if(rgb.complete&&rgb.naturalWidth)ctx.drawImage(rgb,960,0,320,240);ctx.fillStyle='#10231de8';ctx.fillRect(0,0,950,120);ctx.fillStyle='white';ctx.font='17px sans-serif';info.textContent.split('\n').forEach((l,i)=>ctx.fillText(l,10,23+i*24));requestAnimationFrame(composite)}composite();const rec=new MediaRecorder(canvas.captureStream(20),{mimeType:'video/webm;codecs=vp9',videoBitsPerSecond:3500000});const chunks=[];rec.ondataavailable=e=>chunks.push(e.data);const stopped=new Promise(r=>rec.onstop=r);rec.start();await new Promise(r=>{const started=performance.now();const timer=setInterval(()=>{if(window.lastStatus?.status==='STOPPED'||performance.now()-started>220000){clearInterval(timer);r()}},250)});rec.stop();await stopped;active=false;return await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result.split(',')[1]);f.readAsDataURL(new Blob(chunks,{type:'video/webm'}))})};
+</script></html>

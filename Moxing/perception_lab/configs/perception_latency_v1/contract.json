@@ -1,0 +1,514 @@
+{
+  "purpose": "one_bounded_e10_latency_optimization",
+  "date": "2026-11-03",
+  "profile": "e10-dev",
+  "model_sha256": "202c739f050442052dee588ee700e433df4203f09e77cc7439c55672686d4cdc",
+  "label_schema_version": "pilot-v0.2",
+  "FP32": true,
+  "long_side": 960,
+  "rgb": "RGB/255",
+  "full_view": true,
+  "crop": false,
+  "samples": [
+    "X01",
+    "X04",
+    "X14",
+    "X17",
+    "C03",
+    "C05",
+    "C14",
+    "C17"
+  ],
+  "image_bindings": [
+    {
+      "id": "X01",
+      "split": "val",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\image.png",
+          "sha256": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\mask.png",
+          "sha256": "ac36c20ecb985a8c08cdb02f012423df25e801cfbdb056e4a46685fa56fdf425"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\annotation.json",
+          "sha256": "61131069e35a3c8de56b380fc344af13ada622e676ec250d5ce86cf8ccc59283"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\schema.json",
+          "sha256": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X01\\human_approval.json",
+          "sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255"
+        }
+      },
+      "group": "seen_dev_holdout"
+    },
+    {
+      "id": "X04",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\image.png",
+          "sha256": "8e0fd839ce160ba7f8c73f6d66bc6c308bfd9ce87a4d42d193318eb3e41d82f7"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\mask.png",
+          "sha256": "4eeb72041069a13cd00a5d3de64a4bdfdc364d0527343c611c614576a9adaa15"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\annotation.json",
+          "sha256": "cdcb42440698753be91071b5a6befa736e3c40dc2712d0654cef73e235108622"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\schema.json",
+          "sha256": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X04\\human_approval.json",
+          "sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775"
+        }
+      },
+      "group": "public_train"
+    },
+    {
+      "id": "X14",
+      "split": "val",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\image.png",
+          "sha256": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\mask.png",
+          "sha256": "a69b786a12a56c78b38ec1d2456dbedb0fcc89e18a7a2f57f445bd9eeee111a0"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\annotation.json",
+          "sha256": "20df120670179e0adf0cd9a00d24c94b2467ad22605bcd1073843b814b1cf1fa"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\schema.json",
+          "sha256": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X14\\human_approval.json",
+          "sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775"
+        }
+      },
+      "group": "seen_dev_holdout"
+    },
+    {
+      "id": "X17",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\image.png",
+          "sha256": "9e51b88b605d1199f2ffcd9a8bfe9c8489fbc90333f3cc8d5951bc4487d6e2ee"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\mask.png",
+          "sha256": "6de562166648c37bde8a551d2228876a8f734b2e3bb14bacf69e9afeeb15aab8"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\annotation.json",
+          "sha256": "58dc5311125cd3bb549b5e0ccced2229120453961eb90c938d6675170ffb4c85"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\schema.json",
+          "sha256": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\X17\\human_approval.json",
+          "sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255"
+        }
+      },
+      "group": "public_train"
+    },
+    {
+      "id": "C03",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\image.png",
+          "sha256": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\mask.png",
+          "sha256": "349f8082a487614222fbacd7d91a6a504531ef1eae5dfaac99b1d9ee0bd7d68c"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\annotation.json",
+          "sha256": "aaad507b7400b5571d4be364090cefc6170be8950d38d691ec81173981b2b8a2"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\schema.json",
+          "sha256": "dbd57eefc2ab0a073143a24f52d7e5d93cadf27aee5933742da1cb9d7c8d13d6"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C03\\human_approval.json",
+          "sha256": "dccab245683565e975536de4ec20fc2becaac547a9500095eb1e7f7b69251b88"
+        }
+      },
+      "group": "campus_train"
+    },
+    {
+      "id": "C05",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\image.png",
+          "sha256": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\mask.png",
+          "sha256": "5037a5533a911dd8233155139cd6797779778b46a4a50eb402b245929e1c76cd"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\annotation.json",
+          "sha256": "3b1c483a7646265ecad573672fb44704c262e0974592ac76f0c73bc0d0d1e2e4"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\schema.json",
+          "sha256": "9eb09b9b8a4633f3cb5f944912c5e2d55d0f50ea91994072ea99b29b48bf7d45"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C05\\human_approval.json",
+          "sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd"
+        }
+      },
+      "group": "campus_train"
+    },
+    {
+      "id": "C14",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\image.png",
+          "sha256": "da48a24d612cf6ac4fa11ccd7e3e9c092983d7b3976a69e63ec502547670f814"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\mask.png",
+          "sha256": "c7216590e582ff30ded011ad778ec19012d05f133d50742656c357d55de2a09b"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\annotation.json",
+          "sha256": "27f2abcc832e51eebc697d31543b9354a18428fb26be4fbc6071ce6425bf8534"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\schema.json",
+          "sha256": "19304d79d03dee6788a8d69528f68f1cb4f4bcc2b4eed8686290e671a78ae354"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C14\\human_approval.json",
+          "sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd"
+        }
+      },
+      "group": "campus_train"
+    },
+    {
+      "id": "C17",
+      "split": "train",
+      "files": {
+        "image": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\image.png",
+          "sha256": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210"
+        },
+        "mask": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\mask.png",
+          "sha256": "856ba9603efde19a45317467330759169035b623e5faf0dfff5c28e2ace27c44"
+        },
+        "annotation": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\annotation.json",
+          "sha256": "9dfa095b2721d29772f1863479536aa7e31b7030fd85009980688c5ef4d9eb52"
+        },
+        "schema": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\schema.json",
+          "sha256": "aab13b5b58c9c36ac84709468a3ebc32cf592cf3a77eb36a443e9392501bec60"
+        },
+        "provenance": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\provenance.json",
+          "sha256": "d8dbc8b811839dd3cb2be17554822afbd7488aa5f5b568d2e6356e570dc48259"
+        },
+        "approval": {
+          "path": "results\\development_pilot_v1\\frozen_inputs\\C17\\human_approval.json",
+          "sha256": "3d8d6a4dc38b1281c1b783acc70da9067f3e812b6efceb6c8891be223f4f19cd"
+        }
+      },
+      "group": "campus_train"
+    }
+  ],
+  "video_sources": [
+    {
+      "id": "V002",
+      "source_family_id": "C01_V002",
+      "path": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_170324.mp4",
+      "sha256": "34effdbcbd74043692beae744be5649943f6a4c6a729e38e7a35577d4844b1b0",
+      "requested_interval_s": [
+        35,
+        43
+      ],
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "90000/2999",
+            "avg_frame_rate": "10520000/354813",
+            "time_base": "1/90000",
+            "start_time": "0.000000",
+            "duration": "70.962600",
+            "nb_frames": "2104",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "index": 1,
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_time": "0.007208",
+            "duration": "70.973396",
+            "nb_frames": "3325"
+          }
+        ],
+        "format": {
+          "duration": "70.980604"
+        }
+      },
+      "opencv_nominal_fps": 29.649420962591563,
+      "seek_returned": true,
+      "first_three_decoded": [
+        {
+          "source_pts_seconds": 34.989022222222225,
+          "source_pts_raw_seconds": 34.989022222222225,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 1038,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "source_pts_seconds": 35.02234444444445,
+          "source_pts_raw_seconds": 35.02234444444445,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 1039,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "source_pts_seconds": 35.05566666666667,
+          "source_pts_raw_seconds": 35.05566666666667,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 1040,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "usage": "file_replay_only_no_new_annotation_or_training_permission"
+    },
+    {
+      "id": "V009",
+      "source_family_id": "PHONE_V009",
+      "path": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_175019.mp4",
+      "sha256": "c256450ed92e7fd15c8f7d28dc81508bc8cd1bb7c421a30fa6967f347aa46c3d",
+      "requested_interval_s": [
+        0,
+        8
+      ],
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "14340000/487879",
+            "time_base": "1/90000",
+            "start_time": "0.000000",
+            "duration": "16.262633",
+            "nb_frames": "478",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "index": 1,
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_time": "0.015396",
+            "duration": "16.192000",
+            "nb_frames": "759"
+          }
+        ],
+        "format": {
+          "duration": "16.262633"
+        }
+      },
+      "opencv_nominal_fps": 29.39253380448841,
+      "seek_returned": true,
+      "first_three_decoded": [
+        {
+          "source_pts_seconds": 0.0,
+          "source_pts_raw_seconds": 0.0,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 0,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "source_pts_seconds": 0.033322222222222225,
+          "source_pts_raw_seconds": 0.033322222222222225,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 1,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "source_pts_seconds": 0.06664444444444445,
+          "source_pts_raw_seconds": 0.06664444444444445,
+          "source_pts_valid": true,
+          "source_pts_source": "OpenCV_FFMPEG_CAP_PROP_POS_MSEC_after_read",
+          "source_time_domain": "media_presentation",
+          "is_exposure_time": false,
+          "decoder_frame_index_reported": 2,
+          "decoded_hw": [
+            1920,
+            1080
+          ]
+        }
+      ],
+      "usage": "file_replay_only_no_new_annotation_or_training_permission"
+    }
+  ],
+  "old_baseline": [
+    {
+      "id": "V002",
+      "summary_path": "results\\perception_candidate_v1\\video_V002\\summary.json",
+      "summary_sha256": "07010d4ee58fa7a6992ed5d411e056c68b263b2721fb63095c747f0bc89c3415",
+      "frames_path": "results\\perception_candidate_v1\\video_V002\\frames.jsonl",
+      "frames_sha256": "7d39cfd794fbe669d5e5c0beff7022a7cff073e9a532688b1666da776e28c34b"
+    },
+    {
+      "id": "V009",
+      "summary_path": "results\\perception_candidate_v1\\video_V009\\summary.json",
+      "summary_sha256": "a51369d3bb4659bd2209b7a46e8f8103c278899e42c96ea6d32c87cc0540a195",
+      "frames_path": "results\\perception_candidate_v1\\video_V009\\frames.jsonl",
+      "frames_sha256": "5cc032ebb14dd47073e5b7e3900b584a7c68b94afc2066deb32b4ee5d434e4bf"
+    }
+  ],
+  "A": {
+    "diagnostics": "sampled",
+    "first_success_saved": true,
+    "interval_ns": 1000000000,
+    "time_domain": "run_host_completed_monotonic_ns",
+    "memory_mask_every_frame": true,
+    "unsampled_diagnostic_fields": null,
+    "full_option_retained": true
+  },
+  "B": {
+    "only_candidate": "CUDA_FP32_two_bilinear_align_corners_false_crop_then_argmax",
+    "forward_per_image": 1,
+    "shared_raw_between_backends": true,
+    "restore_timings_per_backend_per_image": 1,
+    "timing_includes_required_transfers": true,
+    "extra_full_logit_check_copy_excluded_from_restore_timing": true,
+    "numeric_rtol": 0.001,
+    "numeric_atol": 0.0001,
+    "per_image_full_and_valid_mask_changed_fraction_max": 0.001,
+    "class_and_object_ROI_reference_nonzero_to_zero_max": "max(1,floor(.001*N))",
+    "ROI_correct_pixel_reduction": "net count decrease; gross losses also reported",
+    "ROI_correct_reduction_and_as_ground_increase_max": "max(1,floor(.001*N))",
+    "ground_ROI_only_correct_reduction": true,
+    "ground_precision_recall_drop_max_abs": 0.001,
+    "median_restore_speedup_min": 0.2,
+    "all_gates_required": true,
+    "thresholds_are_engineering_heuristic_not_quality_or_safety": true,
+    "on_any_fail": "A plus original OpenCV only; do not tune or retry"
+  },
+  "final_video_runs": {
+    "V002": [
+      35,
+      43
+    ],
+    "V009": [
+      0,
+      8
+    ],
+    "runs_each": 1,
+    "mode": "realtime",
+    "record": true,
+    "warmup_frames": 1,
+    "queue_length": 1,
+    "expiry_ms": 300,
+    "old_baseline_warmup_frames": 0,
+    "warmup_difference_reported_separately": true
+  },
+  "no_training_export_camera_board_or_service": true
+}

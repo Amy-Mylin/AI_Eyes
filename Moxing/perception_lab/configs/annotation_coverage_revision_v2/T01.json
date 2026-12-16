@@ -1,0 +1,155 @@
+{
+  "image": "results/allowed_material_visual_audit_v1/classroom_10_5.png",
+  "objects": [
+    {
+      "id": "near_bottom",
+      "class_id": 10,
+      "bbox": [
+        565,
+        530,
+        923,
+        719
+      ]
+    },
+    {
+      "id": "near_left_a",
+      "class_id": 10,
+      "bbox": [
+        0,
+        412,
+        157,
+        567
+      ]
+    },
+    {
+      "id": "near_left_b",
+      "class_id": 10,
+      "bbox": [
+        111,
+        414,
+        306,
+        553
+      ]
+    },
+    {
+      "id": "back_left",
+      "class_id": 10,
+      "bbox": [
+        142,
+        286,
+        266,
+        398
+      ]
+    },
+    {
+      "id": "back_mid",
+      "class_id": 10,
+      "bbox": [
+        326,
+        279,
+        454,
+        426
+      ]
+    },
+    {
+      "id": "middle_dark_a",
+      "class_id": 10,
+      "bbox": [
+        530,
+        323,
+        670,
+        499
+      ]
+    },
+    {
+      "id": "middle_dark_b",
+      "class_id": 10,
+      "bbox": [
+        575,
+        372,
+        702,
+        511
+      ]
+    },
+    {
+      "id": "right_a",
+      "class_id": 10,
+      "bbox": [
+        891,
+        367,
+        1025,
+        541
+      ]
+    },
+    {
+      "id": "right_b",
+      "class_id": 10,
+      "bbox": [
+        947,
+        390,
+        1113,
+        584
+      ]
+    },
+    {
+      "id": "right_back",
+      "class_id": 10,
+      "bbox": [
+        1037,
+        365,
+        1175,
+        575
+      ]
+    },
+    {
+      "id": "front_table",
+      "class_id": 5,
+      "bbox": [
+        0,
+        537,
+        600,
+        719
+      ]
+    },
+    {
+      "id": "left_table",
+      "class_id": 5,
+      "bbox": [
+        0,
+        379,
+        325,
+        426
+      ]
+    },
+    {
+      "id": "center_table",
+      "class_id": 5,
+      "bbox": [
+        619,
+        349,
+        970,
+        513
+      ]
+    },
+    {
+      "id": "right_table",
+      "class_id": 5,
+      "bbox": [
+        1064,
+        446,
+        1279,
+        719
+      ]
+    },
+    {
+      "id": "rear_table",
+      "class_id": 5,
+      "bbox": [
+        422,
+        309,
+        591,
+        408
+      ]
+    }
+  ]
+}

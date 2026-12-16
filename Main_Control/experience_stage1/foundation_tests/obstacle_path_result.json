@@ -1,0 +1,24 @@
+{
+  "run": "/home/mylin/Desktop/Eyes/experience_stage1/results/stage1_20261117_162931_2dd9",
+  "phase": "ended",
+  "statements": [
+    {
+      "text": "你好，欢迎使用智能眼镜。",
+      "completed": true
+    },
+    {
+      "text": "当前看不清前方。",
+      "completed": false
+    },
+    {
+      "text": "前方有障碍物。",
+      "completed": true
+    },
+    {
+      "text": "前方有障碍物。",
+      "completed": true
+    }
+  ],
+  "mode": "real_saved_RGBD_real_models_timed_null_sink_no_user_questions",
+  "physical_audio": false
+}

@@ -1,0 +1,137 @@
+{
+  "guard": [],
+  "checks": {
+    "options_before": {
+      "begin_ns": 8480956834890,
+      "returned": true,
+      "value": {
+        "active": 0,
+        "emitter": 1.0,
+        "global_time": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "serial": "045322072127"
+      },
+      "end_ns": 8482998962352
+    },
+    "idle_before_readback": {
+      "begin_ns": 8487055879903,
+      "returned": true,
+      "value": true,
+      "end_ns": 8487352624095
+    },
+    "options_after": {
+      "begin_ns": 8487353499455,
+      "returned": true,
+      "value": {
+        "active": 0,
+        "emitter": 1.0,
+        "global_time": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "serial": "045322072127"
+      },
+      "end_ns": 8489394742530
+    },
+    "restore_acl": {
+      "begin_ns": 8489394747427,
+      "returned": true,
+      "value": 0,
+      "end_ns": 8489509009897
+    },
+    "acl_readback": {
+      "begin_ns": 8489509015082,
+      "returned": true,
+      "value": "user::rw-\ngroup::rw-\nother::r--\n\n",
+      "end_ns": 8489510259199
+    },
+    "same_node": {
+      "begin_ns": 8489510276098,
+      "returned": true,
+      "value": true,
+      "end_ns": 8489511139904
+    },
+    "service_inactive": {
+      "begin_ns": 8489511142144,
+      "returned": true,
+      "value": true,
+      "end_ns": 8489520229100
+    },
+    "released": {
+      "begin_ns": 8489520233132,
+      "returned": true,
+      "value": true,
+      "end_ns": 8489697651108
+    },
+    "health_after": {
+      "begin_ns": 8489697655716,
+      "returned": true,
+      "value": {
+        "available": 60280303616,
+        "ext4": 0,
+        "aer": [
+          0,
+          0,
+          0
+        ],
+        "critical_warning": 0
+      },
+      "end_ns": 8489813376328
+    }
+  },
+  "errors": [],
+  "build": "43fe2772adb16b66826b03cf55ffaed0e6bfc96c7755914cb3f65b1c2018ba39",
+  "permission": false,
+  "node": {
+    "bus": 2,
+    "address": 2,
+    "inode": 174,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d"
+  },
+  "health_before": {
+    "available": 60280410112,
+    "ext4": 0,
+    "aer": [
+      0,
+      0,
+      0
+    ],
+    "critical_warning": 0
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+  "exit_ns": 8487055859612,
+  "returncode": 0,
+  "acl_restored": true,
+  "restored": true,
+  "stopped_sha256": "3ddcc12c397452537315d54901853e257cae64aa88717ac1286d5c501d9e050d",
+  "closed_sha256": "88fa4e5698804a7277a055a83dd9d516f8e4fac8c9a2ecca63ed263dbe236daa",
+  "metadata_sha256": "95c3ce9fe19d769a259b1eae2b94bdfbb540b9aac266e9bd308291c86d6bcf0b",
+  "assessment": {
+    "times": {
+      "request_s": 2.201409011,
+      "stop_s": 2.215534159,
+      "close_s": 3.446834096,
+      "exit_s": 3.736667165,
+      "exit_after_close_s": 0.289833069
+    },
+    "verdict": {
+      "code": "no_data",
+      "next_step": "按返回状态区分空包、超时、暂停、设备离线和其他错误。"
+    },
+    "counts": {
+      "gyro": 0,
+      "accel": 0,
+      "cam0": 31,
+      "cam1": 31
+    },
+    "stop_within_limit": true,
+    "close_within_limit": true,
+    "powerdown_confirmed": true,
+    "diagnostic_only": true,
+    "permission": false
+  }
+}

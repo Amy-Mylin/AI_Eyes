@@ -1,0 +1,129 @@
+{
+  "streams": {
+    "gyro": {
+      "raw": 12053,
+      "first_ms": 3.169437,
+      "last_ms": 60200.938811,
+      "all_longest_continuous_s": 60.128302667,
+      "common_count": 12021,
+      "common_source_hz": 200.3369536053104,
+      "max_host_gap_ms": 6.002076,
+      "max_sensor_gap_ms": 5.0390625,
+      "max_frame_gap": 0,
+      "regressions": 0,
+      "domains": [
+        "Global Time"
+      ],
+      "verified_60": true
+    },
+    "accel": {
+      "raw": 15241,
+      "first_ms": 3.536824,
+      "last_ms": 60202.189345,
+      "all_longest_continuous_s": 60.196303599,
+      "common_count": 15182,
+      "common_source_hz": 253.03450143086735,
+      "max_host_gap_ms": 4.990709,
+      "max_sensor_gap_ms": 3.990966796875,
+      "max_frame_gap": 0,
+      "regressions": 0,
+      "domains": [
+        "Global Time"
+      ],
+      "verified_60": true
+    },
+    "left": {
+      "raw": 901,
+      "first_ms": 188.715519,
+      "last_ms": 60200.31945,
+      "all_longest_continuous_s": 60.011603931,
+      "common_count": 899,
+      "common_source_hz": 14.996737038074137,
+      "max_host_gap_ms": 67.467618,
+      "max_sensor_gap_ms": 67.23095703125,
+      "max_frame_gap": 0,
+      "regressions": 0,
+      "domains": [
+        "Global Time"
+      ],
+      "verified_60": true
+    },
+    "right": {
+      "raw": 901,
+      "first_ms": 188.738915,
+      "last_ms": 60200.328571,
+      "all_longest_continuous_s": 60.011589656,
+      "common_count": 899,
+      "common_source_hz": 14.996737038074137,
+      "max_host_gap_ms": 67.47085,
+      "max_sensor_gap_ms": 67.23095703125,
+      "max_frame_gap": 0,
+      "regressions": 0,
+      "domains": [
+        "Global Time"
+      ],
+      "verified_60": true
+    }
+  },
+  "timing_ms": {
+    "emitter_off_confirmed": -68.263089,
+    "emitter_restore": 61632.018002,
+    "motion_close": 61534.756059,
+    "motion_open": -22.789387,
+    "motion_start": 2.282927,
+    "motion_stop": 60225.340231,
+    "video_close": 60673.860888,
+    "video_open": -0.367387,
+    "video_start": 2.454603,
+    "video_stop": 60204.231971,
+    "stop_request": 60204.22173,
+    "stop_return": 60225.344776,
+    "close_return": 61534.763484,
+    "native_exit": 61992.200568,
+    "wrapper_exit": 65043.148084
+  },
+  "startup_clock_jumps": {
+    "gyro": [
+      {
+        "frame_before": 6,
+        "frame_after": 7,
+        "source_gap_ms": 50415.302978515625,
+        "host_gap_ms": 66.965377,
+        "domain_before": "Global Time",
+        "domain_after": "Global Time",
+        "from_start_ms": 72.636144
+      }
+    ],
+    "accel": [
+      {
+        "frame_before": 6,
+        "frame_after": 7,
+        "source_gap_ms": 50343.72802734375,
+        "host_gap_ms": 0.523733,
+        "domain_before": "Global Time",
+        "domain_after": "Global Time",
+        "from_start_ms": 5.885746
+      }
+    ],
+    "left": [],
+    "right": []
+  },
+  "ready_ms": 191.538309,
+  "original_result": false,
+  "physical_exit": 1,
+  "raw_restored_flag": false,
+  "independent_restored": true,
+  "full_common_60": true,
+  "first_2p2s": {
+    "gyro": 432,
+    "accel": 565,
+    "left": 31,
+    "right": 31
+  },
+  "ir_pairs": 899,
+  "first_imu_ms": 3.169437,
+  "first_ir_ms": 188.715519,
+  "first_pair_ms": 188.738915,
+  "reason": "limit",
+  "metadata": "2626af6a9accd69d8a36326bf73777bcb1f2087ddb8bfc466795fc4be7cd5d1d"
+}

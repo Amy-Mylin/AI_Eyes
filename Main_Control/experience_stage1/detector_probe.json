@@ -1,0 +1,52 @@
+{
+  "mode": "historical_rgb_PC_GPU",
+  "weight_sha256": "ae805a9ac11c85214588b32da8248d68a516e1d071465e1e86a03cbfadb66ba7",
+  "association_verified": false,
+  "rows": [
+    {
+      "input": "boxes-3155",
+      "rgb_sha256": "f3bcfebb8b8f42bd00e28162652fc7482fca825838b56357752e28b69bc9a56b",
+      "processing_ms": 1005.6828000815585,
+      "objects": []
+    },
+    {
+      "input": "boxes-3157",
+      "rgb_sha256": "497201f7cd765ecf5a2618e54fff8961a75733f8520d4c6d6815d0659e1346b5",
+      "processing_ms": 27.136299991980195,
+      "objects": []
+    },
+    {
+      "input": "boxes-3200",
+      "rgb_sha256": "160b5247c385d694a8943355530af293b5806c973b02ca4c31eccae00be515de",
+      "processing_ms": 26.28230000846088,
+      "objects": []
+    },
+    {
+      "input": "wearable-chair-3439",
+      "rgb_sha256": "1eb42e3e037fba364db6ec642fcee88199a543f23337be338109312a87562007",
+      "processing_ms": 185.97250001039356,
+      "objects": [
+        {
+          "label": "chair",
+          "score": 0.6285918354988098,
+          "xyxy": [
+            206.7332763671875,
+            267.2984313964844,
+            490.9919128417969,
+            479.0654296875
+          ]
+        },
+        {
+          "label": "chair",
+          "score": 0.3098384439945221,
+          "xyxy": [
+            0.0,
+            275.71051025390625,
+            130.86569213867188,
+            479.6509704589844
+          ]
+        }
+      ]
+    }
+  ]
+}

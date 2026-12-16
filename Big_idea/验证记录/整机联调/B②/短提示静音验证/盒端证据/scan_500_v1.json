@@ -1,0 +1,417 @@
+{
+  "status": "completed_silent",
+  "source": "synthetic_test_fixture",
+  "input_manifest_sha256": "68dc0b3a1d463b08d9f8a912133ceee5d56671bdd0ee464717f302f86df737ca",
+  "original_cache_manifest_sha256": "07345da356c240d0788b44eff964885fb9aade0633f8bdf3a97f449777be225c",
+  "module_sha256": {
+    "conversation": "5d881853570f5e3db91ee027dc588e0c19125323f8ba6faf77612f537f59bc93",
+    "media": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11",
+    "voice_prompts": "379a38062146abd56fe2e8a7c8edd639aac1de2624de2c9cfd467ddd759b07c2"
+  },
+  "cases": [
+    {
+      "name": "longan_original",
+      "text": "请停步。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 48480,
+      "clip_duration_ms": 1010.0,
+      "clip_sha256": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+      "issued_mono_ms": 10007750,
+      "deadline_mono_ms": 10008250,
+      "submitted_mono_ms": 10007751,
+      "budget_after_submit_ms": 499,
+      "first_stop_handoff_ms": 10007751,
+      "last_stop_handoff_ms": 10008151,
+      "consumed_stop_bytes": 28800,
+      "consumed_prefix_sha256": "c3db8a4b4b5d43ca92040a4e63faf2261a4d50f08c80d004e9bdfec07836a405",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10008251,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10007750,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10007751,
+          "bytes": 9600,
+          "sha256": "3ff9587e5bb26094ba309151cd85f4cc09b12da25d323bae5c0e3286cab937d4"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10007951,
+          "bytes": 9600,
+          "sha256": "984cd0845a45eaf42b37630b9a26dd4a24aaf54fdccc1228abfc9ae2c22230c6"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10008151,
+          "bytes": 9600,
+          "sha256": "426a259910c7075334adb242f8fb0a54a817d0a3c618f986e65336710d6c84bb"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "longan_trim",
+      "text": "请停步。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 31728,
+      "clip_duration_ms": 661.0,
+      "clip_sha256": "b406b8940785cb29a86682b39e13ce5c4eece1d5d6a867428d9d58f1b4512544",
+      "issued_mono_ms": 10008298,
+      "deadline_mono_ms": 10008798,
+      "submitted_mono_ms": 10008299,
+      "budget_after_submit_ms": 499,
+      "first_stop_handoff_ms": 10008299,
+      "last_stop_handoff_ms": 10008699,
+      "consumed_stop_bytes": 28800,
+      "consumed_prefix_sha256": "d34b54f93caf957c523336705b093a372bd8a701f9eec951b48801b4ae509e1a",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10008798,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10008293,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10008299,
+          "bytes": 9600,
+          "sha256": "9a20e02bae35db5682cae5fa9a46051eaa2179c0b7a72e48911a0e21a30390d2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10008499,
+          "bytes": 9600,
+          "sha256": "a1f6d49f81732f1935c99091fae9d4f98128fc9671a162ba1448af3181f201e3"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10008699,
+          "bytes": 9600,
+          "sha256": "a699327be7bb61dfd5a52688f718009075ab223412c73f8db2a6f706867552fb"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "longan_trim_130",
+      "text": "请停步。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 24310,
+      "clip_duration_ms": 506.5,
+      "clip_sha256": "30bbcaa2523518c53630d8497b31724be9ff8011af6a395ddf47622dfb613da1",
+      "issued_mono_ms": 10008839,
+      "deadline_mono_ms": 10009339,
+      "submitted_mono_ms": 10008840,
+      "budget_after_submit_ms": 499,
+      "first_stop_handoff_ms": 10008840,
+      "last_stop_handoff_ms": 10009240,
+      "consumed_stop_bytes": 24310,
+      "consumed_prefix_sha256": "30bbcaa2523518c53630d8497b31724be9ff8011af6a395ddf47622dfb613da1",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10009339,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10008839,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10008840,
+          "bytes": 9600,
+          "sha256": "1dcf82df36bcd31013166b0bfca0723a660caedcea7df6cf69551f11fbdf34d0"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009040,
+          "bytes": 9600,
+          "sha256": "955dfcaecef0eed9e04d3bcca01b04ad3814fad37c16e0b4011c2e0e7b512e14"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009240,
+          "bytes": 5110,
+          "sha256": "00ee99a6af567b1a119799ecca8eae74635c83de53cfcd4e5cf17fb00f5b041f"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "longan_trim_140",
+      "text": "请停步。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 23004,
+      "clip_duration_ms": 479.2,
+      "clip_sha256": "3d0c3d3bac407b12f4566c77f8677b583895abb463c1eb41ecc842483ea2f266",
+      "issued_mono_ms": 10009380,
+      "deadline_mono_ms": 10009880,
+      "submitted_mono_ms": 10009381,
+      "budget_after_submit_ms": 499,
+      "first_stop_handoff_ms": 10009381,
+      "last_stop_handoff_ms": 10009781,
+      "consumed_stop_bytes": 23004,
+      "consumed_prefix_sha256": "3d0c3d3bac407b12f4566c77f8677b583895abb463c1eb41ecc842483ea2f266",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": 10009865,
+      "full_poll_receipt": {
+        "id": "guidance_fixture-longan_trim_140-10009380",
+        "bytes": 23004,
+        "sink": "timed_null",
+        "rendered_bytes": 23004,
+        "sha256": "3d0c3d3bac407b12f4566c77f8677b583895abb463c1eb41ecc842483ea2f266"
+      },
+      "completed_before_deadline": true,
+      "clear_mono_ms": 10009880,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10009380,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009381,
+          "bytes": 9600,
+          "sha256": "629d93edb9cb056d36cdcfd8780a1fa212c38b11cb00b736b287b829917e137b"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009581,
+          "bytes": 9600,
+          "sha256": "3894f70e579a15c380665e3ffe6b7b1a238effd6782584c178d0ee715100dacc"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009781,
+          "bytes": 3804,
+          "sha256": "a45c15a3861eb4a1648c7cfb3c4f8440056dc1627738c4adb01144ba2f92c198"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "xiaoxiao_original",
+      "text": "停下。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 27240,
+      "clip_duration_ms": 567.5,
+      "clip_sha256": "a18458e30915bc82b9a1cf57ec505feaabafa62c07b850f6e028d09ff9a66c30",
+      "issued_mono_ms": 10009927,
+      "deadline_mono_ms": 10010427,
+      "submitted_mono_ms": 10009927,
+      "budget_after_submit_ms": 500,
+      "first_stop_handoff_ms": 10009927,
+      "last_stop_handoff_ms": 10010327,
+      "consumed_stop_bytes": 27240,
+      "consumed_prefix_sha256": "a18458e30915bc82b9a1cf57ec505feaabafa62c07b850f6e028d09ff9a66c30",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10010431,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10009921,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10009927,
+          "bytes": 9600,
+          "sha256": "1c017655a3ab424a5d1b851710d7c5e337e5fcbcca7bc505f36469041f0cf6c9"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10010127,
+          "bytes": 9600,
+          "sha256": "3196ff4c0430f4e4b07f9b85a03af4f0ebdae15779d5775a07b413984096d04a"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10010327,
+          "bytes": 8040,
+          "sha256": "aada1114827c9eba5398812b9c57550855ea1bbf391303139e15e9b4a7f60b98"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "xiaoxiao_trim",
+      "text": "停下。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 25202,
+      "clip_duration_ms": 525.0,
+      "clip_sha256": "4c157190da83bedf7057193d0874c6bb53ffed4179843351e22edffe1b66b185",
+      "issued_mono_ms": 10010478,
+      "deadline_mono_ms": 10010978,
+      "submitted_mono_ms": 10010478,
+      "budget_after_submit_ms": 500,
+      "first_stop_handoff_ms": 10010478,
+      "last_stop_handoff_ms": 10010878,
+      "consumed_stop_bytes": 25202,
+      "consumed_prefix_sha256": "4c157190da83bedf7057193d0874c6bb53ffed4179843351e22edffe1b66b185",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": null,
+      "full_poll_receipt": null,
+      "completed_before_deadline": false,
+      "clear_mono_ms": 10010982,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10010472,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10010478,
+          "bytes": 9600,
+          "sha256": "463ace7bdd26554553b4820ca6702cadc0dc1adbd0e4788fa4d49b14d4bf5008"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10010678,
+          "bytes": 9600,
+          "sha256": "684c249b29be1a60dfd93d3d9e596214cac2caacc029534bfb296670db2ebfb8"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10010878,
+          "bytes": 6002,
+          "sha256": "18f9ae3f0bc689cbf1887230ae17f9d3bb2f62874bc4572d72e7c9d3112d7763"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "name": "xiaoxiao_trim_120",
+      "text": "停下。",
+      "budget_ms": 500,
+      "mode": "expiry",
+      "clip_bytes": 20946,
+      "clip_duration_ms": 436.4,
+      "clip_sha256": "fa6980748eda1ff281f3e402731d13b8ea76fba95d9edcd5d87d7f04a3449f5d",
+      "issued_mono_ms": 10011029,
+      "deadline_mono_ms": 10011529,
+      "submitted_mono_ms": 10011029,
+      "budget_after_submit_ms": 500,
+      "first_stop_handoff_ms": 10011029,
+      "last_stop_handoff_ms": 10011429,
+      "consumed_stop_bytes": 20946,
+      "consumed_prefix_sha256": "fa6980748eda1ff281f3e402731d13b8ea76fba95d9edcd5d87d7f04a3449f5d",
+      "ordinary_consumed_bytes": 9600,
+      "full_poll_mono_ms": 10011467,
+      "full_poll_receipt": {
+        "id": "guidance_fixture-xiaoxiao_trim_120-10011029",
+        "bytes": 20946,
+        "sink": "timed_null",
+        "rendered_bytes": 20946,
+        "sha256": "fa6980748eda1ff281f3e402731d13b8ea76fba95d9edcd5d87d7f04a3449f5d"
+      },
+      "completed_before_deadline": true,
+      "clear_mono_ms": 10011533,
+      "explicit_cancelled": null,
+      "late_old_ordinary": false,
+      "after_clear_handoffs": 0,
+      "handoffs": [
+        {
+          "phase": "ordinary",
+          "mono_ms": 10011023,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10011029,
+          "bytes": 9600,
+          "sha256": "8ae095b28002e47dd3bef929fed398b1096e0e3860bfaea4a77236bb1db2bc5c"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10011229,
+          "bytes": 9600,
+          "sha256": "bfdb40591ad073e5a6d22abdb3bbaf181b4ef5d792fbd4e9b2e95aa52871df5b"
+        },
+        {
+          "phase": "stop",
+          "mono_ms": 10011429,
+          "bytes": 1746,
+          "sha256": "7c03ddf87ec320f635d1cc7a417ff77fdb0e00b35441cb12a2324fad8c644e92"
+        }
+      ],
+      "output_kind": "GStreamer fakesink",
+      "user_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    }
+  ],
+  "audio_device_opened": false,
+  "microphone_started": false,
+  "camera_started": false,
+  "network_connected": false,
+  "user_heard": null,
+  "live_actionable": false,
+  "movement_permission": false
+}

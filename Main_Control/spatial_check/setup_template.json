@@ -1,0 +1,7 @@
+{
+  "camera_mount": {"source": "待现场记录", "height_m": null, "orientation": null, "fixation": null},
+  "body": {"source": "待实测", "width_m": null, "height_m": null, "depth_m": null, "clearance_m": null, "width_source": "待实测", "height_source": "待实测", "depth_source": "待实测", "clearance_source": "待商定"},
+  "ruler": {"source": "待现场量具记录", "instrument": null, "unit": "m", "per_stage_clearance_m": {}},
+  "scene": {"source": "待现场记录", "fixed_forward": null, "floor_surface": null, "chair_setup": null},
+  "operator": {"source": "操作员填写", "name_or_code": null}
+}

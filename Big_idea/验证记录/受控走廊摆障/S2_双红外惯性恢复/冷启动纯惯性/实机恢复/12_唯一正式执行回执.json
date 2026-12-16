@@ -1,0 +1,27 @@
+{
+  "local_start": "2026-12-15T22:19:45.284+08:00",
+  "local_end": "2026-12-15T22:19:46.487+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "address": 3,
+    "command": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "/home/mylin/Desktop/Eyes/corridor/imu_cold_20261215_31905749/protected_once.py",
+      "--run-new-address",
+      "3"
+    ],
+    "start_ns": 773661821244,
+    "exit_ns": 774250420868,
+    "returncode": 2,
+    "timeout": false,
+    "stderr": "Failed to connect to bus: No medium found\n",
+    "result": {
+      "error": "CalledProcessError"
+    },
+    "run_files": []
+  },
+  "stderr": ""
+}

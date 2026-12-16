@@ -1,0 +1,48 @@
+{
+ "higher": {
+  "白墙(20-200行,40-540列)": {
+   "valid_pct": 41.8,
+   "median_depth_m": 2.98,
+   "frame_shift_sd_mm": 65.4,
+   "frame_shift_maxabs_mm": 116.0,
+   "pixel_temporal_sd_mm_median": 172.4
+  },
+  "左椅背(250-320行,165-215列)": {
+   "valid_pct": 86.4,
+   "median_depth_m": 1.877,
+   "frame_shift_sd_mm": 21.3,
+   "frame_shift_maxabs_mm": 41.0,
+   "pixel_temporal_sd_mm_median": 14.9
+  },
+  "地面(400-470行,100-540列)": {
+   "valid_pct": 99.4,
+   "median_depth_m": 1.724,
+   "frame_shift_sd_mm": 13.9,
+   "frame_shift_maxabs_mm": 24.0,
+   "pixel_temporal_sd_mm_median": 24.4
+  }
+ },
+ "original": {
+  "白墙(20-200行,40-540列)": {
+   "valid_pct": 41.8,
+   "median_depth_m": 3.009,
+   "frame_shift_sd_mm": 57.4,
+   "frame_shift_maxabs_mm": 117.0,
+   "pixel_temporal_sd_mm_median": 168.0
+  },
+  "左椅背(250-320行,165-215列)": {
+   "valid_pct": 89.2,
+   "median_depth_m": 1.895,
+   "frame_shift_sd_mm": 8.5,
+   "frame_shift_maxabs_mm": 18.0,
+   "pixel_temporal_sd_mm_median": 13.4
+  },
+  "地面(400-470行,100-540列)": {
+   "valid_pct": 99.2,
+   "median_depth_m": 1.719,
+   "frame_shift_sd_mm": 14.2,
+   "frame_shift_maxabs_mm": 34.0,
+   "pixel_temporal_sd_mm_median": 24.1
+  }
+ }
+}

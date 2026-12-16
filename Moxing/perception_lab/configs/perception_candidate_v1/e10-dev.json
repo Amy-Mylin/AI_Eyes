@@ -1,0 +1,22 @@
+{
+  "profile": "e10-dev",
+  "model_id": "E_last20",
+  "checkpoint": "models/head_warmup_development_v1/stage_E/last_epoch20.pt",
+  "checkpoint_sha256": "202c739f050442052dee588ee700e433df4203f09e77cc7439c55672686d4cdc",
+  "label_schema_version": "pilot-v0.2",
+  "result_schema_version": "perception_result.v1",
+  "backend": "torch",
+  "device": "cuda:0",
+  "precision": "fp32",
+  "long_side": 960,
+  "stride": 32,
+  "rgb_padding": 114,
+  "normalization": "RGB/255",
+  "restore": "two continuous cv2.INTER_LINEAR logits resizes then argmax",
+  "display_expiry_ms": 300,
+  "quality_accepted": false,
+  "capabilities": {"depth": false, "distance": false, "passability": false},
+  "class5_name": "静态实体",
+  "default_replacement": false,
+  "input": "existing local image/video files only; no device capture"
+}

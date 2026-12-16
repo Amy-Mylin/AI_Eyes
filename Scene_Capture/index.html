@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同源点云与高斯 · 离线比较</title>
+<style>body{max-width:1100px;margin:30px auto;padding:0 20px;font:16px/1.65 'Microsoft YaHei',sans-serif;background:#f3f2ed;color:#20332e}h1{font-size:28px}button,select{font:inherit;padding:6px 12px;margin:4px}button{cursor:pointer}img{display:block;max-width:100%}#live{width:496px}#message{min-height:30px}label{display:inline-block;margin:8px}a{color:#225f56}small{display:block}video{width:496px;max-width:100%}</style>
+<h1>走廊实拍 → 点云 / 高斯</h1>
+<p><a href="captures/20261109_165408/comparison/查看结果.html">查看最新：本轮D435i移动采集的真实点云与高斯对照</a></p>
+<p>校园教学楼 C 栋既有手机视频；仅覆盖走廊局部。以下均为历史素材重建或回放，不是当前现场。未验证米制净宽、路线定位或整间教室。</p>
+<p>点云：40,756 点，611,519 字节。高斯：48,817 个，4,491,815 字节。</p>
+<h2>七个对应视角</h2><p>左：手机实拍　中：点云　右：高斯。时间为原视频相对时间；7 帧只从高斯外观训练留出，参与了位姿估计及点云重建。</p>
+<select id="view" aria-label="原视频视角"></select><img id="still" alt="原画面、点云、高斯对应视角">
+<h2>读取模型，改变虚拟视角</h2><p>运行本目录 start.ps1，再打开终端给出的本地地址。两种模型共用相机；这是 CPU 按次渲染，等待完成后更新，非实时自由漫游。</p>
+<label>横移（相对尺度）<input id="shift" type="range" min="-0.1" max="0.1" step="0.01" value="0"></label><label>转头角度<input id="yaw" type="range" min="-12" max="12" step="2" value="0"></label>
+<button id="render">渲染此视角</button><button id="reset">回到实拍位姿</button><p id="message" role="status">左：点云　右：高斯。首次高斯渲染包含编译等待。</p><img id="live" alt="等待本地模型渲染" hidden>
+<h2>同轨迹横移回放</h2><p>已有离线渲染视频，约4.07秒、15帧/秒。视频帧率不代表模型实时渲染速度。</p><video controls muted loop preload="metadata" src="../Big_idea/验证记录/20261109-走廊点云与高斯重建/虚拟横移对比.mp4"></video>
+<p><a href="采集步骤.md">最少补采与路线记录要求</a> · <a href="../Big_idea/验证记录/20261109-走廊点云与高斯重建/查看结果.html">原始实验详情</a></p>
+<script>
+const frames=[[0,0],[152,5.24],[304,10.48],[456,15.72],[608,20.97],[760,26.21],[912,31.45]];
+const view=document.querySelector('#view'),still=document.querySelector('#still'),live=document.querySelector('#live'),message=document.querySelector('#message'),render=document.querySelector('#render'),shift=document.querySelector('#shift'),yaw=document.querySelector('#yaw');
+for(const [f,t] of frames){const o=new Option(t+' 秒','f'+String(f).padStart(5,'0'));view.add(o);}view.value='f00608';
+view.onchange=()=>{still.src='../Big_idea/验证记录/20261109-走廊点云与高斯重建/视角/'+view.value+'.jpg';live.hidden=true;};view.onchange();
+render.onclick=async()=>{render.disabled=true;message.textContent='正在读取并渲染两个模型…';const start=performance.now();try{const response=await fetch('/render?'+new URLSearchParams({frame:view.value,shift:shift.value,yaw:yaw.value}));if(!response.ok)throw Error('服务未就绪');const times=JSON.parse(response.headers.get('X-Render-Times'));const blob=await response.blob(),old=live.src;live.src=URL.createObjectURL(blob);await live.decode();if(old.startsWith('blob:'))URL.revokeObjectURL(old);live.hidden=false;message.textContent=`左点云 ${times.cloud_ms} ms；右高斯 ${times.gaussian_ms} ms；本次显示等待 ${(performance.now()-start).toFixed(0)} ms。横移 ${shift.value}，转头 ${yaw.value}°。`;window.lastRender={...times,display_ms:performance.now()-start};}catch(e){message.textContent='请先运行 start.ps1，并使用 http://127.0.0.1:8768/Scene_Capture/index.html 打开。静态视角和回放仍可离线使用。';}finally{render.disabled=false;}};
+document.querySelector('#reset').onclick=()=>{shift.value=0;yaw.value=0;render.click();};
+</script></html>

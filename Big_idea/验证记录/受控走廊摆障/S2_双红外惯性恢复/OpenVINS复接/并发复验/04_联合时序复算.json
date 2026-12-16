@@ -1,0 +1,479 @@
+{
+  "count": 858,
+  "parallel_elapsed_s": 58.827347319,
+  "origin_ns": 3047521969857,
+  "matched_originals": 858,
+  "same_sensor_epoch_offset": 484737319766,
+  "first_feeds_ms": {
+    "vio_left_feed_ns": 243.148477,
+    "vio_right_feed_ns": 243.618,
+    "feed_ns": 251.606135
+  },
+  "first_route_vs_vio_pair_ms": 7.988135,
+  "vio_feed_lag_ms": {
+    "n": 858,
+    "median": 0.078932,
+    "p95": 0.107169,
+    "maximum": 1.800291
+  },
+  "route_feed_lag_ms": {
+    "n": 858,
+    "median": 1.292448,
+    "p95": 1.940987,
+    "maximum": 8.071401
+  },
+  "route_lag_from_vio_ms": {
+    "n": 858,
+    "median": 1.208955,
+    "p95": 1.854343,
+    "maximum": 7.988135
+  },
+  "route_rejections": {},
+  "route": {
+    "raw_pairs_fed": 858,
+    "sample_submitted": 108,
+    "sample_skipped": 750,
+    "queue_dropped": 0,
+    "processed_results": 108,
+    "status_counts": {
+      "unlocated": 59,
+      "wrong_segment": 3,
+      "seen": 9,
+      "confirmed": 29,
+      "approaching": 7,
+      "ambiguous": 1
+    },
+    "latency_ms": {
+      "median": 332.927,
+      "p95": 694.766,
+      "max": 826.877
+    },
+    "timeout_revoke": false,
+    "input_sha256": {
+      "package": "f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9",
+      "catalog": "e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7",
+      "request": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca",
+      "capture_index": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c",
+      "capture_manifest": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+      "runner": "94f0c8e15ec0a3a97fd36a155f2c77704aa02d33e7f83471a494c4cf12df7f1c",
+      "memory_module": "6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3"
+    },
+    "route_id": "recorded_6dc91a23f2f8384d",
+    "route_revision": "32b5153e873841b4f750e89b891af418a51f91ba86534c5d89f58da16e5c8c4a"
+  },
+  "vio": {
+    "states": {
+      "initializing": 183,
+      "lost": 89,
+      "tracked": 586
+    },
+    "directional": 278,
+    "p95": 124.116597
+  },
+  "joined": [
+    {
+      "event": "confirmed_visit",
+      "name": "mark_c",
+      "route_original_frame": 168,
+      "route_sensor_ns": 1795835849752930048,
+      "route_publish_ns": 3059263325215,
+      "route_deadline_ns": 3059853547061,
+      "route_age_ms": 309.778154,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "direction_unavailable",
+        "seq": 172,
+        "delta_frames": 4,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835850019290880,
+        "epoch": 1,
+        "reason": "initializing",
+        "pose_status": "initializing",
+        "publish_ns": 3059251064297,
+        "deadline_ns": 3059454445062,
+        "age_at_location_ms": 108.880153,
+        "available_direction_xy": null
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 168,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835849752930048,
+        "epoch": 1,
+        "reason": "initializing",
+        "pose_status": "initializing",
+        "publish_ns": 3058982651837,
+        "deadline_ns": 3059188084198,
+        "age_at_location_ms": 375.241017,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 168,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835849752930048,
+        "epoch": 1,
+        "reason": "initializing",
+        "pose_status": "initializing",
+        "publish_ns": 3058982651837,
+        "deadline_ns": 3059188084198,
+        "age_at_location_ms": 375.241017,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "first_approach",
+      "name": "mark_c->mark_b",
+      "route_original_frame": 360,
+      "route_sensor_ns": 1795835862541820928,
+      "route_publish_ns": 3072005263680,
+      "route_deadline_ns": 3072639911441,
+      "route_age_ms": 265.352239,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "valid",
+        "seq": 363,
+        "delta_frames": 3,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835862741598464,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3071978324241,
+        "deadline_ns": 3072176752646,
+        "age_at_location_ms": 128.511034,
+        "available_direction_xy": [
+          0.10262843175330452,
+          0.9947197620414793
+        ]
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 360,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835862541820928,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3071778836938,
+        "deadline_ns": 3071976975142,
+        "age_at_location_ms": 328.288538,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 360,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835862541820928,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3071778836938,
+        "deadline_ns": 3071976975142,
+        "age_at_location_ms": 328.288538,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "confirmed_visit",
+      "name": "mark_b",
+      "route_original_frame": 400,
+      "route_sensor_ns": 1795835865205500160,
+      "route_publish_ns": 3074957687618,
+      "route_deadline_ns": 3075303607783,
+      "route_age_ms": 554.079835,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "direction_unavailable",
+        "seq": 407,
+        "delta_frames": 7,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835865671640064,
+        "epoch": 1,
+        "reason": "confirmed_braking",
+        "pose_status": "tracked",
+        "publish_ns": 3074904817486,
+        "deadline_ns": 3075106794374,
+        "age_at_location_ms": 150.893244,
+        "available_direction_xy": null
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 400,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835865205500160,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked",
+        "publish_ns": 3074439662667,
+        "deadline_ns": 3074640654470,
+        "age_at_location_ms": 617.033148,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 400,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835865205500160,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked",
+        "publish_ns": 3074439662667,
+        "deadline_ns": 3074640654470,
+        "age_at_location_ms": 617.033148,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "first_approach",
+      "name": "mark_b->mark_a",
+      "route_original_frame": 480,
+      "route_sensor_ns": 1795835870534241280,
+      "route_publish_ns": 3080558188058,
+      "route_deadline_ns": 3080631310689,
+      "route_age_ms": 826.877369,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "valid",
+        "seq": 491,
+        "delta_frames": 11,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835871266672384,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3080506093566,
+        "deadline_ns": 3080701826790,
+        "age_at_location_ms": 156.361268,
+        "available_direction_xy": [
+          0.9722988759590879,
+          -0.23374108712140068
+        ]
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 480,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835870534241280,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3079777584384,
+        "deadline_ns": 3079969395590,
+        "age_at_location_ms": 888.792468,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 480,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835870534241280,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3079777584384,
+        "deadline_ns": 3079969395590,
+        "age_at_location_ms": 888.792468,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "confirmed_visit",
+      "name": "mark_a",
+      "route_original_frame": 544,
+      "route_sensor_ns": 1795835874795599872,
+      "route_publish_ns": 3084319073878,
+      "route_deadline_ns": 3084893234241,
+      "route_age_ms": 325.839637,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "direction_unavailable",
+        "seq": 548,
+        "delta_frames": 4,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835875061934848,
+        "epoch": 1,
+        "reason": "turn_or_still",
+        "pose_status": "tracked",
+        "publish_ns": 3084290063632,
+        "deadline_ns": 3084497089094,
+        "age_at_location_ms": 121.984784,
+        "available_direction_xy": null
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 544,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835874795599872,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked",
+        "publish_ns": 3084027444128,
+        "deadline_ns": 3084230753926,
+        "age_at_location_ms": 388.319952,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 544,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835874795599872,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked",
+        "publish_ns": 3084027444128,
+        "deadline_ns": 3084230753926,
+        "age_at_location_ms": 388.319952,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "first_approach",
+      "name": "mark_a->mark_b",
+      "route_original_frame": 616,
+      "route_sensor_ns": 1795835879589814528,
+      "route_publish_ns": 3089301313241,
+      "route_deadline_ns": 3089687916674,
+      "route_age_ms": 513.396567,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "valid",
+        "seq": 622,
+        "delta_frames": 6,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835879989326080,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3089228331327,
+        "deadline_ns": 3089424480358,
+        "age_at_location_ms": 176.832883,
+        "available_direction_xy": [
+          -0.9991405855935094,
+          0.04144985186775975
+        ]
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 616,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835879589814528,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3088830332352,
+        "deadline_ns": 3089024968838,
+        "age_at_location_ms": 576.344403,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 616,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835879589814528,
+        "epoch": 1,
+        "reason": "moving",
+        "pose_status": "tracked",
+        "publish_ns": 3088830332352,
+        "deadline_ns": 3089024968838,
+        "age_at_location_ms": 576.344403,
+        "available_direction_xy": null
+      }
+    },
+    {
+      "event": "confirmed_visit",
+      "name": "mark_b",
+      "route_original_frame": 656,
+      "route_sensor_ns": 1795835882253201408,
+      "route_publish_ns": 3092146391415,
+      "route_deadline_ns": 3092351625413,
+      "route_age_ms": 694.766002,
+      "route_fresh": true,
+      "latest_at_publication": {
+        "status": "direction_unavailable",
+        "seq": 665,
+        "delta_frames": 9,
+        "time_relation": "later_source",
+        "raw_sensor_ns": 1795835882852444416,
+        "epoch": 1,
+        "reason": "still_or_starting",
+        "pose_status": "tracked",
+        "publish_ns": 3092091431530,
+        "deadline_ns": 3092287598694,
+        "age_at_location_ms": 158.792721,
+        "available_direction_xy": null
+      },
+      "no_later_source": {
+        "status": "expired",
+        "seq": 656,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835882253201408,
+        "epoch": 1,
+        "reason": "still_or_starting",
+        "pose_status": "tracked",
+        "publish_ns": 3091499845882,
+        "deadline_ns": 3091688355654,
+        "age_at_location_ms": 758.035761,
+        "available_direction_xy": null
+      },
+      "same_frame": {
+        "status": "expired",
+        "seq": 656,
+        "delta_frames": 0,
+        "time_relation": "same_frame",
+        "raw_sensor_ns": 1795835882253201408,
+        "epoch": 1,
+        "reason": "still_or_starting",
+        "pose_status": "tracked",
+        "publish_ns": 3091499845882,
+        "deadline_ns": 3091688355654,
+        "age_at_location_ms": 758.035761,
+        "available_direction_xy": null
+      }
+    }
+  ],
+  "solo": {
+    "vio_states": {
+      "initializing": 183,
+      "lost": 89,
+      "tracked": 586
+    },
+    "directional": 278,
+    "vio_age_p95": 124.391365,
+    "route_states": {
+      "unlocated": 59,
+      "wrong_segment": 3,
+      "seen": 9,
+      "confirmed": 29,
+      "approaching": 7,
+      "ambiguous": 1
+    },
+    "route_latency": {
+      "median": 330.889,
+      "p95": 658.022,
+      "max": 804.049
+    }
+  },
+  "separate_900ms_clock": "original_route_queue_received",
+  "no_future_input_joint": 0,
+  "same_frame_joint": 0,
+  "confirmed_visits": [
+    "mark_c",
+    "mark_b",
+    "mark_a",
+    "mark_b"
+  ]
+}

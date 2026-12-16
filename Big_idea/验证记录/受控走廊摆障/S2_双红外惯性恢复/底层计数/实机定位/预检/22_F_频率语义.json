@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T18:37:57.599+08:00",
+  "end": "2026-12-15T18:38:08.689+08:00",
+  "returncode": 0,
+  "stdout": "2026-12-15T18:37:58,860662407+08:00\n{\"times\": {\"request_s\": 2.201409011, \"stop_s\": 2.215534159, \"close_s\": 3.446834096, \"exit_s\": 3.736667165, \"exit_after_close_s\": 0.289833069}, \"verdict\": {\"code\": \"no_data\", \"next_step\": \"按返回状态区分空包、超时、暂停、设备离线和其他错误。\"}, \"counts\": {\"gyro\": 0, \"accel\": 0, \"cam0\": 31, \"cam1\": 31}, \"stop_within_limit\": true, \"close_within_limit\": true, \"powerdown_confirmed\": true, \"diagnostic_only\": true, \"permission\": false}\n2026-12-15T18:38:09,138698155+08:00\n4beef82fa71592ca6a125cca6b863d7737e8ced64131d9d657da9772d305806c  run/proof.json\n88fa4e5698804a7277a055a83dd9d516f8e4fac8c9a2ecca63ed263dbe236daa  run/closed.json\n3ddcc12c397452537315d54901853e257cae64aa88717ac1286d5c501d9e050d  run/stopped.json\n95c3ce9fe19d769a259b1eae2b94bdfbb540b9aac266e9bd308291c86d6bcf0b  run/metadata.json\n",
+  "stderr": ""
+}

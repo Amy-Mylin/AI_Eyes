@@ -1,0 +1,9 @@
+{
+  "permission": false,
+  "guidance": false,
+  "diagnostic_only": true,
+  "available": false,
+  "session": "test-None",
+  "evidence": "synthetic_sdk_callbacks",
+  "error": "缺少固定足位、配准来源或混用模拟与实测"
+}

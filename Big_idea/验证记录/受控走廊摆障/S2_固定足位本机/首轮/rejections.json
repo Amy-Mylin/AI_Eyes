@@ -1,0 +1,20 @@
+{
+  "session": "配准与原始会话不符",
+  "frame": "配准帧不匹配",
+  "expired": "配准超期、误差过大或坐标段变化",
+  "mode": "缺少固定足位、配准来源或混用模拟与实测",
+  "error": "配准超期、误差过大或坐标段变化",
+  "epoch": "配准超期、误差过大或坐标段变化",
+  "pose": "变换、坐标方向或高度不符",
+  "overwrite": "已拒绝重用已有目录",
+  "extrinsic": "深度、IMU 与双目外参不闭合",
+  "media": [
+    "ValueError('原帧损坏 depth/0_10000.z16')"
+  ],
+  "index": [
+    "ValueError('文件哈希不符 gyro.csv')"
+  ],
+  "unsealed": [
+    "ValueError('录制未封存，保留中断现场')"
+  ]
+}

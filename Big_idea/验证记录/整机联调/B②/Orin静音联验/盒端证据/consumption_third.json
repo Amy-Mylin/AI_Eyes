@@ -1,0 +1,162 @@
+{
+  "status": "passed_muted_fakesink",
+  "source": "synthetic_test_fixture",
+  "modules": {
+    "conversation": "/home/mylin/Desktop/A_Eyes_Online/conversation.py",
+    "media": "/home/mylin/Desktop/A_Eyes_Online/media.py",
+    "voice_prompts": "/home/mylin/Desktop/A_Eyes_Online/voice_prompts.py"
+  },
+  "module_sha256": {
+    "conversation": "5d881853570f5e3db91ee027dc588e0c19125323f8ba6faf77612f537f59bc93",
+    "media": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11",
+    "voice_prompts": "379a38062146abd56fe2e8a7c8edd639aac1de2624de2c9cfd467ddd759b07c2"
+  },
+  "cache_manifest_sha256": "07345da356c240d0788b44eff964885fb9aade0633f8bdf3a97f449777be225c",
+  "trials": [
+    {
+      "mode": "expiry",
+      "issued_mono_ms": 9542744,
+      "deadline_mono_ms": 9543244,
+      "ordinary_first_mono_ms": 9542733,
+      "ordinary_last_mono_ms": 9542733,
+      "ordinary_consumed_bytes": 9600,
+      "ordinary_total_bytes": 163680,
+      "stop_first_mono_ms": 9542745,
+      "stop_last_mono_ms": 9543145,
+      "stop_consumed_bytes": 28800,
+      "stop_consumed_sha256": "c3db8a4b4b5d43ca92040a4e63faf2261a4d50f08c80d004e9bdfec07836a405",
+      "stop_total_bytes": 48480,
+      "stop_full_sha256": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+      "stop_complete_in_fakesink": false,
+      "cleared_mono_ms": 9543249,
+      "clear_reason": "expired",
+      "explicit_cancelled": null,
+      "old_ordinary_resurrected": false,
+      "late_handoffs_after_clear": 0,
+      "fakesink_handoffs": [
+        {
+          "phase": "ordinary",
+          "monotonic_ms": 9542733,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "monotonic_ms": 9542745,
+          "bytes": 9600,
+          "sha256": "3ff9587e5bb26094ba309151cd85f4cc09b12da25d323bae5c0e3286cab937d4"
+        },
+        {
+          "phase": "stop",
+          "monotonic_ms": 9542945,
+          "bytes": 9600,
+          "sha256": "984cd0845a45eaf42b37630b9a26dd4a24aaf54fdccc1228abfc9ae2c22230c6"
+        },
+        {
+          "phase": "stop",
+          "monotonic_ms": 9543145,
+          "bytes": 9600,
+          "sha256": "426a259910c7075334adb242f8fb0a54a817d0a3c618f986e65336710d6c84bb"
+        }
+      ],
+      "adapter_trace": [
+        {
+          "type": "queued",
+          "event_id": "fixture-stop-expiry",
+          "source": "test_fixture",
+          "deadline_ms": 9543244,
+          "audio_device_started": false,
+          "wearer_heard": null
+        },
+        {
+          "type": "cancelled",
+          "event_id": "fixture-stop-expiry",
+          "reason": "expired",
+          "device_stopped": null,
+          "queue_cleared": true,
+          "wearer_heard": null
+        }
+      ],
+      "notification_types": [
+        "interrupt"
+      ],
+      "earphone_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    },
+    {
+      "mode": "explicit_cancel",
+      "issued_mono_ms": 9543310,
+      "deadline_mono_ms": 9543810,
+      "ordinary_first_mono_ms": 9543300,
+      "ordinary_last_mono_ms": 9543300,
+      "ordinary_consumed_bytes": 9600,
+      "ordinary_total_bytes": 163680,
+      "stop_first_mono_ms": 9543311,
+      "stop_last_mono_ms": 9543511,
+      "stop_consumed_bytes": 19200,
+      "stop_consumed_sha256": "c548d64a13fffbe19edb40415d996d734716c230365da94382f1fad5c53a9fee",
+      "stop_total_bytes": 48480,
+      "stop_full_sha256": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+      "stop_complete_in_fakesink": false,
+      "cleared_mono_ms": 9543533,
+      "clear_reason": "explicit_cancel",
+      "explicit_cancelled": true,
+      "old_ordinary_resurrected": false,
+      "late_handoffs_after_clear": 0,
+      "fakesink_handoffs": [
+        {
+          "phase": "ordinary",
+          "monotonic_ms": 9543300,
+          "bytes": 9600,
+          "sha256": "7d611fa54b8e0023e3a0be66125e433153e057e82226433f562ce8c3acadb4e2"
+        },
+        {
+          "phase": "stop",
+          "monotonic_ms": 9543311,
+          "bytes": 9600,
+          "sha256": "3ff9587e5bb26094ba309151cd85f4cc09b12da25d323bae5c0e3286cab937d4"
+        },
+        {
+          "phase": "stop",
+          "monotonic_ms": 9543511,
+          "bytes": 9600,
+          "sha256": "984cd0845a45eaf42b37630b9a26dd4a24aaf54fdccc1228abfc9ae2c22230c6"
+        }
+      ],
+      "adapter_trace": [
+        {
+          "type": "queued",
+          "event_id": "fixture-stop-explicit_cancel",
+          "source": "test_fixture",
+          "deadline_ms": 9543810,
+          "audio_device_started": false,
+          "wearer_heard": null
+        },
+        {
+          "type": "cancelled",
+          "event_id": "fixture-stop-explicit_cancel",
+          "reason": "source_revoked",
+          "device_stopped": null,
+          "queue_cleared": true,
+          "wearer_heard": null
+        }
+      ],
+      "notification_types": [
+        "interrupt"
+      ],
+      "earphone_heard": null,
+      "live_actionable": false,
+      "movement_permission": false
+    }
+  ],
+  "output_kind": "GStreamer fakesink",
+  "audio_device_opened": false,
+  "camera_started": false,
+  "microphone_started": false,
+  "network_connected": false,
+  "real_event_received": false,
+  "earphone_heard": null,
+  "live_actionable": false,
+  "movement_permission": false
+}

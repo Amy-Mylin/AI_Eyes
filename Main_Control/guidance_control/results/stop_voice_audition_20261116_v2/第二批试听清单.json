@@ -1,0 +1,139 @@
+{
+  "round": 2,
+  "text": "停下。",
+  "comparison_text": "前方有障碍，请停下。",
+  "generated_online": true,
+  "tool": "edge-tts 7.3.1",
+  "fixed_files_can_play_offline": true,
+  "official_assets_modified": true,
+  "offline_realtime_chat_model_changed": false,
+  "selected_voice": "zh-CN-XiaoxiaoNeural",
+  "processing": "保留原说话人/语速/音调，仅裁前后静音并统一近似音量",
+  "voices": [
+    {
+      "label": "01_晓晓女声",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "gender": "Female",
+      "source_metadata": {
+        "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, XiaoxiaoNeural)",
+        "ShortName": "zh-CN-XiaoxiaoNeural",
+        "Gender": "Female",
+        "Locale": "zh-CN",
+        "LocaleName": "Chinese (Mandarin, Simplified)",
+        "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+        "FriendlyName": "Microsoft Xiaoxiao Online (Natural) - Chinese (Mainland)",
+        "Status": "GA",
+        "VoiceTag": {
+          "ContentCategories": [
+            "News",
+            "Novel"
+          ],
+          "VoicePersonalities": [
+            "Warm"
+          ]
+        }
+      },
+      "stop_file": "01_晓晓女声_停下.wav",
+      "sample_file": "01_晓晓女声_试听.wav",
+      "stop_seconds": 0.5674829931972789,
+      "sample_seconds": 2.8880272108843537,
+      "stop_sha256": "df85ed744e76696a337d5273c60c75323d424ff9c298a5337619b9099a15b9c6",
+      "sample_sha256": "82ce79d8d12f2c6b0220d817d1ea4cd316ba45e68fbc2431f036519613fddda9"
+    },
+    {
+      "label": "02_晓伊女声",
+      "voice": "zh-CN-XiaoyiNeural",
+      "gender": "Female",
+      "source_metadata": {
+        "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, XiaoyiNeural)",
+        "ShortName": "zh-CN-XiaoyiNeural",
+        "Gender": "Female",
+        "Locale": "zh-CN",
+        "LocaleName": "Chinese (Mandarin, Simplified)",
+        "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+        "FriendlyName": "Microsoft Xiaoyi Online (Natural) - Chinese (Mainland)",
+        "Status": "GA",
+        "VoiceTag": {
+          "ContentCategories": [
+            "Cartoon",
+            "Novel"
+          ],
+          "VoicePersonalities": [
+            "Lively"
+          ]
+        }
+      },
+      "stop_file": "02_晓伊女声_停下.wav",
+      "sample_file": "02_晓伊女声_试听.wav",
+      "stop_seconds": 0.5365986394557823,
+      "sample_seconds": 2.6816326530612247,
+      "stop_sha256": "eb428b7b19b0c7d8471e3b8ce966528877eba6890a62e67dc31d83673954ca09",
+      "sample_sha256": "0b4cc518f4cd28014bd627ddd17a71e345152076405f18f08a8c929f4c575983"
+    },
+    {
+      "label": "03_云希男声",
+      "voice": "zh-CN-YunxiNeural",
+      "gender": "Male",
+      "source_metadata": {
+        "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunxiNeural)",
+        "ShortName": "zh-CN-YunxiNeural",
+        "Gender": "Male",
+        "Locale": "zh-CN",
+        "LocaleName": "Chinese (Mandarin, Simplified)",
+        "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+        "FriendlyName": "Microsoft Yunxi Online (Natural) - Chinese (Mainland)",
+        "Status": "GA",
+        "VoiceTag": {
+          "ContentCategories": [
+            "Novel"
+          ],
+          "VoicePersonalities": [
+            "Lively",
+            "Sunshine"
+          ]
+        }
+      },
+      "stop_file": "03_云希男声_停下.wav",
+      "sample_file": "03_云希男声_试听.wav",
+      "stop_seconds": 0.5299319727891156,
+      "sample_seconds": 2.7170521541950112,
+      "stop_sha256": "07414553ae1dc78fcef2a11760160d4c8ff6fce38210f97698f23a762cce05c5",
+      "sample_sha256": "e7cd34b9ab0bbb2b089c19641234b3f2abc4350abc09657ff4755c0ff56d06ee"
+    },
+    {
+      "label": "04_云扬男声",
+      "voice": "zh-CN-YunyangNeural",
+      "gender": "Male",
+      "source_metadata": {
+        "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunyangNeural)",
+        "ShortName": "zh-CN-YunyangNeural",
+        "Gender": "Male",
+        "Locale": "zh-CN",
+        "LocaleName": "Chinese (Mandarin, Simplified)",
+        "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+        "FriendlyName": "Microsoft Yunyang Online (Natural) - Chinese (Mainland)",
+        "Status": "GA",
+        "VoiceTag": {
+          "ContentCategories": [
+            "News"
+          ],
+          "VoicePersonalities": [
+            "Professional",
+            "Reliable"
+          ]
+        }
+      },
+      "stop_file": "04_云扬男声_停下.wav",
+      "sample_file": "04_云扬男声_试听.wav",
+      "stop_seconds": 0.4487981859410431,
+      "sample_seconds": 2.522403628117914,
+      "stop_sha256": "11741ed8cadbb331078bf52ba37208f25320305cd84797ead68a263a0bbba7c6",
+      "sample_sha256": "1c91b7d179f61bf336ec3dbabecbfd53c7badcd27ea5db9720a938508fb32397"
+    }
+  ],
+  "selected_label": "01_晓晓女声",
+  "selection_status": "user_confirmed",
+  "deployment_status": "fixed_guidance_cache_deployed",
+  "deployed_release": "classroom_guidance_9acb61af9543",
+  "deployed_audio_manifest_sha256": "9a857ac76994e2252c0227f6ee08b07ce5681e74366cbf89364917782aad9814"
+}

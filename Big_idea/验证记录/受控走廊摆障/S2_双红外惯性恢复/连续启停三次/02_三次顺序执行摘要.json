@@ -1,0 +1,39 @@
+{
+  "local_start": "2026-12-15T22:38:26.200+08:00",
+  "local_end": "2026-12-15T22:42:31.448+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "rounds": [
+      {
+        "round": 1,
+        "pass_round": true,
+        "recovery": true,
+        "exitcode": 0,
+        "common": true,
+        "at": "2026-12-15T22:39:37.158+08:00",
+        "reason": "limit"
+      },
+      {
+        "round": 2,
+        "pass_round": true,
+        "recovery": true,
+        "exitcode": 0,
+        "common": true,
+        "at": "2026-12-15T22:41:04.484+08:00",
+        "reason": "limit"
+      },
+      {
+        "round": 3,
+        "pass_round": true,
+        "recovery": true,
+        "exitcode": 0,
+        "common": true,
+        "at": "2026-12-15T22:42:31.942+08:00",
+        "reason": "limit"
+      }
+    ],
+    "stopped_after": 3,
+    "all_three": true
+  },
+  "stderr": ""
+}

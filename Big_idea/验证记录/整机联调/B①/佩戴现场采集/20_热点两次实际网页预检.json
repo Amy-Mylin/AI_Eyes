@@ -1,0 +1,33 @@
+{
+  "page_status": 200,
+  "samples": [
+    {
+      "sequence": 3,
+      "observed": "2026-12-16T09:13:37.6167944+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    },
+    {
+      "sequence": 4,
+      "observed": "2026-12-16T09:13:45.6931076+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    }
+  ],
+  "two_ready": true,
+  "pc_ticket": false,
+  "listen_pid": 72068,
+  "hotspot_ip": "192.168.129.90"
+}

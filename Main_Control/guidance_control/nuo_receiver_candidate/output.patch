@@ -1,0 +1,172 @@
+--- a/src/aieyes/audio/output.py
++++ b/src/aieyes/audio/output.py
+@@ -74,6 +74,7 @@
+ 
+         self._lock = threading.RLock()
+         self._stream = None
++        self._stream_token: object | None = None
+         self._pcm = np.zeros(0, dtype=np.float32)
+         self._pos = 0
+         self._playing = False
+@@ -83,6 +84,9 @@
+         self._finished.set()
+         self._last_ref: np.ndarray | None = None
+         self._piece_counter = 0
++        self._write_generation = 0
++        self._write_silence_waiter: tuple[int, object, object, threading.Event] | None = None
++        self._write_silence_confirmed = -1
+         self._stats = {
+             "frames_out": 0,
+             "pieces_started": 0,
+@@ -102,21 +106,35 @@
+                 factory = self._factory
+             else:
+                 factory = lambda cb, sr, blk: _open_output_stream(cb, sr, blk, self.device)  # noqa: E731
+-            stream = factory(self._callback, self.sample_rate, self.block)
++            stream_token = object()
++            callback = lambda out, frames, info, status: self._callback_for_stream(
++                stream_token, out, frames, info, status)
++            stream = factory(callback, self.sample_rate, self.block)
+             try:
+                 stream.start()
+             except Exception as exc:
+                 raise AudioDeviceError(f"启动输出流失败: {exc}") from exc
+             self._stream = stream
++            self._stream_token = stream_token
+             latency = getattr(stream, "latency", None)
+             if self._latency_ms == 0 and isinstance(latency, (int, float)) and latency > 0:
+                 self._latency_ms = int(round(float(latency) * 1000))
+ 
+     def stop(self) -> None:
+         """停止当前播放并关闭设备（可再次 ``start``/``play``）。"""
+-        self.cancel()
++        payload = None
+         with self._lock:
++            if self._playing:
++                pid, played, total, text = self._finish_locked(cancelled=True)
++                self._stats["cancelled"] += 1
++                payload = PlaybackFinished(piece_id=pid, t_ms=mono_ms(),
++                                           played_ms=played, total_ms=total,
++                                           cancelled=True, text=text)
++            self._invalidate_write_silence_locked()
+             stream, self._stream = self._stream, None
++            self._stream_token = None
++        if payload is not None:
++            self._post(payload)
+         if stream is not None:
+             try:
+                 stream.stop()
+@@ -146,6 +164,7 @@
+         self.start()
+ 
+         with self._lock:
++            self._invalidate_write_silence_locked()
+             preempt_evt = self._finish_locked(cancelled=True) if self._playing else None
+             if preempt_evt is not None:
+                 self._stats["preempted"] += 1
+@@ -196,6 +215,7 @@
+                 return False
+             if not self._playing:
+                 return False
++            self._invalidate_write_silence_locked()
+             finished = self._finish_locked(cancelled=True)
+             self._stats["cancelled"] += 1
+             pid, played, total, text = finished
+@@ -210,6 +230,47 @@
+         self._post(payload)
+         return True
+ 
++    def cancel_write_silence(self) -> int | None:
++        """停止当前片段并申请同代下一次回调零块证明；无活动输出流返回None。"""
++        payload = None
++        with self._lock:
++            self._invalidate_write_silence_locked()
++            if self._playing:
++                pid, played, total, text = self._finish_locked(cancelled=True)
++                self._stats["cancelled"] += 1
++                payload = PlaybackFinished(piece_id=pid, t_ms=mono_ms(),
++                                           played_ms=played, total_ms=total,
++                                           cancelled=True, text=text)
++            stream = self._stream
++            if stream is None or getattr(stream, "active", False) is not True:
++                token = None
++            else:
++                token = self._write_generation
++                self._write_silence_waiter = (token, stream, self._stream_token,
++                                              threading.Event())
++        if payload is not None:
++            self._post(payload)
++        return token
++
++    def wait_write_silence(self, token: int, timeout_s: float = .25) -> bool:
++        """只确认本次取消后同一活动流的回调曾写出零块，不代表耳机已无余音。"""
++        if type(token) is not int or not 0 <= timeout_s <= .25:
++            return False
++        with self._lock:
++            waiter = self._write_silence_waiter
++            if waiter is None or waiter[0] != token:
++                return False
++            event = waiter[3]
++        event.wait(timeout_s)
++        with self._lock:
++            return (self._write_silence_waiter is waiter and
++                    self._write_silence_confirmed == token and
++                    self._write_generation == token and
++                    self._stream is waiter[1] and
++                    self._stream_token is waiter[2] and
++                    getattr(self._stream, "active", False) is True and
++                    not self._playing)
++
+     # ------------------------------------------------------------------ 游标/参考
+     @property
+     def is_playing(self) -> bool:
+@@ -235,6 +296,14 @@
+         return self._latency_ms
+ 
+     # ------------------------------------------------------------------ 内部
++    def _invalidate_write_silence_locked(self) -> None:
++        self._write_generation += 1
++        waiter = self._write_silence_waiter
++        self._write_silence_waiter = None
++        self._write_silence_confirmed = -1
++        if waiter is not None:
++            waiter[3].set()
++
+     def _played_ms_locked(self) -> int:
+         if self.sample_rate <= 0:
+             return 0
+@@ -267,16 +336,34 @@
+             pass
+ 
+     def _callback(self, outdata, frames, time_info, status) -> None:  # PortAudio 线程
++        # 旧直接调用仍可测搬运语义，但没有流token，不能签发设备写入确认。
++        self._callback_impl(None, outdata, frames, time_info, status)
++
++    def _callback_for_stream(self, stream_token, outdata, frames, time_info, status) -> None:
++        self._callback_impl(stream_token, outdata, frames, time_info, status)
++
++    def _callback_impl(self, stream_token, outdata, frames, time_info, status) -> None:
+         n = int(frames)
+         try:
+             out = outdata if outdata.ndim == 1 else outdata[:, 0]
+         except AttributeError:
+             out = np.asarray(outdata).reshape(-1)
+         with self._lock:
++            if stream_token is not None and stream_token is not self._stream_token:
++                out.fill(0.0)
++                return
+             if status is not None:
+                 self._stats["xruns"] += 1
+             out.fill(0.0)
+             if not self._playing:
++                waiter = self._write_silence_waiter
++                if (stream_token is not None and n > 0 and waiter is not None and
++                        waiter[0] == self._write_generation and
++                        waiter[1] is self._stream and
++                        waiter[2] is stream_token and
++                        (status is None or not status)):
++                    self._write_silence_confirmed = waiter[0]
++                    waiter[3].set()
+                 return
+             remaining = int(self._pcm.size) - self._pos
+             take = min(n, remaining)

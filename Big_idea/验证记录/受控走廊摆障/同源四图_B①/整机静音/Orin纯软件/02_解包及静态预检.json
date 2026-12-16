@@ -1,0 +1,68 @@
+{
+  "local_start": "2026-12-15T21:01:04.087+08:00",
+  "local_end": "2026-12-15T21:01:05.416+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "hash": "dfe584bda96d11cad534609178ad62c1ed4a38ffa77c206bdc447457e1b493b7",
+    "files": {
+      "silent_four.py": "19ddb89a98ac6c92399715d87f8874c5baf66b6fb9772b2d5160a075c0a2a7ac",
+      "bound.py": "40919b6ec15903c0b3814b5ab69290e6c774bb91a9a65d0a8107a35776edd924",
+      "joined.py": "048f871aa15f4b4766058314c2cef23142baa26e59eee181d96f7dd3e5899261",
+      "b1.zip": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+      "b2.zip": "9942194e700958008e9da03b068ac1e887d89d725cc7483573a2a33a6c9fe95a",
+      "player.src": "625cb298735e361761340ca44e08ec2cd757cb74da15e6f50456d022dbe1c514",
+      "fixture.src": "a4368f398753a5e03d10a58096d7fcefbdaa30da3c3bfd2fc36aeb7039e0e0eb"
+    },
+    "parent_dir": "/home/mylin/Desktop/Eyes/corridor/silent_four_gi_20261215_dfe584bd",
+    "code": 0,
+    "proof": {
+      "sha256": {
+        "b1.zip": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+        "b2.zip": "9942194e700958008e9da03b068ac1e887d89d725cc7483573a2a33a6c9fe95a",
+        "player.src": "625cb298735e361761340ca44e08ec2cd757cb74da15e6f50456d022dbe1c514",
+        "fixture.src": "a4368f398753a5e03d10a58096d7fcefbdaa30da3c3bfd2fc36aeb7039e0e0eb"
+      },
+      "media_sha256": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11",
+      "old_observe_sha256": "a4586e032a14cc33d86799700e2fa555670a1ce8c7dd905f16d5a3869d59caf2",
+      "observe_four_sha256": "d886f16ed2de7bfcc66af28b585cba104580f1a031ee07d54f5d2d23e5bacd8e",
+      "shadow_sha256": "bebbe771f33378232fc608ef8c42d26bfb05e317fcd1f54c6987c92ea49a1ac2",
+      "subscription_sha256": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+      "parameters": [
+        "seconds",
+        "on_notice",
+        "should_stop",
+        "on_session",
+        "on_source",
+        "route_files",
+        "route_inbox",
+        "opencv_threads"
+      ],
+      "real_invoked": false,
+      "preflight": {
+        "phase": "preflight",
+        "static_ok": true,
+        "checks": {
+          "linux": true,
+          "account": true,
+          "package": true,
+          "boot": true,
+          "locks": true,
+          "sdk": true,
+          "sdk_not_loaded": true
+        },
+        "streams_started": 0,
+        "numpy": "1.26.4",
+        "opencv": "4.6.0",
+        "device_checked": false,
+        "output_authorized": false
+      },
+      "signature_bound": true,
+      "gi_available": true,
+      "device_start_available": false,
+      "hardware_started": false,
+      "actionable": false
+    },
+    "err": ""
+  },
+  "stderr": ""
+}

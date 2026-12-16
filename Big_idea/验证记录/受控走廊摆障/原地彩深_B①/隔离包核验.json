@@ -1,0 +1,52 @@
+{
+  "bundle": "stationary_rgbd.zip",
+  "sha256": "440dc792dce13afa4f80edb0afd956a45e27a330fce910d507e71b5b77367316",
+  "files": {
+    "observe.py": "a4586e032a14cc33d86799700e2fa555670a1ce8c7dd905f16d5a3869d59caf2",
+    "lib/corridor/standing_rgbd.py": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+    "lib/corridor/standing_source.py": "6ccb6d8ab29069d4499bef0798f9f9484ca2798561d31a9dd8fa072dfefc7cbc",
+    "lib/corridor/near_surface.py": "e74a97854de720625b2c7ccf546ea460b1c0bd1529c58ba9486507692a7cf1d1",
+    "lib/experience_stage1/camera_source.py": "e2889822a0246c3f0e183a235fa5eda94b632e688169b974b86f9a8f01598513",
+    "lib/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02"
+  },
+  "tests": {
+    "A_Eyes_Online/联网链路测试/受控走廊/原地彩深/check.py": "2c82427e0b71c3c4bab3e2449ddd2c4cfa49fa60289624a8b96e6912696bc2bf",
+    "A_Eyes_Online/联网链路测试/受控走廊/原地彩深/fault_cases.py": "6ca7c64e596c661d86901187924849d288bba3e9c32fb8d52fa52888fd974d39",
+    "A_Eyes_Online/联网链路测试/受控走廊/原地彩深/pack.py": "d8dfbd533b4ff94365ce9ae6a3a750ad809791615643575cd23b793684de2d09",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/cases_near.py": "bc23500a36a294f61593d9d6fdfa747173521fd4d1c6d39afbf93d1b7b31ed61",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/check_events.py": "74e42ede0dc1ebce8c1a7ce17fe95451955143bc422f06a411ecabc8dbbc58a0",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/silent_control.py": "9e1c7989b8e986ca60a679f6d0a3db8677b0a4eb45e8f0ff536c836ff6e7b76f",
+    "A_Eyes_Online/Main_Control/corridor/near_fixture.py": "afff01fb0ab44b89b69f50fe1d8bf11c50b15c712bc1aa0d0aaff2d0aa5a4dd4",
+    "Main_Control/spatial_check/contract_candidate/producer.py": "73e6f009ef064194af791aea4100cf7a050f7e1b2b02616164e2ecec29323dbd",
+    "Main_Control/guidance_control/control.py": "60f1cd2429de0430c38c344fc28413055a24ea69d8a4a66fd695483e086944a0",
+    "Main_Control/guidance_control/policy.py": "13e7205e53c96ed53ba5aabba99ba3058e0a98399a8b7eec9a005c1e6a8a0604",
+    "Big_idea/验证记录/受控走廊摆障/站定近物_B①/连续事件/指纹.json": "b125e0f208c0bab87753b3ad0be23bbc7f98308c4d35efae10d3cba40703b7bf"
+  },
+  "evidence": {
+    "三十二帧对照.json": "63247201b1316a8c5b1ae14ab9404b11d793034d3c40e9f754be6dc5b997b3a4",
+    "原档核验.json": "ceb309280dd3340b4395d2b754140f8d613faa255d7548fdf7c31ceb348fc02c",
+    "故障替身.json": "c4f88f884a9c788a8336447188bf6f6589552b6f3e4ce51e67cd8347c9756299",
+    "完播边界.json": "926b1b9c13a05d3d29d06cdaf66a1296aa504c166d64f2e23adf31dd72fd2a8b"
+  },
+  "preflight": {
+    "phase": "preflight",
+    "static_ok": false,
+    "checks": {
+      "linux": false,
+      "account": false,
+      "package": false,
+      "boot": false,
+      "locks": false,
+      "sdk": false,
+      "sdk_not_loaded": true
+    },
+    "streams_started": 0,
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "device_checked": false,
+    "output_authorized": false
+  },
+  "isolated_modules": 6,
+  "isolated_equal": true,
+  "real_device_run": false
+}

@@ -1,0 +1,220 @@
+{
+  "package": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+  "code": 1,
+  "group_counts": {
+    "groups": 138,
+    "received_four": 138,
+    "matched_four": 120,
+    "paired_observations": 120,
+    "longest_continuous": 52,
+    "paired_fraction": 0.8695652173913043,
+    "last_paired": true,
+    "reasons": {
+      "offset_pending": 9,
+      "exposure_time_mismatch": 2,
+      "counter_or_time_reversed": 7
+    },
+    "route_selected": true,
+    "route_verification": "tested",
+    "joint_ratio": 0.0,
+    "same_group_delivered": 14,
+    "visual_results": 14,
+    "visual_only": 3,
+    "four_without_joint": 127,
+    "joint_computed": 11,
+    "joint_usable": 0,
+    "joint_confirmed": 0
+  },
+  "refused_sequences": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    61,
+    62,
+    63,
+    64,
+    65,
+    94,
+    95,
+    96,
+    97,
+    98
+  ],
+  "stereo": {
+    "reject/offset_pending": 9,
+    "reject/exposure_time_mismatch": 2,
+    "reject/counter_or_time_reversed": 7,
+    "valid_pairs": 120,
+    "four_valid": 120,
+    "submitted": 16,
+    "sample_skips": 104,
+    "processed": 14
+  },
+  "near_states": {
+    "clear": 98,
+    "unknown": 22
+  },
+  "near_age_ms": {
+    "median": 77.74256,
+    "maximum": 93.698177
+  },
+  "source_restored": true,
+  "timings": [
+    {
+      "seq": 9,
+      "source_age_ms": 72.107,
+      "produced_age_ms": 464.484,
+      "delivered_age_ms": 475.507,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 17,
+      "source_age_ms": 75.653,
+      "produced_age_ms": 406.074,
+      "delivered_age_ms": 409.158,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 25,
+      "source_age_ms": 74.959,
+      "produced_age_ms": 404.477,
+      "delivered_age_ms": 411.679,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 33,
+      "source_age_ms": 74.454,
+      "produced_age_ms": 415.679,
+      "delivered_age_ms": 418.471,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 41,
+      "source_age_ms": 75.982,
+      "produced_age_ms": 404.188,
+      "delivered_age_ms": 413.845,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 49,
+      "source_age_ms": 76.542,
+      "produced_age_ms": 404.544,
+      "delivered_age_ms": 413.018,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 66,
+      "source_age_ms": 77.267,
+      "produced_age_ms": 456.296,
+      "delivered_age_ms": 458.356,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 74,
+      "source_age_ms": 79.771,
+      "produced_age_ms": 409.113,
+      "delivered_age_ms": 414.952,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 82,
+      "source_age_ms": 76.593,
+      "produced_age_ms": 405.649,
+      "delivered_age_ms": 413.967,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 99,
+      "source_age_ms": 77.799,
+      "produced_age_ms": 453.856,
+      "delivered_age_ms": 454.193,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 107,
+      "source_age_ms": 76.419,
+      "produced_age_ms": 405.49,
+      "delivered_age_ms": 411.231,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 115,
+      "source_age_ms": 78.337,
+      "produced_age_ms": 407.882,
+      "delivered_age_ms": 413.231,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 123,
+      "source_age_ms": 77.23,
+      "produced_age_ms": 406.302,
+      "delivered_age_ms": 414.947,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    },
+    {
+      "seq": 131,
+      "source_age_ms": 80.199,
+      "produced_age_ms": 411.494,
+      "delivered_age_ms": 411.775,
+      "late_900ms": false,
+      "near_valid_when_route_returned": true,
+      "state": "unlocated",
+      "reason": "no_route_position_evidence"
+    }
+  ],
+  "known_returned": 14,
+  "late_900ms": 0,
+  "result": false,
+  "movement_permission": false,
+  "sha256": {
+    "summary.json": "c189bca1e3ebcad23d83ccc207381a8a74c682dacdfe77e6080d5ab434a51b20",
+    "timing.jsonl": "965ab3715328ea76cb4889dce947fb21153aa7882adc830a103fe7972f1dddf8",
+    "changes.jsonl": "2d71ade404b504afc03d0227a262d4c200bf4ef28749cb7b1a6beb0547430bbb",
+    "route.jsonl": "ae2c64dea9db2f997ec3d4cd83ade76ca0f95dd08b19498da4b5c8b54a5ef322",
+    "pairing.jsonl": "fc73bd73595ebf96e1db202891882e87c7696408655b63eb896daf826c270d47"
+  }
+}

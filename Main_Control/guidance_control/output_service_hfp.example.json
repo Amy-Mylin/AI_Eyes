@@ -1,0 +1,14 @@
+{
+  "schema": "eyes-output-service.v1",
+  "mode": "live-output-only",
+  "host": "127.0.0.1",
+  "port": 18701,
+  "bluetooth_mac": "41:AA:00:FD:41:18",
+  "sink_profile": "headset-head-unit",
+  "volume": 0.9,
+  "receiver_src": "/home/mylin/Desktop/Eyes/control_stack/releases/unified_guidance_999164ef91a9/receiver/src",
+  "tts_model": "/home/mylin/Desktop/Eyes/control_stack/models/tts/piper-zh_CN-huayan-medium/zh_CN-huayan-medium.onnx",
+  "assets_dir": "/home/mylin/Desktop/Eyes/spatial_check/assets/observation_recovery_huayan_v2",
+  "results_dir": "/home/mylin/Desktop/Eyes/control_stack/results/live_output_hfp_candidate_20261115",
+  "mic_enabled": false
+}

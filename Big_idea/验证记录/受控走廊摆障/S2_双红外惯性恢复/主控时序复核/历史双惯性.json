@@ -1,0 +1,408 @@
+{
+  "anchor": "first accelerometer host_ns, not SDK start",
+  "seconds_per_bin": 10,
+  "scope": "archived_20261214_A_stream_timing_only",
+  "time_stats": {
+    "gyro": {
+      "csv_sha256": "d742caba82114315285710adc587231398b7af68424e1e43b600298b848488d0",
+      "records": 28175,
+      "domains": {
+        "Global Time": 28175
+      },
+      "whole_max_sensor_ms": 5.0601,
+      "whole_max_host_ms": 5.30625,
+      "whole_bad_frame_step": 0,
+      "rate_hz": [
+        200.032,
+        200.399
+      ],
+      "sensor_max_ms": [
+        4.99123,
+        5.0601
+      ],
+      "host_max_ms": [
+        5.25605,
+        5.30625
+      ],
+      "host_gap_fail_bins": 0,
+      "sensor_gap_fail_bins": 0
+    },
+    "accel": {
+      "csv_sha256": "e7b5c358beb8494dc3c327a47012425bf8118c65c81fff43eb59e47109619e33",
+      "records": 35636,
+      "domains": {
+        "Global Time": 35636
+      },
+      "whole_max_sensor_ms": 4.00691,
+      "whole_max_host_ms": 4.38975,
+      "whole_bad_frame_step": 0,
+      "rate_hz": [
+        252.97,
+        253.365
+      ],
+      "sensor_max_ms": [
+        3.94957,
+        4.00691
+      ],
+      "host_max_ms": [
+        4.2554,
+        4.38975
+      ],
+      "host_gap_fail_bins": 0,
+      "sensor_gap_fail_bins": 0
+    }
+  },
+  "bins": [
+    {
+      "start_s": 0,
+      "gyro": {
+        "count": 1990,
+        "rate_hz": 200.347,
+        "sensor_max_ms": 5.0601,
+        "host_max_ms": 5.28131,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.158,
+        "sensor_max_ms": 4.00691,
+        "host_max_ms": 4.2554,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 10,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.377,
+        "sensor_max_ms": 4.99149,
+        "host_max_ms": 5.26884,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2532,
+        "rate_hz": 253.172,
+        "sensor_max_ms": 3.95162,
+        "host_max_ms": 4.29237,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 20,
+      "gyro": {
+        "count": 2003,
+        "rate_hz": 200.349,
+        "sensor_max_ms": 4.9984,
+        "host_max_ms": 5.25605,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2532,
+        "rate_hz": 253.167,
+        "sensor_max_ms": 3.96544,
+        "host_max_ms": 4.32715,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 30,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.399,
+        "sensor_max_ms": 4.99123,
+        "host_max_ms": 5.27813,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2532,
+        "rate_hz": 253.263,
+        "sensor_max_ms": 3.96518,
+        "host_max_ms": 4.2934,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 40,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.37,
+        "sensor_max_ms": 4.99533,
+        "host_max_ms": 5.27586,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.251,
+        "sensor_max_ms": 3.96416,
+        "host_max_ms": 4.25622,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 50,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.369,
+        "sensor_max_ms": 4.99149,
+        "host_max_ms": 5.26441,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2532,
+        "rate_hz": 253.255,
+        "sensor_max_ms": 3.95136,
+        "host_max_ms": 4.25696,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 60,
+      "gyro": {
+        "count": 2003,
+        "rate_hz": 200.37,
+        "sensor_max_ms": 4.99149,
+        "host_max_ms": 5.26876,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.269,
+        "sensor_max_ms": 3.96518,
+        "host_max_ms": 4.26464,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 70,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.366,
+        "sensor_max_ms": 4.99174,
+        "host_max_ms": 5.25875,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.309,
+        "sensor_max_ms": 3.96365,
+        "host_max_ms": 4.27139,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 80,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.365,
+        "sensor_max_ms": 4.99149,
+        "host_max_ms": 5.26054,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.344,
+        "sensor_max_ms": 3.96339,
+        "host_max_ms": 4.26749,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 90,
+      "gyro": {
+        "count": 2003,
+        "rate_hz": 200.366,
+        "sensor_max_ms": 4.99149,
+        "host_max_ms": 5.26307,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2534,
+        "rate_hz": 253.354,
+        "sensor_max_ms": 3.94957,
+        "host_max_ms": 4.25748,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 100,
+      "gyro": {
+        "count": 2004,
+        "rate_hz": 200.361,
+        "sensor_max_ms": 4.99251,
+        "host_max_ms": 5.26117,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2533,
+        "rate_hz": 253.365,
+        "sensor_max_ms": 3.96339,
+        "host_max_ms": 4.29501,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 110,
+      "gyro": {
+        "count": 2000,
+        "rate_hz": 200.054,
+        "sensor_max_ms": 5.00301,
+        "host_max_ms": 5.30625,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2530,
+        "rate_hz": 252.979,
+        "sensor_max_ms": 3.96851,
+        "host_max_ms": 4.2613,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 120,
+      "gyro": {
+        "count": 2001,
+        "rate_hz": 200.032,
+        "sensor_max_ms": 5.00275,
+        "host_max_ms": 5.26243,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2530,
+        "rate_hz": 252.97,
+        "sensor_max_ms": 3.96877,
+        "host_max_ms": 4.26024,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    },
+    {
+      "start_s": 130,
+      "gyro": {
+        "count": 2001,
+        "rate_hz": 200.118,
+        "sensor_max_ms": 4.99814,
+        "host_max_ms": 5.28813,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      },
+      "accel": {
+        "count": 2531,
+        "rate_hz": 253.105,
+        "sensor_max_ms": 3.9529,
+        "host_max_ms": 4.38975,
+        "host_gt20": 0,
+        "sensor_gt20": 0,
+        "host_order_errors": 0,
+        "sensor_order_errors": 0,
+        "bad_frame_step": 0
+      }
+    }
+  ],
+  "both_within_20ms_bins": 14
+}

@@ -1,0 +1,21 @@
+Use case: precise-object-edit.
+Input image 1: previous AI_Eyes D2 concept board to edit.
+Input image 2: user's annotated crop identifying the INCORRECT factory silver camera housing in red.
+USER CORRECTION: The factory D435i outer case will be removed later. Its internal optical assembly, circuit boards and connectors will be installed inside OUR OWN CUSTOM-DESIGNED GLASSES ENCLOSURE. The previous concept incorrectly treated the complete factory camera case as part of the final product. Correct this fundamental design error in ALL THREE views.
+
+Replace the central silver standalone camera housing, its oval silver border, black oval product faceplate, and the exposed cage-like external holding cradle behind it with ONE coherent, custom matte charcoal brow enclosure seamlessly flowing into the lateral frame. Do NOT merely paint the silver housing black. There must be NO recognizable separate camera box strapped/clipped onto the glasses and NO surrounding external camera cradle. New custom enclosure actually houses the internal components, with a discreet service seam at rear/underside, not a giant removable camera-shaped block on the front.
+
+Keep the existing internal optical aperture centers and approximate span stable: two stereo lenses, IR projector and small native RGB aperture at the brow; retain the separate wearer's RIGHT front SC0874 pod (viewer LEFT in front view). Openings are individually integrated into the brow surface with discreet dark rims, without a shared oval camera badge. Do NOT arbitrarily move stereo centers closer together, scale down optical components, remove processor boards, or claim final fit. Body remains a credible medium-thickness sensor-bearing brow with some real front-to-back depth; unify surfaces and eliminate redundant outer layers rather than magically making it ultra-thin. No precise dimensions, cutaway internals or invented electronics placement. Internal board relocation is not yet determined.
+Preserve the D2 architecture: open eye area, no lenses, no lower rims, independent broad translucent soft nose pads, rounded local side RGB pod, coherent matte graphite finish, gently tapering arms and curved ear hooks. Retain the corrected proposed cable path along outer temples and descending BEHIND the ear; no hanging cable before the ear. Distinct independent leads remain an unvalidated routing concept.
+Keep the same off-white board, large three-quarter product view left, smaller front view upper right, neutral mannequin side-ear detail bottom right; same product in each view.
+Exact Chinese text:
+Title "D2 · 眉梁式开放镜架"
+Subtitle "外观修正 v2｜自设计外壳"
+View labels "整体形态", "正面", "侧面与出线"
+Callout 01 now points to CENTRAL integrated custom brow and reads "01 一体化眉梁外壳"
+Callout 02 "02 宽面软鼻托"
+Callout 03 "03 耳后出线意向"
+Footer line 1 "原厂外壳后续拆除，内部组件装入自设计镜架。"
+Footer line 2 "外观概念 · 内部尺寸待核 · 未进入建模"
+No red annotation box in output, no silver camera body or silver perimeter, no detached central camera module, no added sunglasses, batteries, decorative lights, logos, or dimensional/manufacturing validation claims.
+Create a polished realistic industrial design concept faithful to the user's original open-brow intent.

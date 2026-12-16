@@ -1,0 +1,7 @@
+{
+  "local_start": "2026-12-15T22:43:21.980+08:00",
+  "local_end": "2026-12-15T22:43:22.890+08:00",
+  "ssh_exitcode": 1,
+  "output": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 111, in <module>\n  File \"<stdin>\", line 95, in software\n  File \"<stdin>\", line 95, in <genexpr>\n  File \"/usr/lib/python3.12/pathlib.py\", line 1242, in resolve\n    s = self._flavour.realpath(self, strict=strict)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen posixpath>\", line 432, in realpath\n  File \"<frozen posixpath>\", line 499, in _joinrealpath\nPermissionError: [Errno 13] Permission denied: '/proc/2304/cwd'\n"
+}

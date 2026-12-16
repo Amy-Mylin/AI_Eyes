@@ -1,0 +1,399 @@
+{
+  "controller": {
+    "session": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "epoch": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "context": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "serial": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "calibration": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "sequence": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "source_ref": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "sdk": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "domain": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "input_time": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "missing_support": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "deadline": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "source_expired": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "fake_movement": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "unbound_source": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "producer": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "sink": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "control_clock": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "来源、会话、轮次、实例或时钟不符",
+      "refresh": false
+    },
+    "duplicate": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "旧帧过期、未来或时钟不符",
+      "refresh": false
+    },
+    "expired": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "旧帧过期、未来或时钟不符",
+      "refresh": false
+    },
+    "silence": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "当前事件原截止已到",
+      "refresh": false
+    },
+    "earlier_digest": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "color_seq": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    },
+    "observation_digest": {
+      "withdrawn": "event-near-334b099c78ba-2",
+      "reason": "近物来源字段或三帧依据不符",
+      "refresh": false
+    }
+  },
+  "observer": {
+    "near": {
+      "states": [
+        "unknown",
+        "unknown",
+        "blocked",
+        "blocked",
+        "blocked"
+      ],
+      "last_distance": 0.8,
+      "overlap": 0.8,
+      "last_reason": "连续三组中央近表面均比左右同排有效参照更近"
+    },
+    "far": {
+      "states": [
+        "unknown",
+        "unknown",
+        "clear",
+        "clear",
+        "clear"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "连续三组观察中中央可见表面均在告警距离之外"
+    },
+    "dense": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "中央近物证据或远背景反证不足"
+    },
+    "zero": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "本帧没有有效深度"
+    },
+    "sat": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "本帧没有有效深度"
+    },
+    "wall": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "中央近物证据或远背景反证不足"
+    },
+    "blind": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "中央近物证据或远背景反证不足"
+    },
+    "thin": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "中央近物证据或远背景反证不足"
+    },
+    "flashing": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "中央近物证据或远背景反证不足"
+    },
+    "same": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "last_distance": null,
+      "overlap": null,
+      "last_reason": "积累三组独立新观察"
+    },
+    "many": {
+      "states": [
+        "unknown",
+        "unknown",
+        "blocked",
+        "blocked",
+        "blocked"
+      ],
+      "last_distance": 0.73,
+      "overlap": 1.03,
+      "last_reason": "连续三组中央近表面均比左右同排有效参照更近"
+    },
+    "会话改变": {
+      "reason": "会话、标定、来源轮次或时钟域变化",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "标定改变": {
+      "reason": "会话、标定、来源轮次或时钟域变化",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "时钟域改变": {
+      "reason": "会话、标定、来源轮次或时钟域变化",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "轮次改变": {
+      "reason": "会话、标定、来源轮次或时钟域变化",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "重复旧帧": {
+      "reason": "旧帧、重复或倒序",
+      "at_ns": 326000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "深度旧号": {
+      "reason": "旧帧、重复或倒序",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "时间回退": {
+      "reason": "彩深原时标不匹配",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "彩深偏时": {
+      "reason": "彩深原时标不匹配",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "原期限缩短": {
+      "reason": "有效截止没有递增",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "失效": {
+      "reason": "证据期限已到",
+      "at_ns": 825000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "长断流": {
+      "reason": "证据期限已到",
+      "at_ns": 825000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "跳号": {
+      "reason": "帧编号中断",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "全部无效": {
+      "reason": "本帧没有有效深度",
+      "at_ns": 391000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "证据停止": {
+      "reason": "证据期限已到",
+      "at_ns": 825000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "旧期限恰到": {
+      "reason": "证据期限已到",
+      "at_ns": 825000000,
+      "start_seq": 3,
+      "last_seq": 5,
+      "until_ns": 825000000,
+      "source_ref": "synthetic:epoch7:5"
+    },
+    "过期前序不入三帧": {
+      "short_deadline": 80000000,
+      "first_blocked": 4
+    }
+  },
+  "fixed": {
+    "synthetic_frames": 32,
+    "after_switch": 31,
+    "rejected": {
+      "模拟未封存": "固定足位录制或整档读回未通过，禁止产生观察回执",
+      "S2_首次实机": {
+        "reason": "固定足位录制或整档读回未通过，禁止产生观察回执",
+        "session": "147c09e9a6894f4f84da7b17f7d2f14b",
+        "facts": 0
+      },
+      "S2_第二次实机": {
+        "reason": "固定足位录制或整档读回未通过，禁止产生观察回执",
+        "session": "5913cf5bf354401db254e94c588539e2",
+        "facts": 0
+      }
+    }
+  }
+}

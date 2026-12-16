@@ -1,0 +1,65 @@
+{
+  "simulation_only": true,
+  "physical_device": false,
+  "source_snippet_anchor_checks": true,
+  "full_sdk_rebuilt": false,
+  "tests": {
+    "正常38字节": {
+      "power_ok": 1,
+      "submit_ok": 1,
+      "returned": 1,
+      "complete": 1,
+      "normal38": 1,
+      "sdk_check": 1,
+      "sdk_enqueued": 1,
+      "delivered": 1
+    },
+    "提交失败": {
+      "power_ok": 1,
+      "submit_error": 1
+    },
+    "状态命令失败": {
+      "power_error": 1,
+      "submit_ok": 1
+    },
+    "未返回": {
+      "power_ok": 1,
+      "submit_ok": 1
+    },
+    "请求取消": {
+      "power_ok": 1,
+      "submit_ok": 1,
+      "returned": 1,
+      "cancelled": 1
+    },
+    "端点暂停": {
+      "power_ok": 1,
+      "submit_ok": 1,
+      "returned": 1,
+      "halted": 1
+    },
+    "长度不合": {
+      "power_ok": 1,
+      "submit_ok": 1,
+      "returned": 1,
+      "complete": 1,
+      "short32": 1,
+      "sdk_check": 1,
+      "sdk_reject_length": 1
+    },
+    "未送入上层": {
+      "power_ok": 1,
+      "submit_ok": 1,
+      "returned": 1,
+      "complete": 1,
+      "normal38": 1,
+      "sdk_check": 1,
+      "sdk_enqueued": 1
+    }
+  },
+  "sha256": {
+    "hid_counts.hpp": "9b7fa3fa750f82493b306969c5a13185a4522eb0396ca398de398895e44bfe97",
+    "instrument.py": "5041f6601699252a2db0863149ad6faf97a7705d11479b252658637ce410e942",
+    "check_local.py": "827eb7765fe189582d6e2d987c1a1e6ea2ece8bd9ba867d64e2b6fd6fade37ab"
+  }
+}

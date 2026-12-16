@@ -1,0 +1,12 @@
+{
+  "phase": "idle",
+  "can_start": true,
+  "live_verified": true,
+  "fixture": false,
+  "output_mode": "computer_speaker",
+  "reason": null,
+  "player_completed": null,
+  "cancelled": null,
+  "restored": null,
+  "heard": null
+}

@@ -1,0 +1,11 @@
+{
+  "voice_input.py": "a6a97cb858ebc6dd7b07c1e03c2c98f038bece849fb9a4e3d5aa27ca2a0ae3fb",
+  "question_answer.py": "bd631cbbd9664c85e2ddfa1a999b933acc3528d9ca658ef3ecaae17394e7e91a",
+  "voice_session.py": "a4806ff9347e5e9d312efd99043bd8add88437daf1d0b5405ac0f49b3ce662c0",
+  "app.py": "d565cc8ddf249547265e18328c59f345f75b0e355198184a559d299469643536",
+  "dialogue.py": "a4b1dcf617e334b3991122a9af152f491f9fcfa3a5d1337b48d118c7a8136877",
+  "vision/scene_question.py": "45f938e1522774dca1bd164a0042d4ccad074b7bc5264f483f134e0592174739",
+  "vision/__init__.py": "388b9ae4f1e12a313d468f409c72f3b45945bb8bba504e1e6fccdb32882c46cb",
+  "Eyes/experience_stage1/acceptance_runtime.py": "00577b73ff8630ff01b5f63e979b16c48d819f4e8e1965a71aa546586de1a1ca",
+  "Eyes/experience_stage1/stage1_core.py": "2e43089d31b0ebdd2aa611c85b69da18ae62d5a061e0c96a83b90cc8be086d90"
+}

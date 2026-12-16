@@ -1,0 +1,98 @@
+--- a/Main_Control/spatial_check/recovery_runtime.py
++++ b/Main_Control/spatial_check/recovery_runtime.py
+@@ -40,6 +40,21 @@
+         self.ground_risk_start_seq=-1
+         self.ground_blocked_streak=0
+         self.ground_clear_streak=0
++        self.ordinary_candidate=None
++        self.ordinary_since=None
++        self.ordinary_last=None
++        self.announced_view_change=False
++        self.view_quiet_since=None
++
++    def _ordinary_ready(self, phrase, seq, observed_ns):
++        # 当前帧始终重新核实事实；一秒只用于新普通句准入，不延长任何播放期限。
++        continuous=(self.ordinary_last is not None and seq==self.ordinary_last[0]+1
++                    and 0<observed_ns-self.ordinary_last[1]<500_000_000)
++        if phrase!=self.ordinary_candidate or not continuous:
++            self.ordinary_since=observed_ns
++        self.ordinary_candidate=phrase
++        self.ordinary_last=(seq,observed_ns)
++        return phrase is not None and observed_ns-self.ordinary_since>=1_000_000_000
+ 
+     def audio_event(self, row):
+         if row.get('phrase')=='ground_blocked' and row.get('sourceSeq',-1)<self.ground_risk_start_seq:
+@@ -76,6 +91,36 @@
+             return
+         reason=(row.get('gap_evidence') or {}).get('reason')
+         ground_status=(state.get('nearGround') or {}).get('status')
++        risk=(ground_status=='blocked' or row['state']=='blocked' or self.ground_risk_latched)
++        moving=self.view_state['moving']
++        notify_settled=state.get('cueKind')=='view_received' and self.announced_view_change
++        if risk or self.view_state.get('changed') or not moving:
++            self.announced_view_change=False
++        if not moving and self.queued_phrase=='view_changing':
++            self.queued_phrase=None
++        if not moving and self.active_phrase=='view_changing':
++            # 恢复稳定时立即撤销原角度变化提示，新的保持期限不续给旧句。
++            with self.player.lock:
++                scheduled=[item for item in (self.player.active_key,self.player.pending,self.player.resolving) if item]
++                if scheduled and all(item[:2]==('view_changing',self.epoch) for item in scheduled):
++                    self.player.cancel('视角已稳定，撤销转动提示',reset_segment=True)
++            self.active_phrase=None
++        nearest=(self._fact_phrase(min(facts,key=lambda f:f['distanceM']))
++                 if facts and not moving and not risk else None)
++        candidate='view_changing' if moving and not risk else nearest
++        observed_ns=deadline-500_000_000
++        consecutive=(self.ordinary_last is not None and seq==self.ordinary_last[0]+1
++                     and 0<observed_ns-self.ordinary_last[1]<500_000_000)
++        if not consecutive:
++            self.view_quiet_since=None
++        # 上一次稳定已持续一条完整转动提示的时间，才立即提醒；频繁转动等待本次持续。
++        first_after_quiet=(moving and not risk and self.view_quiet_since is not None
++                           and observed_ns-self.view_quiet_since>=4_000_000_000)
++        if moving or risk:
++            self.view_quiet_since=None
++        elif self.view_quiet_since is None:
++            self.view_quiet_since=observed_ns
++        ready=self._ordinary_ready(candidate,seq,observed_ns) or first_after_quiet
+         if ground_status!='blocked':
+             self.ground_blocked_streak=0
+         if ground_status=='blocked':
+@@ -176,8 +221,10 @@
+         elif kind=='look':
+             desired='look_down'
+             self.look_announced=True
+-        elif kind in ('view_changing','view_received'):
++        elif notify_settled:
+             desired=kind
++        elif ready and candidate=='view_changing' and self.active_phrase!='view_changing':
++            desired=candidate
+         if desired:
+             if self.active_phrase and self.active_phrase not in self.completed | self.failed_audio:
+                 self.queued_phrase=desired
+@@ -190,6 +237,8 @@
+             return
+         if (self.active_phrase and not self.active_phrase.startswith('surface_')
+                 and self.active_phrase not in self.completed | self.failed_audio):
++            if self.active_phrase=='view_changing':
++                self.announced_view_change=True
+             self.player.request(self.active_phrase,self.epoch,seq,deadline)
+             return
+         if self.active_phrase and self.active_phrase.startswith('surface_'):
+@@ -204,11 +253,12 @@
+         if self.queued_phrase:
+             self.active_phrase,self.queued_phrase=self.queued_phrase,None
+             if self.active_phrase not in self.completed | self.failed_audio:
++                if self.active_phrase=='view_changing':
++                    self.announced_view_change=True
+                 self.player.request(self.active_phrase,self.epoch,seq,deadline)
+                 return
+-        if not self.fact_announced and facts:
+-            fact=min(facts,key=lambda f:f['distanceM'])
+-            self.active_phrase=self._fact_phrase(fact)
++        if not self.fact_announced and nearest and ready and candidate==nearest:
++            self.active_phrase=nearest
+             self.fact_announced=True
+             if self.fact_rearm:
+                 self.completed.discard(self.active_phrase)

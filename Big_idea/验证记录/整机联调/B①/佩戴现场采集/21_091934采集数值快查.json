@@ -1,0 +1,475 @@
+{
+  "session": "8fe81a1577f17cdf72668630",
+  "current_boot": "dc8abb23-2788-47af-8102-a97a5cbedb37",
+  "capture_boot": "dc8abb23-2788-47af-8102-a97a5cbedb37",
+  "completed": true,
+  "restored": true,
+  "reported_duration_s": 90,
+  "paired": 1353,
+  "counts": {
+    "left": 1353,
+    "right": 1353,
+    "gyro": 18088,
+    "accel": 22872
+  },
+  "summary": {
+    "pose": {
+      "initializing": 233,
+      "tracked": 1101,
+      "lost": 19
+    },
+    "reason": {
+      "stale": 14,
+      "initializing": 219,
+      "insufficient_displacement": 15,
+      "still_or_starting": 56,
+      "turn_or_still": 101,
+      "stopping": 74,
+      "confirmed_braking": 77,
+      "moving": 759,
+      "stationary_pivot": 6,
+      "lost": 19,
+      "direction_uncertain": 11,
+      "incoherent_motion": 2
+    },
+    "epochs": {
+      "1": 1353
+    }
+  },
+  "markers": 0,
+  "samples": {
+    "left": {
+      "count": 1353,
+      "domain": {
+        "Global Time": 1353
+      },
+      "host_max": {
+        "ms": 67.381334,
+        "first": 1268,
+        "second": 1269
+      },
+      "sensor_max": {
+        "ms": 67.504128,
+        "first": 6,
+        "second": 7
+      },
+      "stable_sensor_max": {
+        "ms": 67.124992,
+        "first": 9,
+        "second": 10
+      },
+      "maximum_source_gap_host_relative_ms": 399.572635,
+      "frame_steps": {
+        "1": 1352
+      },
+      "missing_slots": 0,
+      "reversed_or_repeated": 0,
+      "burst_max_jump": 1
+    },
+    "right": {
+      "count": 1353,
+      "domain": {
+        "Global Time": 1353
+      },
+      "host_max": {
+        "ms": 67.385622,
+        "first": 1268,
+        "second": 1269
+      },
+      "sensor_max": {
+        "ms": 67.504128,
+        "first": 6,
+        "second": 7
+      },
+      "stable_sensor_max": {
+        "ms": 67.124992,
+        "first": 9,
+        "second": 10
+      },
+      "maximum_source_gap_host_relative_ms": 399.918997,
+      "frame_steps": {
+        "1": 1352
+      },
+      "missing_slots": 0,
+      "reversed_or_repeated": 0,
+      "burst_max_jump": 1
+    },
+    "gyro": {
+      "count": 18088,
+      "domain": {
+        "Global Time": 18088
+      },
+      "host_max": {
+        "ms": 8.693728,
+        "first": 5505,
+        "second": 5506
+      },
+      "sensor_max": {
+        "ms": 5.060352,
+        "first": 112,
+        "second": 113
+      },
+      "stable_sensor_max": {
+        "ms": 5.02656,
+        "first": 139,
+        "second": 140
+      },
+      "maximum_source_gap_host_relative_ms": 376.501957,
+      "frame_steps": {
+        "1": 18087
+      },
+      "missing_slots": 0,
+      "reversed_or_repeated": 0,
+      "burst_max_jump": 1
+    },
+    "accel": {
+      "count": 22872,
+      "domain": {
+        "Global Time": 22872
+      },
+      "host_max": {
+        "ms": 8.282954,
+        "first": 213,
+        "second": 214
+      },
+      "sensor_max": {
+        "ms": 4.009984,
+        "first": 161,
+        "second": 162
+      },
+      "stable_sensor_max": {
+        "ms": 3.983104,
+        "first": 197,
+        "second": 198
+      },
+      "maximum_source_gap_host_relative_ms": 376.741939,
+      "frame_steps": {
+        "1": 22871
+      },
+      "missing_slots": 0,
+      "reversed_or_repeated": 0,
+      "burst_max_jump": 1
+    }
+  },
+  "earliest_ready_threshold_ns": 193925417118,
+  "first_publish_ns": 194711268663,
+  "first_direction_ns": 219049784406,
+  "first_tracked_from_first_publish_s": 14.751632226,
+  "first_direction_from_first_publish_s": 24.338515743,
+  "first_direction_from_threshold_s": 25.124367288,
+  "ready_to_direction_approximation": {
+    "nominal_min_s": 25.074367287999998,
+    "nominal_max_s": 25.124367288,
+    "actual_ready_persisted": false
+  },
+  "pre_first_direction": {
+    "pose": {
+      "initializing": 233,
+      "tracked": 144
+    },
+    "reason": {
+      "stale": 14,
+      "initializing": 219,
+      "insufficient_displacement": 3,
+      "still_or_starting": 38,
+      "turn_or_still": 66,
+      "stopping": 17,
+      "confirmed_braking": 20
+    },
+    "epochs": {
+      "1": 377
+    }
+  },
+  "pre_first_direction_runs": [
+    {
+      "key": [
+        "initializing",
+        "stale"
+      ],
+      "from_ms": 0.0,
+      "count": 14
+    },
+    {
+      "key": [
+        "initializing",
+        "initializing"
+      ],
+      "from_ms": 361.594493,
+      "count": 219
+    },
+    {
+      "key": [
+        "tracked",
+        "insufficient_displacement"
+      ],
+      "from_ms": 14751.632226,
+      "count": 3
+    },
+    {
+      "key": [
+        "tracked",
+        "still_or_starting"
+      ],
+      "from_ms": 14929.066447,
+      "count": 6
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 15327.365112,
+      "count": 9
+    },
+    {
+      "key": [
+        "tracked",
+        "stopping"
+      ],
+      "from_ms": 15935.165632,
+      "count": 2
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 16071.183455,
+      "count": 10
+    },
+    {
+      "key": [
+        "tracked",
+        "stopping"
+      ],
+      "from_ms": 16732.751218,
+      "count": 2
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 16868.730203,
+      "count": 13
+    },
+    {
+      "key": [
+        "tracked",
+        "still_or_starting"
+      ],
+      "from_ms": 17732.981875,
+      "count": 9
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 18351.056604,
+      "count": 8
+    },
+    {
+      "key": [
+        "tracked",
+        "stopping"
+      ],
+      "from_ms": 18894.47646,
+      "count": 6
+    },
+    {
+      "key": [
+        "tracked",
+        "confirmed_braking"
+      ],
+      "from_ms": 19263.566476,
+      "count": 10
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 19930.20922,
+      "count": 12
+    },
+    {
+      "key": [
+        "tracked",
+        "stopping"
+      ],
+      "from_ms": 20724.43881,
+      "count": 3
+    },
+    {
+      "key": [
+        "tracked",
+        "confirmed_braking"
+      ],
+      "from_ms": 20922.714181,
+      "count": 10
+    },
+    {
+      "key": [
+        "tracked",
+        "still_or_starting"
+      ],
+      "from_ms": 21585.026116,
+      "count": 14
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 22520.750837,
+      "count": 9
+    },
+    {
+      "key": [
+        "tracked",
+        "stopping"
+      ],
+      "from_ms": 23144.818583,
+      "count": 4
+    },
+    {
+      "key": [
+        "tracked",
+        "turn_or_still"
+      ],
+      "from_ms": 23390.00227,
+      "count": 5
+    },
+    {
+      "key": [
+        "tracked",
+        "still_or_starting"
+      ],
+      "from_ms": 23724.812101,
+      "count": 9
+    }
+  ],
+  "post_first_direction_untracked": [
+    {
+      "start_ns": 262366596225,
+      "end_ns": 263025734517,
+      "first_sensor_ns": 1797384046995248640,
+      "reason": [
+        "lost"
+      ],
+      "sec": 0.659138
+    },
+    {
+      "start_ns": 232883012894,
+      "end_ns": 233230885591,
+      "first_sensor_ns": 1797384017529639168,
+      "reason": [
+        "lost"
+      ],
+      "sec": 0.347873
+    },
+    {
+      "start_ns": 271701961574,
+      "end_ns": 271820043844,
+      "first_sensor_ns": 1797384056328397568,
+      "reason": [
+        "lost"
+      ],
+      "sec": 0.118082
+    },
+    {
+      "start_ns": 272303127176,
+      "end_ns": 272395817488,
+      "first_sensor_ns": 1797384056928346368,
+      "reason": [
+        "lost"
+      ],
+      "sec": 0.09269
+    }
+  ],
+  "post_first_direction_without_fresh_direction": [
+    {
+      "start_ns": 260844508809,
+      "end_ns": 264841227075,
+      "first_sensor_ns": 1797384045461960960,
+      "reason": [
+        "confirmed_braking",
+        "direction_uncertain",
+        "insufficient_displacement",
+        "lost",
+        "stationary_pivot",
+        "stopping",
+        "turn_or_still"
+      ],
+      "sec": 3.996718
+    },
+    {
+      "start_ns": 246446193130,
+      "end_ns": 249238235095,
+      "first_sensor_ns": 1797384031062401792,
+      "reason": [
+        "confirmed_braking",
+        "direction_uncertain",
+        "still_or_starting",
+        "stopping",
+        "turn_or_still"
+      ],
+      "sec": 2.792042
+    },
+    {
+      "start_ns": 231651324883,
+      "end_ns": 233570246742,
+      "first_sensor_ns": 1797384016263058688,
+      "reason": [
+        "confirmed_braking",
+        "insufficient_displacement",
+        "lost",
+        "still_or_starting",
+        "stopping",
+        "turn_or_still"
+      ],
+      "sec": 1.918922
+    },
+    {
+      "start_ns": 265036438306,
+      "end_ns": 266311075352,
+      "first_sensor_ns": 1797384049661866496,
+      "reason": [
+        "confirmed_braking",
+        "direction_uncertain",
+        "still_or_starting"
+      ],
+      "sec": 1.274637
+    }
+  ],
+  "last_3s": {
+    "pose": {
+      "tracked": 46
+    },
+    "reason": {
+      "moving": 46
+    },
+    "epochs": {
+      "1": 46
+    }
+  },
+  "last_3s_direction_rows": 46,
+  "end": {
+    "pose_status": "tracked",
+    "reason": "moving",
+    "epoch": 1,
+    "last_path": 31.549695198590403,
+    "incomplete": true,
+    "direction": true,
+    "last_direction_before_end_ms": 0.0
+  },
+  "first_source_ns": 1797383978532083456,
+  "last_source_ns": 1797384068661845760,
+  "last_publish_ns": 284047907405,
+  "release_guard": {
+    "restored": true,
+    "emitter_verified": true,
+    "errors": []
+  }
+}

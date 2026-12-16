@@ -1,0 +1,222 @@
+{
+  "bundle": "dfe584bda96d11cad534609178ad62c1ed4a38ffa77c206bdc447457e1b493b7",
+  "version": {
+    "gi": "3.48.2",
+    "gst": "GStreamer 1.24.2",
+    "plugins": [
+      "coreelements",
+      "app"
+    ],
+    "available": [
+      "app",
+      "coreelements",
+      "staticelements"
+    ]
+  },
+  "proof": "9b58d7ae648dac497c962040ae8ea4e69ee12296ea7c68f70178182e19af9f0e",
+  "cases": [
+    {
+      "scenario": "timely",
+      "begin_ns": 17134237848696,
+      "end_ns": 17137092600465,
+      "duration_ms": 2854.751769,
+      "reason": "aborted",
+      "segments": [
+        {
+          "open_seq": 5,
+          "open_ns": 17135241172265,
+          "cancel_ns": 17135538474988,
+          "reason": "lost_evidence",
+          "submitted": 9,
+          "received": 8,
+          "last_handoff_ns": 17135526509146,
+          "clear_call_ns": 17135538985784,
+          "pending_removed": 1
+        },
+        {
+          "open_seq": 21,
+          "open_ns": 17136430640455,
+          "cancel_ns": 17136654628376,
+          "reason": "aborted",
+          "submitted": 7,
+          "received": 6,
+          "last_handoff_ns": 17136631928831,
+          "clear_call_ns": 17136654647001,
+          "pending_removed": 1
+        }
+      ],
+      "same_group": {
+        "submitted": 4,
+        "returned": 4,
+        "joint_computed": 3,
+        "joint_sequences": [
+          1,
+          15,
+          22
+        ]
+      }
+    },
+    {
+      "scenario": "expired",
+      "begin_ns": 17137092766015,
+      "end_ns": 17140063019099,
+      "duration_ms": 2970.253084,
+      "reason": "aborted",
+      "segments": [
+        {
+          "open_seq": 5,
+          "open_ns": 17138079637611,
+          "cancel_ns": 17138376306450,
+          "reason": "lost_evidence",
+          "submitted": 9,
+          "received": 8,
+          "last_handoff_ns": 17138360969147,
+          "clear_call_ns": 17138376800285,
+          "pending_removed": 1
+        },
+        {
+          "open_seq": 21,
+          "open_ns": 17139268293074,
+          "cancel_ns": 17139492333349,
+          "reason": "aborted",
+          "submitted": 7,
+          "received": 6,
+          "last_handoff_ns": 17139469594601,
+          "clear_call_ns": 17139492350662,
+          "pending_removed": 1
+        }
+      ],
+      "same_group": {
+        "submitted": 4,
+        "returned": 0,
+        "joint_computed": 0,
+        "joint_sequences": []
+      },
+      "relative_ms": {
+        "open": 296.978947,
+        "cancel": 593.647786,
+        "work_end": 1100.08993
+      }
+    },
+    {
+      "scenario": "no_task",
+      "begin_ns": 17140063227213,
+      "end_ns": 17142625493638,
+      "duration_ms": 2562.266425,
+      "reason": "aborted",
+      "segments": [
+        {
+          "open_seq": 5,
+          "open_ns": 17141055652495,
+          "cancel_ns": 17141352316338,
+          "reason": "lost_evidence",
+          "submitted": 9,
+          "received": 8,
+          "last_handoff_ns": 17141336922038,
+          "clear_call_ns": 17141352811389,
+          "pending_removed": 1
+        },
+        {
+          "open_seq": 21,
+          "open_ns": 17142245253433,
+          "cancel_ns": 17142469044019,
+          "reason": "aborted",
+          "submitted": 7,
+          "received": 6,
+          "last_handoff_ns": 17142446644021,
+          "clear_call_ns": 17142469060468,
+          "pending_removed": 1
+        }
+      ],
+      "same_group": {
+        "submitted": 0,
+        "returned": 0,
+        "joint_computed": null,
+        "joint_sequences": []
+      }
+    },
+    {
+      "scenario": "irloss",
+      "begin_ns": 17142625696824,
+      "end_ns": 17145185009713,
+      "duration_ms": 2559.312889,
+      "reason": "aborted",
+      "segments": [
+        {
+          "open_seq": 5,
+          "open_ns": 17143614824335,
+          "cancel_ns": 17143911295261,
+          "reason": "lost_evidence",
+          "submitted": 9,
+          "received": 8,
+          "last_handoff_ns": 17143896161176,
+          "clear_call_ns": 17143911782760,
+          "pending_removed": 1
+        },
+        {
+          "open_seq": 21,
+          "open_ns": 17144803356942,
+          "cancel_ns": 17145028052468,
+          "reason": "aborted",
+          "submitted": 7,
+          "received": 6,
+          "last_handoff_ns": 17145004670273,
+          "clear_call_ns": 17145028069461,
+          "pending_removed": 1
+        }
+      ],
+      "same_group": {
+        "submitted": 4,
+        "returned": 4,
+        "joint_computed": 4,
+        "joint_sequences": [
+          1,
+          7,
+          14,
+          21
+        ]
+      }
+    },
+    {
+      "scenario": "gap",
+      "begin_ns": 17145185202178,
+      "end_ns": 17147907092292,
+      "duration_ms": 2721.890114,
+      "reason": "limit",
+      "segments": [
+        {
+          "open_seq": 5,
+          "open_ns": 17146210419763,
+          "cancel_ns": 17146810686759,
+          "reason": "predeadline_guard",
+          "submitted": 16,
+          "received": 15,
+          "last_handoff_ns": 17146771748970,
+          "clear_call_ns": 17146810701704,
+          "pending_removed": 1
+        }
+      ],
+      "same_group": {
+        "submitted": 0,
+        "returned": 0,
+        "joint_computed": null,
+        "joint_sequences": []
+      }
+    }
+  ],
+  "submitted": 80,
+  "handoff": 71,
+  "handoff_bytes": 136320,
+  "late_handoffs": 0,
+  "post_cancel_pushes": 0,
+  "completed": 0,
+  "elapsed_ms": 15030.64691,
+  "process_checks": {
+    "device_fds": 0,
+    "driver_mapped": 0,
+    "samples": 219,
+    "processes_seen": 7,
+    "remaining": 0
+  },
+  "released": "2026-12-15T21:02:36.930+08:00"
+}

@@ -1,0 +1,1086 @@
+{
+  "version": "glasses-readiness-input-20261109-v1",
+  "evidence_kind": "actual_project_registry",
+  "source_root": "E:/AI_Eyes",
+  "description": "本轮实际项目资料登记；不是实测完整眼镜。实际未知项不得补零。",
+  "sources": [
+    {
+      "id": "r1_front",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/02_主视图.svg",
+      "evidence_type": "r1_view",
+      "scope": "front",
+      "sha256": "a0f04395b1d5eb99c015349d9ba2197873bf3209649bbc6720b00b33e4aef21f"
+    },
+    {
+      "id": "r1_top",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/03_俯视图.svg",
+      "evidence_type": "r1_view",
+      "scope": "top",
+      "sha256": "6519c9fffddd70e0a169c78cccbec50333cf0f9a358e964ba57c30cefa12527d"
+    },
+    {
+      "id": "r1_left",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/04_左侧视图.svg",
+      "evidence_type": "r1_view",
+      "scope": "left",
+      "sha256": "087c6028db94b670ef58784ec1be330dc8979e3814890b3f390879803784e2fd"
+    },
+    {
+      "id": "r1_right",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/05_右侧视图.svg",
+      "evidence_type": "r1_view",
+      "scope": "right",
+      "sha256": "2f785af28047f90f09729ffff6becc22b83b8f497ec84f5e76a85ea5b4476564"
+    },
+    {
+      "id": "r1_rear",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/06_后视图.svg",
+      "evidence_type": "r1_view",
+      "scope": "rear",
+      "sha256": "bbeb81ff3dfffb0d6b413336d2756836287a2e19aea659c5b1bf7e8312ea31c8"
+    },
+    {
+      "id": "r1_pdf",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/图纸/D2_R1_五视图与设计说明.pdf",
+      "evidence_type": "other",
+      "scope": "已交付七页设计稿，非加工图",
+      "sha256": "ffbd0c6a4b2756aedadd500382d1cc6354cb885a5f7ec2d09dd3c9f498143247"
+    },
+    {
+      "id": "r1_parameters",
+      "path": "Mo_eyes/结构方案/20261109_D2_R1_五视图/绘图参数与边界.json",
+      "evidence_type": "design_document",
+      "scope": "R1绘图参数与质量缺项",
+      "sha256": "26ac4b5e0f86a616d462fbdf0af2399dc9d6fcd9b2dd091481cf646376d42d14"
+    },
+    {
+      "id": "d400",
+      "path": "Big_idea/设计图/20261103_NX16_SC0874_D430接线/核查资料/D400_2025-10_rev021.pdf",
+      "evidence_type": "component_datasheet",
+      "scope": "原厂参考，未对应实购D435i内部版次",
+      "sha256": "d0156b43a82da64e809c6ae45a5b5d41f34d8697363534ed81f2e4407f38eaa4"
+    },
+    {
+      "id": "sc0874_drawing",
+      "path": "Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/SC0874_wide_mechanical.pdf",
+      "evidence_type": "component_datasheet",
+      "scope": "SC0874整板机械参考，不含全部活动与操作余量",
+      "sha256": "c5f87a9b48d63857fb3d9c0a3deeec797325c56d198c80bcb77a2062e6925b92"
+    },
+    {
+      "id": "hsf100",
+      "path": "Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/HSF100.pdf",
+      "evidence_type": "component_datasheet",
+      "scope": "仅参考线，不是已选/实发内线",
+      "sha256": "610619c5b08cc6bf8330f3612cf33e0c619491e269481fdfbf7b51168635d79e"
+    },
+    {
+      "id": "dimension_library",
+      "path": "Mo_eyes/眼镜硬件尺寸参数.json",
+      "evidence_type": "design_document",
+      "scope": "v1.0原厂/工程参考数据，非现役组件全部实测",
+      "sha256": "1c95d75272e8a2eae06d9dcbc6b98c72fa2c15d212b0be1b96c959614a8a6c34"
+    },
+    {
+      "id": "mechanical_review",
+      "path": "Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/机械输入核对.md",
+      "evidence_type": "design_document",
+      "scope": "参考孔位、光学、线端及热/标定边界",
+      "sha256": "1bcc38c83ecab3a7510390e73c101b32f2d551f2a8b687ef6f03eb485fdf10cd"
+    },
+    {
+      "id": "old_review",
+      "path": "Mo_eyes/历史归档/normal_glasses_feasibility_20261102/d430_nx16_structure_20261104/sources/结构复核.md",
+      "evidence_type": "design_document",
+      "scope": "历史错误与检查方法，不作为R1通过证据",
+      "sha256": "3fdba10cf0e0c1059aa20dccffb9a2b44567443dcc916bdf7e13b05215a84786"
+    },
+    {
+      "id": "basis_snapshot",
+      "path": "Mo_eyes/integration_readiness_v1/inputs/设计依据快照.md",
+      "evidence_type": "design_document",
+      "scope": "本轮当前要求、器件角色、接口及待验证范围",
+      "sha256": "c0e4148bf747990e9010c56c14f997f5abff3e908d6b06c740583234f381b9bc"
+    },
+    {
+      "id": "input_facts",
+      "path": "Mo_eyes/integration_readiness_v1/inputs/设计事实.json",
+      "evidence_type": "other",
+      "scope": "本轮人工审阅的登记事实和未知项",
+      "sha256": "fabbdd3f7126d56e41583466467adc0da19bd4c9171913183b91e4ac68fbc4e0"
+    }
+  ],
+  "part_defaults": {
+    "quantity": 1,
+    "included_in_head_mass": true,
+    "mass_g": null,
+    "mass_basis": "unknown",
+    "center_mm": null,
+    "center_basis": "unknown",
+    "envelope_mm": null,
+    "envelope_basis": "unknown",
+    "critical": true
+  },
+  "parts": [
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "d435_optics",
+      "name": "D435i完整光学组件",
+      "role": "depth_optics",
+      "source_ids": [
+        "d400",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "拆壳后准确版次、全包络、安装基准、实重/质心未核；不得直接套D430参考"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "d435_processor_imu",
+      "name": "D435i处理及IMU组件组",
+      "role": "depth_processor_imu",
+      "source_ids": [
+        "d400",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "实际板件/IMU关系、全包络、接头、实重/质心未知；板上器件不重复计质量"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "d435_native_rgb",
+      "name": "D435i原RGB组件",
+      "role": "native_rgb",
+      "source_ids": [
+        "d400",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "未批准删除原RGB；实际组件、排线、固定、实重与质心待核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "d435_internal_links",
+      "name": "D435i原有内部互连组",
+      "role": "internal_links",
+      "source_ids": [
+        "d400",
+        "hsf100",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "实际针位、端向、刚性段、宽厚、中心距和配接堆高未核；HSF100仅参考"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": 4,
+      "mass_basis": "factory_reference",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": [
+        25,
+        24,
+        12.4
+      ],
+      "envelope_basis": "factory_reference",
+      "critical": true,
+      "id": "sc0874",
+      "name": "SC0874 Wide完整原板",
+      "role": "wide_rgb",
+      "envelope_axes": [
+        "板面u",
+        "板面v",
+        "光轴方向"
+      ],
+      "source_ids": [
+        "sc0874_drawing",
+        "dimension_library",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "实际质心、AF活动、FFC操作/自然弯曲余量和装配实重待测"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "rgb_extension_group",
+      "name": "RGB头腰延长配套候选组",
+      "role": "conditional_rgb_extension",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "是否需要/采用何种延长件待定；不能无依据省略潜在板件、端子、功耗和质量"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "optics_carrier",
+      "name": "刚性传感器内架",
+      "role": "optics_mount",
+      "source_ids": [
+        "mechanical_review",
+        "r1_parameters"
+      ],
+      "unknowns": [
+        "允许固定面、尺寸、紧固、材料、质量/质心未定；光机不承受镜腿夹持变形"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": [
+        164,
+        22,
+        32
+      ],
+      "envelope_basis": "design_assumption",
+      "critical": true,
+      "id": "front_shell",
+      "name": "自设计前舱壳体",
+      "role": "front_enclosure",
+      "envelope_axes": [
+        "佩戴者横向X",
+        "前后Y",
+        "竖直Z"
+      ],
+      "source_ids": [
+        "r1_parameters",
+        "r1_front",
+        "r1_top"
+      ],
+      "unknowns": [
+        "仅R1绘图外廓；壁厚、真实材料体积、内部占位、质量/质心未知"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "front_service_cover",
+      "name": "前舱及RGB维护盖组",
+      "role": "service_covers",
+      "source_ids": [
+        "r1_rear",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "分件边界、止口/螺钉、拆装与导热绝缘未定；未有可制造实体和质量"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "left_temple",
+      "name": "左固定镜腿与维修盖",
+      "role": "left_temple",
+      "source_ids": [
+        "r1_left",
+        "r1_top"
+      ],
+      "unknowns": [
+        "真实截面、按键背部/线槽、材料、实重和质心未核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "right_temple",
+      "name": "右固定镜腿与维修盖",
+      "role": "right_temple",
+      "source_ids": [
+        "r1_right",
+        "r1_top"
+      ],
+      "unknowns": [
+        "真实截面、线槽、材料、实重和质心未核；不得为对称添加配重"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "ear_supports",
+      "name": "左右后耳段及软套组",
+      "role": "ear_support",
+      "source_ids": [
+        "r1_left",
+        "r1_right",
+        "r1_parameters"
+      ],
+      "unknowns": [
+        "两侧接触位置、夹持/刚度、材料、实际件数与实重/质心待核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "nose_supports",
+      "name": "左右鼻托支架与软垫组",
+      "role": "nose_support",
+      "source_ids": [
+        "r1_rear",
+        "r1_front"
+      ],
+      "unknowns": [
+        "调节/紧固、接触面积和位置、材料、实重/质心待核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "main_key_module",
+      "name": "主键帽/推杆/开关/小板组",
+      "role": "manual_control",
+      "source_ids": [
+        "r1_left",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "现有开关准确型号、尺寸、行程/力、回弹、止挡、防脱、配套线和质量未知"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_microphone",
+      "name": "佩戴版拾音组件",
+      "role": "audio_capture",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "现有四麦板只作联调资产；佩戴件及声孔完整占位、接口、质量未定"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_speaker",
+      "name": "佩戴版近耳发声组件",
+      "role": "audio_output",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "4欧5W大喇叭不自动视为镜腿件；完整佩戴器件、声道、接口与质量待定"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_haptic",
+      "name": "振动组件及必要驱动连接组",
+      "role": "haptic",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "器件全尺寸、额定供电、驱动位置、固定/隔振、质量/质心待核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "thermal_electrical_layers",
+      "name": "导热/扩散/电绝缘结构组",
+      "role": "thermal_isolation",
+      "source_ids": [
+        "d400",
+        "mechanical_review"
+      ],
+      "unknowns": [
+        "真实接触面、压缩厚度、绝缘、散热路径、材料/紧固和质量未定"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "fasteners",
+      "name": "镜架紧固与定位件组",
+      "role": "fasteners",
+      "source_ids": [
+        "mechanical_review",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "数量1为逻辑组；螺钉/螺母/嵌件数量、工具空间及质量待正式装配确认"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_usb_cable",
+      "name": "深度USB头部线段及插头",
+      "role": "depth_usb_cable",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "真实插件、插入突出、线径、软硬、弯曲、悬垂分配、质量/质心未知"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_rgb_cable",
+      "name": "RGB头部线段及配接件",
+      "role": "rgb_cable",
+      "source_ids": [
+        "sc0874_drawing",
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "正确线序/端向、长线配套、锁扣工作域、活动余量、质量未知"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_control_audio_cables",
+      "name": "控制/音频/振动头部线组",
+      "role": "control_audio_cabling",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "通路与接插件数量、供电/地、布线、线径和质量待定"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": true,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "head_strain_relief",
+      "name": "耳后止拉与护套组",
+      "role": "head_strain_relief",
+      "source_ids": [
+        "r1_left",
+        "r1_right",
+        "r1_parameters"
+      ],
+      "unknowns": [
+        "左右引出只是候选；夹持段、自然弯曲半径、受力和质量未知"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": false,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "collar_anchor",
+      "name": "衣领承力夹与余线段",
+      "role": "external_strain_relief",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "外部支撑不计镜架本体；固定位置、力与活动余量待测"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": false,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "waist_usb_endpoint",
+      "name": "腰盒USB主机口边界",
+      "role": "waist_interface_endpoint",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "占用、端口方向和外壳插件工作域由腰盒模块核；不计头部质量"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": false,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "waist_rgb_endpoint",
+      "name": "腰盒J20彩色采集接口边界",
+      "role": "waist_interface_endpoint",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "短线采集事实不等于头腰长线通过；盒端插件/服务空间待核"
+      ]
+    },
+    {
+      "quantity": 1,
+      "included_in_head_mass": false,
+      "mass_g": null,
+      "mass_basis": "unknown",
+      "center_mm": null,
+      "center_basis": "unknown",
+      "envelope_mm": null,
+      "envelope_basis": "unknown",
+      "critical": true,
+      "id": "waist_control_endpoint",
+      "name": "腰盒控制与音频接口边界",
+      "role": "waist_interface_endpoint",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "unknowns": [
+        "ESP32/音频实际位置及接口未冻结；供电/协议/插头不由本图补造"
+      ]
+    }
+  ],
+  "connection_defaults": {
+    "connector_envelope_mm": null,
+    "route_length_mm": null,
+    "min_bend_radius_mm": null,
+    "verified": false,
+    "source_ids": [
+      "basis_snapshot"
+    ]
+  },
+  "connections": [
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "d400",
+        "hsf100",
+        "basis_snapshot"
+      ],
+      "id": "internal_depth",
+      "from_part": "d435_optics",
+      "to_part": "d435_processor_imu",
+      "interface_type": "原有深度短互连，准确端口待核",
+      "unknowns": [
+        "保留原有完整互连；端向/锁扣/刚性区/装配路线待核"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "internal_native_rgb",
+      "from_part": "d435_native_rgb",
+      "to_part": "d435_processor_imu",
+      "interface_type": "原RGB内部连接待核",
+      "unknowns": [
+        "具体板间关系、连接器、路线和原配置未知"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "depth_plug",
+      "from_part": "d435_processor_imu",
+      "to_part": "head_usb_cable",
+      "interface_type": "D435i USB数据和供电",
+      "unknowns": [
+        "拆壳后接口座朝向与插头工作域，止拉不作用于焊座"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "depth_to_box",
+      "from_part": "head_usb_cable",
+      "to_part": "waist_usb_endpoint",
+      "interface_type": "独立USB3链路",
+      "unknowns": [
+        "头腰线实际长度、弯曲、压降/数据稳定和盒端维护空间未核"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "sc0874_drawing",
+        "basis_snapshot"
+      ],
+      "id": "rgb_board_link",
+      "from_part": "sc0874",
+      "to_part": "head_rgb_cable",
+      "interface_type": "SC0874 CSI/FFC",
+      "unknowns": [
+        "FFC端向/锁扣、直段与自然弯曲空间未知"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "rgb_extension_link",
+      "from_part": "head_rgb_cable",
+      "to_part": "rgb_extension_group",
+      "interface_type": "待定RGB延长边界",
+      "unknowns": [
+        "不预设小型转换板或把HDMI形态CSI件接显示口"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "rgb_to_box",
+      "from_part": "rgb_extension_group",
+      "to_part": "waist_rgb_endpoint",
+      "interface_type": "独立RGB采集链到J20，长线方案待核",
+      "unknowns": [
+        "延长配套、信号/供电、连接器与线缆尺寸均未核"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "key_link",
+      "from_part": "main_key_module",
+      "to_part": "head_control_audio_cables",
+      "interface_type": "实体开关信号，实际电路待定",
+      "unknowns": [
+        "电平、去抖/驱动、接线与操作功能待定义"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "mic_link",
+      "from_part": "head_microphone",
+      "to_part": "head_control_audio_cables",
+      "interface_type": "拾音通路待定",
+      "unknowns": [
+        "佩戴版器件和连接尚未冻结"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "speaker_link",
+      "from_part": "head_speaker",
+      "to_part": "head_control_audio_cables",
+      "interface_type": "发声通路待定",
+      "unknowns": [
+        "功放/电源/导线与近耳件待核"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "haptic_link",
+      "from_part": "head_haptic",
+      "to_part": "head_control_audio_cables",
+      "interface_type": "带驱动振动控制待定",
+      "unknowns": [
+        "不能由GPIO示意直接判定可驱动电机"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "control_to_box",
+      "from_part": "head_control_audio_cables",
+      "to_part": "waist_control_endpoint",
+      "interface_type": "控制/音频接口待统一",
+      "unknowns": [
+        "端点、插头、屏蔽/地与供电预算由双方依据实件核对"
+      ]
+    },
+    {
+      "connector_envelope_mm": null,
+      "route_length_mm": null,
+      "min_bend_radius_mm": null,
+      "verified": false,
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "id": "mechanical_relief",
+      "from_part": "head_strain_relief",
+      "to_part": "collar_anchor",
+      "interface_type": "机械承力和活动余量",
+      "unknowns": [
+        "仅机械路线；拉力及力矩未知，不算电气汇聚"
+      ]
+    }
+  ],
+  "supports": {
+    "points_mm": null,
+    "cable_force_n": null,
+    "cable_application_mm": null
+  },
+  "approvals": {
+    "appearance_confirmed": false,
+    "formal_cad_authorized": false
+  },
+  "design_checks": [
+    {
+      "id": "all_components_included",
+      "category": "coverage",
+      "status": "needs_validation",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "逻辑器件/线/支撑角色已登记，实际选件与拆壳BOM未齐，不能称完整实物清单已验证"
+    },
+    {
+      "id": "current_hardware",
+      "category": "identity",
+      "status": "documented",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "D435i去原壳、SC0874整板、NX＋C1201腰盒、电池在盒中"
+    },
+    {
+      "id": "appearance",
+      "category": "approval",
+      "status": "needs_validation",
+      "source_ids": [
+        "r1_front",
+        "r1_rear"
+      ],
+      "detail": "R1五视图为待评审设计，不等于用户已确认"
+    },
+    {
+      "id": "actual_internal_geometry",
+      "category": "geometry",
+      "status": "needs_measurement",
+      "source_ids": [
+        "d400",
+        "basis_snapshot"
+      ],
+      "detail": "原厂参考未与实购D435i内部全部组件逐项对应"
+    },
+    {
+      "id": "optical_rigidity",
+      "category": "optics",
+      "status": "needs_validation",
+      "source_ids": [
+        "mechanical_review"
+      ],
+      "detail": "保持双目刚性、禁止借光机承框架弯折；实际固定、通光与标定待验"
+    },
+    {
+      "id": "body_fit",
+      "category": "wearing",
+      "status": "needs_measurement",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "头宽/鼻梁/眼耳/舒适镜架参考未齐，不套164/144作为实测"
+    },
+    {
+      "id": "mass_support",
+      "category": "balance",
+      "status": "needs_measurement",
+      "source_ids": [
+        "old_review",
+        "r1_parameters"
+      ],
+      "detail": "完整质量、CG、接触点和线力未知；单轴参考不代替整副平衡"
+    },
+    {
+      "id": "connectors_routes",
+      "category": "cabling",
+      "status": "needs_measurement",
+      "source_ids": [
+        "hsf100",
+        "basis_snapshot"
+      ],
+      "detail": "完整接头/线端/刚性区/弯折/维修操作域均待核"
+    },
+    {
+      "id": "thermal",
+      "category": "thermal",
+      "status": "needs_validation",
+      "source_ids": [
+        "mechanical_review"
+      ],
+      "detail": "导热接触、绝缘、固定和外向散热/脸侧温升未通过"
+    },
+    {
+      "id": "key_mechanism",
+      "category": "controls",
+      "status": "needs_measurement",
+      "source_ids": [
+        "r1_left",
+        "basis_snapshot"
+      ],
+      "detail": "现有开关型号/力/行程和键帽机构未闭合"
+    },
+    {
+      "id": "audio_haptic",
+      "category": "audio_haptic",
+      "status": "needs_measurement",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "完整佩戴件、声路及隔振需要占位和实测"
+    },
+    {
+      "id": "assembly_service",
+      "category": "assembly",
+      "status": "documented",
+      "source_ids": [
+        "basis_snapshot",
+        "mechanical_review"
+      ],
+      "detail": "本包提供安装维护顺序与局部样件资料；真实退出/接触/紧固和干涉仍待后续验证"
+    },
+    {
+      "id": "box_interface",
+      "category": "integration",
+      "status": "documented",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "独立深度/RGB/控制链和止拉边界已列；不是电气或长线通过"
+    },
+    {
+      "id": "manufacturing",
+      "category": "manufacturing",
+      "status": "needs_validation",
+      "source_ids": [
+        "basis_snapshot"
+      ],
+      "detail": "外观未确认、CAD未授权、实物未试配，制造状态必须false"
+    }
+  ],
+  "analysis_probes": [
+    {
+      "id": "sc0874_r1_lateral_reference",
+      "part_id": "sc0874",
+      "axis": "x",
+      "coordinate_mm": 54,
+      "coordinate_basis": "design_assumption",
+      "source_ids": [
+        "r1_parameters",
+        "basis_snapshot"
+      ],
+      "description": "仅假设横向质心落在R1整板中线；X=54是绘图光心/中线，不是质心实测；Y/Z未知"
+    }
+  ],
+  "schema": "glasses-design-input.v1"
+}

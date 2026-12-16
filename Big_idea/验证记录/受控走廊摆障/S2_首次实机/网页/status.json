@@ -1,0 +1,39 @@
+{
+  "state": "failed",
+  "elapsed_s": 0.0,
+  "duration_s": 25,
+  "message": "本次未通过，已保留记录，不会自动重试。",
+  "checks": [
+    {
+      "label": "计算盒与原应用",
+      "ok": true
+    },
+    {
+      "label": "相机与 USB 连接",
+      "ok": true
+    },
+    {
+      "label": "六路档位与时钟",
+      "ok": true
+    },
+    {
+      "label": "磁盘空间与健康",
+      "ok": true
+    },
+    {
+      "label": "采集包与读回程序",
+      "ok": true
+    }
+  ],
+  "counts": {
+    "depth": 69,
+    "color": 0,
+    "cam0": 68,
+    "cam1": 68,
+    "gyro": 0,
+    "accel": 1
+  },
+  "error": "请核对六路、存储或资源恢复记录。",
+  "session": "147c09e9a6894f4f84da7b17f7d2f14b",
+  "usable_for_alignment": false
+}

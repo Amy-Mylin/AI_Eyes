@@ -1,0 +1,13 @@
+{
+  "schema": "eyes-mic-control.v1",
+  "mode": "task-active-final-asr",
+  "source_kind": "bluetooth",
+  "bluetooth_mac": "41:AA:00:FD:41:18",
+  "source_profile": "headset-head-unit",
+  "source_node_name": "bluez_input.41_AA_00_FD_41_18.0",
+  "sample_rate": 16000,
+  "frame_ms": 20,
+  "receiver_src": "/home/mylin/Desktop/Eyes/control_stack/releases/unified_guidance_999164ef91a9/receiver/src",
+  "asr_model_dir": "/home/mylin/Desktop/Eyes/control_stack/models/asr-streaming/sherpa-onnx-streaming-paraformer-bilingual-zh-en",
+  "results_dir": "/home/mylin/Desktop/Eyes/experience_stage1/results/microphone_preflight"
+}

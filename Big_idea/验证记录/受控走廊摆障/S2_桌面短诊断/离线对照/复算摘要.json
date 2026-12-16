@@ -1,0 +1,104 @@
+{
+  "old_member_sha256": {
+    "arm.json": "d395643385c97506c6d56bbb2fd5deaba3bf9a8028d69469c48631056108edba",
+    "device_closed.json": "82a0fb76a60e116d11070ac1b78cc38755475e9fb15a94def56b66375ce3c24d",
+    "raw/calibration.json": "9360a7152440ba71e3336cc5f8f6333d5b5f6850be792f630192ca887bcbe909",
+    "raw/capture.json": "1ecb6e2d91097b202a9960f5b02db053da899339ea42d6f3e722578d29d2e3c7",
+    "raw/kernel/kernel.log": "686a813efe7783731019acdb393cca5bacf336c32e6561c6a481b04dc3a8f188",
+    "raw/gyro.csv": "d742caba82114315285710adc587231398b7af68424e1e43b600298b848488d0",
+    "raw/accel.csv": "e7b5c358beb8494dc3c327a47012425bf8118c65c81fff43eb59e47109619e33",
+    "raw/cam0.csv": "2947561228094ea231757f8f9f15a459a02eea1736a8966b3c9234ffdc389aa6",
+    "raw/cam1.csv": "79ef31049f64829a3912bf168f716c0909f05544295fcf6cd8ff4887c0a36fa8"
+  },
+  "old_executable": "f8feb28e9c44e29e5bb0c6af827ce93e05b58538d175574ae9aa90a303770ace",
+  "matched_native_backup": true,
+  "elf_dynamic": {
+    "NEEDED": [
+      "librealsense2.so.2.58",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-aarch64.so.1"
+    ],
+    "RUNPATH": [
+      "/home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release"
+    ]
+  },
+  "library_sha256_Dec03_Dec15": "7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd",
+  "actual_loaded_Dec14_sha256": null,
+  "old_boot": "644cfae8-0f65-4ff1-bf5f-676ed8fd771a",
+  "new_boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "old_usb": {
+    "node": "/dev/bus/usb/002/002",
+    "usb_serial": "047423052069",
+    "closed": true,
+    "sdk_serial": "045322072127",
+    "acl_restored": true,
+    "same_node": true
+  },
+  "old_calibration": {
+    "serial": "045322072127",
+    "firmware": "5.17.3.10",
+    "fps": 15,
+    "gyro_hz": 200,
+    "accel_hz": 250,
+    "sdk_motion_correction": 1.0,
+    "emitter_enabled": 0.0,
+    "global_time_requested": true,
+    "auto_exposure_enabled": 1.0
+  },
+  "old_counts": [
+    2108,
+    2108,
+    28175,
+    35636
+  ],
+  "old_HID_monotonic_s": [
+    835.194889,
+    835.199694,
+    975.935425,
+    976.462505,
+    976.470217
+  ],
+  "desk_HID_monotonic_s": [
+    2192.330411,
+    2192.338733,
+    2194.55961,
+    2194.564362,
+    2194.56899,
+    2203.175576,
+    2203.184158,
+    2205.399862,
+    2205.404648,
+    2205.409126
+  ],
+  "desk_raw_sample_lengths": [
+    0,
+    0
+  ],
+  "desk_close_s": [
+    2.752129783,
+    2.777720002
+  ],
+  "file_sha256": {
+    "联网链路测试/数据/20261214_到场/hotspot_tool/现场工具部署.json": "ded78fadb0728c17b36c57fa4d145a5290f43c3dd4e87275af593869202f5a1e",
+    "联网链路测试/数据/20261214_到场/hotspot_tool/build_field_recorder.py": "6cd32b9a3fa9d203c088838932612eb97ff02bf6831bedc4c3ac8563db3eb89b",
+    "联网链路测试/数据/20261214_到场/hotspot_tool/field_day.py": "abd3819940301ba8fcff5109e16914c0b7b12d7ac9b1e38924bc64d30a469155",
+    "联网链路测试/数据/20261212_阶段一/backup/ae_stage1_field_fixed/native/record_field.cpp": "8e9130a6b7770e1c7ed7930089b768e455c81cae8c3e16f0d86ce56c1d5f3897",
+    "联网链路测试/数据/20261212_阶段一/backup/ae_stage1_field_fixed/native/record_field": "f8feb28e9c44e29e5bb0c6af827ce93e05b58538d175574ae9aa90a303770ace",
+    "联网链路测试/数据/20261214_到场/hotspot_tool/record_field.gz": "09c7fc4fc8e77456f3ce3f401b6084719c9a51f10e685688ed257a18c3f0688e",
+    "联网链路测试/数据/20261214_到场/kernel_1129.log": "4b90fbcecb96f605beb9f81ef7bc2d37e5eb3bd4d5653470808919de944cffb0",
+    "A_Eyes_Online/联网链路测试/盒端复验/采集断流归因_20261203/台架计时.json": "7965dee31491bb8f881383ed82f9304d151e70f180b4043e7705eca656772a0c",
+    "Big_idea/验证记录/受控走廊摆障/S2_桌面短诊断/网页/诊断证据.json": "e108cbe972f3e1d7ea8dad54ff89bcf08513c9702c9313bffe797685f15ee3a0",
+    "Big_idea/验证记录/受控走廊摆障/S2_桌面短诊断/网页/状态时序.jsonl": "0fb38071705cba3c7e4d6a37022fc4ccc55052f38f1622cd78c6ec8fb1fdb13e",
+    "Big_idea/验证记录/受控走廊摆障/S2_桌面短诊断/预检/04_停止后复核.json": "645a4db02f61b953333a4e73d41b301c5dde4bb919c006d0c404cf32c9d67f09",
+    "Big_idea/验证记录/受控走廊摆障/S2_桌面短诊断/预检/05_原态独立回读.json": "3482d8f56d598953cd4dcabb5b36b8d4b6ea321f197cb586822b52c127ead896",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/桌面短诊断/native.cpp": "4c04da2dc0f57b696639cfd64b189d003cbfdf9a7b068baff4dbdf071e31b1a9",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/桌面短诊断/box.py": "fc80aa52c86309ad6e66ecb6d475dad616966d0309bc7d38eed509553e50f607"
+  },
+  "sealed_hashes_verified": [
+    41,
+    17
+  ]
+}

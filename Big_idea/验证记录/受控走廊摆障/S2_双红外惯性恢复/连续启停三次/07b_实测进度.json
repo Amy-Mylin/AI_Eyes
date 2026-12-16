@@ -1,0 +1,34 @@
+{
+  "local_start": "2026-12-15T22:41:15.218+08:00",
+  "local_end": "2026-12-15T22:41:15.578+08:00",
+  "ssh_exitcode": 0,
+  "output": [
+    {
+      "round": 1,
+      "started": true,
+      "finished": true,
+      "audit": {
+        "exitcode": 0,
+        "recovery": true,
+        "pass_round": true
+      }
+    },
+    {
+      "round": 2,
+      "started": true,
+      "finished": true,
+      "audit": {
+        "exitcode": 0,
+        "recovery": true,
+        "pass_round": true
+      }
+    },
+    {
+      "round": 3,
+      "started": false,
+      "finished": false,
+      "audit": null
+    }
+  ],
+  "stderr": ""
+}

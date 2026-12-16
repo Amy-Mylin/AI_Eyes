@@ -1,0 +1,58 @@
+{
+  "created": "2026-10-31T13:27:16.353212+08:00",
+  "pretrained_baselines_not_self_trained": true,
+  "models": [
+    {
+      "file": "models/yolo26n-sem.pt",
+      "task": "semantic",
+      "classes": 19,
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+      "license": "AGPL-3.0",
+      "implementation": "ultralytics==8.4.194",
+      "actual_class": "SemanticSegmentationModel",
+      "actual_head": "SemanticSegment",
+      "inference_parameters": 1627822,
+      "bytes": 3487283,
+      "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999"
+    },
+    {
+      "file": "models/PIDNet_S_Cityscapes_val.pt",
+      "task": "semantic",
+      "classes": 19,
+      "source": "https://s3.us-west-2.amazonaws.com/qaihub-public-assets/qai-hub-models/models/pidnet/v2/PIDNet_S_Cityscapes_val.pt",
+      "source_loader": "https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/pidnet/model.py",
+      "license": "MIT upstream PIDNet",
+      "implementation": "XuJiacong/PIDNet",
+      "commit": "4c158cf24ce432f0a8cb43364fae38d93cee0dc3",
+      "strict_loaded_state_entries": 453,
+      "inference_parameters": 7625715,
+      "bytes": 31145857,
+      "sha256": "b51aa935bdb64a0779d776f38267fd49f7cce59413910abbbf0a74934b3d7c01"
+    },
+    {
+      "file": "models/yolo_960_fp16.onnx",
+      "task": "semantic_logits",
+      "classes": 19,
+      "source": "locally exported from models/yolo26n-sem.pt",
+      "license": "AGPL-3.0 source model",
+      "input": [
+        1,
+        3,
+        544,
+        960
+      ],
+      "output": [
+        1,
+        19,
+        68,
+        120
+      ],
+      "dtype": "float16",
+      "opset": 17,
+      "export_script": "app/export_onnx.py",
+      "validation": "results/export_validation.json",
+      "bytes": 3157211,
+      "sha256": "b966d43e93a16518e1a5b15bee7494c5d86ab574e5277962c066ca6acfacd446"
+    }
+  ]
+}

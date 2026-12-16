@@ -1,0 +1,135 @@
+{
+  "package": "e39dbe4de6d80a921639ba2e65afae99724ea9b580c33b55c82028c3a3baaa1d",
+  "code": 1,
+  "group_counts": {
+    "groups": 134,
+    "received_four": 134,
+    "matched_four": 119,
+    "paired_observations": 119,
+    "longest_continuous": 95,
+    "paired_fraction": 0.8880597014925373,
+    "last_paired": true,
+    "reasons": {
+      "exposure_time_mismatch": 14,
+      "counter_or_time_reversed": 1
+    },
+    "route_selected": true,
+    "route_verification": "tested",
+    "joint_ratio": 0.0,
+    "same_group_delivered": 6,
+    "visual_results": 0,
+    "visual_only": 0,
+    "four_without_joint": 134,
+    "joint_computed": 0,
+    "joint_usable": 0,
+    "joint_confirmed": 0
+  },
+  "refused_sequences": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    110
+  ],
+  "stereo": {
+    "reject/exposure_time_mismatch": 14,
+    "valid_pairs": 119,
+    "four_valid": 119,
+    "submitted": 15,
+    "sample_skips": 104,
+    "dropped_pending": 7,
+    "reject/processing_timeout": 6,
+    "reject/counter_or_time_reversed": 1
+  },
+  "near_states": {
+    "unknown": 46,
+    "clear": 73
+  },
+  "near_age_ms": {
+    "median": 75.98755,
+    "maximum": 81.491674
+  },
+  "source_restored": true,
+  "timings": [
+    {
+      "seq": 15,
+      "source_age_ms": 74.824,
+      "produced_age_ms": 1211.99,
+      "delivered_age_ms": 1214.681,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    },
+    {
+      "seq": 31,
+      "source_age_ms": 72.909,
+      "produced_age_ms": 1252.658,
+      "delivered_age_ms": 1253.479,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    },
+    {
+      "seq": 47,
+      "source_age_ms": 73.933,
+      "produced_age_ms": 1291.088,
+      "delivered_age_ms": 1292.576,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    },
+    {
+      "seq": 63,
+      "source_age_ms": 75.527,
+      "produced_age_ms": 1341.905,
+      "delivered_age_ms": 1349.548,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    },
+    {
+      "seq": 79,
+      "source_age_ms": 76.606,
+      "produced_age_ms": 1382.26,
+      "delivered_age_ms": 1382.593,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    },
+    {
+      "seq": 111,
+      "source_age_ms": 74.584,
+      "produced_age_ms": 1469.235,
+      "delivered_age_ms": 1481.037,
+      "late_900ms": true,
+      "near_valid_when_route_returned": false,
+      "state": "rejected",
+      "reason": "processing_timeout"
+    }
+  ],
+  "known_returned": 6,
+  "late_900ms": 6,
+  "result": false,
+  "movement_permission": false,
+  "sha256": {
+    "summary.json": "3cacb45ec9f1ba10e8f73f7538378f78d77639e39664f300da2fecc41416ca27",
+    "changes.jsonl": "e43bb8dd47a1371f94d39a66e68329c6270f6b9276b9714c08186c820d25c466",
+    "route.jsonl": "0ba605a9eef9486fa4ea3f5c8c93bbb0cb45549a4d98a3cd014705709c8ca354",
+    "pairing.jsonl": "00b41c8ecde05d0de38b711e905a3182969cce07bcd157e6302607075f694ed4"
+  }
+}

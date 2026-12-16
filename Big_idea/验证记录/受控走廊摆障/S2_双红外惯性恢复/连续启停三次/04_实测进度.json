@@ -1,0 +1,26 @@
+{
+  "local_start": "2026-12-15T22:39:25.798+08:00",
+  "local_end": "2026-12-15T22:39:26.359+08:00",
+  "ssh_exitcode": 0,
+  "output": [
+    {
+      "round": 1,
+      "started": true,
+      "receipt": null,
+      "stop": false
+    },
+    {
+      "round": 2,
+      "started": false,
+      "receipt": null,
+      "stop": false
+    },
+    {
+      "round": 3,
+      "started": false,
+      "receipt": null,
+      "stop": false
+    }
+  ],
+  "stderr": ""
+}

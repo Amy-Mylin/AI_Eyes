@@ -1,0 +1,941 @@
+{
+  "archive": {
+    "counts": {
+      "depth": 32,
+      "color": 32,
+      "cam0": 32,
+      "cam1": 32,
+      "gyro": 426,
+      "accel": 532
+    },
+    "labels": [
+      "depth_to_color",
+      "depth_to_left",
+      "left_to_right",
+      "gyro_to_left",
+      "gyro_to_right",
+      "gyro_to_depth",
+      "accel_to_gyro"
+    ],
+    "repeat": {
+      "coverage.json": true,
+      "coverage.jsonl": true,
+      "timing/timeline.jsonl": true,
+      "timing/review.json": true,
+      "timing/stereo.input": true,
+      "cells": true,
+      "start": true,
+      "forward": true,
+      "diagonal": true,
+      "history": true,
+      "sensor_ns": true,
+      "visibility": true,
+      "heights_m": true
+    },
+    "unregistered": {
+      "permission": false,
+      "guidance": false,
+      "diagnostic_only": true,
+      "available": false,
+      "session": "test-None",
+      "evidence": "synthetic_sdk_callbacks",
+      "error": "[Errno 2] No such file or directory: 'E:\\\\AI_Eyes\\\\Big_idea\\\\验证记录\\\\受控走廊摆障\\\\S2_固定足位_C①复核\\\\tmpbtaoey98\\\\absent.json'"
+    },
+    "first": {
+      "seq": 1,
+      "frame": 10000,
+      "region": "start",
+      "layer": "地面",
+      "cell": [
+        1,
+        15
+      ],
+      "xz_m": [
+        -0.44999999999999996,
+        -0.44999999999999996
+      ]
+    },
+    "after19": {
+      "start": [
+        60,
+        60,
+        74,
+        80
+      ],
+      "forward": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagonal": [
+        32,
+        50,
+        48,
+        48
+      ]
+    }
+  },
+  "planned": {
+    "duration": 25,
+    "raw_per_sec": 32256000,
+    "required": 1569062912
+  },
+  "long": {
+    "completed": true,
+    "reason": "limit",
+    "errors": [],
+    "ready": 30126666667,
+    "exit": 55126666667,
+    "counts": {
+      "depth": 377,
+      "color": 377,
+      "cam0": 377,
+      "cam1": 377,
+      "gyro": 5026,
+      "accel": 6282
+    },
+    "gaps": [],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "resources_closed": true,
+    "output_ok": true,
+    "integrity": true,
+    "issues": [],
+    "first_missing": null,
+    "aligned": 377,
+    "motion_pairs": 377,
+    "duration_by_channel": {
+      "depth": 25.066666752,
+      "color": 25.066666752,
+      "cam0": 25.066666752,
+      "cam1": 25.066666752,
+      "gyro": 25.124999936,
+      "accel": 25.124
+    },
+    "actual_video_bytes": 810717765,
+    "timestamp_join": {
+      "complete": 377,
+      "different_device_seq": 377,
+      "unique": {
+        "depth": 377,
+        "color": 377,
+        "cam0": 377,
+        "cam1": 377
+      },
+      "first": {
+        "seq": 1,
+        "sensor_ns": 1700000000020000000,
+        "host_ns": 30056000000,
+        "session": "review-long",
+        "clock_span_ns": 800,
+        "wall_ns": 1700000000056000000,
+        "images": {
+          "depth": {
+            "seq": 1,
+            "frame": 10000,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "cam0": {
+            "seq": 1,
+            "frame": 30000,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "cam1": {
+            "seq": 1,
+            "frame": 40000,
+            "skew_ns": 999936,
+            "actual_exposure": "6500"
+          },
+          "color": {
+            "seq": 1,
+            "frame": 20000,
+            "skew_ns": 4000000,
+            "actual_exposure": "6500"
+          }
+        },
+        "imu_rows": {
+          "accel": [
+            6,
+            7
+          ],
+          "gyro": [
+            5,
+            6
+          ]
+        },
+        "valid_fraction": 1.0,
+        "bottom_valid_fraction": 1.0,
+        "pitch_deg": null,
+        "missing": [],
+        "permission": false
+      },
+      "last": {
+        "seq": 377,
+        "sensor_ns": 1700000025086666752,
+        "host_ns": 55122666667,
+        "session": "review-long",
+        "clock_span_ns": 800,
+        "wall_ns": 1700000025122666667,
+        "images": {
+          "depth": {
+            "seq": 377,
+            "frame": 10376,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "cam0": {
+            "seq": 377,
+            "frame": 30376,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "cam1": {
+            "seq": 377,
+            "frame": 40376,
+            "skew_ns": 999936,
+            "actual_exposure": "6500"
+          },
+          "color": {
+            "seq": 377,
+            "frame": 20376,
+            "skew_ns": 4000000,
+            "actual_exposure": "6500"
+          }
+        },
+        "imu_rows": {
+          "accel": [
+            6256,
+            6274
+          ],
+          "gyro": [
+            5005,
+            5020
+          ]
+        },
+        "valid_fraction": 1.0,
+        "bottom_valid_fraction": 1.0,
+        "pitch_deg": 14.000000000000007,
+        "missing": [],
+        "permission": false
+      }
+    }
+  },
+  "faults": {
+    "drop": {
+      "completed": true,
+      "reason": "limit",
+      "errors": [],
+      "ready": 30126666667,
+      "exit": 32126666667,
+      "counts": {
+        "depth": 32,
+        "color": 32,
+        "cam0": 32,
+        "cam1": 31,
+        "gyro": 426,
+        "accel": 532
+      },
+      "gaps": [
+        {
+          "channel": "cam1",
+          "seq": 7,
+          "frame": 40007,
+          "prev": 40005,
+          "domain": "Global Time",
+          "previous_domain": "Global Time",
+          "delta_ns": 133333248
+        }
+      ],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": true,
+      "issues": [
+        "时标或帧号不连续 cam1",
+        "图像、惯性覆盖或深度缺失"
+      ],
+      "first_missing": {
+        "seq": 7,
+        "sensor_ns": 1700000000420000000,
+        "host_ns": 30456000000,
+        "session": "review-drop",
+        "clock_span_ns": 800,
+        "wall_ns": 1700000000456000000,
+        "images": {
+          "depth": {
+            "seq": 7,
+            "frame": 10006,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "cam0": {
+            "seq": 7,
+            "frame": 30006,
+            "skew_ns": 0,
+            "actual_exposure": "6500"
+          },
+          "color": {
+            "seq": 7,
+            "frame": 20006,
+            "skew_ns": 4000000,
+            "actual_exposure": "6500"
+          }
+        },
+        "imu_rows": {
+          "accel": [
+            89,
+            107
+          ],
+          "gyro": [
+            71,
+            86
+          ]
+        },
+        "valid_fraction": 1.0,
+        "bottom_valid_fraction": 1.0,
+        "pitch_deg": null,
+        "missing": [
+          "missing_cam1"
+        ],
+        "permission": false
+      },
+      "aligned": 31,
+      "motion_pairs": null,
+      "duration_by_channel": {
+        "depth": 2.066666752,
+        "color": 2.066666752,
+        "cam0": 2.066666752,
+        "cam1": 2.066666752,
+        "gyro": 2.124999936,
+        "accel": 2.124
+      }
+    },
+    "stall": {
+      "completed": true,
+      "reason": "limit",
+      "errors": [],
+      "ready": 30126666667,
+      "exit": 32126666667,
+      "counts": {
+        "depth": 4,
+        "color": 32,
+        "cam0": 32,
+        "cam1": 32,
+        "gyro": 426,
+        "accel": 532
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": true,
+      "issues": [
+        "未覆盖完整时窗 depth"
+      ],
+      "first_missing": null,
+      "aligned": 4,
+      "motion_pairs": null,
+      "duration_by_channel": {
+        "depth": 0.2,
+        "color": 2.066666752,
+        "cam0": 2.066666752,
+        "cam1": 2.066666752,
+        "gyro": 2.124999936,
+        "accel": 2.124
+      }
+    },
+    "manual": {
+      "completed": false,
+      "reason": "operator_stop",
+      "errors": [],
+      "ready": 30126666667,
+      "exit": 30651000000,
+      "counts": {
+        "depth": 9,
+        "color": 9,
+        "cam0": 9,
+        "cam1": 9,
+        "gyro": 131,
+        "accel": 163
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": false,
+      "issues": [
+        "ValueError('中止或异常原档 operator_stop')"
+      ],
+      "first_missing": null,
+      "aligned": null,
+      "motion_pairs": null,
+      "duration_by_channel": {}
+    },
+    "restore": {
+      "completed": false,
+      "reason": "limit",
+      "errors": [
+        "关闭或恢复未通过"
+      ],
+      "ready": 30126666667,
+      "exit": 32126666667,
+      "counts": {
+        "depth": 32,
+        "color": 32,
+        "cam0": 32,
+        "cam1": 32,
+        "gyro": 426,
+        "accel": 532
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": false,
+          "error": "模拟恢复失败"
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": false,
+      "issues": [
+        "ValueError(\"中止或异常原档 ['关闭或恢复未通过']\")"
+      ],
+      "first_missing": null,
+      "aligned": null,
+      "motion_pairs": null,
+      "duration_by_channel": {}
+    },
+    "start": {
+      "completed": false,
+      "reason": "failed",
+      "errors": [
+        "RuntimeError('模拟第三组启动失败')"
+      ],
+      "ready": null,
+      "exit": 30000000000,
+      "counts": {
+        "depth": 0,
+        "color": 0,
+        "cam0": 0,
+        "cam1": 0,
+        "gyro": 0,
+        "accel": 0
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": false,
+      "issues": [
+        "ValueError('中止或异常原档 [\"RuntimeError(\\'模拟第三组启动失败\\')\"]')"
+      ],
+      "first_missing": null,
+      "aligned": null,
+      "motion_pairs": null,
+      "duration_by_channel": {}
+    },
+    "overflow": {
+      "completed": false,
+      "reason": "failed",
+      "errors": [
+        "RuntimeError('写盘队列溢出')",
+        "写盘队列溢出"
+      ],
+      "ready": null,
+      "exit": 30001000000,
+      "counts": {
+        "depth": 0,
+        "color": 0,
+        "cam0": 0,
+        "cam1": 0,
+        "gyro": 0,
+        "accel": 1
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": false,
+      "issues": [
+        "ValueError('中止或异常原档 [\"RuntimeError(\\'写盘队列溢出\\')\", \\'写盘队列溢出\\']')"
+      ],
+      "first_missing": null,
+      "aligned": null,
+      "motion_pairs": null,
+      "duration_by_channel": {}
+    },
+    "no_global": {
+      "completed": false,
+      "reason": "failed",
+      "errors": [
+        "TimeoutError(\"六路未共同就绪 {'depth': {'count': 75, 'domain': 'Hardware Clock'}, 'color': {'count': 75, 'domain': 'Hardware Clock'}, 'cam0': {'count': 75, 'domain': 'Hardware Clock'}, 'cam1': {'count': 75, 'domain': 'Hardware Clock'}, 'gyro': {'count': 1000, 'domain': 'Hardware Clock'}, 'accel': {'count': 1251, 'domain': 'Hardware Clock'}}\")"
+      ],
+      "ready": null,
+      "exit": 35001000000,
+      "counts": {
+        "depth": 75,
+        "color": 75,
+        "cam0": 75,
+        "cam1": 75,
+        "gyro": 1000,
+        "accel": 1251
+      },
+      "gaps": [],
+      "cleanup": [
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "stop",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "close",
+          "ok": true
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        },
+        {
+          "action": "restore_global_time",
+          "ok": true,
+          "before": 0.0,
+          "after": 0.0
+        }
+      ],
+      "resources_closed": true,
+      "output_ok": false,
+      "integrity": false,
+      "issues": [
+        "ValueError('中止或异常原档 [\\'TimeoutError(\"六路未共同就绪 {\\\\\\'depth\\\\\\': {\\\\\\'count\\\\\\': 75, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}, \\\\\\'color\\\\\\': {\\\\\\'count\\\\\\': 75, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}, \\\\\\'cam0\\\\\\': {\\\\\\'count\\\\\\': 75, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}, \\\\\\'cam1\\\\\\': {\\\\\\'count\\\\\\': 75, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}, \\\\\\'gyro\\\\\\': {\\\\\\'count\\\\\\': 1000, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}, \\\\\\'accel\\\\\\': {\\\\\\'count\\\\\\': 1251, \\\\\\'domain\\\\\\': \\\\\\'Hardware Clock\\\\\\'}}\")\\']')"
+      ],
+      "first_missing": null,
+      "aligned": null,
+      "motion_pairs": null,
+      "duration_by_channel": {}
+    }
+  },
+  "startup": {
+    "completed": true,
+    "reason": "limit",
+    "errors": [],
+    "ready": 30126666667,
+    "exit": 32126666667,
+    "counts": {
+      "depth": 32,
+      "color": 32,
+      "cam0": 32,
+      "cam1": 32,
+      "gyro": 426,
+      "accel": 532
+    },
+    "gaps": [
+      {
+        "channel": "depth",
+        "seq": 2,
+        "frame": 10001,
+        "prev": 10000,
+        "domain": "Global Time",
+        "previous_domain": "Hardware Clock",
+        "delta_ns": 1700000000066666752
+      }
+    ],
+    "cleanup": [
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "stop",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "close",
+        "ok": true
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      },
+      {
+        "action": "restore_global_time",
+        "ok": true,
+        "before": 0.0,
+        "after": 0.0
+      }
+    ],
+    "resources_closed": true,
+    "output_ok": true,
+    "integrity": true,
+    "issues": [],
+    "first_missing": null,
+    "aligned": 31,
+    "motion_pairs": 32,
+    "duration_by_channel": {
+      "depth": 2.0,
+      "color": 2.066666752,
+      "cam0": 2.066666752,
+      "cam1": 2.066666752,
+      "gyro": 2.124999936,
+      "accel": 2.124
+    },
+    "excluded": 1,
+    "timing_first": 2,
+    "coverage_available": true,
+    "coverage_count": 32,
+    "coverage_first": {
+      "seq": 1,
+      "frame": 10000,
+      "region": "start",
+      "layer": "地面",
+      "cell": [
+        1,
+        15
+      ],
+      "xz_m": [
+        -0.44999999999999996,
+        -0.44999999999999996
+      ]
+    },
+    "coverage_error": null,
+    "unexpected_seq": [
+      1
+    ]
+  },
+  "hardware_or_audio_imports": []
+}

@@ -1,0 +1,167 @@
+--- a/src/aieyes/contract/server.py
++++ b/src/aieyes/contract/server.py
+@@ -147,8 +147,10 @@
+ 
+         self._server: asyncio.AbstractServer | None = None
+         self._conn: Connection | None = None
+-        self._inbound: asyncio.Queue[Message | None] = asyncio.Queue()
++        self._inbound: asyncio.Queue[tuple[int, Message] | None] = asyncio.Queue()
+         self._worker: asyncio.Task[None] | None = None
++        self._event_tasks: set[asyncio.Task[None]] = set()
++        self._connection_lock = asyncio.Lock()
+         self._connected = asyncio.Event()
+         self._started = False
+         self._stopping = False
+@@ -222,6 +224,7 @@
+             except (asyncio.CancelledError, Exception):
+                 pass
+             self._worker = None
++        await self._cancel_event_tasks()
+         self._connected.clear()
+         self._started = False
+         self._stopping = False
+@@ -270,55 +273,56 @@
+     async def _handle_client(
+         self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter
+     ) -> None:
+-        if self._stopping:
+-            writer.close()
+-            return
+-        old = self._conn
+-        if old is not None and not old.closed:
+-            logger.warning("new main_control connection replaces the existing one")
+-            await old.close("replaced by new connection")
+-        self._epoch += 1
+-        epoch = self._epoch
+-        conn = Connection(
+-            reader,
+-            writer,
+-            max_message_bytes=self.max_message_bytes,
+-            on_message=self._on_inbound_message,
+-            on_invalid=self._on_invalid_message,
+-            on_unmatched_response=self._on_unmatched_response,
+-            on_closed=lambda: self._spawn_closed_handler(),
+-            name=f"main_control@{epoch}",
+-        )
+-        self._conn = conn
+-        conn.start()
+-        self._connected.set()
+-        await self._call_callback(self.on_connect, epoch)
+-        logger.info("main_control connected (epoch=%d, peer=%s)", epoch, conn.peer)
++        async with self._connection_lock:
++            if self._stopping:
++                writer.close()
++                return
++            old = self._conn
++            if old is not None:
++                if not old.closed:
++                    logger.warning("new main_control connection replaces the existing one")
++                    await old.close("replaced by new connection")
++                await self._cancel_event_tasks()
++            self._epoch += 1
++            epoch = self._epoch
++            conn = Connection(
++                reader,
++                writer,
++                max_message_bytes=self.max_message_bytes,
++                on_message=lambda msg, epoch=epoch: self._on_inbound_message(msg, epoch),
++                on_invalid=self._on_invalid_message,
++                on_unmatched_response=self._on_unmatched_response,
++                on_closed=lambda: self._spawn_closed_handler(conn, epoch),
++                name=f"main_control@{epoch}",
++            )
++            self._conn = conn
++            conn.start()
++            self._connected.set()
++            await self._call_callback(self.on_connect, epoch)
++            logger.info("main_control connected (epoch=%d, peer=%s)", epoch, conn.peer)
+         await conn.wait_closed()
+         # 清理在 Connection._teardown 的 on_closed 回调里完成
+ 
+-    def _spawn_closed_handler(self) -> None:
++    def _spawn_closed_handler(self, closed_conn: Connection, closed_epoch: int) -> None:
+         try:
+             loop = asyncio.get_running_loop()
+         except RuntimeError:  # pragma: no cover - 事件循环关闭中
+             return
+-        loop.create_task(self._handle_connection_closed(), name="contract-conn-closed")
++        loop.create_task(self._handle_connection_closed(closed_conn, closed_epoch),
++                         name="contract-conn-closed")
+ 
+-    async def _handle_connection_closed(self) -> None:
+-        conn = self._conn
+-        if conn is not None and not conn.closed:
+-            return
+-        if conn is None:
+-            return
+-        # 只有“当前连接”断开才清状态；被替换的旧连接不重复触发
+-        if self._conn is conn:
++    async def _handle_connection_closed(self, conn: Connection, epoch: int) -> None:
++        async with self._connection_lock:
++            if self._conn is not conn or self._epoch != epoch or not conn.closed:
++                return
+             self._conn = None
+             self._connected.clear()
++            await self._cancel_event_tasks()
+             if self._started and not self._stopping:
+                 logger.warning(
+-                    "main_control disconnected (epoch=%d, reason=%s)", self._epoch, conn.close_reason
++                    "main_control disconnected (epoch=%d, reason=%s)", epoch, conn.close_reason
+                 )
+-                await self._call_callback(self.on_disconnect, self._epoch)
++                await self._call_callback(self.on_disconnect, epoch)
+ 
+     async def _call_callback(self, callback: Callable[..., Any] | None, *args: Any) -> None:
+         if callback is None:
+@@ -331,16 +335,18 @@
+             logger.exception("contract server callback failed")
+ 
+     # --- 入站 -----------------------------------------------------------
+-    def _on_inbound_message(self, msg: Message) -> None:
++    def _on_inbound_message(self, msg: Message, epoch: int) -> None:
+         self.inbound_count += 1
+-        self._inbound.put_nowait(msg)
++        self._inbound.put_nowait((epoch, msg))
+ 
+     async def _inbound_worker(self) -> None:
+         while True:
+-            msg = await self._inbound.get()
++            item = await self._inbound.get()
+             try:
+-                if msg is not None:
+-                    await self._dispatch_inbound(msg)
++                if item is not None:
++                    epoch, msg = item
++                    if epoch == self._epoch and self._conn is not None and not self._conn.closed:
++                        await self._dispatch_inbound(msg)
+             except asyncio.CancelledError:
+                 raise
+             except Exception:  # pragma: no cover - 防御兜底
+@@ -392,6 +398,13 @@
+                 "ignoring guidance.event from untrusted producer role %r", msg.role
+             )
+             return
++        # 播报可能长于事件期限；不占住唯一入站 worker，让 output.cancel 可及时进入。
++        task = asyncio.create_task(self._run_guidance(msg))
++        self._event_tasks.add(task)
++        task.add_done_callback(self._event_tasks.discard)
++        await asyncio.sleep(0)
++
++    async def _run_guidance(self, msg: Message) -> None:
+         try:
+             await self.handler.guidance_event(msg)
+         except asyncio.CancelledError:
+@@ -401,6 +414,13 @@
+         except Exception:  # pragma: no cover - 状态机异常不得杀连接
+             logger.exception("handler.guidance_event failed")
+ 
++    async def _cancel_event_tasks(self) -> None:
++        tasks = tuple(self._event_tasks)
++        for task in tasks:
++            task.cancel()
++        if tasks:
++            await asyncio.gather(*tasks, return_exceptions=True)
++
+     def _peer_role_allowed(self, msg: Message) -> bool:
+         return msg.role in self.allowed_peer_roles
+ 

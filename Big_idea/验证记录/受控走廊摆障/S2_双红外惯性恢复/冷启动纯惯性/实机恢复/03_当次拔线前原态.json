@@ -1,0 +1,82 @@
+{
+  "local_start": "2026-12-15T22:09:01.268+08:00",
+  "local_end": "2026-12-15T22:09:02.150+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T22:09:02.834+08:00",
+    "hostname": "ai-eyes",
+    "uid": 2002,
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+    "arch": "aarch64",
+    "kernel": "6.8.12-1021-tegra",
+    "python": "3.12.3",
+    "usb": {
+      "idVendor": "8086",
+      "idProduct": "0b3a",
+      "serial": "047423052069",
+      "speed": "5000",
+      "busnum": "2",
+      "devnum": "2",
+      "dev": "189:129",
+      "product": "Intel(R) RealSense(TM) Depth Camera 435i",
+      "bcdDevice": "5113",
+      "port": "2-1",
+      "node": "/dev/bus/usb/002/002",
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o664",
+      "port_inode": 38258,
+      "node_inode": 174,
+      "rdev": 48513,
+      "read": true,
+      "write": false
+    },
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    },
+    "locks": [
+      {
+        "path": "/home/mylin/Desktop/Eyes/corridor/fixed_foot/capture.lock",
+        "inode": 14580218,
+        "free": true
+      },
+      {
+        "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock",
+        "inode": 139584,
+        "free": true
+      }
+    ],
+    "free_bytes": 60190638080,
+    "fuser": {
+      "nodes": [
+        "/dev/bus/usb/002/002",
+        "/dev/video5",
+        "/dev/video3",
+        "/dev/video1",
+        "/dev/video4",
+        "/dev/video2",
+        "/dev/video0",
+        "/dev/hidraw0"
+      ],
+      "free": true,
+      "code": 1
+    },
+    "acl": [
+      "user::rw-",
+      "group::rw-",
+      "other::r--"
+    ],
+    "disk_state": "live",
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    },
+    "ntp": "yes",
+    "environment_ok": true
+  },
+  "stderr": ""
+}

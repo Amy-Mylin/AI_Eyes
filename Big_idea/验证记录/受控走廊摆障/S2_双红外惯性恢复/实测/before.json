@@ -1,0 +1,37 @@
+{
+  "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "program": "d431fe8a55023140e3dd55caea7e943b4610e90ade962724c95b6929961e0a38",
+  "started_wall_ns": 1797325692923517218,
+  "checks": {},
+  "errors": [],
+  "node_inode": 174,
+  "original_options": {
+    "serial": "045322072127",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "version": "2.58.1",
+    "rates": {
+      "gyro": 200,
+      "accel": 250,
+      "depth": 15,
+      "cam0": 15,
+      "cam1": 15,
+      "color": 15
+    },
+    "indices": {
+      "cam0": 0,
+      "cam1": 0,
+      "depth": 0,
+      "color": 1,
+      "accel": 2,
+      "gyro": 2
+    },
+    "global_time": [
+      1,
+      1,
+      1
+    ],
+    "emitter": 1.0,
+    "active": 0
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n"
+}

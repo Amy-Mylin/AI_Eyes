@@ -1,0 +1,24 @@
+{
+  "guard": [],
+  "checks": {},
+  "errors": [],
+  "build": "ddedab739fa8752ab9136bc0889ddebd24787f5cea840f0f8fcb6f6a185dc866",
+  "permission": false,
+  "node": {
+    "bus": 2,
+    "address": 2,
+    "inode": 174,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d"
+  },
+  "health_before": {
+    "available": 60249104384,
+    "ext4": 0,
+    "aer": [
+      0,
+      0,
+      0
+    ],
+    "critical_warning": 0
+  },
+  "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n"
+}

@@ -1,0 +1,415 @@
+{
+  "real_depth_fixture_control": {
+    "archive_rows": 26,
+    "fingerprint_inputs": 47,
+    "first_missing_seq": 3448,
+    "old_id_reused_when_started": true,
+    "fields": [
+      "first_seq",
+      "subsequent_updates",
+      "initial_ms",
+      "last_deadline_ms",
+      "usable_ms",
+      "end_reason"
+    ],
+    "groups": [
+      [
+        3441,
+        6,
+        454,
+        868,
+        446,
+        "risk_withdrawn"
+      ],
+      [
+        3451,
+        4,
+        441,
+        705,
+        705,
+        "expired_event"
+      ]
+    ]
+  },
+  "independent_synthetic_orin": {
+    "cancel_longan_220": {
+      "cases": 1,
+      "complete": 0,
+      "at_or_after_deadline": 0,
+      "digest": "07e5c5ba3d3b51fed2f2a609525197f798179801d551a5124e49cff4aeea0a0e",
+      "details": [
+        {
+          "name": "longan_trim_140",
+          "bytes": 19200,
+          "total": 23004,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 221,
+          "last_handoff_minus_deadline_ms": -298,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    },
+    "cancel_xiaoxiao_220": {
+      "cases": 1,
+      "complete": 0,
+      "at_or_after_deadline": 0,
+      "digest": "c5175eedae99f1fdb13d97bdba4fc4ab753dc3b397c91ec7d89a3bf301e14eec",
+      "details": [
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 19200,
+          "total": 20946,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 221,
+          "last_handoff_minus_deadline_ms": -299,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    },
+    "repeat_longan_500": {
+      "cases": 5,
+      "complete": 5,
+      "at_or_after_deadline": 0,
+      "digest": "0650cf929855dbb44789ba2b1548d700b5031d964e8ead740f0ed605f63b734e",
+      "details": [
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 480,
+          "remaining_ms": 20,
+          "clear_after_ms": 501,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 486,
+          "remaining_ms": 14,
+          "clear_after_ms": 501,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 485,
+          "remaining_ms": 15,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 484,
+          "remaining_ms": 16,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 485,
+          "remaining_ms": 15,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    },
+    "repeat_longan_small_chunks_500": {
+      "cases": 3,
+      "complete": 3,
+      "at_or_after_deadline": 0,
+      "digest": "287584a1a588940d860b5fad2e3b13a0dfd4ba6ae7a1c2a323b14e00ebce89c3",
+      "details": [
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 481,
+          "remaining_ms": 19,
+          "clear_after_ms": 501,
+          "last_handoff_minus_deadline_ms": -59,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 485,
+          "remaining_ms": 15,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -59,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 485,
+          "remaining_ms": 15,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -59,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    },
+    "repeat_xiaoxiao_500": {
+      "cases": 5,
+      "complete": 5,
+      "at_or_after_deadline": 0,
+      "digest": "e812228ab78b029d654179c97d9f3fbe7d89d759e4b0baf0ad3faec6f7d6c97f",
+      "details": [
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 440,
+          "remaining_ms": 60,
+          "clear_after_ms": 501,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 438,
+          "remaining_ms": 62,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 439,
+          "remaining_ms": 61,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 439,
+          "remaining_ms": 61,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 438,
+          "remaining_ms": 62,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    },
+    "scan_400_v1": {
+      "cases": 7,
+      "complete": 0,
+      "at_or_after_deadline": 6,
+      "digest": "c650c148b20e02be0d6e3a25be77886fb03d45223ef6bf516c61d8d86e3c9ffa",
+      "details": [
+        {
+          "name": "longan_original",
+          "bytes": 19200,
+          "total": 48480,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 400,
+          "last_handoff_minus_deadline_ms": -199,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim",
+          "bytes": 28800,
+          "total": 31728,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 403,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 9600
+        },
+        {
+          "name": "longan_trim_130",
+          "bytes": 24310,
+          "total": 24310,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 404,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 5110
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 403,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 3804
+        },
+        {
+          "name": "xiaoxiao_original",
+          "bytes": 27240,
+          "total": 27240,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 403,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 8040
+        },
+        {
+          "name": "xiaoxiao_trim",
+          "bytes": 25202,
+          "total": 25202,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 403,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 6002
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 404,
+          "last_handoff_minus_deadline_ms": 1,
+          "bytes_handed_off_at_or_after_deadline": 1746
+        }
+      ]
+    },
+    "scan_500_v1": {
+      "cases": 7,
+      "complete": 2,
+      "at_or_after_deadline": 0,
+      "digest": "8a2323b66591a554df9503fb941d83d28e89322ac16e80fe22e2cd31832f64e0",
+      "details": [
+        {
+          "name": "longan_original",
+          "bytes": 28800,
+          "total": 48480,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 501,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim",
+          "bytes": 28800,
+          "total": 31728,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_130",
+          "bytes": 24310,
+          "total": 24310,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "longan_trim_140",
+          "bytes": 23004,
+          "total": 23004,
+          "complete": true,
+          "full_receipt_after_ms": 485,
+          "remaining_ms": 15,
+          "clear_after_ms": 500,
+          "last_handoff_minus_deadline_ms": -99,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_original",
+          "bytes": 27240,
+          "total": 27240,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim",
+          "bytes": 25202,
+          "total": 25202,
+          "complete": false,
+          "full_receipt_after_ms": null,
+          "remaining_ms": null,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        },
+        {
+          "name": "xiaoxiao_trim_120",
+          "bytes": 20946,
+          "total": 20946,
+          "complete": true,
+          "full_receipt_after_ms": 438,
+          "remaining_ms": 62,
+          "clear_after_ms": 504,
+          "last_handoff_minus_deadline_ms": -100,
+          "bytes_handed_off_at_or_after_deadline": 0
+        }
+      ]
+    }
+  },
+  "not_one_session": true,
+  "audio_device_proven": false,
+  "user_heard": null,
+  "movement_permission": false
+}

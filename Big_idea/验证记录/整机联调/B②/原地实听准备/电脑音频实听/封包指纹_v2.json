@@ -1,0 +1,15 @@
+{
+  "bundle": "电脑音频实听候选_v2.zip",
+  "sha256": "b8d845f14100d001402f76165684950e9ae6d8a2ecab1a13d8628adf74718c42",
+  "files": {
+    "原地实听准备/电脑音频实听/app.js": "7675e30206490611c4781193f0abacefa9c63581b1ff137e9ebfd870ce742ed8",
+    "原地实听准备/电脑音频实听/index.html": "516d2347c5d0008d4a78f1ae17becbeddd24afd0e5aa6b8d350a19f643bdd4b3",
+    "原地实听准备/电脑音频实听/style.css": "2eff076b527c95f6cde2a41bb1cbd03997751bdf13599441980141fc97293eb3",
+    "原地实听准备/电脑音频实听/server.py": "c5b0c1080a145933922ea69ce40c6671a270bfdbe7ea35dd4d1890255fdc4747",
+    "原地实听准备/电脑音频实听/pc_worker.py": "db128eac8f41917431fe67195dd59af8367c4b9efb4cfc67f9461d1b117c6a98",
+    "原地实听准备/单次实听控制页/once_worker.py": "aeb52f3eb0abc192752f18a0f4fb872711c209927dc44af50b5153da9186a58a",
+    "原地实听准备/单次实听控制页/bridge.py": "fc8292a37f4afd95753ca9f4422a44adc8af429165eab61b68968a424109f298",
+    "原地实听准备/单次实听控制页/server.py": "f42af384bd611e1fd9a17f8f3a21719395013d35bb4ec3011416c8b07d5296d5",
+    "原地现场显示/server.py": "c34f54048cd192d720564b97760afcfd48851c8c8be5901567495460c41e9787"
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教室三维采集</title>
+<style>
+body{max-width:1200px;margin:32px auto;padding:0 20px;background:#172123;color:#edf3ee;font:17px system-ui}
+h1{font-size:28px}button,select{font:inherit;padding:10px 16px;margin:5px 10px 5px 0}
+a{color:#a9efd1}img{width:100%;display:block;margin-top:18px}#status{line-height:1.7;min-height:60px}
+.options{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+</style>
+<h1>教室三维采集</h1>
+<div class="options">
+<label>输入 <select id="source"><option value="live">当前相机</option><option value="recorded">教室录像回放</option></select></label>
+<label><input type="checkbox" id="hd" checked> 相机高清彩色</label>
+<label><input type="checkbox" id="detail" checked> 保留三维细节</label>
+<label><input type="checkbox" id="parallel">边采边用电脑精修</label>
+</div>
+<button id="start">开始采集</button><button id="stop" disabled>结束并保存</button>
+<a id="viewer" target="_blank">自由查看三维场景</a>
+<a id="results" target="_blank" style="margin-left:20px">打开保存结果</a>
+<button id="refine" disabled>用电脑精修</button><a id="precise" target="_blank" hidden>查看精修模型</a>
+<p id="status">正在连接计算盒…</p>
+<p>对准门框、柜面等固定物体开始。失跟后缓慢转回拍过的位置，并停留几秒。</p>
+<img id="preview" alt="相机实拍、高斯侧视和已建区域">
+<script>
+const base=location.pathname.replace(/\/$/,'');
+const start=document.getElementById('start'),stop=document.getElementById('stop');
+const source=document.getElementById('source'),hd=document.getElementById('hd'),detail=document.getElementById('detail');
+const viewer=document.getElementById('viewer'),preview=document.getElementById('preview'),statusText=document.getElementById('status');
+const parallel=document.getElementById('parallel');
+viewer.href=base+'/viewer';
+document.getElementById('results').href=base+'/results';
+const refine=document.getElementById('refine'),precise=document.getElementById('precise');
+precise.href=base+'/viewer?quality=refined';
+refine.onclick=async()=>{refine.disabled=true;await fetch(base+'/refine',{method:'POST'});};
+let starting=false;
+let initialized=false;
+start.onclick=async()=>{
+ starting=true;start.disabled=true;
+ const query=new URLSearchParams({source:source.value,hd:Number(hd.checked),detail:Number(detail.checked),parallel:Number(parallel.checked)});
+ try{
+  const r=await fetch(base+'/start?'+query,{method:'POST'});
+  if(!r.ok)throw Error(await r.text());
+  statusText.textContent='正在启动相机与建图…';
+ }catch(e){statusText.textContent='启动失败 '+e.message;}
+ finally{starting=false;}
+};
+stop.onclick=async()=>{stop.disabled=true;await fetch(base+'/stop',{method:'POST'});};
+async function refresh(){
+ try{
+  const r=await fetch(base+'/state');const s=await r.json();
+  if(!initialized){source.value=s.source||'live';initialized=true;}
+  statusText.textContent=s.label;
+  const busy=starting||s.phase==='running';
+  start.textContent=source.value==='recorded'?'开始录像回放':'开始采集';
+  start.disabled=busy;source.disabled=hd.disabled=detail.disabled=busy;stop.disabled=s.phase!=='running';
+  parallel.disabled=busy;
+  hd.disabled=busy||source.value==='recorded';
+  const phase=s.refinement?.phase;
+  const refining=phase&&!['完成','失败'].includes(phase);
+  refine.disabled=refining||!s.refine_worker_available||!s.has_refine_input;
+  precise.hidden=!s.has_refined_model;
+  if(phase)statusText.textContent+=' · '+(phase==='完成'?'电脑精修已完成':phase)+(s.refinement.error?' '+s.refinement.error:'');
+  if(s.img&&preview.dataset.seq!==String(s.img)){preview.dataset.seq=s.img;preview.src=base+'/preview?t='+s.img;}
+ }catch(e){statusText.textContent='计算盒连接中断，正在重试…';}
+ setTimeout(refresh,400);
+}
+refresh();
+</script>
+</html>

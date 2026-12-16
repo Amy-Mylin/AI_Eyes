@@ -1,0 +1,28 @@
+{
+  "local_start": "2026-12-15T19:55:41.934+08:00",
+  "local_end": "2026-12-15T19:55:43.464+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "temps_mC": [
+      {
+        "input": 45850,
+        "crit": null
+      },
+      {
+        "input": 39850,
+        "crit": 94850
+      },
+      {
+        "input": 39850,
+        "crit": null
+      }
+    ],
+    "apport": [
+      "enabled=1"
+    ],
+    "core": "0",
+    "ready": true,
+    "private_dir": "0o700"
+  },
+  "stderr": ""
+}

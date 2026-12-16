@@ -1,0 +1,25 @@
+{
+  "image": "results/xiamen_ns_v1/reference/X21.png",
+  "objects": [
+    {
+      "id": "scooter_visible",
+      "class_id": 7,
+      "bbox": [
+        223,
+        625,
+        417,
+        847
+      ]
+    },
+    {
+      "id": "rider_visible",
+      "class_id": 6,
+      "bbox": [
+        228,
+        510,
+        429,
+        847
+      ]
+    }
+  ]
+}

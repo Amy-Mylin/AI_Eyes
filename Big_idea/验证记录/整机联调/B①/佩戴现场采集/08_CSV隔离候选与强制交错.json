@@ -1,0 +1,30 @@
+{
+  "local_start": "2026-12-16T08:37:26.440+08:00",
+  "local_end": "2026-12-16T08:37:43.699+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "compile": 0,
+    "compile_stderr": "",
+    "source": {
+      "capture.cpp": "37050d5e15baec0c09530e366bb6bece4c1252918b942448e806627ee3ba4339",
+      "locked_ram.hpp": "0e7ff5eefbdddd9e42f271cb9c4752d8e5229e521ca035e05c9b6c4ec0ce0a6d",
+      "box.py": "adc6797d2689818661c14ff9abbfd05d9f873ce06ece13c063eb54226fea067d",
+      "locked_tail.py": "2a4d463833f4ec146d88ecd31bb14955167e1792cd1c9cd0670519484908b008",
+      "csv_fixture.cpp": "30af23e467d320abd1f51f3358a131d7c277c756b2180eb67ede1b429fd041d4",
+      "test_csv_box.py": "b37920bb593d1d4703fd4a33a3df4cac34a101cf8ad366bbce1c6bf10ca5ae63"
+    },
+    "previous_manifest": "5b3ac84fb6eed6f56684937b9118118f8319330e5540c6ade83897a32dc31318",
+    "previous_capture": "bdbaf9865f5f837d83c6b19cac3e8857e3ea609d44cab6d7495959935111e292",
+    "stream_starts": 0,
+    "fixture_compile": 0,
+    "fixture_stderr": "",
+    "test_rc": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/csv_repair_candidate/test_csv_box.py\", line 129, in <module>\n    forced=race(sys.argv[1],root/'race')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/mylin/Desktop/Eyes/corridor/wear_observe_20261216/csv_repair_candidate/test_csv_box.py\", line 45, in race\n    assert not heading.is_alive()\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+    "new_capture": "e7b3e2537aae638e72e22aea39fe7b7625cb54c8ec4664b05ce0fa3611f75bc1",
+    "fixture": "fca08829208354fbaf8b7f828e8e5d86d1c219c45466100396f91adb98ec472b",
+    "used": false,
+    "ready_manifest": false
+  },
+  "stderr": ""
+}

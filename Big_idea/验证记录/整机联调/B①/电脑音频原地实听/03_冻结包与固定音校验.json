@@ -1,0 +1,145 @@
+{
+  "archive": {
+    "path": "Big_idea/验证记录/整机联调/主控/20261216佩戴后复核/原地实听_本机送审_ce8a62c5903b.zip",
+    "bytes": 74188,
+    "sha256": "ce8a62c5903b8a0d91f452bb68deef96e94fdeff29d7dec9439ec8bd18d2f620",
+    "expected": "ce8a62c5903b8a0d91f452bb68deef96e94fdeff29d7dec9439ec8bd18d2f620"
+  },
+  "manifest_schema": "b2-stationary-hearing-candidate.v9",
+  "verified_entries": {
+    "b2/entry.py": {
+      "expected": "7deb6a84e2a506beadae142c39c02256064027563ff844450d9d2d5057c08568",
+      "actual": "7deb6a84e2a506beadae142c39c02256064027563ff844450d9d2d5057c08568",
+      "match": true
+    },
+    "b2/controller.py": {
+      "expected": "f4bc68e9934cc79c188cd6aedf577c2cfad2993f05504de08581f42d9a5c00ca",
+      "actual": "f4bc68e9934cc79c188cd6aedf577c2cfad2993f05504de08581f42d9a5c00ca",
+      "match": true
+    },
+    "b2/display.py": {
+      "expected": "853c7c329e67c4d49a20904e5fd200fcaf9c34c26666974094ba2bc1dd616acc",
+      "actual": "853c7c329e67c4d49a20904e5fd200fcaf9c34c26666974094ba2bc1dd616acc",
+      "match": true
+    },
+    "b2/verify.py": {
+      "expected": "636e518e745db35d798a31e4a1e7d88da691fed58d016e6e5703170c9e409769",
+      "actual": "636e518e745db35d798a31e4a1e7d88da691fed58d016e6e5703170c9e409769",
+      "match": true
+    },
+    "b2/verify_display.py": {
+      "expected": "2a58cf8142387a7f66e4af5e5b0dd0eb71592d82fa9647bf3d2e614d90b46b5e",
+      "actual": "2a58cf8142387a7f66e4af5e5b0dd0eb71592d82fa9647bf3d2e614d90b46b5e",
+      "match": true
+    },
+    "b2/verify_headset_guard.py": {
+      "expected": "2222b2398433ffffa58a233501e30073f2315b687b9369f7679935260059cacf",
+      "actual": "2222b2398433ffffa58a233501e30073f2315b687b9369f7679935260059cacf",
+      "match": true
+    },
+    "b2/shadow.py": {
+      "expected": "bebbe771f33378232fc608ef8c42d26bfb05e317fcd1f54c6987c92ea49a1ac2",
+      "actual": "bebbe771f33378232fc608ef8c42d26bfb05e317fcd1f54c6987c92ea49a1ac2",
+      "match": true
+    },
+    "b2/README.txt": {
+      "expected": "c3f559cf214118856d487de893a8f95d0cce16f25cdb07501b5f233cf3ce4403",
+      "actual": "c3f559cf214118856d487de893a8f95d0cce16f25cdb07501b5f233cf3ce4403",
+      "match": true
+    },
+    "b1/observe.py": {
+      "expected": "a4586e032a14cc33d86799700e2fa555670a1ce8c7dd905f16d5a3869d59caf2",
+      "actual": "a4586e032a14cc33d86799700e2fa555670a1ce8c7dd905f16d5a3869d59caf2",
+      "match": true
+    },
+    "b1/lib/corridor/standing_rgbd.py": {
+      "expected": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+      "actual": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+      "match": true
+    }
+  },
+  "python_ast_files": [
+    "b1/lib/corridor/near_surface.py",
+    "b1/lib/corridor/standing_rgbd.py",
+    "b1/lib/corridor/standing_source.py",
+    "b1/lib/experience_stage1/camera_source.py",
+    "b1/lib/spatial_check/contract_candidate/front_surface.py",
+    "b1/observe.py",
+    "b2/controller.py",
+    "b2/display.py",
+    "b2/entry.py",
+    "b2/shadow.py",
+    "b2/verify.py",
+    "b2/verify_display.py",
+    "b2/verify_headset_guard.py",
+    "原地实听准备/单次实听控制页/bridge.py",
+    "原地实听准备/单次实听控制页/once_worker.py",
+    "原地实听准备/单次实听控制页/server.py",
+    "原地实听准备/单次实听控制页/verify.py",
+    "原地实听准备/单次实听控制页/verify_bridge.py",
+    "原地现场显示/server.py"
+  ],
+  "archive_contains_media": false,
+  "zip_crc_bad_member": null,
+  "local_fixed_pcm": {
+    "path": "A_Eyes_Online/runtime-assets/models/local_voice/guidance_stop.pcm",
+    "bytes": 48480,
+    "sha256": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+    "expected": "6cc5b2e151fac8a87107394f75e4437c26592b26f6c2a368ec3c171efd8fb8ac",
+    "channels": 1,
+    "rate_hz": 24000,
+    "bits": 16,
+    "duration_ms": 1010
+  },
+  "online_local_sources": [
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/index.html",
+      "bytes": 3572,
+      "sha256": "ee64c9314f9be5e4d504b6a39e36f0af1fd33585b31655436c019dd3d77a6e63"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/app.js",
+      "bytes": 13517,
+      "sha256": "8a062360dd748f07eac41e180ea480d7695e4e27777a58b4722ad3fefd0734b2"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/pc-audio.js",
+      "bytes": 5097,
+      "sha256": "0e01311686326cf4ea4abb35ac5056e9483f3cc63946ae58cf85692a8993fd73"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/audio-worklet.js",
+      "bytes": 1172,
+      "sha256": "5be1f06442aaf8a6c8d6c6b24ebfaf09b156744c6342beee707398e47be05172"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/server.py",
+      "bytes": 9629,
+      "sha256": "f6fbd9ef06f4185eaa2847c45471c1b7bae7fb91315e28c6999eabfffa345cb0"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/media.py",
+      "bytes": 27718,
+      "sha256": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/voice_prompts.py",
+      "bytes": 6371,
+      "sha256": "379a38062146abd56fe2e8a7c8edd639aac1de2624de2c9cfd467ddd759b07c2"
+    },
+    {
+      "path": "A_Eyes_Online/Main_Control/a_eyes_online/Open-Online.ps1",
+      "bytes": 1970,
+      "sha256": "16d22e8952ac8ecfda6b222bd6b3cec314c7847caeaefd108e19dd4949a0ef90"
+    }
+  ],
+  "declared_box_dependencies": [
+    "Python 3",
+    "cv2",
+    "numpy",
+    "pyrealsense2",
+    "原联网版 config.py、media.py、voice_prompts.py",
+    "固定提示音缓存"
+  ],
+  "actual_camera_or_audio_used": false
+}

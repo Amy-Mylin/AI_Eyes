@@ -1,0 +1,11 @@
+{
+  "local_start": "2026-12-15T21:01:31.698+08:00",
+  "local_end": "2026-12-15T21:01:32.444+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "rc": 0,
+    "stdout": "{\"version\": {\"gi\": \"3.48.2\", \"gst\": \"GStreamer 1.24.2\", \"plugins\": [\"coreelements\", \"app\"], \"available\": [\"app\", \"coreelements\", \"staticelements\"]}, \"watch\": 1, \"opened\": 0, \"driver\": false}\n",
+    "err": ""
+  },
+  "stderr": ""
+}

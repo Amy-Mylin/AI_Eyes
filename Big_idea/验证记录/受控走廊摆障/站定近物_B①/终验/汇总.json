@@ -1,0 +1,250 @@
+{
+  "recorded": {
+    "62d5": {
+      "count": 26,
+      "states": {
+        "unknown": 10,
+        "blocked": 16
+      },
+      "begin": [
+        3439,
+        3449
+      ],
+      "withdrawn": [
+        3448
+      ],
+      "first_control": 3441
+    },
+    "空地": {
+      "count": 75,
+      "states": {
+        "unknown": 75
+      },
+      "begin": [],
+      "withdrawn": [],
+      "first_control": null
+    },
+    "叠箱": {
+      "count": 75,
+      "states": {
+        "unknown": 2,
+        "blocked": 73
+      },
+      "begin": [
+        3157
+      ],
+      "withdrawn": [],
+      "first_control": 3159
+    },
+    "变化": {
+      "count": 151,
+      "states": {
+        "unknown": 111,
+        "blocked": 40
+      },
+      "begin": [
+        3522,
+        3559
+      ],
+      "withdrawn": [
+        3557,
+        3564
+      ],
+      "first_control": 3524
+    },
+    "移箱后": {
+      "count": 75,
+      "states": {
+        "unknown": 75
+      },
+      "begin": [],
+      "withdrawn": [],
+      "first_control": null
+    }
+  },
+  "fixture": {
+    "queued": {
+      "events": {
+        "issue": 2,
+        "refresh": 10,
+        "cancel": 2
+      },
+      "first": "event-near-334b099c78ba-2",
+      "second": "event-near-334b099c78ba-10",
+      "first_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+      "second_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+      "revoke_ms": 76983303,
+      "final_until_ms": 76984241,
+      "old_reused": false,
+      "synthetic_handshake": true,
+      "synthetic_playback": true,
+      "audio": false
+    },
+    "queued_no_refresh": {
+      "events": {
+        "issue": 2,
+        "cancel": 2
+      },
+      "first": "event-near-334b099c78ba-2",
+      "second": "event-near-334b099c78ba-4",
+      "first_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+      "second_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+      "revoke_ms": 76983303,
+      "final_until_ms": 76983977,
+      "old_reused": false,
+      "synthetic_handshake": true,
+      "synthetic_playback": true,
+      "audio": false
+    },
+    "started": {
+      "events": {
+        "issue": 2,
+        "refresh": 10,
+        "cancel": 2
+      },
+      "first": "event-near-334b099c78ba-2",
+      "second": "event-near-334b099c78ba-10",
+      "first_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+      "second_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+      "revoke_ms": 76983303,
+      "final_until_ms": 76984241,
+      "old_reused": false,
+      "synthetic_handshake": true,
+      "synthetic_playback": true,
+      "audio": false
+    },
+    "started_no_refresh": {
+      "events": {
+        "issue": 2,
+        "cancel": 2
+      },
+      "first": "event-near-334b099c78ba-2",
+      "second": "event-near-334b099c78ba-4",
+      "first_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+      "second_risk": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+      "revoke_ms": 76983303,
+      "final_until_ms": 76983977,
+      "old_reused": false,
+      "synthetic_handshake": true,
+      "synthetic_playback": true,
+      "audio": false
+    }
+  },
+  "controller_negatives": 24,
+  "observation_controls": 27,
+  "fixed": {
+    "synthetic_frames": 32,
+    "after_switch": 31,
+    "rejected": {
+      "模拟未封存": "固定足位录制或整档读回未通过，禁止产生观察回执",
+      "S2_首次实机": {
+        "reason": "固定足位录制或整档读回未通过，禁止产生观察回执",
+        "session": "147c09e9a6894f4f84da7b17f7d2f14b",
+        "facts": 0
+      },
+      "S2_第二次实机": {
+        "reason": "固定足位录制或整档读回未通过，禁止产生观察回执",
+        "session": "5913cf5bf354401db254e94c588539e2",
+        "facts": 0
+      }
+    }
+  },
+  "device": false,
+  "audio": false,
+  "permission": false,
+  "inputs": {
+    "Main_Control/guidance_control/control.py": "60f1cd2429de0430c38c344fc28413055a24ea69d8a4a66fd695483e086944a0",
+    "Main_Control/guidance_control/policy.py": "13e7205e53c96ed53ba5aabba99ba3058e0a98399a8b7eec9a005c1e6a8a0604",
+    "Main_Control/spatial_check/contract_candidate/producer.py": "73e6f009ef064194af791aea4100cf7a050f7e1b2b02616164e2ecec29323dbd",
+    "A_Eyes_Online/Main_Control/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "A_Eyes_Online/Main_Control/corridor/near_surface.py": "e74a97854de720625b2c7ccf546ea460b1c0bd1529c58ba9486507692a7cf1d1",
+    "A_Eyes_Online/Main_Control/corridor/near_fixture.py": "afff01fb0ab44b89b69f50fe1d8bf11c50b15c712bc1aa0d0aaff2d0aa5a4dd4",
+    "A_Eyes_Online/Main_Control/corridor/near_archive.py": "8b4f4994e1ca1e37c494fc879c3369e6c9cf1f264bf6ac10e22e15fde96120d2",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/verify.py": "5a699a8eb180e695c3ebccd22f441e6a1f56cc05196649b5ed8d435e7e70b393",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/cases_near.py": "bc23500a36a294f61593d9d6fdfa747173521fd4d1c6d39afbf93d1b7b31ed61",
+    "A_Eyes_Online/联网链路测试/受控走廊/站定近物/silent_control.py": "9e1c7989b8e986ca60a679f6d0a3db8677b0a4eb45e8f0ff536c836ff6e7b76f",
+    "Big_idea/验证记录/受控走廊摆障/S1/summary.json": "053e2129f66917bc427e4d8391321fb93edb9d7d856fe67f9abb438ebea6ddf0",
+    "Main_Control/integration/results/wearable_first_20261115/classroom_live_20261115T064209Z_62d5/events.jsonl": "47d4c51af3c175fc790cab538365ccf506f1c498995b6cb493675a23026582f9",
+    "Big_idea/验证记录/受控走廊摆障/S1/depth.jsonl": "86410c06fb8b8d2e05c8bb86dfc1a5b30c90237e1dad4bb594e3e76bb8301634",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003430.png": "5879ac018862d74c14fcc484cfaee37bf56f62ea4cd741c771225cff88e9640b",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003430.jpg": "fdb9fd32079a4d54744af6e8f331420e2b15de50b5b58b6e6975f24046413da6",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003431.png": "992142c71d688e1b9270dc88d6f59308b37d5e2508ebecb6a94baa3d6f1c2d21",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003431.jpg": "2fe96f2e146cdb591ad60b9e1dc86cb4c5d0939316ddf631f0305457cdd84223",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003432.png": "9a8b12ab2ed57d56950914d48db4f537aad745c7fb4fe037dc7b24e15c90e834",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003432.jpg": "aefd5906cb7e1a0584fdcc17fdb0d520637a0cdebb79d0d487d1758c32731500",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003433.png": "6a21997fb3d85cc486616172756163fcb9e4cfb2f2f80479e11148bf32d6ad5c",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003433.jpg": "4cf41b85edf7ff8e5a8b1f05109701f23cb69aaf3056016e68e6863d463340e8",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003434.png": "59fe318e45e1adf0a7aaf7ff54f8a8daf6a3c1995c155965037979ecf39cba62",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003434.jpg": "691a2a8473c40025979a9a404d670bc4a17d5dc4a61fa1aa707cf71a75d01bd5",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003435.png": "8bd683f688c2b73eff02be06998dbe37891140bdca8b3a59beaed3293453381c",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003435.jpg": "189128ab460a0121e7119e164997bf38836e15c6bb1abf650d559073aa15736e",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003436.png": "ec7ee030260c7a983d63a24e55cd20ef5e8eaeee075e3b2f61b1372b8b827cf2",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003436.jpg": "4c9608f20dd2be3dfa57f6080afa7f876f052849cb876f56887c5d72962f9177",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003437.png": "b76b6da999039939bb0b939b86ba89096ed633a48cab74af3ddfb4065adea67a",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003437.jpg": "fbd113915bb2f810cd99f9ebb1e25b94f58a04b32256fe712bbcc442b546fb8f",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003438.png": "e6ff06eb3b41f13a454e2df12a607227cefd01a2276ca26ca007f3713c2ace50",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003438.jpg": "03ac98d6b97efe9f8e4fa85da7d3a6d292daaf0c895c7d10555c39d8e59d70cb",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003439.png": "59fd51a2b6014af067bd6854983f26b48b9c7ffc39c25b38241f3470e730640b",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003439.jpg": "1eb42e3e037fba364db6ec642fcee88199a543f23337be338109312a87562007",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003440.png": "3e642548de82cc1473e47dd7204be6fcf0a2eee94811a54faf05bcc58937ca72",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003440.jpg": "ec2ef63482238a40a382513c3147d4e2c2c18f6832fea35772a2d66199786395",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003441.png": "5269dbf5d001b7a5ee5627df29ba8b5aa2ab279d5daa6730e9382be06e19517b",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003441.jpg": "e56a6521a2e2fed12bddf01f584863e8703c0b52861a6973c81bba71ff5767a3",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003442.png": "68f906d402f4f1d867d51cddf5bba1f1feca3287cc2d6cd2ce464d10e349127b",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003442.jpg": "ab8cdcfbcbf57cd9303f76ca625e2dbd396deeef0dde586e339f68cb0b37d53f",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003443.png": "e1a29c8ad0c209b39db47a1332210487e65347ed4e0a5561d0176f2e9de7d36c",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003443.jpg": "0af8e92d21cbdddaa7df5b60300d8ebb095fca47b07bbbb1428b330668cb0fbb",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003444.png": "b59d239e44ce696dae3621a82f3e2c248860629a250482fe96c00446c24d71d0",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003444.jpg": "76eb596ea09fa4cff992710dd9ede986f1a6eab42bf31ce2f69c68cdd29b9823",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003445.png": "46e89b78b6315dce06a10d7bd16c0da6f69014fdce90059d493e696604bd0f9c",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003445.jpg": "99edf28b7891107dfda19a9b719d07bbccdf21f46ee7a546ebeaae555be07863",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003446.png": "1c148dcc23b44604b8408c93529f47116316727fa7933b21ce755da010db2c1b",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003446.jpg": "91cfae9392d9db09ee1c2146080a3979def9ee4fae1d05a9b0e48d1587e31470",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003447.png": "37dcaf68cac5c5edfc7291c3a5133c4abf40e2434f5c1d19e1d11b98b44b5f3d",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003447.jpg": "260a275e533d1544697e2f7df85a38c0ecf0f0508d94a0fffbc0f4d9b8c3f571",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003448.png": "30e220e0edea9f91c8d5103ba44ded678427b49e99f99602aaf75d28f1b8fb41",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003448.jpg": "216c69ebd5517dd3831b70a6b228aebae4e425692bf01b03093a578a29000c16",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003449.png": "62a5983761aaf05fa492b46548336d9b61b286d089340700dd6164fe1ec49422",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003449.jpg": "5047f7511d8a4e6f6e0317763d237c9bfa1f4ae96e7aaf4036c9ff7968bd4f43",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003450.png": "cadedfbf2ba69767f3386825ed33436d13d9a9ebbd7610eecd51a12247c693d3",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003450.jpg": "24946a2d444eb270391be81c54e3974b9644d5fcd55caa0fbdf475c87cb613c8",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003451.png": "e55f093c233912cb3f045e5dfdc0b96d819763bb79a544c4c996bea57c4530f8",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003451.jpg": "1968610720536414cddd20f18acef7a2c0b4d6732602407fb2d3770f0994989a",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003452.png": "35708f7aede7e64d1a1cf974df47dea976bb70c4b988b3e47b0dda53bc433eb2",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003452.jpg": "e1dd2221916c8512282ab393b70de6dc77106be15182f7667ecfbc58c78b4d9f",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003453.png": "7921331f2e355fd3d7c38efb7f2eee9dc128ccd7a39304d5421f40b42c1291a7",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003453.jpg": "9ce8c882c0b277b3065373bb82e1b5b2b431bd2b2400b6465f0827a7919d0d18",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003454.png": "95a7cc15d0965bcc281ab971a6442573088b6beda7da3f412b72c9ee3abef4a6",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003454.jpg": "583e2c1f6de0ce5ab43149d0daf9a619e38a8a80af786118bee623fe4a8cc8bb",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003455.png": "30ae52f81bd1319f28ac9cc54e6cdb3cfeb28bbfea7f840eabbed51d6a90d5eb",
+    "Main_Control/integration/results/classroom_guidance_10h_20261115/wearable_stop_native/003455.jpg": "7c085071dbd88126f1424d65f0b94c4ee2d9d7125d42d13c414754d37b2121f3",
+    "Big_idea/验证记录/整机联调/C①/持续风险复核/逐帧实算.json": "19b4f503b9437b821a00351bae028974238f289284fcb6ff8f371bc9cc180578",
+    "Main_Control/spatial_check/results/recovery_ground_20261114/review/runtime_replay.json": "e220bc2b2e7d77a184be4f4b38f38e2a771420adcb72ba9b3f07ad9df29a17f1",
+    "Main_Control/spatial_check/results/recovery_ground_20261114/ground/frozen225_z16.zip": "222a00431b06cc6dc867a555e1bc50d0a3aac882c7864d72ea368261e514452f",
+    "Main_Control/spatial_check/results/recovery_ground_20261114/review/frozen225_rgb.zip": "63751e0a1b215be945c295ab7607f9e054a30c3b7112ea757169e5d92eee67c4",
+    "Main_Control/spatial_check/results/recovery_prepare_20261114/near_ground_batch/events.jsonl": "31d435fc9d39c44b524f71e73d6f3d7a0b341d217d0e7538127183c7082e7588",
+    "Main_Control/spatial_check/results/recovery_ground_20261114/review/transition_3520_3670.zip": "2ee2f3ca4b9371c87d256aef9247122a05970ba3dbe8fc6684cd700f902c931a",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/synthetic.zip": "1bfa08a562e189d338d568e01732cda79eaa4ab5aa6685231cefcc238eba56b3",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/summary.json": "225a8d40f8a7864f4cd0ca157ed0dd0c74678da59974cdd2277c0673bac53836",
+    "Big_idea/验证记录/受控走廊摆障/S2_首次实机/网页/读回证据.json": "bdd91718d2438cb65be72512e135952b5ea966abba5b328212bb0bc45b125708",
+    "Big_idea/验证记录/受控走廊摆障/S2_第二次实机/网页/读回证据.json": "98131b9e557b3d0e0bee9cec488fcc1cf3759ee36bca6089fb0ca572ee44898a",
+    "A_Eyes_Online/Main_Control/fixed_foot/d435.py": "37fea4eeaaa910d2fcfdc054e0ef0ad57fab4e4300462a5d99d2a4d168f5d83a",
+    "A_Eyes_Online/Main_Control/fixed_foot/record.py": "948f86aab544672e224dbaa23af63094f62ad84071abe8f0846bf3307627ab2f",
+    "A_Eyes_Online/Main_Control/motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+    "A_Eyes_Online/Main_Control/motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+    "A_Eyes_Online/Main_Control/fixed_foot/review.py": "86b8c85833b39f23834af11736913623747e1e03cd1b6b3c9624c56951531280"
+  },
+  "outputs": {
+    "62d5.jsonl": "40481d4ea3b6832fa6d1887e50168c3ef8b90dd91d6c85f39178e5819ce535dc",
+    "d00d_空地.jsonl": "754608a2c95c22b55a7161101fdff9322c77a49a5486f1abdf644b2c14c08986",
+    "d00d_叠箱.jsonl": "573780f47e49574f1f30afcccf2c5d46283ac106b3462dfe25c5660e48657feb",
+    "d00d_变化.jsonl": "57254d7cd2f9425823ba02f5ca3f6475e89dbdd957dc3f8e223d9ff5e1b64a3d",
+    "d00d_移箱后.jsonl": "73f5597773660942bf201db52dc11daabf894104e8e135f64d919c76232bd62d",
+    "queued.jsonl": "ba375abdbcc162dcdc9541dc92c9bcb8544f316048ccb0dbad93db9e9f7c5b45",
+    "queued_no_refresh.jsonl": "34588ae819ced7cce7cf67802f8cf8d99f8f9f920dd9f370f7a181d4cb4a3626",
+    "started.jsonl": "b77e101f3d34d1c48a022775509c2d7e5413d988ef1d71696a3827c0b070c455",
+    "started_no_refresh.jsonl": "86db3aedce8a0fe41daedebd30e8b7ee0c4221ff13684ec1e3de74fad0d14cf2",
+    "合成固定足位.jsonl": "e389e72370573655c567751a9d4832c103bbd7155e4b82e232437550146cafa5",
+    "拒绝对照.json": "9451e92c2ef0158c88eee9c02df9e969dcc2dbe223e0a0e7ec77cfb6243ccec4"
+  }
+}

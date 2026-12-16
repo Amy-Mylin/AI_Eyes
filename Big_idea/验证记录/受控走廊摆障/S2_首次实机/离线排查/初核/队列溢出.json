@@ -1,0 +1,284 @@
+{
+  "session": "synthetic-only",
+  "evidence": "synthetic_sdk_callbacks",
+  "diagnostic_only": true,
+  "permission": false,
+  "actions": [
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "color",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "color",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "depth+cam0+cam1",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "depth+cam0+cam1",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "gyro+accel",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "gyro+accel",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "color",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "color",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "depth+cam0+cam1",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "depth+cam0+cam1",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "gyro+accel",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30001000000,
+      "group": "gyro+accel",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    }
+  ],
+  "callback": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 2
+  },
+  "accepted": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 1
+  },
+  "unqueued": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 1
+  },
+  "after_stop": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 2
+  },
+  "dequeued": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 1
+  },
+  "csv": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 1
+  },
+  "pending": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 0
+  },
+  "queue_balanced": true,
+  "disk_matches_dequeue": true,
+  "csv_matches_manifest": true,
+  "pending_rows": [],
+  "discontinuities": [],
+  "camera_error": "写盘队列溢出",
+  "callbacks": [
+    {
+      "group": "gyro+accel",
+      "enter_ns": 30001000000,
+      "channel": "accel",
+      "frame": 60000,
+      "sensor_ns": 1700000000000000000,
+      "host_ns": 30001000000,
+      "profile": 105,
+      "domain": "Global Time",
+      "metadata": {},
+      "offer_ns": 30001000000,
+      "accepted_ns": 30001000000,
+      "exit_ns": 30001000000
+    },
+    {
+      "group": "gyro+accel",
+      "enter_ns": 30001000000,
+      "channel": "accel",
+      "frame": 60000,
+      "sensor_ns": 1700000000000000000,
+      "host_ns": 30001000000,
+      "profile": 105,
+      "domain": "Global Time",
+      "metadata": {},
+      "offer_ns": 30001000000,
+      "rejected": "Full()",
+      "exit_ns": 30001000000
+    }
+  ],
+  "dequeues": [
+    {
+      "ns": 30001000000,
+      "channel": "accel",
+      "frame": 60000,
+      "host_ns": 30001000000,
+      "sensor_ns": 1700000000000000000
+    }
+  ],
+  "capture_errors": [
+    "RuntimeError('写盘队列溢出')",
+    "写盘队列溢出"
+  ],
+  "ready_ns": null,
+  "stop_requested_ns": 30001000000,
+  "original_completed": false
+}

@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T17:08:03.688+08:00",
+  "end": "2026-12-15T17:08:04.961+08:00",
+  "returncode": 0,
+  "stdout": "dc1d8941d6a6050d84c139d02c240b089aa452193989dcd56fd06d09237e1657  once.py\nd431fe8a55023140e3dd55caea7e943b4610e90ade962724c95b6929961e0a38  ir_imu\n/usr/bin/timeout -k 1 10 /usr/bin/python3 -I -B /home/mylin/Desktop/Eyes/corridor/s2_table_20261215/box.py profiles\n{'critical_warning': 0, 'media_errors': 0, 'num_err_log_entries': 0, 'unsafe_shutdowns': 177, 'temperature': 313, 'free_bytes': 60374540288, 'ext4_errors': 0, 'aer': {'aer_dev_nonfatal': 0, 'aer_dev_correctable': 0, 'aer_dev_fatal': 0}}\n/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock /dev/bus/usb/002/002 [3086396108273, 'suspended', '6482', 'usbhid']\npreflight only\n2026-12-15T17:08:05,673543879+08:00\ntotal 212\ndrwx------ 2 mylin mylin   4096 Dec 15 17:07 .\ndrwx------ 7 mylin mylin   4096 Dec 15 17:06 ..\n-rwx------ 1 mylin mylin 190968 Dec 15 17:06 ir_imu\n-rw------- 1 mylin mylin   7974 Dec 15 17:06 ir_imu.cpp\n-rw------- 1 mylin mylin   7561 Dec 15 17:07 once.py\n",
+  "stderr": ""
+}

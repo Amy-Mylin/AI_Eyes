@@ -1,0 +1,30 @@
+{
+  "local_start": "2026-12-15T22:09:39.952+08:00",
+  "local_end": "2026-12-15T22:09:40.745+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "sdk_version": "2.58.1.10581",
+    "devices": [
+      {
+        "name": "Intel RealSense D435I",
+        "serial_number": "045322072127",
+        "firmware_version": "5.17.3.10",
+        "usb_type_descriptor": "3.2",
+        "product_id": "0B3A",
+        "sensors": [
+          {
+            "name": "Stereo Module",
+            "active": 0
+          },
+          {
+            "name": "RGB Camera",
+            "active": 0
+          }
+        ]
+      }
+    ],
+    "streams_started": 0
+  },
+  "stderr": ""
+}

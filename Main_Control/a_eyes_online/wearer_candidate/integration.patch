@@ -1,0 +1,2954 @@
+--- a/app.js
++++ b/app.js
+@@ -1,47 +1,23 @@
+-// 电脑音频只在选中电脑模式并开始对话后打开。
++// 浏览器只显示和控制。页面本身不采集或播放任何音视频。
+ const el = id => document.getElementById(id);
+ const state = (text, detail) => { el('status').textContent = text; el('hint').textContent = detail; };
+-let ws, active = false, showing = false, poll = 0, owner = false, loading = false, stopping = false, configured = false, boxAvailable = false, testingMic = false;
+-let computerAudio;
+-let targetNotice = '';
+-function clearTargetNotice() {
+-  if (targetNotice && el('notice').textContent === targetNotice) el('notice').textContent = '';
+-  targetNotice = '';
+-  if (showing) el('camstate').textContent = '计算盒 · 实时预览';
+-}
+-function showTargetResult(e) {
+-  const count = e.chair_comparison?.checks?.length || 0;
+-  if (Number.isFinite(e.distance_m) && e.verified_depth_seq != null)
+-    targetNotice = '盒端已测到' + e.object_name + '的距离。';
+-  else if (count)
+-    targetNotice = '本轮检查了 ' + count + ' 把椅子，暂未确认距离。';
+-  else if (e.object_name && ['target_center','target_side','target_uncertain','distance_unknown'].includes(e.prompt))
+-    targetNotice = '本轮定位的物体是' + e.object_name + '。';
+-  else
+-    targetNotice = '本轮还没有确认目标。';
+-  el('notice').textContent = targetNotice;
+-}
+-const useComputer = () => el('audio-source').value === 'computer';
++let ws, active = false, showing = false, poll = 0, owner = false, loading = false, stopping = false, configured = false, boxAvailable = false;
+ function capabilities(local = '待开始', depth = 'off', cloud = 'idle') {
+   const depths = {off:'未开启', receiving:'有数据', color_only:'无数据，仅彩色', unavailable:'暂无有效数据'};
+   const clouds = {idle: configured ? '待连接' : '未配置', connecting:'连接中', connected:'已连接', unavailable:'暂不可用'};
+   el('capabilities').textContent = '本地语音' + local + ' · 深度' + depths[depth] + ' · 千问' + clouds[cloud];
+ }
+ function buttons() {
+-  el('start').disabled = active || loading || stopping || !boxAvailable;
+-  el('audio-source').disabled = active || loading || stopping;
+-  el('mic-test').hidden = useComputer();
+-  el('mic-own').closest('label').hidden = useComputer();
+-  el('mic-test').disabled = active || loading || stopping || !boxAvailable || useComputer();
+-  el('mic-own').disabled = active || loading || stopping || useComputer();
+-  el('cancel').disabled = !active || stopping || testingMic;
++  el('wearer').disabled = active || loading || stopping;
++  el('start').disabled = active || loading || stopping || !boxAvailable || (!el('wearer-choice').hidden && !el('wearer').value);
++  el('cancel').disabled = !active || stopping;
+   el('end').disabled = !(active || showing || loading) || stopping;
+   el('preview').disabled = active || showing || loading || stopping || !el('vision').checked;
+ }
+ function send(type) {
+-  if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify({type, vision:el('vision').checked,
+-    ...(type==='start'?{audio_source:useComputer()?'computer':'box_headset'}:{}),
+-    ...(type==='mic_check'?{playback:el('mic-own').checked,compare_input:el('mic-own').checked}:{})}));
++  const message = {type, vision:el('vision').checked};
++  if (type === 'start' && !el('wearer-choice').hidden) message.wearer = el('wearer').value;
++  if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify(message));
+ }
+ function showFrame(on) {
+   showing = on;
+@@ -81,11 +57,7 @@
+   el('messages').appendChild(b); el('messages').scrollTop = el('messages').scrollHeight;
+ }
+ function reset() {
+-  computerAudio?.close();
+-  computerAudio = null;
+-  active = loading = stopping = testingMic = false; showFrame(false); el('bars').classList.remove('active');
+-  el('mic-meter').hidden = true;
+-  el('vision').disabled = false;
++  active = loading = stopping = false; showFrame(false); el('bars').classList.remove('active');
+   capabilities();
+   el('start').textContent = '开始对话'; state('已结束', '设备已释放，想聊可以再开始'); buttons();
+ }
+@@ -93,45 +65,28 @@
+   if (ws?.readyState === WebSocket.OPEN) { send(action); return; }
+   if (ws?.readyState === WebSocket.CONNECTING) return;
+   const connection = new WebSocket('ws://'+location.host+'/control'); ws = connection;
+-  connection.binaryType = 'arraybuffer';
+   let sawPanel = false;
+   connection.onmessage = ({data}) => {
+     if (connection !== ws) return;
+-    if (data instanceof ArrayBuffer) {
+-      computerAudio?.play(data);
+-      return;
+-    }
+     const e = JSON.parse(data);
+     switch (e.type) {
+-      case 'panel': sawPanel = owner = boxAvailable = true; configured = e.configured; capabilities(); send(stopping?'end':action); break;
++      case 'panel': sawPanel = owner = boxAvailable = true; configured = e.configured; capabilities(); send(action); break;
+       case 'capabilities': capabilities('就绪', e.depth, e.cloud); break;
+       case 'preview': loading = false; showFrame(true); state('预览中', '只在本地预览，不发给千问'); break;
+-      case 'starting': state('准备中', useComputer()?'正在连接电脑音频和盒端语音识别':'正在准备耳机和盒端语音识别'); break;
+-      case 'pc_play': computerAudio?.begin(e.serial); break;
+-      case 'pc_play_end': computerAudio?.finish(e.serial); break;
+-      case 'pc_play_cancel': computerAudio?.cancel(e.serial); break;
+-      case 'mic_ready':
+-        active = true; loading = false; showFrame(false); el('mic-meter').hidden = false; el('vision').disabled=true;
+-        el('messages').replaceChildren(); el('latency').textContent = ''; state('现在说话','请用平常音量说话');
+-        el('notice').textContent=e.compare_input?'用平常音量说一句。关麦后依次听参考音、你的原声、处理后的声音。':
+-          e.playback?'请说「纸箱离我多远」，关麦后播放参考音和原声。':'先说「眼前有什么」，停一秒，再说「纸箱离我多远」。'; break;
+-      case 'mic_level':
+-        el('mic-meter').value=e.rms; el('hint').textContent='输入 '+e.rms+' dBFS，剩余 '+e.seconds+' 秒'; break;
+-      case 'mic_words': bubble('user',e.text); break;
+-      case 'mic_playing': el('mic-meter').hidden=true;
+-        state('正在回听',({reference:'第一段 · 固定参考音「看到了纸箱」',own:'第二段 · 你的原声',
+-          cleaned:'第三段 · 同一句处理后的声音'})[e.part]); break;
+-      case 'mic_result':
+-        el('notice').textContent='试麦完成，识别到 '+e.phrases.length+' 句，输入峰值 '+e.peak_dbfs+' dBFS。'; break;
++      case 'starting': state('准备中', '正在准备耳机和盒端语音识别'); break;
+       case 'ready':
+         active = true; loading = false; el('start').textContent = '对话进行中'; el('bars').classList.add('active');
+         el('messages').replaceChildren(); el('latency').textContent = ''; el('notice').textContent = '站定并朝前后，可以问「前面挡住了吗？」';
++        if (e.wearer_verification) el('notice').textContent = '播报中插话请先叫「小鹿」，例如「小鹿，停一下」。';
+         showFrame(el('vision').checked); state('正在听', '直接说话，小鹿会接话'); break;
+-      case 'speech_started': clearTargetNotice(); state('你在说话', '小鹿正在听'); break;
++      case 'speech_started': state('你在说话', '小鹿正在听'); break;
+       case 'partial_text': if (active && el('status').textContent === '你在说话') el('hint').textContent = e.text; break;
+       case 'frame_sent': el('camstate').textContent = '本轮新画面已发给千问'; break;
+       case 'target_locating': state('正在思考','千问定位物体，盒子核对深度'); break;
+-      case 'target_result': showTargetResult(e); break;
++      case 'target_result':
++        if (e.object_name && ['target_center','target_side','target_uncertain','distance_measured','distance_unknown'].includes(e.prompt))
++          el('notice').textContent = '本轮定位的物体是' + e.object_name + '。';
++        break;
+       case 'frame_reused': el('notice').textContent = '这次回答沿用刚才的画面。'; break;
+       case 'speech_stopped': state('正在思考', '正在准备回答'); break;
+       case 'tool_result': if (e.tool === 'volume') {
+@@ -143,7 +98,7 @@
+       case 'first_audio':
+         state('小鹿在说', e.source === 'local' ? '可说「停止播报」或点「打断回答」' : '可以插话或点「打断回答」');
+         if (e.after_vad_ms != null) el('latency').textContent = '本地句末后 '+(e.after_vad_ms/1000).toFixed(2)+' 秒准备播报'; break;
+-      case 'user_text': clearTargetNotice(); bubble('user',e.text); break;
++      case 'user_text': bubble('user',e.text); break;
+       case 'answer': bubble('assistant',e.text,e.id); break;
+       case 'interrupt':
+         if (e.id && e.reason) {
+@@ -166,63 +121,21 @@
+     ws = null; owner = false; reset();
+   };
+ }
+-function failComputerAudio(message) {
+-  el('notice').textContent = message;
+-  send('end');
+-  reset();
+-  ws?.close();
+-}
+-
+-el('start').onclick = async () => {
+-  loading = true;
+-  buttons();
+-  if (useComputer()) {
+-    state('准备中','正在打开电脑麦克风');
+-    el('notice').textContent = '请在浏览器中允许麦克风。声音会从 Windows 当前输出设备播放。';
+-    const audio = new ComputerAudio(
+-      data => {
+-        if (computerAudio !== audio || !active || stopping || ws?.readyState !== WebSocket.OPEN) return;
+-        if (ws.bufferedAmount > 32000) {
+-          failComputerAudio('传送电脑音频已积压，请检查与盒子的连接后重试。');
+-          return;
+-        }
+-        ws.send(data);
+-      },
+-      (serial, bytes) => {
+-        if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify({type:'pc_played',serial,bytes}));
+-      },
+-      failComputerAudio
+-    );
+-    computerAudio = audio;
+-    try {
+-      await audio.open();
+-    } catch (error) {
+-      if (computerAudio === audio) failComputerAudio(error.name==='NotAllowedError'
+-        ? '请在浏览器和 Windows 中允许麦克风，再点开始。'
+-        : '无法开启电脑音频。' + (error.name==='NotFoundError' ? '请检查 Windows 的输入设备。' : error.message));
+-      return;
+-    }
+-    if (computerAudio !== audio) return;
+-  } else {
+-    el('notice').textContent='正在检查盒端耳机…';
+-  }
+-  connect('start');
+-};
+-el('audio-source').onchange = () => {
+-  el('hint').textContent = useComputer() ? '使用 Windows 当前的麦克风和扬声器' : '声音从盒端耳机播放';
+-  buttons();
+-};
+-el('mic-test').onclick = () => { loading=testingMic=true; state('准备试麦','正在接通倍思麦克风'); buttons(); connect('mic_check'); };
++el('start').onclick = () => { loading = true; el('notice').textContent='正在检查盒端耳机…'; buttons(); connect('start'); };
+ el('preview').onclick = () => { loading = true; buttons(); connect('preview'); };
+ el('vision').onchange = () => { send('settings'); showFrame(active && el('vision').checked); };
+-el('cancel').onclick = () => { computerAudio?.cancel(); send('cancel'); };
+-el('end').onclick = () => {
+-  computerAudio?.close();
+-  if (ws?.readyState !== WebSocket.OPEN && ws?.readyState !== WebSocket.CONNECTING) { reset(); return; }
+-  stopping = true; buttons(); send('end');
+-};
+-window.addEventListener('pagehide', () => { computerAudio?.close(); send('end'); ws?.close(); });
++el('cancel').onclick = () => send('cancel');
++el('end').onclick = () => { stopping = true; buttons(); send('end'); };
++el('wearer').onchange = buttons;
++window.addEventListener('pagehide', () => { send('end'); ws?.close(); });
+ fetch('/api/status').then(r=>r.json()).then(s=>{
+   boxAvailable = s.app === 'ai-eyes-box-online'; configured = s.configured;
++  if (s.wearer) {
++    el('wearer-choice').hidden = false;
++    el('wearer').replaceChildren(new Option('请选择佩戴者',''));
++    for (const name of s.wearer.names) el('wearer').add(new Option(name,name));
++    el('wearer').value = s.wearer.selected || '';
++    if (!s.wearer.names.length) el('notice').textContent = s.wearer.error || '盒端还没有已登记的佩戴者。';
++  }
+   el('config').textContent = boxAvailable ? '已连接计算盒' : '未连上计算盒'; capabilities(); buttons();
+ }).catch(()=>{el('config').textContent='未连上计算盒';});
+--- a/audio-worklet.js
++++ /dev/null
+@@ -1,36 +0,0 @@
+-// 电脑麦克风转成盒端使用的 16 kHz 单声道 PCM。输出节点静音，只向盒子送采样。
+-class MicrophonePcm extends AudioWorkletProcessor {
+-  constructor() {
+-    super();
+-    this.phase = 0;
+-    this.sum = 0;
+-    this.count = 0;
+-    this.buffer = new ArrayBuffer(3200);
+-    this.view = new DataView(this.buffer);
+-    this.offset = 0;
+-  }
+-
+-  process(inputs) {
+-    const channel = inputs[0]?.[0];
+-    if (!channel) return true;
+-    for (const value of channel) {
+-      this.sum += value;
+-      this.count++;
+-      this.phase += 16000;
+-      if (this.phase < sampleRate) continue;
+-      this.phase -= sampleRate;
+-      const sample = Math.max(-1, Math.min(1, this.sum / this.count));
+-      this.view.setInt16(this.offset, Math.round(sample * (sample < 0 ? 32768 : 32767)), true);
+-      this.sum = this.count = 0;
+-      this.offset += 2;
+-      if (this.offset === this.buffer.byteLength) {
+-        this.port.postMessage(this.buffer, [this.buffer]);
+-        this.buffer = new ArrayBuffer(3200);
+-        this.view = new DataView(this.buffer);
+-        this.offset = 0;
+-      }
+-    }
+-    return true;
+-  }
+-}
+-registerProcessor('microphone-pcm', MicrophonePcm);
+--- a/cloud_voice.py
++++ b/cloud_voice.py
+@@ -15,9 +15,8 @@
+ 
+ 
+ class CloudVoice:
+-    def __init__(self, http, *, settings=None):
++    def __init__(self, http):
+         self.http = http
+-        self.settings = settings
+         self.ws = None
+         self.reader = None
+         self.incoming = None
+@@ -80,7 +79,7 @@
+         self.incoming = asyncio.Queue(maxsize=192)
+         self.reader = asyncio.create_task(self._receive(ws, self.incoming))
+         await self._wait(ws, 'session.created')
+-        await ws.send_json({'type':'session.update','session':self.settings if self.settings is not None else session_config()})
++        await ws.send_json({'type':'session.update','session':session_config()})
+         await self._wait(ws, 'session.updated')
+         return ws
+ 
+--- a/config.py
++++ b/config.py
+@@ -29,23 +29,12 @@
+     return {
+         'modalities': ['text', 'audio'],
+         'turn_detection': None,  # 总控完成本地转写与分流后，以整句触发回答。
+-        'instructions': ('你是小鹿，给盲人及低视力佩戴者使用的 AI 眼镜中文语音助手。从新会话第一句起，就按佩戴者仅凭听觉也能使用来回答。'
+-                         '介绍产品时说你可以描述镜头所见、读清晰可辨的字、接着聊天或追问，计算盒可尝试测距。'
+-                         '不要添上联网搜索、环境声音识别或导航等功能。'
+-                         '平等、自然地直接称呼对方为“你”。日常聊天直接聊所问的话题，不反复提视力，不推断对方的病史、生活能力或是否有人陪同。'
+-                         '问景时由你替佩戴者看。先用一两句说清实际看见的主要物体和相对于镜头朝向的位置，再说相关细节。'
+-                         '有明确主体就先点名，旁边另有物体再介绍。相接叠放可称为一摞。被问到的文字能辨认就直接念出来。'
+-                         '物体的数量、位置、远近和外观由设备观察，不能反问佩戴者这些信息，不能让佩戴者看屏幕或比较大小。'
+-                         '有多个目标时先说你辨出的选项，再问用户想了解哪个。可以询问意愿。'
+-                         '如果看不清，直接说哪一项没看清。仅当本轮已确认目标在镜头哪一侧时，才可请对方站定并往已知方向稍转镜头。'
+-                         '明确追问旧图就说是刚才看到的。没有画面时，不要求对方把镜头对准未知物体。需要看景就请对方说“眼前有什么”。'
+-                         '画面方向以镜头为准，转头不等于身体转向。距离、最近哪件、能否通行由盒端测距或空间检查决定。'
+-                         '这条语音聊天没有盒端深度回执。若测距问句落到这里，只给设备已支持的一条语音口令就结束回答。'
+-                         '例如询问最近的椅子，只回答“要靠盒子实测。你可以说，哪把椅子可以测出来。”不追加询问椅子数量、位置或调整镜头等建议。'
+-                         '不从照片大小、位置或透视估距、选最近目标或指挥行走。只介绍此设备已接入的功能。'
++        'instructions': ('你是小鹿，一位自然、友善的中文语音伙伴。通常简短回答，用户想深入时再详细说。'
++                         '可以日常交流、看图和连续追问。看景先用一句话说最主要的内容。只描述画面清楚可见的内容，不猜距离、通行安全或行动指令。'
++                         '没有本轮新图时，追问可沿用上一张并说明是刚才的画面；问当前画面却无图时请对方重新看景。'
+                          '如果听到调音量等设备指令，你在这条云端会话里无法操作设备。请对方直接给盒子说具体指令。'
+                          '不要答应替用户调整，也不要声称已经完成调整。'
+-                         '需要澄清时一次问一个可以凭听觉回答的问题，用户想深入时再详细说。'),
++                         '指代不清时问清楚。不要主动说无关的客套话。'),
+         'audio': {'input': {'format': {'type': 'pcm', 'sample_rate': 16000, 'sample_format': 's16le',
+                                       'channels': 1, 'packing': 'interleaved', 'channel_layout': 'mono'}},
+                   'output': {'voice': VOICE, 'format': {'type': 'pcm', 'sample_rate': RATE}}},
+--- a/conversation.py
++++ b/conversation.py
+@@ -2,7 +2,7 @@
+ import asyncio
+ import base64
+ import hashlib
+-from dataclasses import asdict, dataclass, replace
++from dataclasses import asdict, replace
+ from datetime import datetime
+ from functools import lru_cache
+ from pathlib import Path
+@@ -16,21 +16,20 @@
+ import target_path
+ from cloud_voice import CloudError, CloudVoice
+ from config import MODEL, WORK
+-from intent import (NEAREST_CHAIR, TARGET_CORRECTION, Intent, IntentRouter, asks_depth, asks_measurable_chair, asks_nearest_chair,
+-                    asks_obstruction_reason, cancels_distance, chair_context_for, clear_interruption, distance_label,
+-                    fragment, normalized, pending_chair_mode, same_distance_question, stops_speech, target_name_answer,
+-                    target_selection, visual_reference)
+-from input_audio import MicrophoneFilter
++from intent import (
++    DISTANCE_STUB, Intent, IntentRouter, asks_obstruction_reason, matches_prompt_tail,
++    normalized, requests_barge_in, stops_speech, unfinished_speech, visual_reference,
++)
+ from local_speech import LocalSpeech, load_recognizer
+-from media import MediaError, Player, speech_packet_error
++from media import MediaError, Player
+ from voice_prompts import PROMPTS, distance_reply, load_prompts
+ from volume import VolumeTool
+ from guidance_priority import listen_emergencies
++from wearer_voice import configured_gate
+ 
+ ASR_MODEL = 'paraformer'
+ ASR_MODELS = WORK/'models'/'asr'
+ PROMPT_DIR = WORK/'models'/'local_voice'
+-DISTANCE_FAILURES = ('distance_unknown','distance_edge','chairs_edge_left','chairs_edge_right','chairs_unmeasured')
+ 
+ 
+ @lru_cache(maxsize=1)
+@@ -41,7 +40,7 @@
+ def obstruction_reason(fact):
+     if fact is None:
+         return 'reason_evidence'
+-    if fact.get('target_reason') in ('target_uncertain_data','target_heading','target_changed',*DISTANCE_FAILURES):
++    if fact.get('target_reason') in ('target_uncertain_data','target_heading','target_changed','distance_unknown'):
+         return fact['target_reason']
+     if fact.get('reason') == '深度已过期或时间无效':
+         return 'reason_stale'
+@@ -55,19 +54,10 @@
+     return 'reason_evidence'
+ 
+ 
+-@dataclass(frozen=True)
+-class MeasuredTarget:
+-    subject: str
+-    reference: tuple
+-    turn: int
+-    expires_at: float
+-
+-
+ class Conversation:
+     def __init__(self, media, notify, *, fixture=False):
+         self.media, self.notify, self.fixture = media, notify, fixture
+         self.vision = True
+-        self.visual_turn = False
+         self.active_id = self.cloud = self.player = None
+         self.query = None
+         self.jobs = set()
+@@ -83,20 +73,21 @@
+         self.last_picture_stamp = 0
+         self.visual_subject = ''
+         self.visual_reference = None
+-        self.measured_target = None
+         self.awaiting_target = None
+-        self.target_choice_prompt = 'target_which'
+         self.cloud_state = 'idle'
+         self.health = None
+         self.router = IntentRouter()
+         self.problem = None
+         self.capture_mode = getattr(media, 'capture_mode', 'sample' if fixture else 'live')
+-        self.audio_source = getattr(media,'audio_source','box_headset')
+         self.run_id = self.capture_mode + '_' + datetime.now().strftime('%Y%m%d_%H%M%S_') + uuid.uuid4().hex[:6]
+         self.log = None
+         self.drop_bytes = 0
+         self.device_check = False
+         self.check_mic_bytes = 0
++        self.wearer = None
++        self.session_profile = None
++        self.wearer_onset = None
++        self.local_phrase = self.recent_phrase = self.tail_at_onset = None
+ 
+     async def event(self, kind, **data):
+         if self.log:
+@@ -106,12 +97,9 @@
+         await self.notify(dict(type=kind, **data))
+ 
+     async def interrupt(self, manual=True, reason=None):
+-        if manual or reason in ('guidance_emergency', 'depth_changed', 'voice_stop'):
++        if manual or reason in ('guidance_emergency', 'depth_changed'):
+             self.last_unknown = None
+-            self.router.distance_until = 0.0
+-            self.measured_target = None
+-        if reason in ('guidance_emergency', 'depth_changed', 'voice_stop'):
+-            self.clear_target_context()
++            self.recent_phrase = None
+         self.generation += 1
+         rid = self.active_id
+         if rid:
+@@ -121,8 +109,8 @@
+         if self.query and not self.query.done() and not self.query.cancelling():
+             self.query.cancel()
+         self.local_id = self.active_id = self.depth_claim = None
++        self.local_phrase = None
+         self.target_claim = None
+-        self.visual_turn = False
+         await self.event('interrupt', id=rid, manual=manual, reason=reason)
+ 
+     async def preempt(self, event_id, deadline_ms):
+@@ -135,22 +123,8 @@
+     def may_speak(self, generation):
+         return generation == self.generation and time.monotonic() >= self.priority_until
+ 
+-    def clear_target_context(self):
+-        self.router.distance_until = 0.0
+-        self.awaiting_target = self.visual_reference = None
+-        self.visual_subject = ''
+-        self.measured_target = None
+-        self.target_choice_prompt = 'target_which'
+-
+-    async def set_vision(self, enabled):
+-        if self.vision != enabled:
+-            self.vision = enabled
+-            self.clear_target_context()
+-            if self.visual_turn:
+-                await self.interrupt(manual=False, reason='camera_changed')
+-
+     async def speak_local(self, prompt, turn, generation, from_asr, *, query_obstruction=False, correction=False,
+-                          prefix=None, suffix=None, target_claim=None, distance_m=None):
++                          prefix=None, target_claim=None, distance_m=None):
+         if not self.may_speak(generation):
+             return
+         rid = f'local_{turn}_{generation}'
+@@ -165,16 +139,14 @@
+             if fact['status'] in ('clear', 'blocked'):
+                 self.depth_claim = (rid, fact['status'], turn, correction)
+         if target_claim and not self.target_supported(target_claim, measure=distance_m is not None):
+-            prompt,prefix,suffix,target_claim='target_changed',None,None,None
++            prompt,prefix,target_claim='target_changed',None,None
+             distance_m = None
+-            self.clear_target_context()
++            self.visual_subject=''
++            self.visual_reference=None
+         self.target_claim = target_claim
+         self.target_claim_measures = distance_m is not None
+         if distance_m is not None:
+             answer, pcm = distance_reply(distance_m, self.prompts, prefix)
+-            if suffix:
+-                answer += PROMPTS[suffix]
+-                pcm += self.prompts[suffix]
+         else:
+             answer = (PROMPTS[prefix] if prefix else '') + PROMPTS[prompt]
+             pcm = (self.prompts[prefix] if prefix else b'') + self.prompts[prompt]
+@@ -183,8 +155,9 @@
+         for offset in range(0,len(pcm),9600):
+             self.player.push(rid, pcm[offset:offset+9600])
+         self.player.finish(rid)
+-        target_reason=prompt if prompt in DISTANCE_FAILURES else {
+-            'target_uncertain':'target_uncertain_data','target_side':'target_heading','target_changed':'target_changed'}.get(prompt)
++        self.local_phrase = (rid, normalized(answer))
++        target_reason={'target_uncertain':'target_uncertain_data','target_side':'target_heading',
++                       'target_changed':'target_changed','distance_unknown':'distance_unknown'}.get(prompt)
+         if target_reason:
+             self.last_unknown=(turn,rid,{'target_reason':target_reason})
+         if query_obstruction:
+@@ -194,12 +167,6 @@
+             self.last_unknown = (turn, rid, None)
+         if not self.may_speak(generation):
+             return
+-        if distance_m is not None or (prompt in DISTANCE_FAILURES and self.visual_subject):
+-            # 对象仍明确时，缺深度的回执也可接续“现在呢”，下轮重新取帧。
+-            self.router.distance_until = time.monotonic() + 30
+-        if distance_m is not None and self.visual_subject and self.visual_reference is not None:
+-            # 聊天可以打断看景话题，但显式深度指令还能短暂接上刚测过的物体。
+-            self.measured_target = MeasuredTarget(self.visual_subject,self.visual_reference,turn,self.router.distance_until)
+         await self.event('first_audio', id=rid, turn=turn, source='local', after_vad_ms=first_ms)
+         if not self.may_speak(generation):
+             return
+@@ -208,59 +175,46 @@
+             await self.event('response_done', id=rid, status='completed', turn=turn, source='local')
+ 
+     async def listen(self):
+-        answering_generation = None
+-        cleaner = MicrophoneFilter()
+-        def transcribe(pcm):
+-            return self.speech.accept(cleaner.process(pcm))
+-
+         async for pcm in self.media.chunks():
+-            speech_events = await asyncio.to_thread(transcribe, pcm)
++            speech_events = await asyncio.to_thread(self.speech.accept, pcm)
+             if self.device_check:
+                 # 限时设备检查走原收音、转写和监控，候选语句不记日志、不出盒。
+                 self.check_mic_bytes += len(pcm)
+                 continue
+             for kind, value in speech_events:
+                 if kind == 'onset':
++                    # VAD 有 448ms 预卷和 160ms 起声确认。只检查紧随本地完播的残缺复述。
++                    recent = self.recent_phrase
++                    self.tail_at_onset = (recent[1] if recent and not self.reply_pending()
++                                          and 0 <= time.monotonic()-recent[0] <= .7 else None)
++                if self.wearer is not None:
++                    if kind == 'onset':
++                        self.wearer_onset = (self.generation, self.reply_pending())
++                    elif kind == 'final':
++                        await self.confirm_wearer(value)
++                    continue
++                if kind == 'onset':
+                     self.ignoring = self.local_id is not None
+                     self.overlap = self.player.rid is not None
+-                    busy = self.active_id is not None or (self.query and not self.query.done())
+-                    answering_generation = self.generation if busy and not self.ignoring else None
+-                    if not self.ignoring and answering_generation is None:
++                    if not self.ignoring and self.tail_at_onset is None:
+                         await self.interrupt(manual=False)
+                         self.turn += 1
+                         await self.event('speech_started', turn=self.turn)
+-                elif kind == 'partial' and not self.ignoring and answering_generation is None:
++                elif kind == 'partial' and not self.ignoring and self.tail_at_onset is None:
+                     await self.notify(dict(type='partial_text', text=value))
+                 elif kind == 'final':
+-                    if answering_generation is not None:
+-                        previous_generation, answering_generation = answering_generation, None
+-                        if (not self.may_speak(previous_generation)
+-                                or not clear_interruption(value.text,time.monotonic()<self.router.volume_until)):
+-                            await self.event('input_ignored',reason='unclear_overlap')
+-                            continue
+-                        if not stops_speech(value.text,during_playback=self.overlap):
+-                            await self.interrupt(manual=False, reason='user_interruption')
+-                            if not self.may_speak(previous_generation+1):
+-                                continue
+-                        self.turn+=1
+-                        await self.handle_turn(value)
++                    tail, self.tail_at_onset = self.tail_at_onset, None
++                    if matches_prompt_tail(value.text,tail):
++                        await self.event('input_ignored',reason='recent_prompt_fragment')
+                         continue
+-                    followup = self.ignoring and (
+-                        (self.last_unknown and asks_obstruction_reason(value.text))
+-                        or asks_measurable_chair(value.text,chair_context=chair_context_for(self.visual_subject))
+-                        or asks_nearest_chair(value.text)
+-                        or (self.last_unknown and self.visual_subject and time.monotonic()<self.router.distance_until
+-                            and same_distance_question(value.text))
+-                        or (self.awaiting_target and target_name_answer(value.text,self.visual_subject))
+-                        or (self.awaiting_target==Intent.LOCAL_DISTANCE and cancels_distance(value.text)))
+-                    repeat = (self.ignoring and self.target_claim_measures and self.visual_subject
+-                              and time.monotonic() < self.router.distance_until
+-                              and (same_distance_question(value.text) or cancels_distance(value.text)
+-                                   or (TARGET_CORRECTION.match(normalized(value.text))
+-                                       and target_name_answer(value.text,self.visual_subject))))
+-                    if followup or repeat:
+-                        await self.interrupt(manual=False, reason='distance_followup' if repeat else 'reason_followup')
+-                    if self.ignoring and (followup or repeat or stops_speech(value.text, during_playback=self.overlap)):
++                    if tail is not None and not self.ignoring:
++                        await self.interrupt(manual=False)
++                        self.turn += 1
++                        await self.event('speech_started', turn=self.turn)
++                    followup = self.ignoring and self.last_unknown and asks_obstruction_reason(value.text)
++                    if followup:
++                        await self.interrupt(manual=False, reason='reason_followup')
++                    if self.ignoring and (followup or stops_speech(value.text, during_playback=self.overlap)):
+                         self.turn += 1
+                         await self.handle_turn(value)
+                     elif not self.ignoring:
+@@ -268,46 +222,81 @@
+                     self.ignoring = False
+         raise MediaError('麦克风输入已结束。')
+ 
+-    async def handle_turn(self, utterance):
++    def reply_pending(self):
++        return bool(self.player.rid or self.active_id or (self.query and not self.query.done()))
++
++    def target_name_reply(self, text):
++        return self.awaiting_target and re.fullmatch(
++            r'(?:(?:我指的是|我说的是|就是|那个|这个)[\u4e00-\u9fff]{1,14}|纸箱|箱子|椅子|桌子|凳子|推车|行李箱|花盆|垃圾桶|柜子|柱子|自行车)',
++            normalized(text))
++
++    async def confirm_wearer(self, utterance):
++        onset, self.wearer_onset = self.wearer_onset, None
++        if onset is None or utterance.voice_check is None:
++            return
++        generation, busy_at_onset = onset
++        text = utterance.text
++        tail, self.tail_at_onset = self.tail_at_onset, None
++        if matches_prompt_tail(text,tail):
++            utterance.voice_check.cancel()
++            await self.event('wearer_input', accepted=False, reason='recent_prompt_fragment')
++            return
++        busy = busy_at_onset or self.reply_pending()
++        if busy and not (requests_barge_in(text) or self.target_name_reply(text)):
++            utterance.voice_check.cancel()
++            await self.event('wearer_input', accepted=False, reason='not_addressed')
++            return
++        result = await asyncio.wrap_future(utterance.voice_check.future)
++        if (self.session_profile and result.profile and
++                (self.session_profile.person,self.session_profile.revision)!=(result.profile.person,result.profile.revision)):
++            await self.event('wearer_input',accepted=False,reason='selection_changed',verify_ms=result.elapsed_ms)
++            return
++        # 旁人或不确定候选不上屏、不进入问答、不清队列、不替换目标上下文。
++        if not await asyncio.to_thread(self.wearer.permits, result):
++            reason = 'selection_changed' if result.status == 'verified' else result.status
++            await self.event('wearer_input', accepted=False, reason=reason, verify_ms=result.elapsed_ms)
++            return
++        if not self.may_speak(generation):
++            await self.event('wearer_input', accepted=False, reason='superseded', verify_ms=result.elapsed_ms)
++            return
++        busy = busy or self.reply_pending()
++        if unfinished_speech(text):
++            await self.event('wearer_input', accepted=False, reason='incomplete', verify_ms=result.elapsed_ms)
++            if not busy:
++                await self.event('notice',text='这句没听完整，请再说一遍。')
++            return
++        if busy and not (requests_barge_in(text) or self.target_name_reply(text)):
++            await self.event('wearer_input', accepted=False, reason='not_addressed', verify_ms=result.elapsed_ms)
++            return
++        self.overlap = busy
++        if not stops_speech(text,during_playback=busy,verified_wearer=True):
++            await self.interrupt(manual=False, reason='wearer_barge_in' if busy else None)
++            if not await asyncio.to_thread(self.wearer.permits, result) or not self.may_speak(generation+1):
++                return
++        self.turn += 1
++        await self.handle_turn(utterance,verified_wearer=True)
++        await self.event('wearer_input', turn=self.turn, accepted=True, verify_ms=result.elapsed_ms)
++
++    async def handle_turn(self, utterance, *, verified_wearer=False):
+         turn, generation = self.turn, self.generation
+         text = utterance.text.strip()
+-        if fragment(text):
+-            await self.event('input_ignored',reason='unfinished')
++        if unfinished_speech(text):
++            await self.event('speech_stopped',turn=turn,speech_ms=utterance.speech_ms)
+             await self.event('notice',text='这句没听完整，请再说一遍。')
+-            if self.awaiting_target==Intent.LOCAL_DISTANCE or time.monotonic()<self.router.distance_until:
+-                await self.speak_local('distance_clarify',turn,generation,utterance.final_at)
+-            return
+-        if getattr(utterance, 'first_pass', ''):
+-            await self.event('asr_tail_recovered',turn=turn,first=utterance.first_pass,final=text,
+-                             finalization_ms=getattr(utterance,'finalization_ms',None))
++            return
+         decision_at = time.monotonic()
+         previous = self.last_unknown
+         self.last_unknown = None
+-        if self.measured_target and decision_at >= self.measured_target.expires_at:
+-            self.measured_target = None
+-        depth_request = asks_depth(text)
+-        saved_target = self.measured_target if depth_request and not self.visual_subject and self.vision else None
+         decision = self.router.choose(text, during_playback=self.overlap,
+                                       obstruction_context=previous is not None,
+-                                      chair_context=chair_context_for(self.visual_subject),
+-                                      target_context=bool(self.visual_subject or saved_target))
+-        stop_measuring = ((self.awaiting_target==Intent.LOCAL_DISTANCE or time.monotonic()<self.router.distance_until
+-                           or self.measured_target is not None)
+-                          and cancels_distance(text))
+-        if stop_measuring:
+-            decision = replace(decision, intent=Intent.STOP_SPEECH, tool=None, step=0)
++                                      target_context=bool(self.visual_subject), verified_wearer=verified_wearer)
+         classify_ms = round((time.monotonic()-decision_at)*1000,3)
+         if decision.intent == Intent.STOP_SPEECH:
++            self.awaiting_target = None
++            self.visual_subject = ''
++            self.visual_reference = None
+             await self.interrupt(reason='voice_stop')
+         await self.event('speech_stopped', turn=turn, speech_ms=utterance.speech_ms)
+-        if getattr(utterance,'finalization_ms',0):
+-            await self.event('asr_finalized',turn=turn,finalization_ms=utterance.finalization_ms)
+-        audio_window = getattr(utterance,'uncertain_audio_window',None)
+-        if (self.audio_source=='box_headset' and audio_window and decision.intent==Intent.CLOUD_CHAT
+-                and await speech_packet_error(audio_window)):
+-            await self.event('input_ignored',turn=turn,reason='uncertain_asr_with_sco_error')
+-            await self.speak_local('speech_retry',turn,generation,utterance.final_at)
+-            return
+         if not text or not normalized(text):
+             await self.event('notice', text='这句没听清，请再说一遍。')
+             return
+@@ -316,50 +305,16 @@
+             await self.event('user_text', text=text, turn=turn)
+             await self.event('intent_selected', turn=turn, route=str(decision.intent), tool=None,
+                              during_playback=self.overlap, classify_ms=classify_ms)
+-            if stop_measuring:
+-                await self.event('notice',text='这次测距已结束，可以接着聊天。')
+             return
+         if self.overlap and decision.tool is not None:
+             # 上一段云语音尚在耳机播放，防止回声直接修改音量。
+             decision = replace(decision, intent=Intent.CLARIFY_VOLUME, tool=None, step=0)
+         route = decision.intent
+-        group_deadline = self.router.distance_until
+-        # 只有已经在检查多椅、仍在追问期限内且未要求选定具体物体时，才能接续原组。
+-        had_chair_group = (not self.awaiting_target and self.visual_reference is None and
+-                          decision_at < group_deadline and bool(pending_chair_mode(self.visual_subject)))
+-        correction = (time.monotonic() < self.router.distance_until and self.visual_subject
+-                      and TARGET_CORRECTION.match(normalized(text)))
+-        selected = target_selection(text,self.visual_subject) if self.awaiting_target or correction else None
+-        if self.awaiting_target and self.target_choice_prompt=='target_chair_where' and selected:
+-            if not selected[1]:
+-                selected = (selected[0]+'椅子','椅子')
+-            elif selected[0] in target_path.CHAIR_NAMES:
+-                selected = None
+-        unclear_short = (route==Intent.CLOUD_CHAT and len(normalized(text)) <= 6 and not clear_interruption(text)
+-                         and normalized(text) not in ('你好','谢谢','再见','结束对话'))
+-        unnamed_repeat = (route==Intent.LOCAL_DISTANCE or self.awaiting_target==Intent.LOCAL_DISTANCE) and same_distance_question(text)
+-        if self.awaiting_target and self.target_choice_prompt=='distance_clarify' and decision_at>=group_deadline:
+-            self.target_choice_prompt='target_which'
+-        resume_group = (unnamed_repeat and route==Intent.LOCAL_DISTANCE and self.target_choice_prompt=='distance_clarify'
+-                        and decision_at < group_deadline and bool(pending_chair_mode(self.visual_subject)))
+-        if self.awaiting_target and not selected and (unclear_short or unnamed_repeat) and not resume_group:
+-            if unnamed_repeat and route==Intent.LOCAL_DISTANCE:
+-                self.awaiting_target = route
+-            await self.event('user_text',turn=turn,text=text)
+-            await self.event('intent_selected',turn=turn,route='clarify_target',tool=None)
+-            await self.speak_local(self.target_choice_prompt,turn,generation,utterance.final_at)
+-            return
+-        if selected and route in (Intent.CLOUD_CHAT,Intent.CLOUD_VISION):
+-            route = self.awaiting_target or Intent.LOCAL_DISTANCE
+-        self.visual_turn = route in (Intent.CLOUD_VISION,Intent.TARGET_PATH,Intent.LOCAL_DISTANCE,Intent.LOCAL_OBSTRUCTION)
++        if route == Intent.CLOUD_CHAT and self.target_name_reply(text):
++            route = self.awaiting_target
+         self.awaiting_target = None
+         subject, self.visual_subject = self.visual_subject, ''
+         reference, self.visual_reference = self.visual_reference, None
+-        if route != Intent.CLOUD_CHAT:
+-            self.measured_target = None
+-        if saved_target and route == Intent.LOCAL_DISTANCE:
+-            subject, reference = saved_target.subject, saved_target.reference
+-            await self.event('distance_context_restored',turn=turn,source_turn=saved_target.turn,target=subject)
+         await self.event('user_text', text=text, turn=turn)
+         tool = 'obstruction' if route == Intent.LOCAL_OBSTRUCTION else decision.tool
+         await self.event('intent_selected', turn=turn, route=str(route), tool=tool,
+@@ -368,36 +323,22 @@
+             return
+         if route in (Intent.TARGET_PATH, Intent.LOCAL_DISTANCE):
+             self.router.update(decision)
+-            question = selected[0] if selected else text
+-            self.query = asyncio.create_task(self.ask_target(question,subject,reference,turn,generation,
+-                                                            utterance.final_at,route,requested_name=selected[1] if selected else ''))
++            self.query = asyncio.create_task(self.ask_target(text,subject,reference,turn,generation,utterance.final_at,route))
+             self.jobs.add(self.query)
+             self.query.add_done_callback(self.jobs.discard)
+         elif route == Intent.CLARIFY_DISTANCE:
+             self.router.update(decision)
+-            self.awaiting_target = Intent.LOCAL_DISTANCE
+-            self.target_choice_prompt = 'target_which'
+-            if had_chair_group and not depth_request and not re.search(
+-                    r'[左右]|[上下前后](?:边|面|方)|[这那](?:一)?把|靠|旁|色|第|另一|换',normalized(text)):
+-                # 问法没听清和物体尚待选择是两种澄清。允许再问距离，也仍可明确改选物体。
+-                self.target_choice_prompt = 'distance_clarify'
+-                self.router.distance_until = group_deadline
+             self.visual_subject = subject
+             self.visual_reference = reference
+-            await self.speak_local('target_which' if depth_request else 'distance_clarify',turn,generation,utterance.final_at)
++            await self.speak_local('distance_clarify',turn,generation,utterance.final_at)
+         elif route == Intent.EXPLAIN_OBSTRUCTION:
+             self.router.update(decision)
+             source_turn, source_id, fact = previous
+             prompt = obstruction_reason(fact)
+-            if prompt in DISTANCE_FAILURES:
+-                self.visual_subject, self.visual_reference = subject, reference
+             await self.event('obstruction_explanation', turn=turn, source_turn=source_turn,
+                              source_id=source_id, depth_seq=(fact or {}).get('depth_seq'), prompt=prompt)
+             await self.speak_local(prompt, turn, generation, utterance.final_at)
+         elif decision.tool:
+-            if self.audio_source=='computer':
+-                await self.event('notice',text='这轮用电脑播放，请在 Windows 里调整音量。')
+-                return
+             tool_started=time.monotonic()
+             result = await self.tools[decision.tool].execute(decision.step)
+             await self.event('tool_result', turn=turn, id=f'{self.run_id}:{turn}',
+@@ -416,15 +357,9 @@
+             self.router.update(decision)
+             previous = False
+             take_picture = None
+-            prior_subject = ''
+             if route == Intent.CLOUD_VISION:
+-                view_kind = visual_reference(text)
+-                previous = view_kind == 'history' or (view_kind == 'referent' and self.cloud.picture is not None)
+-                if previous and re.match(r'^(?:那(?:么)?)?[它他她](?:是|有|在|的|什么|长什么)',normalized(text)):
+-                    prior_subject = subject
+-                elif previous and reference is not None:
+-                    # 沿用旧图但改问另一物体，原图仍可核对，旧物体的框不能带过去。
+-                    reference = (reference[0],None)
++                reference = visual_reference(text)
++                previous = reference == 'history' or (reference == 'referent' and self.cloud.picture is not None)
+                 if previous and self.cloud.picture is None:
+                     await self.speak_local('history_unavailable', turn, generation, utterance.final_at)
+                     return
+@@ -435,7 +370,7 @@
+                         return
+                     take_picture = self.take_picture
+             self.query = asyncio.create_task(self.cloud_turn(utterance, take_picture, previous, turn, generation, route,
+-                                                             prior_view=reference,prior_subject=prior_subject))
++                                                             prior_view=reference))
+             self.jobs.add(self.query)
+             self.query.add_done_callback(self.jobs.discard)
+ 
+@@ -455,24 +390,15 @@
+             return target_path.color_snapshot(frame, camera.session if camera else 'color')
+         return None
+ 
+-    async def ask_target(self,text,subject,reference,turn,generation,started,route,*,requested_name=''):
++    async def ask_target(self,text,subject,reference,turn,generation,started,route):
+         first = current = None
+         measure = route == Intent.LOCAL_DISTANCE
+-        focus = ''
+-        target_label = ''
+-        reason = None
+-        checked_depth_seq = None
+-        depth_measurement = None
+-        comparison = None
+-        chair_mode = ''
+         async def take_image():
+             nonlocal first
+             first=await self.target_snapshot()
+             if (not self.vision or not self.may_speak(generation) or not first
+                     or not 0<=time.monotonic_ns()-first['stamp']<500_000_000):
+                 raise target_path.MissingFrame()
+-            if measure and (first['depth_seq'] is None or ('raw' in first and not first['raw'].any())):
+-                raise target_path.MissingDepth()
+             return first['jpeg']
+         async def image_sent():
+             await self.event('frame_sent',turn=turn,route=str(route),bytes=len(first['jpeg']),
+@@ -480,114 +406,29 @@
+                              sha256=hashlib.sha256(first['jpeg']).hexdigest())
+         try:
+             clause = normalized(text)
+-            implicit = (same_distance_question(text) if measure else
+-                        bool(re.match(r'^(?:那|那么)?[它他她](?:会|是不是|会不会)?(?:挡|拦|离|距|有|多|几)',clause)))
+-            if measure and asks_measurable_chair(text,chair_context=chair_context_for(subject)):
+-                chair_mode = 'available'
+-                requested_name = '办公椅' if '办公椅' in clause else '椅子'
+-            elif measure and asks_nearest_chair(text):
+-                chair_mode = 'nearest'
+-                requested_name = '办公椅' if '办公椅' in clause else '椅子'
+-            elif measure and implicit:
+-                clause = '它离我多远'
+-                chair_mode = pending_chair_mode(subject) if reference is None else ''
+-                if chair_mode:
+-                    requested_name = '办公椅' if '办公椅' in subject else '椅子'
+-                    clause = subject
+-            elif measure:
+-                # “离我最近”描述对象。只从后面的“离我多远”等问距部分拆出名称。
+-                parts = re.split(r'(?:现在|目前)?(?:(?:距离?|离)(?:我|镜头|相机)(?!最[近远])|还有|在我前面)',
+-                                 clause,maxsplit=1)
+-                label = parts[0] if len(parts)==2 else re.sub(r'(?:多远|几米|多少米)(?:了|呢|啊|呀|吗)?$','',clause)
+-                label = distance_label(label)
+-                named = (label,requested_name) if requested_name else target_selection(
+-                    label,subject,explicitly_named=len(parts)==2)
+-                if not named:
+-                    self.awaiting_target = route
+-                    self.target_choice_prompt = 'target_which'
+-                    self.visual_subject,self.visual_reference = subject,reference
+-                    await self.event('target_clarification',turn=turn,reason='unresolved_name')
+-                    await self.speak_local('target_which',turn,generation,started)
+-                    return
+-                target_label,requested_name = named
+-                if NEAREST_CHAIR.fullmatch(target_label):
+-                    chair_mode = 'nearest'
+-                if target_label != label:
+-                    clause=clause.replace(label,target_label,1)
+-                    await self.event('distance_target_normalized',turn=turn,transcript=label,target=requested_name)
+-            if not subject and implicit:
++            implicit = re.match(r'^(?:那|那么)?[它他她](?:会|是不是|会不会)?(?:挡|拦|离|距|有|多|几)',clause)
++            bare_distance = measure and re.fullmatch(r'(?:那|那么)?(?:离我|距我|距离我)?(?:多远|几米|多少米)[呢啊呀吗]?',clause)
++            if not subject and (implicit or bare_distance):
+                 self.awaiting_target = route
+-                self.target_choice_prompt = 'target_which'
+-                await self.event('target_clarification',turn=turn,reason='no_prior_target')
+                 await self.speak_local('target_which',turn,generation,started)
+-                return
+-            if measure and requested_name in target_path.CHAIR_NAMES and target_path.bare_chair_question(clause) and re.search(
+-                    r'(?:两|二|三|四|五|几|多|[2-9])把[^，。；、]{0,8}椅',subject):
+-                self.awaiting_target = route
+-                self.target_choice_prompt = 'target_chair_where'
+-                self.visual_subject,self.visual_reference = subject,reference
+-                await self.event('target_clarification',turn=turn,reason='multiple_chairs_in_context')
+-                await self.speak_local(self.target_choice_prompt,turn,generation,started)
+                 return
+             if self.fresh_frame() is None:
+                 await self.speak_local('frame_unavailable',turn,generation,started)
+                 return
+-            if implicit and not chair_mode:
+-                focus = target_path.main_subject(subject)
+-                if reference is not None and reference[1] is not None:
+-                    focus = subject
+-                elif not focus and target_path.parallel_targets(subject):
+-                    self.awaiting_target = route
+-                    self.target_choice_prompt = 'target_left_right'
+-                    self.visual_subject,self.visual_reference = subject,reference
+-                    await self.event('target_clarification',turn=turn,reason='parallel_targets',reference=subject)
+-                    await self.speak_local('target_left_right',turn,generation,started)
+-                    return
+-            if measure:
+-                # 深度已缺失时先在盒内答复。连接后取图时还要检查一次，覆盖中途断流。
+-                camera = getattr(self.media,'rgbd',None)
+-                batch = camera.target_frames() if camera else None
+-                latest = batch[1][-1] if batch and batch[1] else None
+-                checked_depth_seq = latest['depth_frame'] if latest else None
+-                if latest is None or not latest['raw'].any():
+-                    raise target_path.MissingDepth()
++            if measure and DISTANCE_STUB.fullmatch(clause):
++                clause += '远' if clause.endswith('多') else '米'
+             await self.event('target_locating',turn=turn)
+-            options = {'chair_group':True} if chair_mode else {}
+-            selection = await target_path.locate(self.cloud.http,take_image,clause,subject,image_sent,focus=focus,**options)
++            selection = await target_path.locate(self.cloud.http,take_image,clause,subject,image_sent)
+             current = await self.target_snapshot()
+-            if chair_mode:
+-                comparison = await asyncio.to_thread(target_path.measure_chairs,first,current,selection,chair_mode,requested_name)
+-                selection,prompt = comparison['selection'],comparison['prompt']
+-            else:
+-                prompt = target_path.decide(first,current,selection,measure=measure)
+-            if prompt == 'target_which':
+-                reason = 'ambiguous_in_frame'
+-            elif prompt in ('target_center','target_side','target_uncertain','distance_measured','distance_unknown'):
+-                expected = requested_name or focus
+-                if expected and not target_path.matches_subject(selection['name'],expected,named=bool(requested_name)):
+-                    reason = 'requested_name_mismatch' if requested_name else 'focus_mismatch'
+-                    prompt = 'target_which'
+-                elif measure and prompt == 'target_uncertain':
+-                    prompt = 'distance_unknown'
+-            if (measure and implicit and not chair_mode and selection['state']=='found'
+-                    and prompt in ('distance_measured','distance_unknown')):
+-                if reference is None or not target_path.same_appearance(reference,first['rgb'],selection['box']):
+-                    prompt,reason='target_which','appearance_mismatch'
+-                elif (reference[1] is not None and target_path.object_noun(selection['name']) in target_path.CHAIR_NAMES
+-                      and target_path.overlap(reference[1],selection['box'])<.20):
+-                    # 位置是多椅场景的重要区分依据，颜色相近不能把另一把当作刚选中的椅子。
+-                    prompt,reason='target_which','chair_reference_mismatch'
+-            if (measure and prompt=='distance_unknown' and selection['state']=='found'
+-                  and current is not None and current['depth_seq'] is not None):
+-                depth_measurement = await asyncio.to_thread(target_path.target_depth_measurement,first,current,selection['box'])
+-                if depth_measurement is not None:
+-                    prompt = 'distance_measured'
+-                elif target_path.horizontal_edge(selection['box'],current['rgb']):
+-                    reason = 'frame_edge'
++            prompt = target_path.decide(first,current,selection,measure=measure)
++            if measure and prompt == 'target_uncertain':
++                prompt = 'distance_unknown'
++            if (measure and (implicit or bare_distance) and selection['state']=='found'
++                    and prompt in ('distance_measured','distance_unknown')
++                    and (reference is None or not target_path.same_appearance(reference,first['rgb'],selection['box']))):
++                prompt='target_which'
+         except target_path.MissingFrame:
+             prompt,selection='frame_unavailable',{}
+-        except target_path.MissingDepth:
+-            prompt,selection='distance_unknown',dict(state='depth_unavailable')
+         except (CloudError, ClientError, OSError, TimeoutError, KeyError):
+             prompt,selection='cloud_unavailable',{}
+         except (ValueError,TypeError):
+@@ -596,62 +437,20 @@
+             return
+         self.awaiting_target = route if prompt=='target_which' else None
+         name=selection.get('name','')
+-        supported=selection.get('state')=='found' and prompt in ('target_center','target_side','target_uncertain','distance_measured','distance_unknown')
+-        retain = prompt=='target_which' or (selection.get('state')=='depth_unavailable' and implicit)
+-        # 保存用户用来区分椅子的位置，后面的“离我多远”才会指回同一把。
+-        chair_label = target_label if requested_name in target_path.CHAIR_NAMES and not target_path.bare_chair_question(target_label) else ''
+-        self.visual_subject=(focus or chair_label or name) if supported else (subject if retain else '')
+-        self.visual_reference=(current['rgb'],selection['box']) if supported and current else (
+-            reference if retain else None)
+-        if comparison and comparison['prefix']:
+-            self.visual_subject=PROMPTS[comparison['prefix']].rstrip('。')
+-        elif chair_mode and prompt in ('distance_edge','chairs_unmeasured','distance_unknown'):
+-            self.visual_subject = ('离我最近的那把' + requested_name if chair_mode=='nearest'
+-                                   else '哪把' + requested_name + '能测出距离')
+-            self.visual_reference = None
++        supported=prompt in ('target_center','target_side','target_uncertain','distance_measured','distance_unknown')
++        self.visual_subject=name if supported else ''
++        self.visual_reference=(current['rgb'],selection['box']) if supported and current else None
+         claim=None
+         distance_m=None
+         if prompt in ('target_center','target_side','distance_measured'):
+-            item = comparison['surface'] if comparison else (depth_measurement or target_path.unique_surface(
+-                selection['box'],current['candidates'],target_path.TARGET_OVERLAP))
+-            claim=(current,item)
++            claim=(current,target_path.unique_surface(selection['box'],current['candidates'],.48))
+             if measure:
+                 distance_m=claim[1]['range_m']
+-        choices = selection.get('choices', [])
+-        spoken = target_path.choice_prompt(subject,focus,choices) if reason=='ambiguous_in_frame' else prompt
+-        if reason=='ambiguous_in_frame' and requested_name in target_path.CHAIR_NAMES and spoken=='target_which':
+-            spoken = 'target_chair_where'
+-        if reason=='requested_name_mismatch':
+-            spoken = target_path.choice_prompt(requested_name+'、'+name,'',[])
+-        if reason=='chair_reference_mismatch':
+-            spoken = 'target_chair_where'
+-        if reason=='frame_edge':
+-            spoken = (target_path.chair_edge_prompt([selection['box']],current['rgb'].shape[1])
+-                      if target_path.object_noun(name) in target_path.CHAIR_NAMES else 'distance_edge')
+-        if comparison and prompt in ('distance_edge','chairs_unmeasured'):
+-            checks = comparison['checks']
+-            if checks and all(c.get('reason') in ('frame_edge','depth_unmatched') for c in checks):
+-                spoken = target_path.chair_edge_prompt([c['box'] for c in checks],current['rgb'].shape[1],prompt)
+-        if prompt=='target_which':
+-            self.target_choice_prompt = spoken
+-        await self.event('target_result',turn=turn,object_name=name, prompt=prompt, focus=focus,
+-                         spoken_prompt=spoken, choices=choices,
+-                         selection_state=selection.get('state'), clarification_reason=reason,
+-                         initial_surface=target_path.surface_evidence(first,selection.get('box')),
+-                         current_surface=target_path.surface_evidence(current,selection.get('box')),
+-                         reference=subject, requested_name=requested_name, box=selection.get('box'),
+-                         depth_seq=first.get('depth_seq') if first else checked_depth_seq,
+-                         verified_depth_seq=current.get('depth_seq') if claim else None, distance_m=distance_m,
+-                         distance_method=(comparison['method'] if comparison else
+-                                          ('target_depth' if depth_measurement else 'floor_surface')) if distance_m is not None else None,
+-                         chair_comparison=({'mode':chair_mode,'checks':comparison['checks'],
+-                                           'ranking_confirmed':comparison['ranking_confirmed']} if comparison else None))
+-        noun = target_path.object_noun(name)
+-        carton = noun.endswith(('纸箱','纸盒','纸箱子')) or (noun == '箱子' and '纸箱' in (subject+text))
+-        prefix = 'target_carton' if carton else ('target_chair' if noun in target_path.CHAIR_NAMES else None)
+-        await self.speak_local(spoken,turn,generation,started,target_claim=claim,distance_m=distance_m,
+-                               prefix=comparison['prefix'] if comparison else (prefix if supported else None),
+-                               suffix=comparison['suffix'] if comparison else None)
++        await self.event('target_result',turn=turn,object_name=name, prompt=prompt,
++                         reference=subject, box=selection.get('box'), depth_seq=first.get('depth_seq') if first else None,
++                         verified_depth_seq=current.get('depth_seq') if claim else None, distance_m=distance_m)
++        await self.speak_local(prompt,turn,generation,started,target_claim=claim,distance_m=distance_m,
++                               prefix='target_carton' if supported and name.endswith(('纸箱','纸盒','纸箱子')) else None)
+ 
+     def fresh_frame(self):
+         frame = self.media.frame() if self.vision else None
+@@ -670,15 +469,11 @@
+             await asyncio.sleep(.04)
+         return None
+ 
+-    async def cloud_turn(self, utterance, take_picture, previous, turn, generation, route, *,
+-                         prior_view=None, prior_subject=''):
++    async def cloud_turn(self, utterance, take_picture, previous, turn, generation, route, *, prior_view=None):
+         rid = None
+         first = True
+         description = ''
+         picture_frame = None
+-        supplied_until = None
+-        longest_gap = 0.0
+-        packet_count = 0
+ 
+         async def capture_view():
+             nonlocal picture_frame
+@@ -686,7 +481,7 @@
+             return picture_frame
+ 
+         async def handle(reply, *, cancelled=False):
+-            nonlocal rid, first, description, supplied_until, longest_gap, packet_count
++            nonlocal rid, first, description
+             kind = reply['type']
+             if cancelled:
+                 r = reply['response']
+@@ -717,11 +512,6 @@
+                     await self.event('first_audio',id=rid,turn=turn,source='cloud',
+                                      after_vad_ms=round((time.monotonic()-utterance.final_at)*1000))
+                 if self.may_speak(generation) and self.active_id == rid:
+-                    now = time.monotonic()
+-                    if supplied_until is not None:
+-                        longest_gap = max(longest_gap, now-supplied_until)
+-                    supplied_until = max(now,supplied_until or now) + len(raw)/48000
+-                    packet_count += 1
+                     self.player.push(rid,raw)
+                 else:
+                     self.drop_bytes += len(raw)
+@@ -734,7 +524,7 @@
+                 if status != 'completed':
+                     raise CloudError(status or 'response_incomplete')
+                 if route == Intent.CLOUD_VISION and self.cloud.picture:
+-                    self.visual_subject = prior_subject if previous and prior_subject else description[:350]
++                    self.visual_subject = description[:350]
+                     if picture_frame:
+                         captured=target_path.color_snapshot(picture_frame,'conversation')
+                         self.visual_reference=(captured['rgb'],None) if captured else None
+@@ -759,10 +549,6 @@
+                 await self.speak_local('cloud_unavailable',turn,generation,utterance.final_at)
+         except (MediaError,ValueError) as error:
+             self.problem=MediaError(str(error))
+-        finally:
+-            if packet_count:
+-                await self.event('cloud_audio_supply',turn=turn,id=rid,packets=packet_count,
+-                                 max_supply_gap_ms=round(longest_gap*1000,1))
+ 
+     async def correct_obstruction(self, turn, generation, repeated):
+         # 先撤回，再给深度最多三帧的时间分清新遮挡和暂时失效。
+@@ -776,6 +562,9 @@
+     async def guard_audio(self):
+         while True:
+             await self.media.guard()
++            if self.session_profile and not await asyncio.to_thread(self.wearer.profiles.still_current,self.session_profile):
++                # 网页在新会话选人。若命令行在旧会话中换人，旧会话及其云端上下文一起结束。
++                raise MediaError('佩戴者档案已切换，本轮已结束。请用新档案开始对话。')
+             await asyncio.sleep(.3)
+ 
+     async def monitor(self):
+@@ -783,11 +572,12 @@
+             await asyncio.sleep(.04)
+             if self.problem:
+                 raise self.problem
+-            if self.audio_source=='computer':
+-                await self.player.flush()
+             receipt = self.player.poll()
+             if receipt:
+                 if receipt['id'] == self.local_id:
++                    if self.local_phrase and self.local_phrase[0] == receipt['id']:
++                        self.recent_phrase = (time.monotonic(),self.local_phrase[1])
++                    self.local_phrase = None
+                     self.local_id = self.depth_claim = None
+                     self.target_claim = None
+                 if receipt['id'] == self.active_id:
+@@ -829,22 +619,28 @@
+         exit_reason = 'completed'
+         try:
+             await self.event('starting',run_id=self.run_id,model=MODEL,mode=self.capture_mode,vision=vision,
+-                             device_check=self.device_check,audio_source=self.audio_source)
++                             device_check=self.device_check)
+             recognizer, self.prompts = await asyncio.to_thread(resources)
++            if not self.device_check:
++                stage = '本地佩戴者声纹初始化'
++                self.wearer = await asyncio.to_thread(configured_gate)
++                if self.wearer:
++                    self.session_profile = self.wearer.initial_selection
+             stage = '语音活动检测初始化'
+-            self.speech = await asyncio.to_thread(LocalSpeech, recognizer, ASR_MODEL, ASR_MODELS/'silero_vad.onnx')
+-            stage = '电脑音频与相机初始化' if self.audio_source=='computer' else '耳机和相机初始化'
++            self.speech = await asyncio.to_thread(LocalSpeech, recognizer, ASR_MODEL,
++                                                  ASR_MODELS/'silero_vad.onnx', self.wearer)
++            stage = '耳机和相机初始化'
+             device_start = time.monotonic()
+             if self.device_check:
+                 await asyncio.wait_for(self.media.start(vision), timeout=8)
+             else:
+                 await self.media.start(vision)
+-            if not self.fixture and self.audio_source=='box_headset':
++            if not self.fixture:
+                 await self.event('headset_ready', **self.media.transport)
+             stage = '盒端播放器初始化'
+             sink = self.media.routes.get('Audio/Sink')
+             self.tools = {'volume': VolumeTool(sink)}
+-            self.player = self.media.player if self.audio_source=='computer' else Player(sink, muted=self.fixture)
++            self.player = Player(sink, muted=self.fixture)
+             async with ClientSession(timeout=ClientTimeout(total=None, sock_connect=6)) as http:
+                 self.cloud = CloudVoice(http)
+                 tasks = [asyncio.create_task(self.listen(), name='麦克风收音与转写'),
+@@ -854,7 +650,8 @@
+                     tasks.append(asyncio.create_task(listen_emergencies(self.preempt), name='紧急播报监听'))
+                 try:
+                     stage = '对话就绪通知'
+-                    await self.event('ready', model=MODEL, run_id=self.run_id, asr=ASR_MODEL)
++                    await self.event('ready', model=MODEL, run_id=self.run_id, asr=ASR_MODEL,
++                                     wearer_verification=self.wearer is not None)
+                     limit = max(0, 8 - (time.monotonic()-device_start)) if self.device_check else 600
+                     done, _ = await asyncio.wait(tasks,return_when=asyncio.FIRST_COMPLETED,timeout=limit)
+                     for task in tasks:
+@@ -901,9 +698,10 @@
+                 self.player.clear()
+             self.media.close()
+             try:
++                if self.wearer is not None:
++                    await asyncio.to_thread(self.wearer.close)
+                 await self.event('ended',run_id=self.run_id,reason=exit_reason,
+-                                 discarded_bytes=self.drop_bytes,raw_media_saved=False,
+-                                 consumer_busy_max_ms=getattr(self.media,'capture_busy_max_ms',None))
++                                 discarded_bytes=self.drop_bytes,raw_media_saved=False)
+             finally:
+                 self.log.close()
+                 self.log=None
+--- a/index.html
++++ b/index.html
+@@ -2,7 +2,7 @@
+ <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>小鹿 · 盒端实时看景对话</title><link rel="stylesheet" href="/style.css"></head><body><main>
+ <header><span class="brand">小鹿<span>计算盒 · 联网版</span></span><span class="tag" id="config">正在连接盒子</span></header>
+-<section class="intro"><div class="eyebrow">实时语音与看景</div><h1>听你说，也看你眼前。</h1><p>选好语音设备，点「开始对话」就可以说话，也可以接着追问。</p></section>
++<section class="intro"><div class="eyebrow">实时语音与看景</div><h1>听你说，也看你眼前。</h1><p>戴上连接到计算盒的倍思耳机。点「开始对话」就可以说话，也可以接着追问。</p></section>
+ <div class="layout"><section class="camera-card"><div class="view"><img id="pic" alt="计算盒摄像头的当前画面" hidden>
+ <div class="empty" id="empty"><div class="camera-icon">◉</div><p>你的视角，从这里开始</p><span>可以先预览，确认盒子看向哪里</span></div>
+ <div class="view-label"><i></i><span id="camstate">盒端摄像头未开启</span></div></div>
+@@ -12,10 +12,8 @@
+ <section class="chat-card"><div class="chat-head"><div><h2>对话</h2><span id="capabilities">本地语音待开始 · 深度待开启 · 千问待检查</span></div><span id="status" class="status" role="status">待开始</span></div>
+ <div id="messages" class="messages" aria-live="polite"><div class="welcome"><span>你好，我是小鹿。</span><p>可以问「眼前是什么？」<br>站定并朝前时，也可以问「前面挡住了吗？」</p></div></div>
+ <div class="meter"><div class="bars" id="bars">▂ ▃ ▅ ▃ ▂</div><span id="hint">声音从盒端耳机播放</span><span id="latency"></span></div>
+-<meter id="mic-meter" aria-label="麦克风输入电平" min="-90" max="0" value="-90" hidden></meter>
+-<label class="audio-option" for="audio-source">语音设备 <select id="audio-source"><option value="box_headset">盒端蓝牙耳机</option><option value="computer">电脑麦克风和扬声器</option></select></label>
+-<label class="vision"><input type="checkbox" id="mic-own"><span>试麦后回听<small>先听参考音，再比较同一句话的原声和处理后的声音。声音只在盒内临时保留。</small></span></label>
+-<div class="actions"><button id="start" class="primary" disabled>开始对话</button><button id="mic-test" class="secondary" disabled>试麦</button><button id="cancel" class="secondary" disabled>打断回答</button><button id="end" class="end" disabled>结束</button></div>
++<label class="wearer" id="wearer-choice" hidden>本轮佩戴者 <select id="wearer" aria-label="本轮佩戴者"></select></label>
++<div class="actions"><button id="start" class="primary" disabled>开始对话</button><button id="cancel" class="secondary" disabled>打断回答</button><button id="end" class="end" disabled>结束</button></div>
+ <p id="notice" role="status">你可以随时插话。要结束本次体验，点「结束」。</p></section></div>
+-<footer><span>画面来自计算盒</span><span>本次体验用于聊天与看景</span></footer>
+-</main><script defer src="/pc-audio.js"></script><script defer src="/app.js"></script></body></html>
++<footer><span>声音和画面来自计算盒上的设备</span><span>本次体验用于聊天与看景</span></footer>
++</main><script defer src="/app.js"></script></body></html>
+--- a/input_audio.py
++++ /dev/null
+@@ -1,78 +0,0 @@
+-"""16 kHz 单声道收音：削弱低频扑声，平滑与邻近声音显著不同的短跳变。"""
+-import numpy as np
+-from numpy.lib.stride_tricks import sliding_window_view
+-from scipy.signal import butter, sosfilt, sosfilt_zi
+-
+-
+-RATE = 16000
+-MARGIN = 48  # 三毫秒前后文，使音频块交界上的脉冲也能识别。
+-LOW_CUT = butter(2, 70, btype='highpass', fs=RATE, output='sos')
+-
+-
+-class MicrophoneFilter:
+-    def __init__(self):
+-        self.history = np.zeros(MARGIN, dtype=np.float64)
+-        self.pending = np.empty(0, dtype=np.float64)
+-        self.state = None
+-        self.repaired = 0
+-
+-    def _process(self, samples, count):
+-        if count == 0:
+-            return b''
+-        context = np.concatenate((self.history, samples))
+-        signal = context.copy()
+-        jumps = np.abs(np.diff(context))
+-        # 跳过中心约一毫秒。蓝牙限带后，一次尖峰可能摊到多个样点。
+-        windows = sliding_window_view(np.pad(jumps, 24, mode='edge'), 49)
+-        typical = np.maximum(np.median(windows[:, :16], axis=1),
+-                             np.median(windows[:, -16:], axis=1))
+-        near = np.median(windows[:, 16:33], axis=1)
+-        edges = np.flatnonzero((jumps > 950) & (jumps > 7 * (typical + 35)) & (jumps > 4 * (near + 35)))
+-        for group in np.split(edges, np.flatnonzero(np.diff(edges) > 9) + 1):
+-            if not group.size or group[-1] - group[0] > 20:
+-                continue
+-            # 只修约一毫秒的异常边沿，避免把成串的辅音高频当成爆音。
+-            left = int(group[0]) - 5
+-            right = int(group[-1]) + 6
+-            if left < 0 or right >= len(context):
+-                continue
+-            signal[left:right+1] = np.linspace(context[left], context[right], right-left+1)
+-            if MARGIN <= group[0] < MARGIN + count:
+-                self.repaired += 1
+-        chunk = signal[MARGIN:MARGIN + count]
+-        if self.state is None:
+-            self.state = sosfilt_zi(LOW_CUT) * chunk[0]
+-        filtered, self.state = sosfilt(LOW_CUT, chunk, zi=self.state)
+-        self.history = context[count:count + MARGIN].copy()
+-        return np.clip(np.rint(filtered), -32768, 32767).astype('<i2').tobytes()
+-
+-    def process(self, pcm):
+-        samples = np.concatenate((self.pending, np.frombuffer(pcm, '<i2')))
+-        count = max(0, len(samples) - MARGIN)
+-        self.pending = samples[count:].copy()
+-        return self._process(samples, count)
+-
+-    def finish(self):
+-        if not self.pending.size:
+-            return b''
+-        samples = self.pending
+-        self.pending = np.empty(0, dtype=np.float64)
+-        return self._process(np.pad(samples, (0, MARGIN), mode='edge'), len(samples))
+-
+-
+-def listening_slice(pcm):
+-    """原声和处理版取同一个范围，保留第一句开头、最后一句结尾和中间停顿。"""
+-    samples = np.frombuffer(pcm, '<i2')
+-    window = RATE // 50
+-    count = len(samples) // window
+-    if not count:
+-        return slice(0, len(pcm))
+-    chunks = samples[:count*window].reshape(count, window).astype(np.float32)
+-    rms = np.sqrt(np.mean(chunks * chunks, axis=1))
+-    active = np.flatnonzero(rms > max(24, float(rms.max()) * .04))
+-    if not active.size:
+-        return slice(0, len(pcm))
+-    margin = RATE // 4
+-    start = max(0, int(active[0]) * window - margin)
+-    end = min(len(samples), (int(active[-1]) + 1) * window + margin)
+-    return slice(start * 2, end * 2)
+--- a/intent.py
++++ b/intent.py
+@@ -51,10 +51,6 @@
+ META = re.compile(r'如果|假如|假设|刚才|他说|她说|有人说|这句话|的意思|如何|怎么|教程|例子|解释|为什么|跟我说|复述|读一遍')
+ NEGATION = re.compile(r'(?:不要|别再|别|不用|不必|无需|保持|不想|不能)')
+ VISION = re.compile(r'眼前|眼睛前|面前|前方|前面|看看|看一看|这是什么|那是什么|什么颜色|看到了什么|画面|镜头|看见|帮我识别|旁边是什么|什么样子')
+-PRINTED_ITEM = r'(?:这|那)?(?:个|张|块|份|本)?(?:牌子|标签|门牌|路牌|招牌|纸条|纸|包装|菜单|说明书)(?:上面?|里)?'
+-READ_PRINT = re.compile(r'(?:请问|请|麻烦)?(?:你|您)?(?:能不能|可以)?(?:帮我|给我)?'
+-                        rf'(?:(?:读|念)(?:一下|一遍|一读|一念)?{PRINTED_ITEM}(?:写的|印的|的)?(?:字|文字|内容)?|'
+-                        rf'{PRINTED_ITEM}(?:写|印)(?:着|了|的是)?(?:什么|啥))(?:吧|呢|吗)?')
+ FRONT = r'(?:我的?|正)?(?:正前方|前方|前面|前头|眼前|面前)'
+ OBSTRUCTION = re.compile(
+     PREFIX + r'(?:现在)?(?:看看|看一下|确认一下)?' + FRONT + r'(?:近处|近一点)?(?:'
+@@ -79,32 +75,9 @@
+ REFERENT = re.compile(r'^(?:它|他|她|那(?:个|件|只|把|台|种))')
+ CURRENT_OBJECT = re.compile(r'它|那个|那个人|那件|那只|那把|那台|这件|这只|这把|这台')
+ VISIBLE_CHANGE = re.compile(r'在哪|哪里|哪儿|还在|还看得见|什么样|变成|颜色|移开|挪开|走开|拿着|穿着|拿的|穿的')
+-DISTANCE_STUB = re.compile(r'(?:那(?:么)?)?[它他她看]?(?:距离?|离)(?:我|镜头|相机)有?(?:多|多少)$')
+-REMEASURE = re.compile(r'(?:那|现在|这次)?(?:请|麻烦)?(?:帮我|给我)?(?:再|重新)(?:量|测)(?:一量|一测|一次|一遍|一下|下)?'
+-                       r'(?:(?:它|他|她)的)?(?:距离)?(?:吧|呢|啊)?')
+-REMEASURE_HOMOPHONE = re.compile(r'(?:现在|那)?再亮一(?:次|遍|下)[吧呢]?')
+-MEASURE_REQUEST = re.compile(r'(?:那|现在)?(?:请|麻烦|先生)?(?:先)?(?:帮我|给我)?(?:量|测)(?:一量|一测|一下|一次)'
+-                             r'(?:距离)?[吧呢啊]?')
+-UNCLEAR_MEASURE = re.compile(r'(?:那|现在)?(?:请|麻烦|先生)?(?:先)?(?:帮我|给我)(?:亮|晾|量|测)一(?:下|次)?[吧呢啊]?')
+-DISTANCE_NOW = re.compile(r'(?:那(?:么)?)?(?:它|他|她)?(?:现在|这次|这会儿)呢')
+-DEPTH_REQUEST = re.compile(
+-    r'(?:你|小鹿)?(?:现(?:在)?|先)?(?:请|帮我|给我|能不能|可以)?'
+-    r'(?:调用|用|读取|查看|查(?:看)?)(?:一下)?(?:相机的|盒端的)?'
+-    r'深度(?:信息|数据|相机|画面)?'
+-    r'(?:(?:来)?(?:看一(?:下)?|看看|核对一下|量一下|测一下|测距|量距离|测距离))?'
+-    r'(?:吧|呢|啊|吗|好吗|行吗)?')
+-# 谓语转写错漏时，只接受仍带“一下”“深度信息/数据”和查看动作的短句。
+-PARTIAL_DEPTH_REQUEST = re.compile(
+-    r'[你您我有给帮现再先要能请]{0,6}一下(?:相机的|盒端的)?'
+-    r'深度(?:信息|数据)(?:看一(?:下)?|看看|核对一下)(?:吧|呢|啊|吗)?')
+-CANCEL_DISTANCE = re.compile(r'(?:算了|取消(?:这次)?测距|(?:先)?(?:不要|不用|别|不)(?:再)?(?:量|测)(?:距离)?了?)')
+-SAME_DISTANCE = re.compile(r'(?:那么|那(?=[它他她看现]))?(?:请问|请|麻烦)?(?:帮我|给我)?'
+-                           r'(?:(?:再|重新)?(?:量一下|测一下|量一量|测一测|看一下|看看))?'
+-                           r'(?:现在|目前)?(?:它|他|她|看|这个|那个)?(?:现在|目前|这次)?'
+-                           r'(?:(?:距离?|离)(?:我|镜头|相机))?(?:大约|大概|大致)?有?'
+-                           r'(?:多远|几米|多少米)(?:了|呢|啊|呀|吗|吧)*')
++DISTANCE_STUB = re.compile(r'(?:那|那它|那他|它|他|她)?(?:离|距|距离)(?:我|镜头|相机)有?(?:多|多少)$')
+ DISTANCE_QUESTION = re.compile(
+-    r'(?:离我|距我|距离我|离镜头|距镜头|距离镜头|离相机|还有|在我前面).{0,5}(?:多远|都远|几米|多少米)'
++    r'(?:离我|距我|距离我|离镜头|距镜头|距离镜头|离相机|还有|在我前面).{0,5}(?:多远|几米|多少米)'
+     r'|(?:前面|前方|眼前).*(?:多远|多少米|几米)'
+     r'|(?:它|他|她|这|那).*(?:多远|多少米|几米)(?:了|呢|啊|呀|吗)?$'
+     r'|(?:多远|多少米|几米)(?:了|呢|啊|呀)?$')
+@@ -120,10 +93,22 @@
+     return 'referent' if REFERENT.search(clause) else 'current'
+ 
+ 
+-def stops_speech(text, *, during_playback=False):
++def wearer_stop_fragment(text):
++    """合成语音实测有称呼同音、‘请先’同音和句尾截短，仅匹配完整停播结构。"""
+     if re.search(r'''["'“”‘’「」『』]''', text):
+         return False
+-    clause = normalized(text)
++    clause = re.sub(r'[\s，,。！？!?、]', '', unicodedata.normalize('NFKC', text))
++    return bool(re.fullmatch(r'小[鹿路撸](?:请[先限]?|先)?(?:停一(?:下|停)?|停止播报|停止播放)(?:吧|啊)?', clause))
++
++
++def stops_speech(text, *, during_playback=False, verified_wearer=False):
++    if re.search(r'''["'“”‘’「」『』]''', text):
++        return False
++    clause = normalized(text)
++    if during_playback and verified_wearer and wearer_stop_fragment(text):
++        return True
++    if during_playback and addresses_assistant(text) and clause in ('停一下','停一停','别说了'):
++        return True
+     # 实听中「停止播报」曾只转成「停止播」。仅在开口时正在播音时接收这一残句。
+     if during_playback and clause in ('停止播', '请停止播'):
+         return True
+@@ -178,6 +163,42 @@
+     return ''.join(c for c in text if not c.isspace() and unicodedata.category(c)[0] != 'P')
+ 
+ 
++def addresses_assistant(text):
++    """只接受句首直接称呼，讨论或转述小鹿的口令不会获得插话权限。"""
++    text = unicodedata.normalize('NFKC', text).strip()
++    return re.match(r'^(?:嗯[，,\s]*)?小[鹿路]', text) is not None
++
++
++def requests_barge_in(text):
++    if wearer_stop_fragment(text):
++        return True
++    if not addresses_assistant(text) or re.search(r'["“”「」『』]', text):
++        return False
++    clause = normalized(text)
++    if stops_speech(text, during_playback=True):
++        return True
++    if (re.search(r'(?:不要|不用|别|不必|无需)(?:再)?(?:停|打断)|(?:继续|接着)(?:说|讲|念|播)',clause)
++            or re.search(r'(?:停一(?:下)?|停止播报).*(?:这句话|这个词|是什么意思)',clause)
++            or re.search(r'停一(?:下|停)?[啊吧]?$',clause)):
++        return False
++    # 播报期间须有真正的问句或请求。提到“小鹿”而继续陈述，不足以清队列。
++    return bool(re.search(r'吗|么|呢|怎样|怎么|为什么|几|多远|多少|什么|哪|能否|是不是|有没有',clause)
++                or re.match(r'^(?:请|帮我|给我|告诉我|我想问|我想知道|看看|看一看|介绍|讲讲|讲个|说说|解释)',clause)
++                or classify(text,during_playback=True).tool is not None)
++
++
++def unfinished_speech(text):
++    clause = normalized(text)
++    return not clause or bool(re.fullmatch(r'(?:嗯|呃|额|哦|啊)+|(?:这|那|就)?是一[个只件把]|有一[个只件把]|眼写a', clause))
++
++
++def matches_prompt_tail(text, prompt):
++    if not prompt or addresses_assistant(text):
++        return False
++    clause = normalized(text)
++    return len(clause)>=4 and len(prompt)-len(clause) in (1,2) and prompt.startswith(clause)
++
++
+ def asks_obstruction_reason(text):
+     if re.search(r'''["'“”‘’「」『』]''', text):
+         return False
+@@ -187,192 +208,23 @@
+         r'(?:呢|呀|啊)?|(?:那)?(?:是什么原因|什么原因|原因是什么)(?:呢)?', normalized(text)))
+ 
+ 
+-def fragment(text):
+-    clause = normalized(text)
+-    return not clause or bool(re.fullmatch(r'(?:嗯|呃|额|哦|啊|的)+|(?:这|那|就)?是一[个件只把]|有一[个件只把]|眼写a'
+-                                         r'|(?:现在|目前)?(?:这|那)(?:两|二|三|几)?[一个呃额]*',clause))
+-
+-
+-def same_distance_question(text):
+-    if re.search(r'''["'“”‘’「」『』]''',text):
+-        return False
+-    clause = normalized(text)
+-    request = distance_label(clause)
+-    return bool(SAME_DISTANCE.fullmatch(request) or DISTANCE_STUB.fullmatch(request)
+-                or REMEASURE.fullmatch(clause) or REMEASURE_HOMOPHONE.fullmatch(clause)
+-                or MEASURE_REQUEST.fullmatch(clause) or asks_depth(text) or DISTANCE_NOW.fullmatch(clause))
+-
+-
+-def asks_depth(text):
+-    if re.search(r'''["'“”‘’「」『』]''',text):
+-        return False
+-    clause = normalized(text)
+-    return bool(DEPTH_REQUEST.fullmatch(clause) or PARTIAL_DEPTH_REQUEST.fullmatch(clause))
+-
+-
+-def cancels_distance(text):
+-    return not re.search(r'''["'“”‘’「」『』]''',text) and bool(CANCEL_DISTANCE.fullmatch(normalized(text)))
+-
+-
+-TARGET_CORRECTION = re.compile(r'^(?:我(?:问|指|说)的是|我想(?:量|测)的是|就(?:量|测)(?:一下)?|'
+-                               r'不是[^，,。！？!?]{1,16}?[，,]?\s*(?:而)?是)')
+-TARGET_POSITION = re.compile(r'^(?:正)?(?:中间|前面|旁边|左边|左侧|右边|右侧|上面|上边|下面|下边)(?:的)?'
+-                             r'(?:这|那)?(?:一)?(?:个|摞|堆|件|把)?(?:的)?')
+-TARGET_RELATIVE = re.compile(r'^(?:(?:靠前|靠后|靠窗|靠门|靠墙|最前面|最后面|'
+-                             r'(?:(?:距离?|离)(?:我|镜头|相机))?最[近远])(?:的)?'
+-                             r'(?:这|那)?(?:一)?(?:个|把|件|只)?|第[一二三四五12345](?:个|把|件|只))(?:的)?')
+-TARGET_COUNT = re.compile(r'^(?:这|那)?[一两二三四几1-9](?:个|件|把|只|摞)')
+-TARGET_HOMOPHONES = {'意子':'椅子','纸项':'纸箱'}
+-REQUEST_PREFIX = re.compile(r'^(?:那么|那)?(?:(?:麻烦|请问|请)?(?:你|您)?(?:再)?'
+-                            r'(?:帮我|给我|看一看|看一下|看看|量一下|测一下|查一下)|'
+-                            r'(?:麻烦|请问|请)(?:你|您)?|正前方|眼前)')
+-MEASURABLE_CHAIR = re.compile(r'^(?:那么|那)?(?:现在)?(?:到底)?(?:'
+-                              r'(?:能|可以)(?:量|测)(?:出来|出|到)?(?:距离)?的是[哪那](?:一)?把(?:椅子|办公椅)|'
+-                              r'(?:有)?[哪拿](?:一)?把(?:椅子|办公椅)(?:的距离)?(?:能不能|可不可以|能|可以)'
+-                              r'(?:量|测)(?:得)?(?:出来|出|到)?(?:距离)?)'
+-                              r'[呢呀啊吗]?$')
+-NEAREST_CHAIR = re.compile(r'^(?:(?:距离?|离)(?:我|镜头|相机))?最近(?:的)?(?:(?:那|这)?(?:一)?把)?(?:办公)?椅子?$')
+-WHICH_CHAIR_NEAREST = re.compile(r'(?:哪(?:一)?把(?:办公)?椅子?(?:距离?|离)(?:我|镜头|相机)最近|'
+-                                r'(?:(?:距离?|离)(?:我|镜头|相机))?最近的(?:办公)?椅子?是哪(?:一)?把)[呢呀啊]?')
+-
+-
+-def distance_label(text):
+-    """拆下说话对象、礼貌用语和查看动作，保留目标、否定及位置限定。"""
+-    while match := REQUEST_PREFIX.match(text):
+-        text = text[match.end():]
+-    return text
+-
+-
+-def asks_measurable_chair(text, *, chair_context=False):
+-    if re.search(r'''["'“”‘’「」『』]''',text):
+-        return False
+-    clause = distance_label(normalized(text))
+-    if chair_context:
+-        # 同一句合成普通话被实际转成过“雷把椅子可以测出来呢”。只在椅子话题中核对完整问距句。
+-        if clause.startswith(('雷把椅子','雷把办公椅')):
+-            clause = '哪' + clause[1:]
+-        clause = re.sub(r'([哪那拿](?:一)?把)(?!椅子|办公椅)',r'\1椅子',clause,count=1)
+-    return bool(MEASURABLE_CHAIR.fullmatch(clause))
+-
+-
+-def asks_nearest_chair(text):
+-    if re.search(r'''["'“”‘’「」『』]''',text):
+-        return False
+-    clause=distance_label(normalized(text))
+-    return bool(WHICH_CHAIR_NEAREST.fullmatch(clause) or NEAREST_CHAIR.fullmatch(clause.rstrip('呢呀啊')))
+-
+-
+-def chair_context_for(subject):
+-    return subject.endswith(('椅','椅子')) or asks_measurable_chair(subject)
+-
+-
+-def pending_chair_mode(subject):
+-    if NEAREST_CHAIR.fullmatch(subject):
+-        return 'nearest'
+-    return 'available' if asks_measurable_chair(subject) else ''
+-
+-
+-def target_selection(text, scene, *, explicitly_named=False):
+-    """答复澄清时保留完整方位，并把明确更正中的新目标交给定位。"""
+-    if re.search(r'''["'“”‘’「」『』]''', text):
+-        return None
+-    clause = normalized(text)
+-    correction = TARGET_CORRECTION.match(clause)
+-    if correction:
+-        clause = clause[correction.end():]
+-    clause = distance_label(clause) if explicitly_named else clause
+-    chosen = re.sub(r'[呢呀啊吧]$', '', clause)
+-    if not chosen or re.search(r'什么|怎么|为什么|哪|多少|多远|几米|吗|不要|不用|别|如果|能不能|调音量',chosen):
+-        return None
+-    position = TARGET_POSITION.match(chosen)
+-    noun = chosen[position.end():] if position else chosen
+-    relative = TARGET_RELATIVE.match(noun)
+-    if relative:
+-        noun = noun[relative.end():]
+-    if (position or relative) and noun in ('','物体','东西'):
+-        return chosen, ''
+-    stack = re.match(r'^(?:这|那)?(?:一整|整|一)?[摞堆]',noun)
+-    if stack:
+-        noun = noun[stack.end():]
+-        if not noun:
+-            return chosen, ''
+-    noun = TARGET_COUNT.sub('',re.sub(r'^(?:就是|那个|这个)', '', noun))
+-    if noun in TARGET_HOMOPHONES and chosen.endswith(noun):
+-        return chosen[:-len(noun)]+TARGET_HOMOPHONES[noun], TARGET_HOMOPHONES[noun]
+-    if correction and not position:
+-        # 如“靠窗那把椅子”。定位保留原话，核对名字时只用量词后明确说出的物体名。
+-        qualified = re.fullmatch(r'.{1,8}[那这][个把摞件台只辆](.{1,9})',noun)
+-        if qualified:
+-            noun = qualified[1]
+-    if (correction or re.match(r'^(?:就是|那个|这个)',chosen)) and re.fullmatch(r'[\u4e00-\u9fff]{1,14}',chosen):
+-        return chosen, noun
+-    if noun in ('纸箱','箱子','椅子','办公椅','桌子','凳子','推车','行李箱','花盆','垃圾桶','柜子','柱子','自行车'):
+-        return chosen, noun
+-    if re.search(r'你|您|[他她它]|帮我|看一下|量一下|测一下|能不能|可以',noun):
+-        return None
+-    if explicitly_named and re.fullmatch(r'[\u4e00-\u9fffA-Za-z0-9]{2,16}',noun):
+-        return chosen, noun
+-    return (chosen,noun) if 2 <= len(noun) <= 8 and noun in scene and not re.search(r'就是|一个|旁边|眼前',noun) else None
+-
+-
+-def clear_interruption(text, volume_context=False):
+-    """说话起点仅开始识别。等语义明确后才打断正在生成或播放的普通云端回答。"""
+-    if fragment(text):
+-        return False
+-    decision = classify(text,volume_context,during_playback=True)
+-    if decision.intent not in (Intent.CLOUD_CHAT,Intent.CLOUD_VISION):
+-        return True
+-    clause=normalized(text)
+-    return bool(re.match(r'^(?:嗯[，,\s]*)?小[鹿路]',text.strip()) or
+-                re.search(r'什么|为什么|怎样|怎么|哪|多少|几|多远|吗|呢|能否|有没有|是不是',clause) or
+-                re.match(r'^(?:请|帮我|给我|讲个|说说|看看|再看|重新看|我想问|告诉我)',clause))
+-
+-
+-def target_name_answer(text, scene):
+-    return target_selection(text,scene) is not None
+-
+-
+ def classify(text, volume_context=False, *, during_playback=False, obstruction_context=False, target_context=False,
+-             distance_context=False, chair_context=False):
++             verified_wearer=False):
+     clause = normalized(text)
+     visual = bool(VISION.search(clause) or re.search(r'重新看|再看|再拍|上一张图', clause)
+                   or (NEW_VIEW.search(clause) and CURRENT_OBJECT.search(clause) and VISIBLE_CHANGE.search(clause)))
+     has_volume = bool(VOLUME_WORD.search(clause))
+-    if stops_speech(text, during_playback=during_playback):
++    if stops_speech(text, during_playback=during_playback, verified_wearer=verified_wearer):
+         return Decision(Intent.STOP_SPEECH)
+     if obstruction_context and asks_obstruction_reason(text):
+         return Decision(Intent.EXPLAIN_OBSTRUCTION)
+-    if asks_measurable_chair(text,chair_context=chair_context) or asks_nearest_chair(text):
+-        return Decision(Intent.LOCAL_DISTANCE)
+     safety = safety_intent(text)
+     if safety is not None:
+-        if safety == Intent.CLARIFY_DISTANCE and target_context and DISTANCE_STUB.fullmatch(clause):
++        if safety == Intent.CLARIFY_DISTANCE and target_context and re.match(r'^(?:那)?[他她它]',clause):
+             return Decision(Intent.LOCAL_DISTANCE)
+         return Decision(safety)
+-    # 指明现场文字的直接朗读请求需要当前图。朗读上一句话等对话保留原路径。
+-    if READ_PRINT.fullmatch(clause) and not re.search(r'''["'“”‘’「」『』]''',text):
+-        return Decision(Intent.CLOUD_VISION)
+     if MENTION.search(clause) or re.search(r'^(?:如果|假如|假设)', clause):
+         return Decision(Intent.CLOUD_CHAT)
+-    if not re.search(r'''["'“”‘’「」『』]''', text):
+-        # 当前实物的可测性不交给闲聊。剩余的含混说法先问清，区别于摸、拿椅子等日常动作。
+-        if ((re.search(r'椅子|办公椅',clause) or (chair_context and re.search(r'[哪拿那这]把',clause)))
+-                and re.search(r'(?:量|测)(?:得|不)?(?:出(?:来)?|到)(?:距离)?[吗呢呀啊]?$',clause)
+-                and not re.search(r'颜色|温度|重量|高度|长度|怎么|为什么|不要|不用',clause)):
+-            return Decision(Intent.CLARIFY_DISTANCE)
+-        if (target_context and re.fullmatch(r'(?:那|这)?(?:里|边|旁边)?(?:的)?空间(?:也)?(?:够吗|够不够|够不够走)[呢啊]?',clause)):
+-            return Decision(Intent.LOCAL_PASSAGE)
+-        if MEASURE_REQUEST.fullmatch(clause) or asks_depth(text):
+-            return Decision(Intent.LOCAL_DISTANCE if target_context else Intent.CLARIFY_DISTANCE)
+-        if target_context and UNCLEAR_MEASURE.fullmatch(clause):
+-            return Decision(Intent.CLARIFY_DISTANCE)
+-        if REMEASURE.fullmatch(clause):
+-            return Decision(Intent.LOCAL_DISTANCE if distance_context else Intent.CLARIFY_DISTANCE)
+-        # 实跑时“再量一次”会被写成“再亮一次”，仅刚报出距离的同目标追问允许这一读法。
+-        if distance_context and (DISTANCE_NOW.fullmatch(clause) or REMEASURE_HOMOPHONE.fullmatch(clause)):
+-            return Decision(Intent.LOCAL_DISTANCE)
+-    if clause in ('眼睛有什么','眼睛前有什么'):
+-        return Decision(Intent.CLOUD_VISION)
+     if REFER.search(clause) and re.search(r'图|画面|颜色|样子|什么|哪里', clause) and not MENTION.search(clause):
+         return Decision(Intent.CLOUD_VISION)
+     if META.search(clause) or re.match(r'^[“"「『\']', text.strip()):
+@@ -401,16 +253,13 @@
+ class IntentRouter:
+     def __init__(self):
+         self.volume_until = 0.0
+-        self.distance_until = 0.0
+-
+-    def choose(self, text, *, during_playback=False, obstruction_context=False, target_context=False, chair_context=False):
+-        now = time.monotonic()
+-        return classify(text, now < self.volume_until, during_playback=during_playback,
+-                        obstruction_context=obstruction_context,target_context=target_context,
+-                        distance_context=target_context and now < self.distance_until,chair_context=chair_context)
++
++    def choose(self, text, *, during_playback=False, obstruction_context=False, target_context=False,
++               verified_wearer=False):
++        return classify(text, time.monotonic() < self.volume_until, during_playback=during_playback,
++                        obstruction_context=obstruction_context,target_context=target_context,verified_wearer=verified_wearer)
+ 
+     def update(self, decision, volume_acknowledged=False):
+-        self.distance_until = 0.0
+         if volume_acknowledged or decision.intent == Intent.CLARIFY_VOLUME:
+             self.volume_until = time.monotonic() + 30
+         else:
+--- a/local_speech.py
++++ b/local_speech.py
+@@ -1,12 +1,15 @@
+ """盒端中文流式转写。Silero 判定说完，完整的一句才交给总控。"""
+ from collections import deque
++from typing import TYPE_CHECKING
+ from dataclasses import dataclass
+ from pathlib import Path
+-import re
+ import time
+ 
+ import numpy as np
+ import sherpa_onnx
++
++if TYPE_CHECKING:
++    from wearer_voice import VoiceCheck
+ 
+ RATE = 16000
+ WINDOW = 512
+@@ -34,7 +37,6 @@
+         self.recognizer = recognizer
+         self.model = model
+         self.stream = recognizer.create_stream()
+-        self.pcm = bytearray()
+ 
+     def _result(self):
+         for _ in range(64):
+@@ -44,7 +46,6 @@
+         raise RuntimeError('本地转写未能完成当前音频块')
+ 
+     def accept(self, pcm):
+-        self.pcm.extend(pcm)
+         samples = np.frombuffer(pcm, dtype='<i2').astype(np.float32) / 32768
+         self.stream.accept_waveform(RATE, samples)
+         return self._result()
+@@ -63,42 +64,11 @@
+     pcm: bytes
+     final_at: float
+     speech_ms: int
+-    first_pass: str = ''
+-    finalization_ms: int = 0
+-    uncertain_audio_window: tuple[float, float] | None = None
+-
+-
+-def recover_question_tail(recognizer, text, pcm):
+-    """完整声学话段二次核对。仅采纳同前缀的尾字，或两种分块一致的整句结果。"""
+-    if not pcm:
+-        return text, False
+-    def decode(padding):
+-        stream = recognizer.create_stream()
+-        samples = np.frombuffer(bytes(padding)+pcm+bytes(19200),dtype='<i2').astype(np.float32)/32768
+-        stream.accept_waveform(RATE,samples)
+-        stream.input_finished()
+-        stream.set_option('is_final','1')
+-        while recognizer.is_ready(stream):
+-            recognizer.decode_stream(stream)
+-        return str(recognizer.get_result(stream)).strip()
+-    def canonical(s):
+-        return re.sub(r'^[他她]', '它', s)
+-    other = decode(5120)
+-    first, final = canonical(text), canonical(other)
+-    if final == first or not final or first.startswith(final):
+-        return text, False
+-    if final.startswith(first) and 0 < len(final)-len(first) <= 4:
+-        return other, False
+-    confirmed = decode(0)
+-    if canonical(confirmed)==final:
+-        return other, False
+-    if canonical(confirmed).startswith(first) and 0 < len(confirmed)-len(text) <= 4:
+-        return confirmed, False
+-    return text, True
++    voice_check: 'VoiceCheck | None' = None
+ 
+ 
+ class LocalSpeech:
+-    def __init__(self, recognizer, model, vad_file: Path):
++    def __init__(self, recognizer, model, vad_file: Path, wearer=None):
+         cfg = sherpa_onnx.VadModelConfig()
+         cfg.sample_rate = RATE
+         cfg.silero_vad.model = str(vad_file)
+@@ -111,8 +81,9 @@
+         self.unread = bytearray()
+         self.pre_roll = deque(maxlen=14)  # 448毫秒，保住判到开口前的第一个字。
+         self.decoder = None
+-        self.speech_onset = None
+         self.last_partial = ''
++        self.wearer = wearer
++        self.selection = None
+ 
+     def accept(self, pcm):
+         self.unread.extend(pcm)
+@@ -129,7 +100,8 @@
+                 partial = self.decoder.accept(block)
+             elif self.vad.is_speech_detected() or not self.vad.empty():
+                 self.decoder = StreamingDecoder(self.recognizer, self.model)
+-                self.speech_onset = time.monotonic()
++                if self.wearer is not None:
++                    self.selection = self.wearer.begin()
+                 self.last_partial = ''
+                 events.append(('onset', None))
+                 partial = self.decoder.accept(b''.join(self.pre_roll))
+@@ -141,19 +113,14 @@
+             while not self.vad.empty():
+                 speech = np.asarray(self.vad.front.samples, dtype=np.float32)
+                 size = len(speech)
++                raw = np.clip(speech * 32768, -32768, 32767).astype('<i2').tobytes()
+                 self.vad.pop()
+-                ended = time.monotonic()
+-                first = self.decoder.finish()
+-                final_at = time.monotonic()
+-                # 保留开头缓冲和句末低声辅音，不能只重放 VAD 裁出的核心话段。
+-                entire = bytes(self.decoder.pcm)
+-                text, uncertain = (recover_question_tail(self.recognizer,first,entire)
+-                                   if self.model=='paraformer' else (first,False))
+-                window = (self.speech_onset-.45,ended) if uncertain else None
+-                events.append(('final', Utterance(text, entire, final_at, round(size*1000/RATE),
+-                                                  first if first!=text else '',round((time.monotonic()-ended)*1000),
+-                                                  window)))
++                # 完整话段到达后，本地声纹计算与 ASR 的最终解码并行。
++                verification = self.wearer.submit(self.selection, raw) if self.wearer is not None else None
++                events.append(('final', Utterance(self.decoder.finish(), raw, time.monotonic(),
++                                                  round(size*1000/RATE), verification)))
+                 self.decoder = None
++                self.selection = None
+                 self.pre_roll.clear()
+         del self.unread[:offset]
+         return events
+--- a/media.py
++++ b/media.py
+@@ -4,8 +4,6 @@
+ import json
+ from pathlib import Path
+ import re
+-import subprocess
+-import threading
+ import time
+ import urllib.error
+ import urllib.request
+@@ -178,23 +176,6 @@
+     raise MediaError('请把倍思 Bowie M2s 连接到计算盒，并启用通话麦克风，再点开始对话。')
+ 
+ 
+-async def speech_packet_error(window):
+-    """只核对本句时间窗口内的蓝牙语音包错误，转写正常时无需读日志。"""
+-    started, ended = window
+-    epoch_delta = time.time() - time.monotonic()
+-    try:
+-        raw = await command('journalctl','-k','--no-pager','-o','json','--output-fields=MESSAGE',
+-                            '--since',f'@{started+epoch_delta:.3f}','--until',f'@{ended+epoch_delta:.3f}',
+-                            '-g',r'hci0 corrupted SCO packet',timeout=.35)
+-        for line in raw.splitlines():
+-            stamp = int(json.loads(line)['__MONOTONIC_TIMESTAMP'])/1e6
+-            if started <= stamp <= ended:
+-                return True
+-    except (OSError, TimeoutError, ValueError, KeyError, TypeError):
+-        pass
+-    return False
+-
+-
+ async def voice_transport():
+     # 已核盒端蓝牙控制器为 hci0。计数器只读包数，不接触音频内容。
+     connections, stats = await asyncio.gather(command('hcitool', '-i', 'hci0', 'con'),
+@@ -253,7 +234,6 @@
+         self.depth_reason = '相机未开启'
+         self.latest = None
+         self.micbuf = bytearray()
+-        self.capture_busy_max_ms = 0
+         self.routes = {}
+         self.last_check = 0
+         self.warm_output = None
+@@ -376,16 +356,14 @@
+             self.stop_warm_output()
+         raise MediaError('倍思耳机已连接，但盒子没有发出蓝牙语音包。请确认耳机已戴好并重新连接，再点开始。')
+ 
+-    async def chunks(self, *, hold_output=False):
+-        # 及时归还声卡缓冲。留四秒容量覆盖长句的句末复核，正常处理时不等待填满。
++    async def chunks(self):
++        # 已收到云端 ready 才开麦，不让连接期间的旧声音积压到第一轮。
+         self.microphone = Gst.parse_launch(
+-            'pipewiresrc name=mic always-copy=true ! audioconvert ! audioresample '
+-            '! audio/x-raw,format=S16LE,channels=1,rate=16000 '
+-            '! appsink name=pcm sync=false max-bytes=128000 drop=true')
++            'pipewiresrc name=mic ! audioconvert ! audioresample ! audio/x-raw,format=S16LE,channels=1,rate=16000 '
++            '! appsink name=pcm sync=false max-buffers=32 drop=true')
+         pin_node(self.microphone.get_by_name('mic'), self.routes['Audio/Source'])
+         start_pipe(self.microphone, '耳机麦克风')
+         sink = self.microphone.get_by_name('pcm')
+-        self.capture_busy_max_ms = 0
+         last = time.monotonic()
+         while True:
+             sample = sink.try_pull_sample(0)
+@@ -396,18 +374,14 @@
+                 await asyncio.sleep(.01)
+                 continue
+             last = time.monotonic()
+-            # 回听时静音流跨过关麦和两段播放的间隔，维持同一条通话连接。
+-            if not hold_output:
+-                self.stop_warm_output()
++            # 收音流接管通话连接后释放启动用的静音流。
++            self.stop_warm_output()
+             buf = sample.get_buffer()
+             self.micbuf.extend(buf.extract_dup(0, buf.get_size()))
+             while len(self.micbuf) >= 3200:
+                 raw = bytes(self.micbuf[:3200])
+                 del self.micbuf[:3200]
+-                yielded = time.monotonic()
+                 yield raw
+-                busy = round((time.monotonic() - yielded) * 1000)
+-                self.capture_busy_max_ms = max(self.capture_busy_max_ms, busy)
+ 
+     async def guard(self):
+         if time.monotonic() - self.last_check < 1:
+@@ -418,179 +392,57 @@
+         if routes != self.routes:
+             raise MediaError('耳机声音连接已变化，本轮已结束。请重新连接后开始。')
+ 
+-    def close_microphone(self):
++    def close(self):
++        self.stop_warm_output()
+         if self.microphone:
+             self.microphone.set_state(Gst.State.NULL)
+         self.microphone = None
++        self.close_camera()
+         self.micbuf.clear()
+-
+-    def close(self):
+-        self.close_microphone()
+-        self.stop_warm_output()
+-        self.close_camera()
+-
+-
+-class BrowserPlayer:
+-    """把盒端生成的 PCM 送到电脑，浏览器播放结束后才生成回执。"""
+-
+-    def __init__(self, ws):
+-        from collections import deque
+-        self.ws = ws
+-        self.pending = deque()
+-        self.serial = 0
+-        self.rid = None
+-        self.size = 0
+-        self.deadline = None
+-        self.acknowledged = False
+-
+-    def push(self, rid, raw):
+-        if not raw or len(raw) % 2:
+-            raise MediaError('播报音频格式有误。')
+-        if self.rid != rid:
+-            self.clear()
+-            self.serial += 1
+-            self.rid = rid
+-            self.size = 0
+-            self.pending.append(dict(type='pc_play',serial=self.serial))
+-        if self.size + len(raw) > 48000*45:
+-            raise MediaError('电脑播放队列已满，请重新开始。')
+-        self.pending.append(raw)
+-        self.size += len(raw)
+-
+-    def finish(self, rid):
+-        if self.rid == rid and self.deadline is None:
+-            self.deadline = time.monotonic() + self.size/48000 + 6
+-            self.pending.append(dict(type='pc_play_end',serial=self.serial))
+-
+-    async def flush(self):
+-        try:
+-            async with asyncio.timeout(2):
+-                for _ in range(16):
+-                    if not self.pending:
+-                        break
+-                    message = self.pending.popleft()
+-                    if isinstance(message, bytes):
+-                        await self.ws.send_bytes(message)
+-                    else:
+-                        await self.ws.send_json(message)
+-        except (ConnectionError, TimeoutError) as exc:
+-            raise MediaError('盒子送不到电脑的播放器，请重新开始。') from exc
+-
+-    def acknowledge(self, serial, size):
+-        if self.rid and self.deadline is not None and serial==self.serial and size==self.size:
+-            self.acknowledged = True
+-
+-    def poll(self):
+-        if self.acknowledged:
+-            result = dict(id=self.rid,bytes=self.size,sink='computer_audio')
+-            self.rid = None
+-            self.clear()
+-            return result
+-        if self.deadline is not None and time.monotonic() >= self.deadline:
+-            raise MediaError('电脑未确认播报结束，请检查浏览器的声音输出。')
+-        return None
+-
+-    def clear(self):
+-        if self.rid is not None:
+-            self.pending.clear()
+-            self.pending.append(dict(type='pc_play_cancel',serial=self.serial))
+-        self.rid = self.deadline = None
+-        self.acknowledged = False
+-
+-
+-class BrowserAudioMedia(Media):
+-    """使用计算盒的画面与深度，由浏览器提供本轮音频输入输出。"""
+-
+-    audio_source = 'computer'
+-
+-    def __init__(self, ws):
+-        super().__init__()
+-        self.player = BrowserPlayer(ws)
+-        self.audio = asyncio.Queue(maxsize=40)
+-        self.last_check = 0
+-
+-    async def start(self, vision):
+-        await asyncio.to_thread(legacy_available)
+-        await self.vision(vision)
+-
+-    def feed_audio(self, raw):
+-        if len(raw)!=3200:
+-            raise MediaError('收到的电脑麦克风数据不完整，请重新开始。')
+-        try:
+-            self.audio.put_nowait(raw)
+-        except asyncio.QueueFull as exc:
+-            raise MediaError('电脑收音的数据已积压，请重新开始。') from exc
+-
+-    async def chunks(self):
+-        while True:
+-            try:
+-                yield await asyncio.wait_for(self.audio.get(),timeout=5)
+-            except TimeoutError as exc:
+-                raise MediaError('没有收到电脑麦克风数据，请检查浏览器权限后重新开始。') from exc
+-
+-    async def guard(self):
+-        if (self.rgbd or self.camera) and time.monotonic()-self.last_check >= 1:
+-            self.last_check = time.monotonic()
+-            await asyncio.to_thread(legacy_available)
+ 
+ 
+ class Player:
+     """一条云端原生 PCM 播放通道。正常回答排到末尾；插话直接清除整个待播队列。"""
+-    def __init__(self, target, muted=False, *, input_rate=24000):
++    def __init__(self, target, muted=False):
+         if not target and not muted:
+             raise MediaError('没有指定耳机播放端')
+         self.target, self.muted = target, muted
+-        if input_rate not in (16000,24000):
+-            raise ValueError('播放采样率无效')
+-        self.input_rate = input_rate
+         self.pipe = self.src = self.rid = None
+-        self.output_process = None
+         self.size = 0
+         self.rendered = 0
+         self.digest = hashlib.sha256()
+         self.last_receipt = {}
+ 
+-    def _start(self, rid):
+-        self.clear()
+-        self.rid = rid
+-        self.size = self.rendered = 0
+-        self.digest = hashlib.sha256()
+-        try:
++    def push(self, rid, raw):
++        if not raw or len(raw) % 2:
++            raise MediaError('云端音频格式错误')
++        if self.rid != rid:
++            self.clear()
++            self.rid = rid
++            self.size = self.rendered = 0
++            self.digest = hashlib.sha256()
+             if self.muted:
+                 dest = 'fakesink name=out sync=true signal-handoffs=true'
+             else:
+-                # 原生播放器按声卡时钟取样。送入管道的语音可提前排队，队列满时由工作线程等待。
+-                self.output_process = subprocess.Popen(
+-                    ['pw-play', '--target', self.target, '--rate', str(self.input_rate),
+-                     '--channels', '1', '--format', 's16', '--latency', '40ms',
+-                     '-P', '{ node.dont-fallback=true node.dont-reconnect=true node.dont-move=true }', '-'],
+-                    stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, bufsize=0)
+-                dest = 'fdsink name=out sync=false async=false'
++                # 千问的单块语音可长达数百毫秒。按 5 毫秒送入声卡，保留句尾不足一块的采样。
++                dest = ('audioconvert ! audioresample ! '
++                        'audiobuffersplit output-buffer-duration=1/200 strict-buffer-size=false ! '
++                        'pipewiresink name=out sync=true')
+             self.pipe = Gst.parse_launch(
+                 'appsrc name=raw format=time is-live=false block=false '
+-                f'caps=audio/x-raw,format=S16LE,layout=interleaved,rate={self.input_rate},channels=1 ! ' + dest)
++                'caps=audio/x-raw,format=S16LE,layout=interleaved,rate=24000,channels=1 ! ' + dest)
+             self.src = self.pipe.get_by_name('raw')
+             out = self.pipe.get_by_name('out')
+             if self.muted:
+                 out.connect('handoff', self._rendered)
+             else:
+-                out.set_property('fd', self.output_process.stdin.fileno())
++                pin_node(out, self.target)
+             start_pipe(self.pipe, '语音播放')
+-        except (OSError, GLib.Error, RuntimeError) as exc:
+-            self.clear()
+-            raise MediaError('盒端耳机播放器启动失败。') from exc
+-
+-    def push(self, rid, raw):
+-        if not raw or len(raw) % 2:
+-            raise MediaError('云端音频格式错误')
+-        if self.rid != rid:
+-            self._start(rid)
+-        bytes_per_second = self.input_rate * 2
+-        if self.src.get_property('current-level-bytes') > bytes_per_second * 45:
++        if self.src.get_property('current-level-bytes') > 48000 * 45:
+             raise MediaError('回答音频积压，请重新开始本轮。')
+         b = Gst.Buffer.new_wrapped(raw)
+-        b.pts = self.size * Gst.SECOND // bytes_per_second
+-        b.duration = len(raw) * Gst.SECOND // bytes_per_second
++        b.pts = self.size * Gst.SECOND // 48000
++        b.duration = len(raw) * Gst.SECOND // 48000
+         if self.src.emit('push-buffer', b) != Gst.FlowReturn.OK:
+             raise MediaError('耳机播放未能接收回答。')
+         self.size += len(raw)
+@@ -604,39 +456,15 @@
+             self.src.emit('end-of-stream')
+ 
+     def poll(self):
+-        if self.pipe is None:
+-            return None
+-        ended = bus_check(self.pipe, '语音播放')
+-        if self.output_process is not None:
+-            # 管道写完只表示已送出。原生播放器收到声卡播完回执后才成功退出。
+-            if ended and not self.output_process.stdin.closed:
+-                self.pipe.set_state(Gst.State.NULL)
+-                self.output_process.stdin.close()
+-            code = self.output_process.poll()
+-            if code is None:
+-                return None
+-            if code != 0 or not self.output_process.stdin.closed:
+-                self.clear()
+-                raise MediaError('倍思耳机未完整接收本次播放。')
+-        elif not ended:
+-            return None
+-        receipt = dict(id=self.rid, bytes=self.size, sink='timed_null' if self.muted else 'box_headset')
+-        if self.muted:
+-            receipt.update(rendered_bytes=self.rendered, sha256=self.digest.hexdigest())
+-        self.last_receipt = receipt
+-        self.clear()
+-        return receipt
++        if self.pipe and bus_check(self.pipe, '语音播放'):
++            receipt = dict(id=self.rid, bytes=self.size, sink='timed_null' if self.muted else 'box_headset')
++            if self.muted:
++                receipt.update(rendered_bytes=self.rendered, sha256=self.digest.hexdigest())
++            self.last_receipt = receipt
++            self.clear()
++            return receipt
+ 
+     def clear(self):
+-        proc, self.output_process = self.output_process, None
+-        if proc is not None and proc.poll() is None:
+-            proc.kill()
+         if self.pipe:
+             self.pipe.set_state(Gst.State.NULL)
+-        if proc is not None:
+-            proc.stdin.close()
+-            try:
+-                proc.wait(timeout=.08)
+-            except subprocess.TimeoutExpired:
+-                threading.Thread(target=proc.wait, daemon=True).start()
+         self.pipe = self.src = self.rid = None
+--- a/mic_check.py
++++ /dev/null
+@@ -1,152 +0,0 @@
+-"""用户点试麦后在盒内核对收音，可选择关麦后在同一副耳机回听。"""
+-import asyncio
+-import json
+-import math
+-import time
+-from datetime import datetime
+-from uuid import uuid4
+-
+-import numpy as np
+-
+-from config import WORK
+-from conversation import ASR_MODEL, ASR_MODELS, resources
+-from local_speech import LocalSpeech
+-from media import MediaError, Player
+-from guidance_priority import listen_emergencies
+-from input_audio import MicrophoneFilter, listening_slice
+-
+-
+-def dbfs(amplitude):
+-    return round(20 * math.log10(max(1.0, amplitude) / 32768), 1)
+-
+-
+-async def play_comparison(media, notify, clips):
+-    stop = asyncio.Event()
+-    async def give_way(*_):
+-        stop.set()
+-    priority = asyncio.create_task(listen_emergencies(give_way))
+-    receipts = []
+-    try:
+-        await asyncio.sleep(0)
+-        for index, (name, pcm, rate) in enumerate(clips):
+-            if priority.done():
+-                priority.result()
+-            await media.guard()
+-            if stop.is_set():
+-                raise MediaError('回听已让出声音给紧急提示。')
+-            await notify(dict(type='mic_playing',part=name))
+-            player = Player(media.routes['Audio/Sink'],input_rate=rate)
+-            try:
+-                for offset in range(0,len(pcm),rate//5*2):
+-                    player.push(name,bytes(pcm[offset:offset+rate//5*2]))
+-                player.finish(name)
+-                async with asyncio.timeout(len(pcm)/(rate*2)+4):
+-                    while not (receipt:=player.poll()):
+-                        if priority.done():
+-                            priority.result()
+-                        if stop.is_set():
+-                            raise MediaError('回听已让出声音给紧急提示。')
+-                        await asyncio.sleep(.02)
+-                receipts.append(dict(part=name,bytes=receipt['bytes'],rate=rate,sink=receipt['sink']))
+-            finally:
+-                player.clear()
+-            if index + 1 < len(clips):
+-                await asyncio.sleep(.35)
+-    finally:
+-        priority.cancel()
+-        await asyncio.gather(priority,return_exceptions=True)
+-    return receipts
+-
+-
+-async def check_microphone(media, notify, *, playback=False, compare_input=False):
+-    recognizer, prompts = await asyncio.to_thread(resources)
+-    decoder = await asyncio.to_thread(LocalSpeech, recognizer, ASR_MODEL, ASR_MODELS/'silero_vad.onnx')
+-    levels, phrases, transcriptions = [], [], []
+-    recording = bytearray()
+-    cleaned_recording = bytearray()
+-    cleaner = MicrophoneFilter()
+-    seconds = 8 if playback else 10
+-    peak = samples = clipped = 0
+-    async def transcribe(block):
+-        for kind, value in await asyncio.to_thread(decoder.accept, block):
+-            if kind == 'final':
+-                phrases.append(value.text)
+-                transcriptions.append(dict(streaming=value.first_pass or value.text,final=value.text,
+-                                           finalization_ms=value.finalization_ms))
+-                await notify(dict(type='mic_words', text=value.text))
+-    try:
+-        await asyncio.wait_for(media.start(False), 8)
+-        stream = media.chunks(hold_output=playback)
+-        try:
+-            block = await asyncio.wait_for(anext(stream), 4)
+-            capture_started = datetime.now().astimezone().isoformat(timespec='milliseconds')
+-            start = time.monotonic()
+-            await notify(dict(type='mic_ready',playback=playback,compare_input=playback and compare_input))
+-            while time.monotonic() < start+seconds:
+-                x = np.frombuffer(block, '<i2').astype(np.float32)
+-                rms = dbfs(float(np.sqrt(np.mean(x*x))))
+-                levels.append(rms)
+-                peak = max(peak, float(np.max(np.abs(x))))
+-                clipped += int(np.count_nonzero(np.abs(x) >= 32760))
+-                samples += len(x)
+-                recording.extend(block)
+-                cleaned = cleaner.process(block)
+-                if playback and compare_input:
+-                    cleaned_recording.extend(cleaned)
+-                await notify(dict(type='mic_level', rms=rms, seconds=max(0,math.ceil(seconds-time.monotonic()+start))))
+-                await transcribe(cleaned)
+-                try:
+-                    block = await asyncio.wait_for(anext(stream),max(.001,start+seconds-time.monotonic()))
+-                except TimeoutError:
+-                    break
+-        finally:
+-            await stream.aclose()
+-            media.close_microphone()
+-        capture_ended = datetime.now().astimezone().isoformat(timespec='milliseconds')
+-        tail = cleaner.finish()
+-        if playback and compare_input:
+-            cleaned_recording.extend(tail)
+-        await transcribe(tail + bytes(32000))
+-        # 在同一次收音上核对处理前后，才有办法判断误字是否由语音预处理引入。
+-        def transcribe_original():
+-            original = LocalSpeech(recognizer, ASR_MODEL, ASR_MODELS/'silero_vad.onnx')
+-            pcm = bytes(recording) + bytes(32000)
+-            return [value.text for i in range(0,len(pcm),3200)
+-                    for kind,value in original.accept(pcm[i:i+3200]) if kind=='final']
+-        original_phrases = await asyncio.to_thread(transcribe_original)
+-        result = dict(type='mic_result', phrases=phrases, samples=samples,
+-                      original_phrases=original_phrases,
+-                      transcriptions=transcriptions,
+-                      rms_p90_dbfs=round(float(np.percentile(levels,90)),1), peak_dbfs=dbfs(peak),
+-                      clipped_percent=round(100*clipped/samples,3),
+-                      consumer_busy_max_ms=media.capture_busy_max_ms, repaired_transients=cleaner.repaired,
+-                      capture_started=capture_started, capture_ended=capture_ended,
+-                      raw_saved=False, cloud_calls=0)
+-        if playback:
+-            clips = [('reference', prompts['target_carton'], 24000)]
+-            if compare_input:
+-                keep = listening_slice(recording)
+-                clips.extend([('own', memoryview(recording)[keep], 16000),
+-                              ('cleaned', memoryview(cleaned_recording)[keep], 16000)])
+-                result['listen_window_ms'] = [keep.start // 32, keep.stop // 32]
+-                # 同一时间范围的最大相邻采样跳变，供核对瞬间爆音，只存幅度数值。
+-                result['max_step_s16'] = {
+-                    name: int(np.max(np.abs(np.diff(np.frombuffer(data, '<i2').astype(np.int32))), initial=0))
+-                    for name, data, _rate in clips[1:]}
+-            else:
+-                clips.append(('own', recording, 16000))
+-            try:
+-                result['comparison'] = await play_comparison(media, notify, clips)
+-            finally:
+-                for _, data, _rate in clips:
+-                    if isinstance(data, memoryview):
+-                        data.release()
+-                clips.clear()
+-    finally:
+-        recording.clear()
+-        cleaned_recording.clear()
+-        media.close()
+-    folder = WORK/'results'/('mic_check_'+datetime.now().strftime('%Y%m%d_%H%M%S_')+uuid4().hex[:6])
+-    folder.mkdir(mode=0o700)
+-    (folder/'summary.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),'utf8')
+-    await notify(result)
+--- a/pc-audio.js
++++ /dev/null
+@@ -1,106 +0,0 @@
+-class ComputerAudio {
+-  constructor(onInput, onPlayed, onError) {
+-    this.onInput = onInput;
+-    this.onPlayed = onPlayed;
+-    this.onError = onError;
+-    this.sources = new Set();
+-  }
+-
+-  async open() {
+-    if (!navigator.mediaDevices?.getUserMedia || !window.AudioContext)
+-      throw Error('请用 Edge 或 Chrome 打开桌面 CMD 启动的本地页面。');
+-    this.context = new AudioContext({latencyHint:'interactive'});
+-    await this.context.resume();
+-    if (this.closed) return;
+-    const stream = await navigator.mediaDevices.getUserMedia({
+-      video:false, audio:{channelCount:1, echoCancellation:true, noiseSuppression:true, autoGainControl:true}
+-    });
+-    if (this.closed) {
+-      stream.getTracks().forEach(track => track.stop());
+-      return;
+-    }
+-    this.stream = stream;
+-    for (const track of stream.getAudioTracks()) {
+-      track.addEventListener('ended', () => {
+-        if (!this.closed) this.onError('电脑麦克风已断开，请检查 Windows 的输入设备。');
+-      });
+-    }
+-    await this.context.audioWorklet.addModule('/audio-worklet.js');
+-    if (this.closed) return;
+-    this.mic = new AudioWorkletNode(this.context,'microphone-pcm');
+-    this.input = this.context.createMediaStreamSource(stream);
+-    const silent = this.context.createGain();
+-    silent.gain.value = 0;
+-    this.input.connect(this.mic);
+-    this.mic.connect(silent).connect(this.context.destination);
+-    this.mic.port.onmessage = ({data}) => this.onInput(data);
+-    this.mic.onprocessorerror = () => this.onError('电脑收音中断，请重新开始。');
+-  }
+-
+-  begin(serial) {
+-    if (this.closed) return;
+-    this.cancel();
+-    this.serial = serial;
+-    this.received = 0;
+-    this.playAt = 0;
+-    this.finished = false;
+-  }
+-
+-  play(raw) {
+-    if (!this.serial || this.finished || this.closed || !raw.byteLength || raw.byteLength % 2) return;
+-    const pcm = new DataView(raw);
+-    const buffer = this.context.createBuffer(1,raw.byteLength/2,24000);
+-    const samples = buffer.getChannelData(0);
+-    for (let i=0; i<samples.length; i++) samples[i] = pcm.getInt16(i*2,true)/32768;
+-    const source = this.context.createBufferSource();
+-    source.buffer = buffer;
+-    source.connect(this.context.destination);
+-    const serial = this.serial;
+-    this.sources.add(source);
+-    source.onended = () => {
+-      this.sources.delete(source);
+-      source.disconnect();
+-      if (serial===this.serial) this.acknowledge();
+-    };
+-    const now = this.context.currentTime;
+-    const start = this.playAt > now ? this.playAt : now+.09;
+-    source.start(start);
+-    this.playAt = start + buffer.duration;
+-    this.received += raw.byteLength;
+-  }
+-
+-  finish(serial) {
+-    if (this.serial === serial) {
+-      this.finished = true;
+-      this.acknowledge();
+-    }
+-  }
+-
+-  acknowledge() {
+-    if (this.serial && this.finished && this.sources.size === 0) {
+-      this.onPlayed(this.serial,this.received);
+-      this.serial = null;
+-    }
+-  }
+-
+-  cancel(serial) {
+-    if (serial != null && serial !== this.serial) return;
+-    this.serial = null;
+-    for (const source of this.sources) {
+-      source.onended = null;
+-      source.stop();
+-      source.disconnect();
+-    }
+-    this.sources.clear();
+-  }
+-
+-  close() {
+-    if (this.closed) return;
+-    this.closed = true;
+-    this.cancel();
+-    this.mic?.disconnect();
+-    this.input?.disconnect();
+-    this.stream?.getTracks().forEach(track => track.stop());
+-    if (this.context?.state !== 'closed') this.context?.close().catch(() => {});
+-  }
+-}
+--- a/server.py
++++ b/server.py
+@@ -1,4 +1,4 @@
+-"""只监听盒端本机。电脑音频经同一个会话传送，画面来自盒端。"""
++"""只监听盒端本机。前端只有控制权，不使用浏览器摄像头、麦克风或扬声器。"""
+ import asyncio
+ from pathlib import Path
+ import sys
+@@ -8,8 +8,9 @@
+ from aiohttp import web, WSMsgType
+ 
+ from conversation import Conversation
+-from media import BrowserAudioMedia, Media, MediaError, legacy_available
+-from mic_check import check_microphone
++from media import Media, MediaError, legacy_available
++from wearer_voice import panel_state, select_for_session
++import sqlite3
+ 
+ HERE = Path(__file__).resolve().parent
+ HOSTS = {f'127.0.0.1:{PORT}', f'localhost:{PORT}'}
+@@ -25,7 +26,7 @@
+     resp = await handler(request)
+     resp.headers.update({'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff',
+         'Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self' ws://127.0.0.1:18779 ws://localhost:18779; frame-ancestors 'none'",
+-        'Permissions-Policy':'camera=(), microphone=(self)'})
++        'Permissions-Policy':'camera=(), microphone=()'})
+     return resp
+ 
+ 
+@@ -38,8 +39,12 @@
+ 
+ 
+ async def status(request):
++    try:
++        wearer = await asyncio.to_thread(panel_state)
++    except (OSError, ValueError, sqlite3.Error):
++        wearer = dict(names=[],selected=None,error='盒端佩戴者档案暂不可用')
+     return web.json_response(dict(app='ai-eyes-box-online', model=MODEL, configured=configured(),
+-                                  active=owner is not None and owner.active, media='box',computer_audio=True))
++                                  active=owner is not None and owner.active, media='box', wearer=wearer))
+ 
+ 
+ class Controller:
+@@ -81,17 +86,6 @@
+         self.media.close()
+         self.active = False
+ 
+-    async def mic_check(self, playback=False, compare_input=False):
+-        try:
+-            await check_microphone(self.media,self.notify,playback=playback,compare_input=compare_input)
+-            await self.notify(dict(type='stopped'))
+-        except Exception as exc:
+-            await self.notify(dict(type='error',text=str(exc) if isinstance(exc, MediaError)
+-                                   else f'本地试麦未完成（{type(exc).__name__}）。'))
+-        finally:
+-            self.media.close()
+-            self.active = False
+-
+     async def stop_preview_guard(self):
+         if self.preview_guard:
+             self.preview_guard.cancel()
+@@ -117,20 +111,16 @@
+         vision = obj.get('vision') is True
+         if action == 'start' and not self.active:
+             await self.stop_preview_guard()
+-            pc_audio = obj.get('audio_source') == 'computer'
+-            if pc_audio or isinstance(self.media,BrowserAudioMedia):
+-                self.media.close()
+-                self.media = BrowserAudioMedia(self.ws) if pc_audio else Media()
++            if 'wearer' in obj and obj.get('device_check') is not True:
++                person = obj['wearer']
++                if not isinstance(person,str) or not person:
++                    raise MediaError('请先选择本轮佩戴者。')
++                try:
++                    await asyncio.to_thread(select_for_session,person)
++                except (OSError,ValueError,sqlite3.Error) as exc:
++                    raise MediaError('所选佩戴者档案不可用，请刷新后重新选择。') from exc
+             self.active = True
+             self.task = asyncio.create_task(self.run(vision, device_check=obj.get('device_check') is True))
+-        elif action == 'mic_check' and not self.active:
+-            await self.stop_preview_guard()
+-            if isinstance(self.media,BrowserAudioMedia):
+-                self.media.close()
+-                self.media = Media()
+-            self.active = True
+-            self.task = asyncio.create_task(self.mic_check(playback=obj.get('playback') is True,
+-                                                        compare_input=obj.get('compare_input') is True))
+         elif action == 'preview' and not self.active:
+             await self.stop_preview_guard()
+             if await self.media.vision(True) is False:
+@@ -139,20 +129,14 @@
+             await self.notify(dict(type='preview'))
+         elif action == 'settings':
+             if self.active and self.turn:
+-                turn = self.turn
+-                if vision:
+-                    await turn.set_vision(bool(await self.media.vision(True)))
+-                else:
+-                    await turn.set_vision(False)
+-                    await self.media.vision(False)
++                await self.media.vision(vision)
++                self.turn.vision = vision
+             elif not vision:
+                 await self.stop_preview_guard()
+                 self.media.close()
+             await self.notify(dict(type='settings_applied', vision=vision))
+         elif action == 'cancel' and self.turn:
+             await self.turn.interrupt()
+-        elif action == 'pc_played' and self.active and isinstance(self.media,BrowserAudioMedia):
+-            self.media.player.acknowledge(obj.get('serial'),obj.get('bytes'))
+         elif action == 'end':
+             await self.stop()
+             await self.notify(dict(type='stopped'))
+@@ -163,20 +147,19 @@
+     # 在第一次 await 前占位，避免同时开两个标签页抢设备。
+     if owner is not None:
+         raise web.HTTPConflict(text='已有试用页面在控制盒子。')
+-    ws = web.WebSocketResponse(heartbeat=8, max_msg_size=4096)
++    ws = web.WebSocketResponse(heartbeat=8, max_msg_size=2048)
+     ctl = Controller(ws)
+     owner = ctl
+     try:
+         await ws.prepare(request)
+         await ws.send_json(dict(type='panel', configured=configured()))
+         async for msg in ws:
++            if msg.type != WSMsgType.TEXT:
++                continue
+             try:
+-                if msg.type == WSMsgType.BINARY and ctl.active and isinstance(ctl.media,BrowserAudioMedia):
+-                    ctl.media.feed_audio(msg.data)
+-                elif msg.type == WSMsgType.TEXT:
+-                    data = msg.json()
+-                    if isinstance(data, dict):
+-                        await ctl.action(data)
++                data = msg.json()
++                if isinstance(data, dict):
++                    await ctl.action(data)
+             except (ValueError, MediaError, OSError) as e:
+                 await ctl.stop()
+                 await ctl.notify(dict(type='error', text=str(e) if isinstance(e, MediaError) else '设备未准备好。'))
+@@ -196,7 +179,7 @@
+ 
+ async def asset(request):
+     name = request.match_info.get('name') or 'index.html'
+-    if name not in ('index.html', 'app.js', 'style.css','pc-audio.js','audio-worklet.js'):
++    if name not in ('index.html', 'app.js', 'style.css'):
+         raise web.HTTPNotFound()
+     return web.FileResponse(HERE/name)
+ 
+--- a/style.css
++++ b/style.css
+@@ -1,4 +1,3 @@
+ :root{font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#20332d;background:#f4f3ee;font-synthesis:none}*{box-sizing:border-box}body{margin:0}main{max-width:1240px;margin:auto;padding:26px 32px}header{display:flex;align-items:center;justify-content:space-between}.brand{text-decoration:none;color:#1b4032;font-size:25px;font-weight:700;letter-spacing:2px}.brand span{font-size:10px;letter-spacing:3px;margin-left:16px;color:#788b7d}.tag{font-size:12px;border:1px solid #d8e0d5;border-radius:24px;padding:8px 13px;color:#52675a}.intro{padding:46px 0 27px}.eyebrow{color:#69806b;font-size:12px;letter-spacing:2px}h1{font-size:38px;font-weight:600;letter-spacing:1px;margin:13px 0}p{line-height:1.8}.intro p{font-size:14px;color:#6d756c;margin:0}.layout{display:grid;grid-template-columns:1.05fr 1fr;gap:23px}.camera-card,.chat-card{background:#fff;border:1px solid #e2e5dc;border-radius:22px;overflow:hidden;box-shadow:0 5px 30px #254e3210}.camera-card{padding:14px}.view{position:relative;aspect-ratio:4/3;background:#e7ece4;border-radius:13px;overflow:hidden}video{width:100%;height:100%;object-fit:contain;background:#1b2c26}.empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#e7ece4,#dce4d8);color:#526850}.camera-icon{font-size:45px;line-height:1;color:#72916d}.empty p{font-size:18px;margin:22px 0 5px}.empty span{font-size:12px;color:#7d8d78}.view-label{position:absolute;top:14px;left:14px;border-radius:20px;background:#ffffffe8;padding:7px 12px;display:flex;align-items:center;gap:7px;font-size:11px}.view-label i{width:6px;height:6px;background:#9aa69c;border-radius:100%}.camera-tools{display:flex;gap:12px;align-items:end;margin:16px 4px}.camera-tools label{font-size:11px;color:#8b9589;flex:1}select{display:block;width:100%;margin-top:5px;padding:9px 7px;border:1px solid #dbe2d7;border-radius:8px;color:#34513e;background:#fff}.vision{display:flex;gap:10px;margin:22px 7px 12px;font-size:14px;align-items:flex-start}input{accent-color:#315f44; margin-top:4px}small{display:block;color:#889182;font-size:11px;margin-top:5px}.privacy{font-size:11px;color:#929b8e;margin:12px 8px 5px;line-height:1.7}.chat-card{display:flex;flex-direction:column;padding:22px 23px}.chat-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid #edf0e8}h2{font-size:17px;margin:0 0 5px}.chat-head div>span{font-size:11px;color:#8c9687}.status{font-size:11px;padding:7px 10px;border-radius:20px;background:#edf2e9;color:#5b7557}.messages{height:330px;overflow-y:auto;padding:22px 0;display:flex;flex-direction:column;gap:13px}.welcome{margin:auto;text-align:center;color:#456047}.welcome>span{font-size:18px}.welcome p{color:#96a18f;font-size:13px}.bubble{max-width:92%;padding:12px 16px;border-radius:16px;line-height:1.85;font-size:14px;white-space:pre-wrap}.bubble.user{background:#edf2e9;align-self:flex-end;color:#4a6547;border-bottom-right-radius:4px}.bubble.assistant{background:#f5f5f0;align-self:flex-start;color:#354e3b;border-bottom-left-radius:4px}.meter{border-top:1px solid #edf0e8;padding:16px 0;display:flex;align-items:center;gap:11px;font-size:11px;color:#8d9886;min-height:50px}.bars{color:#4f8051;letter-spacing:2px;font-size:18px}.bars.active{animation:breathe .9s infinite alternate}#latency{margin-left:auto;font-size:10px}.actions{display:flex;gap:9px}button{font:inherit;font-size:13px;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;transition:opacity .15s}.primary{background:#315f44;color:#fff;flex:1}.secondary{background:#edf1e8;color:#4d684d}.end{color:#916b5b;background:#f6eee8}button:hover{opacity:.85}button:disabled{opacity:.4;cursor:default}#notice{font-size:11px;color:#909987;min-height:20px;margin:14px 0 0;line-height:1.6}footer{display:flex;justify-content:space-between;margin-top:22px;font-size:10px;color:#9aa18f;line-height:1.7}@keyframes breathe{from{opacity:.4}to{opacity:1}}@media(max-width:800px){main{padding:22px 16px}.intro{padding:30px 0 24px}h1{font-size:29px}.layout{grid-template-columns:1fr}.messages{height:280px}footer{display:block}footer span{display:block}}
+ [hidden]{display:none!important}#pic{width:100%;height:100%;object-fit:contain;background:#1b2c26}.camera-tools small{font-size:14px;color:#456047}.brand{cursor:default}
+-.audio-option{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:13px;color:#456047}
+-.audio-option select{flex:1;min-width:0;margin:0;font:inherit}
++.wearer{display:flex;align-items:center;gap:10px;margin:8px 0 14px;font-size:13px}.wearer select{font:inherit;color:inherit;padding:6px 9px;background:white;border:1px solid #ccd6c8;border-radius:7px}
+--- a/target_path.py
++++ b/target_path.py
+@@ -9,11 +9,7 @@
+ import numpy as np
+ 
+ from cloud_voice import CloudVoice, CloudError
+-from config import session_config
+ from floor_obstacle import FloorObstacle
+-
+-TARGET_OVERLAP = .48
+-CHAIR_NAMES = ('椅','椅子','办公椅','办公椅子')
+ 
+ 
+ def overlap(a, b):
+@@ -53,14 +49,6 @@
+     return matches[0] if len(matches)==1 else None
+ 
+ 
+-def surface_evidence(snapshot, box):
+-    if not snapshot or not box:
+-        return None
+-    scores = [overlap(box, item['box']) for item in snapshot['candidates']]
+-    return dict(surfaces=len(scores), matching=sum(score >= TARGET_OVERLAP for score in scores),
+-                best_overlap=round(max(scores, default=0), 3))
+-
+-
+ def snapshot(batch):
+     session, frames, cal = batch
+     last = frames[-1]
+@@ -76,8 +64,7 @@
+             if all(p and abs(p['z']-current['z'])<.15 and p['position']==current['position'] for p in prior):
+                 candidates.append(current)
+     return dict(session=session, stamp=last['observed_ns'], depth_seq=last['depth_frame'],
+-                rgb=rgb, raw=last['raw'], scale=cal['depth_scale_m'], jpeg=jpeg.tobytes(), candidates=candidates,
+-                depth_frames=frames, calibration=cal)
++                rgb=rgb, raw=last['raw'], scale=cal['depth_scale_m'], jpeg=jpeg.tobytes(), candidates=candidates)
+ 
+ 
+ def view_change(a, b, box=None):
+@@ -101,8 +88,8 @@
+     box=selection['box']
+     if view_change(old['rgb'],current['rgb'],box)>.065:
+         return 'target_changed'
+-    a=unique_surface(box,old['candidates'],TARGET_OVERLAP)
+-    b=unique_surface(box,current['candidates'],TARGET_OVERLAP)
++    a=unique_surface(box,old['candidates'],.48)
++    b=unique_surface(box,current['candidates'],.48)
+     if not a or not b:
+         return 'target_uncertain'
+     if a['position']!=b['position'] or abs(a['z']-b['z'])>.15 or overlap(a['box'],b['box'])<.60:
+@@ -114,165 +101,6 @@
+             return 'target_changed'
+         return 'distance_measured' if .3 <= b['range_m'] < 9.95 else 'distance_unknown'
+     return 'target_'+b['position']
+-
+-
+-def _depth_in_target(frame, cal, box):
+-    """将深度点投影到彩图，测量目标框内与两侧背景分离的表面。"""
+-    raw = frame['raw']
+-    step = 4
+-    yy, xx = np.mgrid[:raw.shape[0]:step, :raw.shape[1]:step]
+-    depths = raw[::step, ::step] * cal['depth_scale_m']
+-    valid = (depths >= .3) & (depths <= 6)
+-    py, px, z = yy[valid], xx[valid], depths[valid]
+-    intr = cal['depth']
+-    points = np.column_stack(((px-intr['cx'])*z/intr['fx'], (py-intr['cy'])*z/intr['fy'], z))
+-    ext = cal['depth_to_color']
+-    color = cal['color']
+-    rotation = np.asarray(ext['rotation']).reshape(3,3,order='F')
+-    xyz = points @ rotation.T + ext['translation']
+-    color_z = xyz[:,2]
+-    projectable = color_z > 0
+-    u = xyz[:,0]/np.where(projectable,color_z,1)*color['fx'] + color['cx']
+-    v = xyz[:,1]/np.where(projectable,color_z,1)*color['fy'] + color['cy']
+-    x, y, right, bottom = box
+-    width, height = right-x, bottom-y
+-    row = projectable & (v >= y+.2*height) & (v <= bottom-.2*height)
+-    core = row & (u >= x+.2*width) & (u <= right-.2*width)
+-    min_points = max(30, .25*(.6*width)*(.6*height)/step**2)
+-    if np.count_nonzero(core) < min_points:
+-        return None
+-    center = np.median(color_z[core])
+-    surface = core & (np.abs(color_z-center) <= .08)
+-    if np.count_nonzero(surface) < max(min_points,.7*np.count_nonzero(core)):
+-        return None
+-    for edge,side in ((x,-1),(right,1)):
+-        offset = (u-edge)*side
+-        flank = row & (offset >= .04*width) & (offset <= .25*width)
+-        if np.count_nonzero(flank) < 12 or np.count_nonzero(flank & (color_z > center+.16)) < .7*np.count_nonzero(flank):
+-            return None
+-    return dict(box=box, pixels=(py[surface],px[surface]),
+-                range_m=float(np.median(np.linalg.norm(xyz[surface],axis=1))))
+-
+-
+-def target_depth_measurement(old, current, box):
+-    # 仅在目标已通过彩色定位与画面一致性检查、地面方法缺候选时使用。
+-    # 前后两组各需连续三帧，且本次至少有一帧来自定位之后。
+-    if old['depth_seq'] == current['depth_seq']:
+-        return None
+-    if any(sum(overlap(box,s['box'])>=TARGET_OVERLAP for s in view['candidates'])>1 for view in (old,current)):
+-        return None
+-    measurements = {}
+-    for view in (old,current):
+-        frames = view.get('depth_frames', ())
+-        if len(frames)!=3 or not 0 < frames[-1]['observed_ns']-frames[0]['observed_ns'] < 500_000_000:
+-            return None
+-        for frame in frames:
+-            seq = frame['depth_frame']
+-            if seq not in measurements:
+-                observation = _depth_in_target(frame,view['calibration'],box)
+-                if observation is None:
+-                    return None
+-                measurements[seq] = observation
+-    if len(measurements)<4 or max(m['range_m'] for m in measurements.values()) - min(
+-            m['range_m'] for m in measurements.values()) > .08:
+-        return None
+-    return measurements[current['depth_seq']]
+-
+-
+-def horizontal_edge(box, image):
+-    # 框外至少需要有一侧背景采样带的起始位置，才能靠两侧背景分离目标。
+-    margin = .04 * (box[2]-box[0])
+-    return box[0] <= margin or box[2] >= image.shape[1]-1-margin
+-
+-
+-def chair_edge_prompt(boxes, image_width, fallback='distance_edge'):
+-    # 同侧的彩色定位能支持转动镜头重新取景，即使各把椅子缺深度的原因不同。
+-    if boxes and all(b[2] <= image_width/2 or
+-                     (b[0] <= .04*(b[2]-b[0]) and b[2] < image_width*.75) for b in boxes):
+-        return 'chairs_edge_left'
+-    if boxes and all(b[0] >= image_width/2 or
+-                     (b[2] >= image_width-1-.04*(b[2]-b[0]) and b[0] > image_width*.25) for b in boxes):
+-        return 'chairs_edge_right'
+-    return fallback
+-
+-
+-def chair_position(box, boxes, shape):
+-    """选一个能在当前候选中区分这把椅子的画面位置。"""
+-    centers = [((b[0]+b[2])/2/shape[1],(b[1]+b[3])/2/shape[0]) for b in boxes]
+-    index = boxes.index(box)
+-    x,y = centers[index]
+-    peers = [p for i,p in enumerate(centers) if i!=index]
+-    def column(x):
+-        return 'chair_left' if x < 1/3 else ('chair_right' if x > 2/3 else 'chair_middle')
+-    if not peers and (y<1/3 or y>2/3):
+-        return 'chair_upper' if y<1/3 else 'chair_lower'
+-    if all(column(px)!=column(x) and abs(x-px)>.08 for px,_ in peers):
+-        return column(x)
+-    if all(y+.10<py for _,py in peers):
+-        return 'chair_upper'
+-    if all(y-.10>py for _,py in peers):
+-        return 'chair_lower'
+-    return None
+-
+-
+-def measure_chairs(first, current, group, mode, noun):
+-    """同批彩深帧逐把量可见座椅。未量全、读数过近时只报告具体椅子的实测值。"""
+-    result = dict(selection=dict(state='unmeasured'), prompt='chairs_unmeasured', method=None,
+-                  surface=None, prefix=None, suffix=None, checks=[], ranking_confirmed=False)
+-    scene = decide(first,current,dict(state='missing'),measure=True)
+-    if scene=='target_changed' or group.get('state')=='missing':
+-        result['prompt'] = scene if scene=='target_changed' else 'target_missing'
+-        return result
+-    if group.get('state')!='chairs':
+-        return result
+-    items = group['items']
+-    all_boxes = [i['box'] for i in items]
+-    measured = []
+-    for i,chair in enumerate(items):
+-        box = chair['box']
+-        check = dict(name=chair['name'],box=box,distance_m=None)
+-        result['checks'].append(check)
+-        if not matches_subject(chair['name'],noun,named=True):
+-            check['reason']='different_object'
+-            continue
+-        if any(overlap(box,other)>=TARGET_OVERLAP for j,other in enumerate(all_boxes) if i!=j):
+-            check['reason']='overlapping_targets'
+-            continue
+-        decision = decide(first,current,chair,measure=True)
+-        if decision=='target_changed':
+-            result['prompt'] = decision
+-            return result
+-        surface = None
+-        if decision=='distance_measured':
+-            surface = unique_surface(box,current['candidates'],TARGET_OVERLAP)
+-            method = 'floor_surface'
+-        elif decision in ('target_uncertain','distance_unknown'):
+-            surface = target_depth_measurement(first,current,box)
+-            method = 'target_depth'
+-        if surface is None:
+-            check['reason']='frame_edge' if horizontal_edge(box,current['rgb']) else 'depth_unmatched'
+-            continue
+-        check.update(distance_m=round(surface['range_m'],3),method=method)
+-        position = chair_position(box,all_boxes,current['rgb'].shape)
+-        measured.append((surface['range_m'],i,surface,method,position))
+-    if not measured:
+-        if result['checks'] and all(c.get('reason')=='frame_edge' for c in result['checks']):
+-            result['prompt']='distance_edge'
+-        return result
+-    measured.sort(key=lambda m:(m[0],m[1]))
+-    # 单个框能给出本把椅子的距离，却没有另一把实测椅子供比较。
+-    ranked = (group['complete'] and len(measured)==len(items) and len(measured)>=2
+-              and measured[1][0]-measured[0][0]>.16)
+-    # 最近和任一能测到的椅子是两个问题。没有参照位置的读数不能指给用户。
+-    choice = measured[0] if mode=='nearest' else next((m for m in measured if m[4]),measured[0])
+-    _,index,surface,method,position = choice
+-    if position is None:
+-        result['prompt']='target_which'
+-        return result
+-    result.update(selection=items[index],prompt='distance_measured',surface=surface,method=method,
+-                  prefix=position,ranking_confirmed=mode=='nearest' and ranked,
+-                  suffix='chair_rank_unknown' if mode=='nearest' and not ranked else None)
+-    return result
+ 
+ 
+ def color_snapshot(frame, session):
+@@ -306,13 +134,6 @@
+     age=time.monotonic_ns()-latest['observed_ns']
+     if not 0<=age<500_000_000 or view_change(old['rgb'],latest['rgb'],item['box'])>.065:
+         return False
+-    if measure and 'pixels' in item:
+-        rows, cols = item['pixels']
+-        original = old['raw'][rows,cols]*old['scale']
+-        new = latest['raw'][rows,cols]*old['scale']
+-        close = (new>=.3) & (np.abs(new-original)<=.08)
+-        return bool(np.count_nonzero(close)>=.75*len(original)
+-                    and np.median(np.abs(new[close]-original[close]))<=.06)
+     x,y,r,b=item['depth_box']
+     original=old['raw'][y:b:4,x:r:4]*old['scale']
+     new=latest['raw'][y:b:4,x:r:4]*old['scale']
+@@ -330,154 +151,38 @@
+         raise ValueError('目标定位格式错误')
+     obj=json.loads(m[1])
+     state=obj.get('state')
+-    if state=='chairs':
+-        items=obj.get('items')
+-        total=obj.get('total')
+-        if not isinstance(items,list) or not 1<=len(items)<=6 or type(total) is not int or total<len(items):
+-            raise ValueError('椅子候选数量无效')
+-        parsed=[_found(i) for i in items]
+-        return dict(state=state,items=parsed,complete=total==len(items) and obj.get('complete') is True)
+-    if state == 'ambiguous':
+-        result = dict(state=state)
+-        items = obj.get('choices')
+-        if (isinstance(items,list) and len(items)==2 and
+-                all(isinstance(i,dict) and isinstance(i.get('name'),str) and 0<len(i['name'])<=24
+-                    and i.get('side') in ('left','center','right','other') for i in items)):
+-            result['choices'] = [dict(name=i['name'],side=i['side']) for i in items]
+-        return result
+-    if state == 'missing':
++    if state in ('missing','ambiguous'):
+         return dict(state=state)
+-    if state!='found':
+-        raise ValueError('目标定位状态无效')
+-    return _found(obj)
+-
+-
+-def _found(obj):
+-    if not isinstance(obj,dict):
+-        raise ValueError('目标定位无效')
+     box=obj.get('bbox')
+     name=obj.get('name')
+-    if (not isinstance(name,str) or not 0<len(name)<=24 or not isinstance(box,list)
++    if (state!='found' or not isinstance(name,str) or not 0<len(name)<=24 or not isinstance(box,list)
+             or len(box)!=4 or any(type(n) is not int for n in box)
+             or not (0<=box[0]<box[2]<=1000 and 0<=box[1]<box[3]<=1000)):
+         raise ValueError('目标定位无效')
+     pixel_box=[n*k for n,k in zip(box,(.64,.48,.64,.48))]
+     if pixel_box[2]-pixel_box[0]<4 or pixel_box[3]-pixel_box[1]<4:
+         raise ValueError('目标太小')
+-    result = dict(state='found', name=name, box=pixel_box)
+-    if type(obj.get('chair_count')) is int and obj['chair_count'] >= 0:
+-        result['chair_count'] = obj['chair_count']
+-    return result
++    return dict(state=state, name=name, box=pixel_box)
+ 
+ 
+ class MissingFrame(Exception):
+     """取图已关闭或当前帧已失效。"""
+ 
+ 
+-class MissingDepth(Exception):
+-    """有彩色画面，但本轮没有可用于测距的深度。"""
+-
+-
+-def main_subject(description):
+-    """仅在说明明确区分主体和陪衬时提出指代候选，实体仍由当前画面确认。"""
+-    parts = re.split(r'[，,。；;]\s*(?:(?:它们?|其)(?:的)?|画面)?'
+-                     r'(?:旁边|一旁|背景(?:里|中)?|[左右](?:手边|边|侧)|后(?:面|方))'
+-                     r'(?:还|也|另外)?(?:有|是|放着|摆着|可见|能?看[见到])', description, maxsplit=1)
+-    if len(parts) != 2:
+-        return ''
+-    main = parts[0].strip()
+-    if not main or re.search(r'[、和与或]|以及|分别|另外|还有|各有|左[边侧]|右[边侧]|没有|看不清',main):
+-        return ''
+-    several = re.search(r'(?:[二两三四五六七八九十几多]|[2-9]\d*)[个件把张只台辆堆摞组]',main)
+-    stack = re.search(r'叠着|叠放|叠在一起|叠起来|堆在一起|摞着|摞在一起|成一摞|一摞',main)
+-    if several and (not stack or re.search(r'[两二三几多2-9][堆摞组]|分开|分散',main)):
+-        return ''
+-    return main
+-
+-
+-def object_noun(name):
+-    noun = re.sub(r'(?:堆|组|摞)$', '', name.rsplit('的', 1)[-1])
+-    noun = re.sub(r'^(?:[一两二三几\d]+[个堆摞层组]|堆叠|叠放)+', '', noun)
+-    return re.sub(r'^(?:深|浅)?(?:黑|白|棕|褐|黄|红|绿|蓝|灰|橙|紫)色', '', noun)
+-
+-
+-def matches_subject(name, subject, *, named=False):
+-    # 不能因陪衬的框也匹配深度，就把它当成此前的主体。
+-    noun = object_noun(name)
+-    if named:
+-        # “纸箱旁边的椅子”点名的是椅子，关系描述中的“纸箱”不能算作匹配。
+-        head = object_noun(subject)
+-        if head in ('椅','椅子') and noun.endswith(('椅','椅子')):
+-            return True
+-        if head in ('箱子','纸箱子') and noun in ('箱子','纸箱','纸箱子'):
+-            return True
+-        return bool(noun and head and (noun==head or (head=='纸箱' and noun in ('箱子','纸箱子'))
+-                                       or (head=='办公椅' and noun in ('椅子','办公椅子'))))
+-    return bool(noun and (noun in subject or (noun == '箱子' and '纸箱' in subject)
+-                          or (noun == '纸箱' and subject == '箱子')
+-                          or (noun in CHAIR_NAMES and (subject in CHAIR_NAMES or '办公椅' in subject or '椅子' in subject))))
+-
+-
+-def parallel_targets(description):
+-    """左右并列、尚未选定其中一个时，“它”没有唯一所指。"""
+-    return bool(re.search(r'一左一右|左右各|左[边侧].{0,35}[，,；;]\s*(?:而)?右[边侧]|'
+-                          r'右[边侧].{0,35}[，,；;]\s*(?:而)?左[边侧]', description))
+-
+-
+-def bare_chair_question(question):
+-    return bool(re.fullmatch(r'(?:请问|请|帮我|给我|看看|看一下|眼前|正前方)*(?:椅子|办公椅|椅)'
+-                             r'(?:(?:现在|目前)?(?:(?:距离?|离)(?:我|镜头|相机)|还有)?'
+-                             r'(?:约|大约|大概|有)?(?:多远|都远|几米|多少米)[啊呀呢吗吧]*)?',question))
+-
+-
+-def choice_prompt(subject, focus, choices):
+-    if not choices and parallel_targets(subject):
+-        return 'target_left_right'
+-    if not choices and re.search(r'叠|摞|堆在一起',focus):
+-        return 'target_stack_choice'
+-    names = '、'.join(item['name'] for item in choices) or subject
+-    if re.search(r'纸箱|纸盒',names) and '椅' in names:
+-        return 'target_carton_chair'
+-    sides = {item['side'] for item in choices}
+-    if sides == {'left','right'}:
+-        return 'target_left_right'
+-    if sides == {'left','center'}:
+-        return 'target_left_middle'
+-    if sides == {'center','right'}:
+-        return 'target_middle_right'
+-    return 'target_which'
+-
+-
+-async def locate(http, take_image, question, context, image_sent, *, focus='', chair_group=False):
++async def locate(http, take_image, question, context, image_sent):
+     # 独立的纯文本识别会话，模型只选对象；声音和空间结论由盒端控制。
+-    instruction=('仅用当前图片定位用户所问的目标，不判断通行或估计距离。明确名称、方位或上下层时按用户的选择。'
+-                 'question 来自语音转写。个别字同音或漏字时，结合 prior 和当前图片确认所指；有多个合理对象就澄清。'
+-                 '他、她、它同音。prior_focus 是上一句明确描述的主体，若提供，请在当前图片中确认它，name 用主体里的简短名词。'
+-                 '旁边或背景里的其他物体不参与这种指代。上一句把实际相接、叠放的一摞物体当作整体时，'
+-                 '返回这个整体的紧致外框；用户指定上层或下层则只框指定物体。'
+-                 '同类物体分开放、同时有几组、并列物体没有唯一指代，或无法确定所指时，返回 {"state":"ambiguous"}；'
+-                 '如果能指出两个实际可见的候选，加 choices 数组，每个含 name 和 side，side 用 left/center/right/other。'
+-                 '用户明确说靠前、靠后或最近时，按这个条件辨认。没有给出条件时，不得仅按出现顺序、最近或居中猜选。'
+-                 '原目标已经不在时，不用旁边的物体替代。'
++    cloud=CloudVoice(http)
++    instruction=('仅定位用户所问的一个物体，不判断通行或估计距离。口语的他、她、它同音，'
++                 '裸指代指上一轮谈到的对象，若上一轮只有一个主要对象，先在当前图重新找到它。'
++                 '只用当前图片定位。若用户指向上一轮的物体，不用其他物体替代。'
++                 '如果有多个可能的物体或同类实例，返回 {"state":"ambiguous"}。'
+                  '目标不存在返回 {"state":"missing"}。找到时返回 {"state":"found","name":"物体名称",'
+                  '"bbox":[左,上,右,下]}。坐标为整张图归一化到0到1000的整数。只输出JSON。')
+-    count_chairs = not focus and bare_chair_question(question)
+-    if count_chairs:
+-        instruction += ('这次用户只说了椅子，未指定哪一把。请先数清画面中可分辨的椅子，把数量填入 chair_count。'
+-                        '能区分两把或更多时必须回复 ambiguous。只有明确只有一把时才回复 found 并加 chair_count 为 1。')
+-    if chair_group:
+-        instruction = ('找出当前图片中符合 question 所说类别的每一把椅子，包括只露出一部分的。每把单独给一个紧致外框。'
+-                       '不估计距离，不挑最近，不省略远处或贴边的椅子。只输出 JSON，不得解释。'
+-                       '没有椅子返回 {"state":"missing"}。有椅子时格式为 {"state":"chairs","total":2,'
+-                       '"complete":true,"items":[{"name":"椅子","bbox":[左,上,右,下]},'
+-                       '{"name":"椅子","bbox":[左,上,右,下]}]}。total 填实际可见数量，最多给六个框。'
+-                       'complete 只在确定所有可辨认的椅子都单独框出时填 true。坐标为整图归一化的 0 到 1000 整数。')
+-    settings = session_config()
+-    settings.update(modalities=['text'], instructions=instruction)
+-    cloud=CloudVoice(http, settings=settings)
+     try:
+         async with asyncio.timeout(9):
+             ws=await cloud._connect()
++            await ws.send_json(dict(type='session.update',session=dict(modalities=['text'],instructions=instruction)))
++            await cloud._wait(ws,'session.updated')
+             await ws.send_json(dict(type='input_audio_buffer.append',audio=base64.b64encode(bytes(6400)).decode()))
+             image=await take_image()
+             await ws.send_json(dict(type='input_image_buffer.append',image=base64.b64encode(image).decode()))
+@@ -486,22 +191,14 @@
+             await cloud._wait(ws,'input_audio_buffer.committed')
+             referent = re.sub(r'^(那(?:么)?)?[他她它](?=会|挡|拦|在|是不是|离|距|有|多|几)',
+                               r'\1刚才说的对象', question) if context else question
+-            request = (dict(question='在当前图中找出 prior_focus 指定的物体或整体。',prior_focus=focus)
+-                       if focus else dict(question=referent, prior=context))
+-            if chair_group:
+-                noun = '办公椅' if '办公椅' in question else '椅子'
+-                request = dict(question=f'逐一列出图中可辨认的每把{noun}，包括边缘的。请返回总数以及每把椅子的独立外框。')
+             await ws.send_json(dict(type='conversation.item.create',item=dict(type='message',role='user',
+-                content=[dict(type='input_text',text=json.dumps(request,ensure_ascii=False))])))
++                content=[dict(type='input_text',text=json.dumps(dict(question=referent,prior=context),ensure_ascii=False))])))
+             await ws.send_json(dict(type='response.create'))
+             result=(await cloud._wait(ws,'response.done'))['response']
+             usage=(result.get('usage') or {}).get('input_tokens_details') or {}
+             if result.get('status')!='completed' or usage.get('video_tokens',0)<=0:
+                 raise CloudError('目标图片未得到确认')
+             answer=''.join(c.get('text','') for item in result.get('output',[]) for c in item.get('content',[]))
+-            selection = parse_selection(answer)
+-            if count_chairs and selection['state']=='found' and selection.get('chair_count')!=1:
+-                return dict(state='ambiguous')
+-            return selection
++            return parse_selection(answer)
+     finally:
+         await cloud.close()
+--- a/voice_prompts.py
++++ b/voice_prompts.py
+@@ -6,20 +6,13 @@
+ 
+ PROMPTS = {
+     'target_carton':'看到了纸箱。',
+-    'target_chair':'看到了椅子。',
+     'target_uncertain_data':'这次没能确认物体和深度的位置对应。',
+     'target_center':'刚才它在镜头正前方。如果朝这个方向直走，会遇到它。',
+     'target_side':'刚才它在镜头侧边，还不能确定身体经过时会不会碰到。',
+     'target_uncertain':'深度信息不够，还不能确认它是否挡路。',
+     'target_heading':'刚才只确定了镜头方向，身体要走的方向还没确认。',
+     'target_changed':'画面变了，刚才的位置需要重新确认。',
+-    'target_which':'请说想找的物体，也可以问我，眼前有什么。',
+-    'target_chair_where':'我还没确定是哪把。你可以说，离我最近的那把椅子。',
+-    'target_left_right':'镜头左边和右边都有物体。你想先了解哪边？',
+-    'target_left_middle':'镜头左边和中间都有物体。你想先了解哪个？',
+-    'target_middle_right':'镜头中间和右边都有物体。你想先了解哪个？',
+-    'target_stack_choice':'想问叠在一起的物体，可以说整摞，也可以说物体名称。',
+-    'target_carton_chair':'你指的是纸箱、椅子，还是别的物体？',
++    'target_which':'你指的是哪个物体？请说它的名称。',
+     'target_missing':'这次画面里没有认出你说的物体。',
+     'volume_down': '音量调低了。',
+     'volume_up': '音量调高了。',
+@@ -44,18 +37,7 @@
+     'reason_evidence': '刚才的深度证据不足以判断前方有没有遮挡。',
+     'passage_unknown': '目前无法确认能否通行。',
+     'distance_clarify': '请把距离问题再说一遍，例如它离我多远。',
+-    'speech_retry': '这句没听清，请再说一遍。',
+     'distance_unknown': '深度信息不够，暂时测不出距离。',
+-    'distance_edge': '镜头只拍到目标的一部分，这次没量准距离。',
+-    'chairs_edge_right': '镜头右侧的椅子没量准。请站定，把镜头向右转一点。',
+-    'chairs_edge_left': '镜头左侧的椅子没量准。请站定，把镜头向左转一点。',
+-    'chairs_unmeasured': '这次没量准椅子的距离。可以说，再测一次。',
+-    'chair_rank_unknown': '目前还不能确认哪把最近。',
+-    'chair_left': '镜头左侧的椅子。',
+-    'chair_right': '镜头右侧的椅子。',
+-    'chair_middle': '镜头视野正中的椅子。',
+-    'chair_upper': '镜头视野偏上的椅子。',
+-    'chair_lower': '镜头视野偏下的椅子。',
+     'distance_intro': '距镜头约',
+     'distance_point': '点',
+     'distance_meter': '米。',

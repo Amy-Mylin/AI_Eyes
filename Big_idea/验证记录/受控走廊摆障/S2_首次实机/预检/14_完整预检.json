@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:22:00.802+08:00",
+  "end": "2026-12-15T16:22:04.715+08:00",
+  "returncode": 0,
+  "stdout": "health {'critical_warning': 0, 'media_errors': 0, 'num_err_log_entries': 0, 'unsafe_shutdowns': 177, 'temperature': 313, 'free_bytes': 60645785600, 'ext4_errors': 0, 'aer': {'aer_dev_nonfatal': 0, 'aer_dev_correctable': 0, 'aer_dev_fatal': 0}}\nonce_exists False False\n{\"serial\": \"045322072127\", \"boot_id\": \"02e1f2bd-f3e2-48b1-b238-25533b7de04d\", \"firmware\": \"5.17.3.10\", \"rates\": {\"gyro\": 200, \"accel\": 250, \"depth\": 15, \"cam0\": 15, \"cam1\": 15, \"color\": 15}, \"clock\": {\"gyro\": 1.0, \"depth\": 1.0, \"color\": 1.0}, \"emitter\": 1.0, \"active_streams\": 0, \"sdk\": \"2.58.1\"}\n{\"state\": \"ready\", \"message\": \"预检就绪。等待本人点击，六路就绪后计时。\", \"error\": null, \"checks\": [{\"label\": \"计算盒与原应用\", \"ok\": true}, {\"label\": \"相机与 USB 连接\", \"ok\": true}, {\"label\": \"六路档位与时钟\", \"ok\": true}, {\"label\": \"磁盘空间与健康\", \"ok\": true}, {\"label\": \"采集包与读回程序\", \"ok\": true}]}\n3cba3effe7646b2f909586160d9f26a8c488b7003de927178fc5bb26a65131ba  box.py\n4c8379a30919008284e154d0cbae2d0c314767c5bc3c00dfbf1926201e68b20c  profiles.json\n",
+  "stderr": ""
+}

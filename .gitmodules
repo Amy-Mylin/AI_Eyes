@@ -1,0 +1,10 @@
+[submodule "A_Eyes_Online"]
+	path = A_Eyes_Online
+	url = https://github.com/Amy-Mylin/A_Eyes_Online.git
+[submodule "body-model"]
+	path = Moxing/body_measurement_lab/github/ai-eyes-body-model
+	url = https://github.com/Amy-Mylin/ai-eyes-body-model.git
+[submodule "PIDNet"]
+	path = Moxing/perception_lab/third_party/PIDNet
+	url = https://github.com/XuJiacong/PIDNet.git
+	ignore = untracked

@@ -1,0 +1,159 @@
+{
+  "offline_static_only": true,
+  "real_run_once_called": false,
+  "player_created": false,
+  "sha256": "4b9a6dbc13cd31cc34f9f0df9279a2ad32e900e3b74135a71766b20f88dc8946",
+  "bytes": 172403,
+  "files": {
+    "station.py": "f310ca5da6c7ab131e2288954eee6f635ca1a05dc47d2d97ed0162abf67c89a8",
+    "station_joined.py": "6dd4246fc457d09668ca944423d14c6203f249efca4675a2865bd1a8c59e2c3c",
+    "b1.zip": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+    "b2.zip": "9942194e700958008e9da03b068ac1e887d89d725cc7483573a2a33a6c9fe95a",
+    "b1/lib/corridor/standing_rgbd.py": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+    "b1/lib/corridor/standing_source.py": "6ccb6d8ab29069d4499bef0798f9f9484ca2798561d31a9dd8fa072dfefc7cbc",
+    "b1/lib/corridor/near_surface.py": "e74a97854de720625b2c7ccf546ea460b1c0bd1529c58ba9486507692a7cf1d1",
+    "b1/lib/experience_stage1/camera_source.py": "e2889822a0246c3f0e183a235fa5eda94b632e688169b974b86f9a8f01598513",
+    "b1/lib/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "b1/lib/short_route/segment_route.py": "5a84878d273f2c419f2c38d23523e5d74afd680f484bb2c31bf8122a56fb5b6f",
+    "b1/lib/short_route/memory_live_cached.py": "6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3",
+    "b1/lib/short_route/match_cache.py": "335bff07ea1533224a530d660b3fb2642d1a2d3238624bed062560c9f21d431a",
+    "b1/lib/short_route/target_route.py": "e1e27c3131caba1397057a2e4696c12d2ec8b4170e2562df548f16b5a07e1cd3",
+    "b1/lib/short_route/first_record.py": "d5dfa8d6eae32ff0cc1205e9270fd5dc5004a4c47625428b78b44c5745e66455",
+    "b1/lib/short_route/cross_trip.py": "202437c21f396522b24922411abf0cd1a4445430425eb531693d37fb085c9b7c",
+    "b1/lib/corridor/four_source.py": "1be9b4a6a30eb2d31572e00484a2a0b25881b30a6b1ffb73a79c51a48be09872",
+    "b1/lib/corridor/four_match.py": "9f5fa5498b384da3f8767877e84efca8d92e0729a8652cd477a5e629d75ce5ec",
+    "b1/lib/corridor/four_route.py": "003f64e151570f499c1f4a21b4ebbbf5961dc66a542fff9ac637fcb0a2994b64",
+    "b1/lib/corridor/four_proof.py": "5573423b8e5d1ae840072be19ce8d98d885f5b47ecc61497e54ab08db20e2f73",
+    "b1/observe_four.py": "d886f16ed2de7bfcc66af28b585cba104580f1a031ee07d54f5d2d23e5bacd8e",
+    "b1/lib/corridor/four_timing.py": "f74b3bc16d37c41b83428fe56ca9a427ada247b62a41fc6b2afa0e8d0f1ed5cd",
+    "b2/shadow.py": "bebbe771f33378232fc608ef8c42d26bfb05e317fcd1f54c6987c92ea49a1ac2"
+  },
+  "builder": "12865149a93c00b4c9fe9b6fc613d463fa98fce5b2798b696c1ac941ab744f62",
+  "dependencies": {
+    "PINS": {
+      "b1.zip": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+      "b2.zip": "9942194e700958008e9da03b068ac1e887d89d725cc7483573a2a33a6c9fe95a",
+      "station_joined.py": "6dd4246fc457d09668ca944423d14c6203f249efca4675a2865bd1a8c59e2c3c"
+    },
+    "ORIGINAL": {
+      "media": "cc7775f4c188c4046aa9a19551a44e4ba3b9d1432d1fe0d8f4b40d96bd885a11",
+      "config": "edb5202f7aeabf5df83d3cb96056f83af643f01304ac6225ae8cb64d0ac13551",
+      "voice_prompts": "379a38062146abd56fe2e8a7c8edd639aac1de2624de2c9cfd467ddd759b07c2",
+      "rgbd": "c6b18ea8337beda8043551e82bd8df5bac8a82910bd09e7f33c063449c38a43a"
+    },
+    "REF": {
+      "route_package.npz": "f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9",
+      "route_catalog.json": "e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7",
+      "query_request_B2.json": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca",
+      "route_package.json": "5f52263d387b77fcaec90c630fd80382dd88519586e992d3f5330c719ac9c8ac"
+    }
+  },
+  "preflight": [
+    {
+      "args": [],
+      "exit_code": 2,
+      "report": {
+        "kind": "static_only",
+        "source": {
+          "phase": "preflight",
+          "static_ok": false,
+          "checks": {
+            "linux": false,
+            "account": false,
+            "package": false,
+            "boot": false,
+            "locks": false,
+            "sdk": false,
+            "sdk_not_loaded": true
+          },
+          "streams_started": 0,
+          "numpy": "2.4.6",
+          "opencv": "5.0.0",
+          "device_checked": false,
+          "output_authorized": false
+        },
+        "ready_for_independent_check": false,
+        "checks": {
+          "static": false,
+          "isolated": true,
+          "private_directory": false,
+          "unspent": true,
+          "gi": false,
+          "original_media": false,
+          "plugins": false,
+          "explicit_marking_inputs": true
+        },
+        "media_dependencies": {
+          "media": false,
+          "config": false,
+          "voice_prompts": false,
+          "rgbd": false
+        },
+        "marking_requested": false,
+        "output_authorized": false,
+        "driver_loaded": false
+      }
+    },
+    {
+      "args": [
+        "--marking-load"
+      ],
+      "exit_code": 2,
+      "report": {
+        "kind": "static_only",
+        "source": {
+          "phase": "preflight",
+          "static_ok": false,
+          "checks": {
+            "linux": false,
+            "account": false,
+            "package": false,
+            "boot": false,
+            "locks": false,
+            "sdk": false,
+            "sdk_not_loaded": true
+          },
+          "streams_started": 0,
+          "numpy": "2.4.6",
+          "opencv": "5.0.0",
+          "device_checked": false,
+          "output_authorized": false
+        },
+        "ready_for_independent_check": false,
+        "checks": {
+          "static": false,
+          "isolated": true,
+          "private_directory": false,
+          "unspent": true,
+          "gi": false,
+          "original_media": false,
+          "plugins": false,
+          "explicit_marking_inputs": false
+        },
+        "media_dependencies": {
+          "media": false,
+          "config": false,
+          "voice_prompts": false,
+          "rgbd": false
+        },
+        "marking_requested": true,
+        "output_authorized": false,
+        "driver_loaded": false
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "file": "b1/observe_four.py",
+      "reason": "RuntimeError: b1_unpacked"
+    },
+    {
+      "file": "b2/shadow.py",
+      "reason": "RuntimeError: b2_shadow"
+    },
+    {
+      "file": "station_joined.py",
+      "reason": "RuntimeError: bundle_or_bridge_pin"
+    }
+  ]
+}

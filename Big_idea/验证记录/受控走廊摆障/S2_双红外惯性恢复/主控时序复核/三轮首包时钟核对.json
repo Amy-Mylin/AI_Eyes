@@ -1,0 +1,129 @@
+{
+  "mode": "offline_estimate_only",
+  "per_frame_wall_clock_observed": false,
+  "startup_clock_source": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e",
+  "runs": [
+    {
+      "round": 1,
+      "time_mapping_bounds_ns": [
+        1797343612589938878,
+        1797343612976657521
+      ],
+      "same_decision_at_both_bounds": true,
+      "trial": {
+        "gyro": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "first_accepted_frame": 9,
+          "first_accepted_after_start_ms": 70.6096,
+          "retained_max_sensor_interval_ms": 9.9832
+        },
+        "accel": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "first_accepted_frame": 7,
+          "first_accepted_after_start_ms": 4.3418,
+          "retained_max_sensor_interval_ms": 4.0129
+        }
+      },
+      "receipt_sha256": "0ec6b7d9cd1230f99ea290e335151c566ba9a789a20479134fcbe56385177c5f",
+      "metadata_sha256": "f4cf7606650a62b5f7162609d1e0cdd62f759ec8de5a9f8a730881f2a59ce45a"
+    },
+    {
+      "round": 2,
+      "time_mapping_bounds_ns": [
+        1797343612686865100,
+        1797343612976490455
+      ],
+      "same_decision_at_both_bounds": true,
+      "trial": {
+        "gyro": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "first_accepted_frame": 9,
+          "first_accepted_after_start_ms": 74.1105,
+          "retained_max_sensor_interval_ms": 5.0195
+        },
+        "accel": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "first_accepted_frame": 8,
+          "first_accepted_after_start_ms": 4.5925,
+          "retained_max_sensor_interval_ms": 3.9744
+        }
+      },
+      "receipt_sha256": "f00b726bfba1fbd7278590daebcb4c1a55890931344a204c2f6dfe70d5441a04",
+      "metadata_sha256": "f06ed7cabf00f5586129e4d7175db0e6d988e4a1651170bd9a6472a50ef24db8"
+    },
+    {
+      "round": 3,
+      "time_mapping_bounds_ns": [
+        1797343612682025913,
+        1797343612975905629
+      ],
+      "same_decision_at_both_bounds": true,
+      "trial": {
+        "gyro": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "first_accepted_frame": 8,
+          "first_accepted_after_start_ms": 74.3877,
+          "retained_max_sensor_interval_ms": 5.0266
+        },
+        "accel": {
+          "rejected_frames": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "first_accepted_frame": 9,
+          "first_accepted_after_start_ms": 4.6095,
+          "retained_max_sensor_interval_ms": 3.9783
+        }
+      },
+      "receipt_sha256": "656689f3ab6048e915d463e4e56ab4f2196d899a85c099f3a658166fa2390b2b",
+      "metadata_sha256": "0f59e82b421fa9ac7ee45b648f28e0987a2ea7a4f4d0d428df3ba44e87168265"
+    }
+  ]
+}

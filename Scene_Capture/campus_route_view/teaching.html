@@ -1,0 +1,83 @@
+<form id="t-room-search" role="search">
+  <label for="t-room-query">找教室</label>
+  <input id="t-room-query" type="search" placeholder="输入房号，如 C503" autocomplete="off" spellcheck="false" required>
+  <button type="submit">搜索</button>
+  <div id="t-room-results" hidden><span id="t-room-status" role="status"></span><div id="t-room-matches"></div></div>
+</form>
+<div id="teach-bar" hidden>
+  <button type="button" class="tb-back" id="t-back">← 全校</button>
+  <strong id="t-scene-name" hidden></strong>
+  <select id="t-site" aria-label="教学分部或楼栋"></select>
+  <select id="t-floor" aria-label="查看楼层"></select>
+  <div class="t-segment" aria-label="呈现方式">
+    <button type="button" id="t-explode">展开</button>
+    <button type="button" id="t-compact">合拢</button>
+    <button type="button" id="t-top">俯视</button>
+  </div>
+  <button type="button" id="t-reset" aria-label="复位楼层视角">复位</button>
+</div>
+<div id="teach-strip" hidden>
+  <button type="button" data-pane="route">选路线</button>
+  <button type="button" data-pane="clips">看实拍</button>
+  <button type="button" data-pane="photo">平面原图</button>
+  <button type="button" id="t-open-splat">走廊实景</button>
+  <span id="t-status" role="status"></span>
+  <span id="t-stair-floors" hidden aria-label="查看相邻楼层"></span>
+</div>
+<aside id="teach-panel" hidden aria-label="所选楼层内容">
+  <div class="t-panel-head"><h2 id="t-panel-title"></h2><button type="button" id="t-dismiss" aria-label="收起内容">×</button></div>
+  <section id="t-room-pane" hidden>
+    <p id="t-room-floor"></p>
+    <p id="t-room-coverage"></p>
+    <div class="t-actions">
+      <button type="button" id="t-room-from">从这里出发</button>
+      <button type="button" class="t-primary" id="t-room-to">去这里</button>
+      <button type="button" id="t-room-video">看实拍</button>
+    </div>
+  </section>
+  <section id="t-route-pane" hidden>
+    <div class="t-fields"><label>起点<select id="t-from"></select></label><label>终点<select id="t-to"></select></label></div>
+    <div class="t-actions"><button type="button" class="t-primary" id="t-plan">显示路线</button><button type="button" id="t-clear" hidden>清除</button></div>
+    <p id="t-route-note" role="status"></p>
+    <div class="t-actions" id="t-cross-stages" hidden aria-label="查看路线分段">
+      <button type="button" id="t-cross-outside">看室外段</button><button type="button" id="t-cross-inside">看楼内段</button>
+    </div>
+    <ol id="t-route-steps"></ol>
+    <details id="t-route-evidence" hidden><summary>查看沿途实拍</summary><div id="t-stops" class="t-chapters"></div></details>
+    <details id="t-route-presets"><summary>已有路线</summary><div class="t-preset" id="t-presets"></div></details>
+  </section>
+  <section id="t-clips-pane" hidden><div id="t-clips" class="t-list"></div></section>
+  <section id="t-video-pane" hidden>
+    <video id="t-video" controls playsinline preload="metadata"></video>
+    <p id="t-video-note"></p><div id="t-chapters" class="t-chapters"></div>
+    <div id="t-other-views" class="t-list" hidden></div>
+    <div class="t-actions"><button id="t-return-route" type="button" hidden>返回路线步骤</button><button id="t-return-room" type="button" hidden>返回房间</button><button id="t-other-clips" type="button">本层其他实拍</button></div>
+  </section>
+  <section id="t-photo-pane" hidden>
+    <label>图牌<select id="t-photo-select"></select></label>
+    <button id="t-enlarge" type="button" aria-label="放大平面图"><img id="t-photo" alt=""></button>
+    <p>点图放大，再点一次看原尺寸。</p>
+  </section>
+  <section id="t-splat-pane" hidden>
+    <label>走廊实景<select id="t-splat-choice"></select></label>
+    <label id="t-track-row" hidden>拍摄段<select id="t-track"></select></label>
+    <p id="t-splat-note" role="status"></p>
+    <figure id="t-corridor-location" hidden>
+      <figcaption>C 栋 2F · 走廊门牌示意</figcaption>
+      <div id="t-corridor-doors"></div>
+      <div id="t-corridor-position" hidden>
+        <div class="t-corridor-scale" aria-hidden="true"><span id="t-corridor-marker"></span></div>
+        <small class="t-corridor-ends" aria-hidden="true"><span>卫生间侧</span><span>壁画梯口侧</span></small>
+      </div>
+      <div id="t-corridor-look" hidden><span id="t-corridor-arrow" aria-hidden="true">➜</span><span id="t-corridor-look-text"></span></div>
+      <small id="t-corridor-legend"></small>
+    </figure>
+    <label>拍摄位置<input id="t-scrub" type="range" min="0" value="0" disabled></label>
+    <output id="t-splat-time"></output><div id="t-splat-marks" class="t-chapters"></div>
+    <div class="t-actions"><button id="t-splat-video" type="button" disabled>在原视频中查看</button></div>
+  </section>
+</aside>
+<div id="t-annotations" hidden></div>
+<div id="t-stage-notice" role="status" hidden></div>
+<div id="t-splat-fallback" hidden><img id="t-fallback-img" alt="对应时刻的实拍画面"><span id="t-fallback-label"></span></div>
+<dialog id="t-lightbox"><header><strong id="t-photo-title"></strong><button type="button" id="t-close-photo">关闭</button></header><div><img id="t-photo-full" alt=""></div></dialog>

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>深度空间观察 · 引入微光</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --paper: #f7f8f4;
+        --card: #fff;
+        --ink: #172a26;
+        --muted: #52625c;
+        --line: #ced9d1;
+        --accent: #245c49;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #151d1a;
+          --card: #202a25;
+          --ink: #f3f6ee;
+          --muted: #bac9bf;
+          --line: #4a5c50;
+          --accent: #b2d4be;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1150px;
+        margin: auto;
+        padding: 24px clamp(14px, 3vw, 40px);
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(23px, 3vw, 32px);
+      }
+      h2 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0 0 9px;
+      }
+      p {
+        margin: 5px 0;
+        color: var(--muted);
+      }
+      label,
+      button {
+        font: inherit;
+      }
+      select,
+      button {
+        padding: 6px 12px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--card);
+        color: var(--ink);
+      }
+      button {
+        cursor: pointer;
+      }
+      input {
+        max-width: 100%;
+      }
+      .tools,
+      .legend,
+      .values {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        align-items: center;
+      }
+      .tools {
+        margin: 18px 0;
+      }
+      .tools label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      figure {
+        margin: 0;
+        min-width: 0;
+        padding: 14px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .photo {
+        width: 100%;
+        height: auto;
+        background: #1b211e;
+        vertical-align: top;
+      }
+      .legend {
+        font-size: 14px;
+        margin: 8px 0;
+      }
+      .legend i {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        margin-right: 5px;
+      }
+      .depth {
+        position: relative;
+        cursor: crosshair;
+      }
+      .depth:focus-visible {
+        outline: 3px solid var(--accent);
+      }
+      .depth img {
+        display: block;
+        width: 100%;
+      }
+      .selector {
+        position: absolute;
+        border: 2px solid white;
+        outline: 1px solid black;
+        pointer-events: none;
+      }
+      .values {
+        align-items: baseline;
+        margin: 12px 0;
+      }
+      .values strong {
+        font-size: 25px;
+      }
+      .source {
+        font-size: 14px;
+      }
+      .readout {
+        margin-top: 18px;
+        border-top: 1px solid var(--line);
+        padding-top: 13px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 650px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        main {
+          padding: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>深度空间观察</h1>
+      <p>已保存的盒端采集 · 深度相机原坐标</p>
+      <div class="tools">
+        <button type="button" id="recorded">查看已有两帧真实记录</button>
+        <label
+          >打开本地观察记录 <input type="file" id="file" accept=".json,application/json" /></label
+        ><label id="scenes" hidden
+          >场景
+          <select id="scene"></select
+        ></label>
+      </div>
+      <p id="message" role="status">点击查看已有真实记录，或选择本地观察 JSON。均为记录回看，不是当前判断。</p>
+      <section id="content" hidden>
+        <div class="grid">
+          <figure>
+            <h2>同轮广角画面</h2>
+            <img class="photo" id="rgb" alt="采集时的 SC0874 广角画面" />
+            <p class="source">广角与深度分别显示，物体对应关系待标定。</p>
+          </figure>
+          <figure>
+            <h2>D435i 观测表面</h2>
+            <div
+              class="depth"
+              id="depth"
+              role="group"
+              tabindex="0"
+              aria-label="点击区域或使用方向键选择深度读数"
+            >
+              <img id="mask" alt="近表面、更远表面和未知像素" /><span
+                class="selector"
+                id="selection"
+              ></span>
+            </div>
+            <div class="legend">
+              <span><i style="background: #de9d50"></i>观察面以内</span
+              ><span><i style="background: #4d93a3"></i>观察面以外</span
+              ><span><i style="background: #4a4c51"></i>无有效返回</span>
+            </div>
+          </figure>
+        </div>
+        <div class="readout" aria-live="polite">
+          <h2 id="region"></h2>
+          <div class="values">
+            <strong id="median"></strong><span id="valid"></span><span id="near"></span>
+          </div>
+          <p id="band"></p>
+        </div>
+        <div class="tools"><button type="button" id="center">查看中心区域</button></div>
+        <p id="facts" class="source"></p>
+        <p id="provenance" class="source"></p>
+        <p>所选区域显示有效表面的轴向深度。通道净宽、身体空间及通行结论待测。</p>
+      </section>
+      <script id="sample" type="application/json">
+        null
+      </script>
+      <script type="module" src="./src/depth-observation.js"></script>
+    </main>
+  </body>
+</html>

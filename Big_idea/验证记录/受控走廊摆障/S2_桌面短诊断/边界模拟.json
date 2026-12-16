@@ -1,0 +1,1 @@
+{"synthetic": true, "pair": {"gyro": 440, "accel": 550, "depth": 0, "cam0": 0, "cam1": 0, "color": 0}, "healthy": "staged", "one_or_missing": "native", "cancel_or_fault": "no second group", "real_device_calls": 0}

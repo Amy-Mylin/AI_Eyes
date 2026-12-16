@@ -1,0 +1,50 @@
+{
+  "page": 200,
+  "samples": [
+    {
+      "id": 1,
+      "unix_s": 1797380032.0626855,
+      "checked": "2026-12-16T08:14:04.1037937+08:00",
+      "phase": "checking",
+      "ready": false,
+      "message": "盒端预检未通过，设备仍待核实。",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    },
+    {
+      "id": 2,
+      "unix_s": 1797380057.9474628,
+      "checked": "2026-12-16T08:14:18.2198751+08:00",
+      "phase": "ready",
+      "ready": true,
+      "message": "预检通过。请在本人和陪同者都就位后点击开始。",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    },
+    {
+      "id": 3,
+      "unix_s": 1797380080.4879525,
+      "checked": "2026-12-16T08:14:42.3808329+08:00",
+      "phase": "ready",
+      "ready": true,
+      "message": "预检通过。请在本人和陪同者都就位后点击开始。",
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      }
+    }
+  ],
+  "two_ready": true,
+  "ticket": false,
+  "process": 71768
+}

@@ -1,0 +1,144 @@
+{
+  "artifact_role": "development_pilot_only",
+  "trained_optimizer_steps": 520,
+  "source_checkpoint": {
+    "path": "models\\head_warmup_development_v1\\stage_E\\last_epoch20.pt",
+    "sha256": "202c739f050442052dee588ee700e433df4203f09e77cc7439c55672686d4cdc"
+  },
+  "training_contract": {
+    "path": "E_training_contract.json",
+    "sha256": "b221cc4e2d8f9bf4317e800b8c602ede8a51f1fee049ced550b62a0056d39100"
+  },
+  "training_contract_body_sha256": "d64c660d06fa6a0523b3e83a5af9fe8333872d8c3bde243b1c0ba70d521d552d",
+  "training_stage": "E",
+  "checkpoint_epoch": 20,
+  "training_loss_variant": "head_warmup2_unweighted_CE_Dice",
+  "schema": {
+    "path": "schema.json",
+    "sha256": "e9121a27f84af4dbb0b40e9c52030aefd6fa327cd3906f1354d975b8dd4d9584"
+  },
+  "preprocess": "RGB/255; B long960 stride32; aspect-fit; pad114; no crop",
+  "restore": "two cv2.INTER_LINEAR logits resizes; crop padding; numpy argmax",
+  "unlisted_shapes": "unverified_reject",
+  "profiles": [
+    {
+      "id": "h960_w544",
+      "input_shape": [
+        1,
+        3,
+        960,
+        544
+      ],
+      "output_shape": [
+        1,
+        10,
+        120,
+        68
+      ],
+      "model": {
+        "path": "E_last20_h960_w544_fp32_logits.onnx",
+        "sha256": "a256f781d912f8954e9d09050d132115438590d30432987d6f0dad170535736e"
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "C05",
+      "profile": "h960_w544",
+      "image": {
+        "path": "images/C05.png",
+        "sha256": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053"
+      },
+      "wh": [
+        1080,
+        1920
+      ],
+      "input_tensor_sha256": "64f4e5442f2b064547c0ec9e19e4c9a3f5c61927dbe54c022d5470d8eb05c721",
+      "transform": {
+        "reference_hw": [
+          1920,
+          1080
+        ],
+        "tensor_hw": [
+          960,
+          544
+        ],
+        "valid_hw": [
+          960,
+          540
+        ],
+        "pad_top_left": [
+          0,
+          2
+        ],
+        "reference_to_input": [
+          [
+            0.5,
+            0,
+            2
+          ],
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "C17",
+      "profile": "h960_w544",
+      "image": {
+        "path": "images/C17.png",
+        "sha256": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210"
+      },
+      "wh": [
+        1080,
+        1920
+      ],
+      "input_tensor_sha256": "9db0e4e2c5f86c53fea762c2326ee783f5c281d783d5f7730ee53bb1b6f61692",
+      "transform": {
+        "reference_hw": [
+          1920,
+          1080
+        ],
+        "tensor_hw": [
+          960,
+          544
+        ],
+        "valid_hw": [
+          960,
+          540
+        ],
+        "pad_top_left": [
+          0,
+          2
+        ],
+        "reference_to_input": [
+          [
+            0.5,
+            0,
+            2
+          ],
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    }
+  ]
+}

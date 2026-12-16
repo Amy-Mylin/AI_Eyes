@@ -1,0 +1,350 @@
+{
+  "boundary_400_test_original_only": {
+    "bytes": 17280,
+    "last_handoff_ms": 327,
+    "full_ack": false
+  },
+  "first_offline_c1": {
+    "first.json": {
+      "longan_original": {
+        "events": 14,
+        "max_delay_ms": 5,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 447,
+            "handed_bytes": 21120,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 702,
+            "handed_bytes": 30720,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          }
+        ]
+      },
+      "longan_trim": {
+        "events": 14,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 445,
+            "handed_bytes": 21120,
+            "total_bytes": 31728,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 704,
+            "handed_bytes": 31728,
+            "total_bytes": 31728,
+            "ack_elapsed_ms": 664,
+            "full_ack": true
+          }
+        ]
+      },
+      "longan_trim_140": {
+        "events": 14,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 446,
+            "handed_bytes": 21120,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 703,
+            "handed_bytes": 23004,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": 481,
+            "full_ack": true
+          }
+        ]
+      },
+      "xiaoxiao_trim_120": {
+        "events": 14,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 445,
+            "handed_bytes": 20946,
+            "total_bytes": 20946,
+            "ack_elapsed_ms": 440,
+            "full_ack": true
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 704,
+            "handed_bytes": 20946,
+            "total_bytes": 20946,
+            "ack_elapsed_ms": 440,
+            "full_ack": true
+          }
+        ]
+      }
+    },
+    "repeat_longan_1.json": {
+      "longan_trim_140": {
+        "events": 14,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 446,
+            "handed_bytes": 21120,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 702,
+            "handed_bytes": 23004,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": 480,
+            "full_ack": true
+          }
+        ]
+      }
+    },
+    "repeat_longan_2.json": {
+      "longan_trim_140": {
+        "events": 14,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 446,
+            "handed_bytes": 21120,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 703,
+            "handed_bytes": 23004,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": 481,
+            "full_ack": true
+          }
+        ]
+      }
+    },
+    "repeat_longan_3.json": {
+      "longan_trim_140": {
+        "events": 14,
+        "max_delay_ms": 5,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 445,
+            "handed_bytes": 21120,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 703,
+            "handed_bytes": 23004,
+            "total_bytes": 23004,
+            "ack_elapsed_ms": 480,
+            "full_ack": true
+          }
+        ]
+      }
+    }
+  },
+  "actual_audio": false,
+  "live_source": false,
+  "user_heard": null,
+  "movement_permission": false,
+  "original_voice_b1": {
+    "stack": {
+      "longan_original": {
+        "events": 72,
+        "max_delay_ms": 5,
+        "responses": {
+          "queued": 1,
+          "refreshed_no_replay": 15,
+          "refresh_without_active_event": 6,
+          "event_already_terminal": 49,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3159,
+            "updates": 15,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 1465,
+            "handed_bytes": 48480,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": 1025,
+            "full_ack": true
+          }
+        ]
+      }
+    },
+    "change": {
+      "longan_original": {
+        "events": 38,
+        "max_delay_ms": 4,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 17,
+          "refresh_without_active_event": 6,
+          "event_already_terminal": 11,
+          "cancel_target_not_active": 1,
+          "cancelled": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3524,
+            "updates": 15,
+            "cancel_seq": 3557,
+            "last_accepted_or_cancel_limit_ms": 1477,
+            "handed_bytes": 48480,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": 1028,
+            "full_ack": true
+          },
+          {
+            "first_seq": 3561,
+            "updates": 2,
+            "cancel_seq": 3564,
+            "last_accepted_or_cancel_limit_ms": 195,
+            "handed_bytes": 9600,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          }
+        ]
+      }
+    },
+    "empty": {
+      "empty_corridor": {
+        "events": 0,
+        "observations": 75,
+        "tasks": [],
+        "only_ordinary": true
+      }
+    },
+    "62d5": {
+      "longan_original": {
+        "events": 14,
+        "max_delay_ms": 5,
+        "responses": {
+          "queued": 2,
+          "refreshed_no_replay": 10,
+          "cancelled": 1,
+          "cancel_target_not_active": 1
+        },
+        "tasks": [
+          {
+            "first_seq": 3441,
+            "updates": 6,
+            "cancel_seq": 3448,
+            "last_accepted_or_cancel_limit_ms": 446,
+            "handed_bytes": 21120,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          },
+          {
+            "first_seq": 3451,
+            "updates": 4,
+            "cancel_seq": null,
+            "last_accepted_or_cancel_limit_ms": 702,
+            "handed_bytes": 30720,
+            "total_bytes": 48480,
+            "ack_elapsed_ms": null,
+            "full_ack": false
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "files": {
+    "wearable_session/joint.py": "241d977546779bfe10ba7801601fde7faf8b10b05c7646a696331b1d180ee657",
+    "wearable_session/run.py": "fd14164ffc24bc9be65c58a0b90ea97617bafdae0accb036d6291080badef801",
+    "wearable_session/stationary_stop_adapter.py": "3cfbaf475c9b4d2698e7f10418c282542a7a799ddd3f7e35a318ddaa0e94c22e",
+    "wearable_session/verify_stationary_stop.py": "cf616cc5856e5b0a463a866d088ec422ca905a12a1ffd6b3a1085b401dcd1634",
+    "short_route/checked.py": "a314aec3a103baa22ef8360e53ca232db163c0c00244716009fa9363ee2e4e24",
+    "corridor/route_evidence.py": "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096"
+  },
+  "joint_matches": false,
+  "sound_matches": true,
+  "actual_route_permit": false,
+  "first_blocker": "body_direction_unverified",
+  "synthetic_route": [
+    {
+      "input": "正常",
+      "expected_candidate": true,
+      "candidate": true,
+      "body": "retained",
+      "space": "retained",
+      "reason": "route_and_passage_confirmed",
+      "live": false
+    },
+    {
+      "input": "错帧",
+      "expected_candidate": false,
+      "candidate": false,
+      "body": "retained",
+      "space": "source_mismatch:frame_id",
+      "reason": "current_connected_passage_unverified",
+      "live": false
+    },
+    {
+      "input": "原始停步否决",
+      "expected_candidate": false,
+      "candidate": false,
+      "body": "retained",
+      "space": "passage_denied",
+      "reason": "current_connected_passage_unverified",
+      "live": false
+    },
+    {
+      "input": "回执停步否决",
+      "expected_candidate": false,
+      "candidate": false,
+      "body": "retained",
+      "space": "stopping_space_denied",
+      "reason": "current_connected_passage_unverified",
+      "live": false
+    },
+    {
+      "input": "缺少停步结论",
+      "expected_candidate": false,
+      "candidate": false,
+      "body": "retained",
+      "space": "stopping_space_missing",
+      "reason": "current_connected_passage_unverified",
+      "live": false
+    },
+    {
+      "input": "朝向相反",
+      "expected_candidate": false,
+      "candidate": false,
+      "body": "body_vector_receipt_mismatch",
+      "space": "retained",
+      "reason": "body_direction_unverified",
+      "live": false
+    }
+  ],
+  "fake_output": [
+    {
+      "input": "正常",
+      "expected_push": true,
+      "now": 1000,
+      "deadline": 1400,
+      "cancelled": null,
+      "result": {
+        "accepted": true,
+        "state": "queued",
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      "pushed": true,
+      "actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ],
+        [
+          "push",
+          "guidance_sample",
+          200
+        ],
+        [
+          "finish",
+          "guidance_sample"
+        ]
+      ]
+    },
+    {
+      "input": "截止时刻",
+      "expected_push": false,
+      "now": 1400,
+      "deadline": 1400,
+      "cancelled": null,
+      "result": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "pushed": false,
+      "actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ]
+    },
+    {
+      "input": "过期",
+      "expected_push": false,
+      "now": 1401,
+      "deadline": 1400,
+      "cancelled": null,
+      "result": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "pushed": false,
+      "actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ]
+    },
+    {
+      "input": "撤销",
+      "expected_push": false,
+      "now": 1000,
+      "deadline": 1400,
+      "cancelled": true,
+      "result": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "pushed": false,
+      "actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ]
+    },
+    {
+      "input": "会话结束",
+      "expected_push": false,
+      "now": 1000,
+      "deadline": 1400,
+      "cancelled": null,
+      "result": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "pushed": false,
+      "actions": [
+        [
+          "clear",
+          "ordinary-1"
+        ]
+      ]
+    }
+  ],
+  "version_unchanged": true
+}

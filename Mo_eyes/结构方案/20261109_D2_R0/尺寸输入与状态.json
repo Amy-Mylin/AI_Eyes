@@ -1,0 +1,54 @@
+{
+  "status": "二维结构试排，非加工图，未进入三维建模",
+  "factory_reference_mm": {
+    "D430_max": [
+      70.9,
+      14.2,
+      10.73
+    ],
+    "D4_V3_max": [
+      72.6,
+      16.2,
+      4.14
+    ],
+    "SC0874_envelope": [
+      25,
+      24,
+      12.4
+    ],
+    "stereo_baseline": 50
+  },
+  "unverified_design_mm": {
+    "inner_width": 144,
+    "overall_width": 164,
+    "temple_length": 145,
+    "front_depth": 22,
+    "brow_height": 22,
+    "button_cap": [
+      8,
+      4
+    ],
+    "button_local_section": [
+      10,
+      16
+    ]
+  },
+  "stack_trial_mm": [
+    1.6,
+    0.5,
+    10.73,
+    1.0,
+    4.14,
+    0.8,
+    1.6
+  ],
+  "needs_measured": [
+    "head_geometry",
+    "actual_D435i_internals_and_revisions",
+    "internal_connectors",
+    "switch",
+    "head_to_box_cables",
+    "audio_haptics_thermal"
+  ],
+  "warning": "原厂参考数据尚未与这台实购D435i内部件逐项核对；几何无碰撞与制造通过均未验证"
+}

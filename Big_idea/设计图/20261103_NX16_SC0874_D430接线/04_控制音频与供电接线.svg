@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1296pt" height="792pt" viewBox="0 0 1296 792" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-03T14:26:14.597421</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 792 
+L 1296 792 
+L 1296 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 77.886 240.1344 
+L 281.034 240.1344 
+Q 287.19 240.1344 287.19 233.9136 
+L 287.19 182.0736 
+Q 287.19 175.8528 281.034 175.8528 
+L 77.886 175.8528 
+Q 71.73 175.8528 71.73 182.0736 
+L 71.73 233.9136 
+Q 71.73 240.1344 77.886 240.1344 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #27684d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 77.886 325.152 
+L 281.034 325.152 
+Q 287.19 325.152 287.19 318.9312 
+L 287.19 267.0912 
+Q 287.19 260.8704 281.034 260.8704 
+L 77.886 260.8704 
+Q 71.73 260.8704 71.73 267.0912 
+L 71.73 318.9312 
+Q 71.73 325.152 77.886 325.152 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #27684d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 519.066 336.9024 
+L 756.414 336.9024 
+Q 762.57 336.9024 762.57 330.6816 
+L 762.57 166.8672 
+Q 762.57 160.6464 756.414 160.6464 
+L 519.066 160.6464 
+Q 512.91 160.6464 512.91 166.8672 
+L 512.91 330.6816 
+Q 512.91 336.9024 519.066 336.9024 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #27684d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 905.526 240.1344 
+L 1214.694 240.1344 
+Q 1220.85 240.1344 1220.85 233.9136 
+L 1220.85 182.0736 
+Q 1220.85 175.8528 1214.694 175.8528 
+L 905.526 175.8528 
+Q 899.37 175.8528 899.37 182.0736 
+L 899.37 233.9136 
+Q 899.37 240.1344 905.526 240.1344 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #27684d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 905.526 325.152 
+L 1214.694 325.152 
+Q 1220.85 325.152 1220.85 318.9312 
+L 1220.85 267.0912 
+Q 1220.85 260.8704 1214.694 260.8704 
+L 905.526 260.8704 
+Q 899.37 260.8704 899.37 267.0912 
+L 899.37 318.9312 
+Q 899.37 325.152 905.526 325.152 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 77.886 516.6144 
+L 281.034 516.6144 
+Q 287.19 516.6144 287.19 510.3936 
+L 287.19 459.936 
+Q 287.19 453.7152 281.034 453.7152 
+L 77.886 453.7152 
+Q 71.73 453.7152 71.73 459.936 
+L 71.73 510.3936 
+Q 71.73 516.6144 77.886 516.6144 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #73558d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 464.346 516.6144 
+L 729.054 516.6144 
+Q 735.21 516.6144 735.21 510.3936 
+L 735.21 459.936 
+Q 735.21 453.7152 729.054 453.7152 
+L 464.346 453.7152 
+Q 458.19 453.7152 458.19 459.936 
+L 458.19 510.3936 
+Q 458.19 516.6144 464.346 516.6144 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #73558d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 932.886 486.2016 
+L 1214.694 486.2016 
+Q 1220.85 486.2016 1220.85 479.9808 
+L 1220.85 441.9648 
+Q 1220.85 435.744 1214.694 435.744 
+L 932.886 435.744 
+Q 926.73 435.744 926.73 441.9648 
+L 926.73 479.9808 
+Q 926.73 486.2016 932.886 486.2016 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke: #73558d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 932.886 558.0864 
+L 1214.694 558.0864 
+Q 1220.85 558.0864 1220.85 551.8656 
+L 1220.85 513.8496 
+Q 1220.85 507.6288 1214.694 507.6288 
+L 932.886 507.6288 
+Q 926.73 507.6288 926.73 513.8496 
+L 926.73 551.8656 
+Q 926.73 558.0864 932.886 558.0864 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #73558d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 77.886 692.1792 
+L 376.794 692.1792 
+Q 382.95 692.1792 382.95 685.9584 
+L 382.95 634.1184 
+Q 382.95 627.8976 376.794 627.8976 
+L 77.886 627.8976 
+Q 71.73 627.8976 71.73 634.1184 
+L 71.73 685.9584 
+Q 71.73 692.1792 77.886 692.1792 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 587.466 692.1792 
+L 900.054 692.1792 
+Q 906.21 692.1792 906.21 685.9584 
+L 906.21 634.1184 
+Q 906.21 627.8976 900.054 627.8976 
+L 587.466 627.8976 
+Q 581.31 627.8976 581.31 634.1184 
+L 581.31 685.9584 
+Q 581.31 692.1792 587.466 692.1792 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 949.986 692.1792 
+L 1214.694 692.1792 
+Q 1220.85 692.1792 1220.85 685.9584 
+L 1220.85 634.1184 
+Q 1220.85 627.8976 1214.694 627.8976 
+L 949.986 627.8976 
+Q 943.83 627.8976 943.83 634.1184 
+L 943.83 685.9584 
+Q 943.83 692.1792 949.986 692.1792 
+z
+" clip-path="url(#p866b9c283b)" style="fill: #f6f9fa; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 290.897905 207.9936 
+Q 400.048893 207.9936 507.187421 207.9936 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 501.587421 205.1936 
+L 507.187421 207.9936 
+L 501.587421 210.7936 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 290.897905 292.32 
+Q 400.048893 292.32 507.187421 292.32 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 501.587421 289.52 
+L 507.187421 292.32 
+L 501.587421 295.12 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 766.278583 207.9936 
+Q 830.968936 207.9936 893.646827 207.9936 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 888.046827 205.1936 
+L 893.646827 207.9936 
+L 888.046827 210.7936 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #27684d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 1058.4 257.146088 
+Q 1058.4 250.159024 1058.4 245.184422 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 1055.6 250.784422 
+L 1058.4 245.184422 
+L 1061.2 250.784422 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 292.914645 485.1648 
+Q 372.691855 485.1648 452.469064 485.1648 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 298.514645 487.9648 
+L 292.914645 485.1648 
+L 298.514645 482.3648 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 446.869064 482.3648 
+L 452.469064 485.1648 
+L 446.869064 487.9648 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 738.914774 470.546979 
+Q 830.969218 465.81124 921.013859 461.178896 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 915.277399 458.670305 
+L 921.013859 461.178896 
+L 915.565111 464.262909 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 738.891812 500.027794 
+Q 830.971815 516.26912 921.069949 532.160879 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 916.041442 528.430715 
+L 921.069949 532.160879 
+L 915.068714 533.945586 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #73558d; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 386.661871 660.0384 
+Q 482.131447 660.0384 575.588561 660.0384 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 569.988561 657.2384 
+L 575.588561 660.0384 
+L 569.988561 662.8384 
+" clip-path="url(#p866b9c283b)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #ab4242; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #182c3c" x="52.92" y="54.463978" transform="rotate(-0 52.92 54.463978)">04｜按钮、振动、音频与电源：端口和低速引脚</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526875" x="52.92" y="86.816692" transform="rotate(-0 52.92 86.816692)">GPIO 编号为本轮新控制程序的建议分配，不代表现有固件已配置；按板上 IO4/IO5/IO6 丝印，不按第几脚数。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #182c3c" x="63.18" y="140.895137" transform="rotate(-0 63.18 140.895137)">按钮 / 振动：ESP32-S3 放计算盒，眼镜保留触点与执行器</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="179.46" y="201.198053" transform="rotate(-0 179.46 201.198053)">暂停键 SW1 / 常开触点</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="179.46" y="225.189924" transform="rotate(-0 179.46 225.189924)">一端 GND，另一端接输入</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="179.46" y="286.168778" transform="rotate(-0 179.46 286.168778)">问答键 SW2 / 常开触点</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="179.46" y="310.245336" transform="rotate(-0 179.46 310.245336)">四脚轻触键先用万用表辨触点</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="637.74" y="222.749963" transform="rotate(-0 637.74 222.749963)">ESP32-S3 DevKitC-1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="637.74" y="291.736007" transform="rotate(-0 637.74 291.736007)">USB 数据口连 NX；USB 单路供电</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #27684d" x="400.05" y="191.550254" transform="rotate(-0 400.05 191.550254)">C2 → IO4 / 按下为低</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #27684d" x="400.05" y="275.876654" transform="rotate(-0 400.05 275.876654)">C3 → IO5 / 按下为低</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #27684d" x="295.74" y="249.620429" transform="rotate(-0 295.74 249.620429)">每路：输入 10kΩ 上拉至 3V3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #27684d" x="295.74" y="332.569898" transform="rotate(-0 295.74 332.569898)">建议串 1kΩ；软件消抖 / 线长实测</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="1060.11" y="201.122115" transform="rotate(-0 1060.11 201.122115)">已带驱动的振动模块</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="1060.11" y="225.184767" transform="rotate(-0 1060.11 225.184767)">IN 需兼容 3.3V；电源按实物额定值</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #27684d" x="830.97" y="191.432969" transform="rotate(-0 830.97 191.432969)">C4 IO6 → IN</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="1060.11" y="286.163153" transform="rotate(-0 1060.11 286.163153)">额定电源 / 共地</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="1060.11" y="310.26682" transform="rotate(-0 1060.11 310.26682)">电机电流不经过 GPIO；上电默认关闭</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526875" x="76.86" y="374.382532" transform="rotate(-0 76.86 374.382532)">现有马达模块的针序、驱动保护与电流尚未核实；不把裸马达直接接 IO6。</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #182c3c" x="63.18" y="427.743137" transform="rotate(-0 63.18 427.743137)">音频：现有 XVF3800 为测试链；镜腿声学件仍待确认</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="179.46" y="478.551761" transform="rotate(-0 179.46 478.551761)">NX USB 主机口</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="179.46" y="502.054343" transform="rotate(-0 179.46 502.054343)">USB 音频 / 供电</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="596.7" y="478.411019" transform="rotate(-0 596.7 478.411019)">XVF3800 USB-C</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="596.7" y="502.054343" transform="rotate(-0 596.7 502.054343)">板载四麦；不要堵住拾音孔</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #73558d" x="372.69" y="468.034941" transform="rotate(-0 372.69 468.034941)">A1 USB 数据线</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="1073.79" y="464.184392" transform="rotate(-0 1073.79 464.184392)">SPK → 已有 4Ω/5W 喇叭</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="1073.79" y="528.084935" transform="rotate(-0 1073.79 528.084935)">AUX → 匹配的耳机/音频组件</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="1073.79" y="546.593066" transform="rotate(-0 1073.79 546.593066)">最终近耳播放与回声效果待验</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #73558d" x="830.97" y="447.994829" transform="rotate(-0 830.97 447.994829)">A2 两芯配套线</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #73558d" x="830.97" y="541.312298" transform="rotate(-0 830.97 541.312298)">A3 3.5mm音频线</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526875" x="76.86" y="562.916104" transform="rotate(-0 76.86 562.916104)">SPK 的两端按板上正负/差分标识连接；不能把任意一端当 GND，也不能接电脑音频输入。</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #182c3c" x="63.18" y="608.146337" transform="rotate(-0 63.18 608.146337)">主电源：先用套件适配器；电池输出链单独核对</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="227.34" y="653.201603" transform="rotate(-0 227.34 653.201603)">套件适配器 / 匹配电池输出链</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="227.34" y="677.29402" transform="rotate(-0 227.34 677.29402)">电压、电流、插头和极性必须匹配</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ab4242" x="482.13" y="642.173591" transform="rotate(-0 482.13 642.173591)">P1 → 载板 DC IN</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="743.76" y="653.21379" transform="rotate(-0 743.76 653.21379)">参考 IO-BASE：9～19V DC</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="743.76" y="677.229567" transform="rotate(-0 743.76 677.229567)">5.5×2.5 插头；按实到载板复核</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #182c3c" x="1082.34" y="653.17254" transform="rotate(-0 1082.34 653.17254)">电池仍在盒内</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #526875" x="1082.34" y="677.251052" transform="rotate(-0 1082.34 677.251052)">输入功率与2h续航待测</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ab4242" x="76.86" y="735.815679" transform="rotate(-0 76.86 735.815679)">不要接原树莓派 5.1V 电源；不要把 20V PD 直接接 9～19V 载板；USB-C 口不默认是电源输入。</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #526875" x="76.86" y="767.329229" transform="rotate(-0 76.86 767.329229)">互连与相机排线须断电装配；供电和 GPIO 不确定处必须以实物版号、原理图及测量关闭。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p866b9c283b">
+   <rect x="32.4" y="15.84" width="1231.2" height="760.32"/>
+  </clipPath>
+ </defs>
+</svg>

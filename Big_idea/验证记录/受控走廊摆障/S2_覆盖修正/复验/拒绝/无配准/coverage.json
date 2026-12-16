@@ -1,0 +1,9 @@
+{
+  "permission": false,
+  "guidance": false,
+  "diagnostic_only": true,
+  "available": false,
+  "session": "test-None",
+  "evidence": "synthetic_sdk_callbacks",
+  "error": "[Errno 2] No such file or directory: 'E:\\\\AI_Eyes\\\\Big_idea\\\\验证记录\\\\受控走廊摆障\\\\S2_覆盖修正\\\\复验\\\\tmpi_650026\\\\无配准.json'"
+}

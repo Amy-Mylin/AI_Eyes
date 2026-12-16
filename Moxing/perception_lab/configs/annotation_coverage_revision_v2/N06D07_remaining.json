@@ -1,0 +1,65 @@
+{
+  "image": "results/development_capture_20261106/frames/N06D07.png",
+  "objects": [
+    {
+      "id": "right_tree",
+      "class_id": 12,
+      "bbox": [
+        975,
+        0,
+        1214,
+        368
+      ]
+    },
+    {
+      "id": "left_shrub",
+      "class_id": 8,
+      "bbox": [
+        0,
+        168,
+        320,
+        349
+      ]
+    },
+    {
+      "id": "left_low_hedge",
+      "class_id": 8,
+      "bbox": [
+        0,
+        291,
+        228,
+        362
+      ]
+    },
+    {
+      "id": "right_shrub",
+      "class_id": 8,
+      "bbox": [
+        856,
+        239,
+        1113,
+        347
+      ]
+    },
+    {
+      "id": "right_edge_hedge",
+      "class_id": 8,
+      "bbox": [
+        1105,
+        213,
+        1279,
+        372
+      ]
+    },
+    {
+      "id": "stone_path",
+      "class_id": 0,
+      "bbox": [
+        482,
+        339,
+        807,
+        437
+      ]
+    }
+  ]
+}

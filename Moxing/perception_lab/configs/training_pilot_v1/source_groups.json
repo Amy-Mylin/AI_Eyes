@@ -1,0 +1,425 @@
+{
+  "scope": "主控2026-11-01批准的保守公开来源闭包；不声称真实录制session",
+  "items": [
+    {
+      "id": "X01",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Xiamen_Binlang_Road_seen_from_the_northeast.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:Xiamen_Binlang_Road_seen_from_the_northeast.jpg",
+      "location": "厦门市思明区槟榔路（嘉莲街道一带）",
+      "room": "厦门市思明区槟榔路（嘉莲街道一带）/公开街景房间不适用",
+      "capture_batch": "public_source_X01",
+      "leakage_group": "public_source_X01",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "Ymblanter",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X08",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%93%81%E8%B7%AF%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%93%81%E8%B7%AF%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD.jpg",
+      "location": "厦门市思明区厦门铁路文化公园步道（具体段未标注）",
+      "room": "厦门市思明区厦门铁路文化公园步道（具体段未标注）/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "Liuxingy",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X17",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:2012_%E5%8E%A6%E9%97%A8_%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%BB%BA%E7%AD%91%E7%BE%A4_-_panoramio_(6).jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:2012_%E5%8E%A6%E9%97%A8_%E9%BC%93%E6%B5%AA%E5%B1%BF%E5%BB%BA%E7%AD%91%E7%BE%A4_-_panoramio_(6).jpg",
+      "location": "Longtou Road",
+      "room": "Longtou Road/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "张元柏",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "version": "3.0",
+        "source": "https://creativecommons.org/licenses/by-sa/3.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X22",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B8%85%E5%8F%A4%E9%81%93182102.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B8%85%E5%8F%A4%E9%81%93182102.jpg",
+      "location": "Jinbang Park",
+      "room": "Jinbang Park/公开街景房间不适用",
+      "capture_batch": "public_source_X22",
+      "leakage_group": "public_source_X22",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "Augustohai",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X04",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E9%80%9A%E8%A1%97%E6%99%AF%EF%BC%8820210217%EF%BC%89.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E9%80%9A%E8%A1%97%E6%99%AF%EF%BC%8820210217%EF%BC%89.jpg",
+      "location": "厦门市湖里区金山街道五通社区街巷（具体街名未标注）",
+      "room": "厦门市湖里区金山街道五通社区街巷（具体街名未标注）/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "HualinXMN",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X05",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E6%98%9F%E5%B7%B4%E5%85%8B%E5%BB%88%E9%96%80%E9%BC%93%E6%B5%AA%E5%B6%BC%E9%BE%8D%E9%A0%AD%E8%B7%AF%E5%88%86%E5%BA%97.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E6%98%9F%E5%B7%B4%E5%85%8B%E5%BB%88%E9%96%80%E9%BC%93%E6%B5%AA%E5%B6%BC%E9%BE%8D%E9%A0%AD%E8%B7%AF%E5%88%86%E5%BA%97.jpg",
+      "location": "厦门市思明区鼓浪屿龙头路166号（星巴克门店）",
+      "room": "厦门市思明区鼓浪屿龙头路166号（星巴克门店）/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "HualinXMN",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X06",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Xiamen_Zhongshan_Road_Pedestrian_Street.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:Xiamen_Zhongshan_Road_Pedestrian_Street.jpg",
+      "location": "厦门市思明区中山路步行街（具体路段未标注，坐标见地点依据）",
+      "room": "厦门市思明区中山路步行街（具体路段未标注，坐标见地点依据）/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "HualinXMN",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X07",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E9%BC%93%E6%B5%AA%E5%B1%BF%E4%B8%9C%E9%83%A8%E7%9A%84%E5%BB%BA%E7%AD%91%E5%92%8C%E8%A1%97%E9%81%93_2.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E9%BC%93%E6%B5%AA%E5%B1%BF%E4%B8%9C%E9%83%A8%E7%9A%84%E5%BB%BA%E7%AD%91%E5%92%8C%E8%A1%97%E9%81%93_2.jpg",
+      "location": "厦门市思明区鼓浪屿东部龙头路一带（具体街名未标注）",
+      "room": "厦门市思明区鼓浪屿东部龙头路一带（具体街名未标注）/公开街景房间不适用",
+      "capture_batch": "public_author_location_closure_train",
+      "leakage_group": "public_author_location_closure_train",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "Liuxingy",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "version": "4.0",
+        "source": "https://creativecommons.org/licenses/by-sa/4.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X13",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:Xiahe_Road_in_Amoy,_Fujian_2.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:Xiahe_Road_in_Amoy,_Fujian_2.jpg",
+      "location": "厦门市思明区厦禾路（BRT 高架下）",
+      "room": "厦门市思明区厦禾路（BRT 高架下）/公开街景房间不适用",
+      "capture_batch": "public_source_X13",
+      "leakage_group": "public_source_X13",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "そらみみ",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "version": "3.0",
+        "source": "https://creativecommons.org/licenses/by-sa/3.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "X14",
+      "source_identity": "https://commons.wikimedia.org/wiki/File:%E9%B7%BA%E6%B1%9F%E9%81%93_Lujiang_Road_-_panoramio.jpg",
+      "source_family": "https://commons.wikimedia.org/wiki/File:%E9%B7%BA%E6%B1%9F%E9%81%93_Lujiang_Road_-_panoramio.jpg",
+      "location": "厦门市思明区鹭江道（海滨步道/广场）",
+      "room": "厦门市思明区鹭江道（海滨步道/广场）/公开街景房间不适用",
+      "capture_batch": "public_source_X14",
+      "leakage_group": "public_source_X14",
+      "group_kind": "provisional_public_source_group",
+      "actual_recording_session_known": false,
+      "author": "lienyuan lee",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/xiamen_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "ac0d9f25beb64c6b41d6f15bd627697a85902657e0413921e4ff2f2cf9c2fe8f",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "CC BY 3.0",
+        "version": "3.0",
+        "source": "https://creativecommons.org/licenses/by/3.0",
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": true
+      }
+    },
+    {
+      "id": "C01",
+      "source_identity": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_170028.mp4",
+      "source_family": "C01_V004",
+      "location": "校园教学楼C栋（用户确认场地组）",
+      "room": "校园C栋同日开发组",
+      "capture_batch": "campus_C_same_day_01",
+      "leakage_group": "campus_C_same_day_01",
+      "group_kind": "campus_known_same_day",
+      "actual_recording_session_known": true,
+      "author": "用户提供自采素材",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/campus_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "e7b90ee3a0f40de90df7dbc7f901c35a0d673e671f56fa3754797b5cec31cfcf",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "当前授权为本地开发候选试标，不声明对外发布许可",
+        "version": null,
+        "source": null,
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": false
+      }
+    },
+    {
+      "id": "C02",
+      "source_identity": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_170555.mp4",
+      "source_family": "C01_V006",
+      "location": "校园教学楼C栋（用户确认场地组）",
+      "room": "校园C栋同日开发组",
+      "capture_batch": "campus_C_same_day_01",
+      "leakage_group": "campus_C_same_day_01",
+      "group_kind": "campus_known_same_day",
+      "actual_recording_session_known": true,
+      "author": "用户提供自采素材",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/campus_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "e7b90ee3a0f40de90df7dbc7f901c35a0d673e671f56fa3754797b5cec31cfcf",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "当前授权为本地开发候选试标，不声明对外发布许可",
+        "version": null,
+        "source": null,
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": false
+      }
+    },
+    {
+      "id": "C03",
+      "source_identity": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_170740.mp4",
+      "source_family": "C01_V001",
+      "location": "校园教学楼C栋（用户确认场地组）",
+      "room": "校园C栋同日开发组",
+      "capture_batch": "campus_C_same_day_01",
+      "leakage_group": "campus_C_same_day_01",
+      "group_kind": "campus_known_same_day",
+      "actual_recording_session_known": true,
+      "author": "用户提供自采素材",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/campus_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "e7b90ee3a0f40de90df7dbc7f901c35a0d673e671f56fa3754797b5cec31cfcf",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "当前授权为本地开发候选试标，不声明对外发布许可",
+        "version": null,
+        "source": null,
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": false
+      }
+    },
+    {
+      "id": "C04",
+      "source_identity": "data/xiamen_capture_incoming/phone_originals_20261101/VID_20261101_175019.mp4",
+      "source_family": "PHONE_V009",
+      "location": "校园教学楼C栋（用户确认场地组）",
+      "room": "校园C栋同日开发组",
+      "capture_batch": "campus_C_same_day_01",
+      "leakage_group": "campus_C_same_day_01",
+      "group_kind": "campus_known_same_day",
+      "actual_recording_session_known": true,
+      "author": "用户提供自采素材",
+      "seen_in_development": true,
+      "independent_evaluation_verified": false,
+      "source_manifest": "data/campus_annotation_pilot_v1/manifest.json",
+      "source_manifest_sha256": "e7b90ee3a0f40de90df7dbc7f901c35a0d673e671f56fa3754797b5cec31cfcf",
+      "grouping_basis": "同作者或同龙头路传递合并为train簇；未知真实拍摄批次不编造",
+      "future_alias_constraints": [
+        "X01同作者同日X02/X03/X09保持开发验证组",
+        "X06=C026",
+        "X08=C028",
+        "原始/缩略/压缩版本同组"
+      ],
+      "license": {
+        "name": "当前授权为本地开发候选试标，不声明对外发布许可",
+        "version": null,
+        "source": null,
+        "scope": "本地研究；保留作者/来源/许可；未核产品分发边界",
+        "local_research_allowed": false
+      }
+    }
+  ]
+}

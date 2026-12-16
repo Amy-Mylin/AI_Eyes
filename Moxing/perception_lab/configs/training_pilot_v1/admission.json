@@ -1,0 +1,398 @@
+{
+  "taxonomy": {
+    "version": "pilot-v0.2",
+    "ignore_id": 255,
+    "allowed_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      255
+    ],
+    "classes": [
+      {
+        "id": 0,
+        "name": "步行硬质表面候选",
+        "rgb": [
+          244,
+          190,
+          70
+        ]
+      },
+      {
+        "id": 1,
+        "name": "车行道路",
+        "rgb": [
+          128,
+          100,
+          160
+        ]
+      },
+      {
+        "id": 2,
+        "name": "自然地面",
+        "rgb": [
+          155,
+          120,
+          70
+        ]
+      },
+      {
+        "id": 3,
+        "name": "台阶结构",
+        "rgb": [
+          240,
+          100,
+          50
+        ]
+      },
+      {
+        "id": 4,
+        "name": "路沿或地面突变边缘候选",
+        "rgb": [
+          250,
+          220,
+          20
+        ]
+      },
+      {
+        "id": 5,
+        "name": "静态实体",
+        "rgb": [
+          50,
+          155,
+          215
+        ]
+      },
+      {
+        "id": 6,
+        "name": "人",
+        "rgb": [
+          225,
+          65,
+          90
+        ]
+      },
+      {
+        "id": 7,
+        "name": "车辆",
+        "rgb": [
+          70,
+          80,
+          190
+        ]
+      },
+      {
+        "id": 8,
+        "name": "植被物体",
+        "rgb": [
+          70,
+          155,
+          80
+        ]
+      },
+      {
+        "id": 9,
+        "name": "其他明确背景",
+        "rgb": [
+          145,
+          195,
+          220
+        ]
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "X01",
+      "split": "val",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X01.png",
+      "source": "data\\xiamen_extra\\images\\01_binlang_road_sidewalk.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X01.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X01.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e",
+        "mask": "ac36c20ecb985a8c08cdb02f012423df25e801cfbdb056e4a46685fa56fdf425",
+        "annotation": "61131069e35a3c8de56b380fc344af13ada622e676ec250d5ce86cf8ccc59283",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "abd42de7d82c1c87ac79648940b27c60b4656721651bb227a05846ba7f393e82",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X08",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X08.png",
+      "source": "data\\xiamen_extra\\images\\08_railway_culture_park_walkway.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X08.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X08.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "8d1cbf5ce4f04c678da1902473e85cb32e06cb29d00fe2b901cc2a579bbde356",
+        "mask": "622a12952bb9b2d88e5e015fbe3a56f086c7654e6470d697b91edb3de9ad7aab",
+        "annotation": "1f63abdd279ecd9e17d65c12c654176b3d54caff5107c10df285f8450de60b89",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "6df12b35840d8165b9c43d22e836d59623db232b1a3a90e26f2f96e084b10892",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X17",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X17.png",
+      "source": "data\\xiamen_screening_v1\\images\\C008_official2560.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X17.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X17.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "9e51b88b605d1199f2ffcd9a8bfe9c8489fbc90333f3cc8d5951bc4487d6e2ee",
+        "mask": "6de562166648c37bde8a551d2228876a8f734b2e3bb14bacf69e9afeeb15aab8",
+        "annotation": "58dc5311125cd3bb549b5e0ccced2229120453961eb90c938d6675170ffb4c85",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "88c49dfc62395e031af6294e70f7f479b8b7d59c4df104b669cc68b91449c807",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X22",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X22.png",
+      "source": "data\\xiamen_screening_v1\\images\\C029_official2560.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X22.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X22.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_first_four.json",
+      "approval_record_sha256": "3741690c74de56aec96727e09d38c4128daac01698f3c8e3d9f6086fbb9a2255",
+      "binding": {
+        "image": "ec46a7c2d3e63bfd6245d9b76fdc7a7598482d50b479ebd470ce56aad2d5378a",
+        "mask": "e3e578b9081f238f9c76fcd4f1ae4f995c77e9184e425845f0e921a0987f3060",
+        "annotation": "351f6176afe4eab51e1c7749e6c49d814d1f9c4f23b06213a761f934e6bea031",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "ec1850b41438688754de5453ee3a29825fa584886e04c85e68fa3a66c84d4937",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X04",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X04.png",
+      "source": "data\\xiamen_extra\\images\\04_wutong_street_parked_cars.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X04.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X04.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "8e0fd839ce160ba7f8c73f6d66bc6c308bfd9ce87a4d42d193318eb3e41d82f7",
+        "mask": "4eeb72041069a13cd00a5d3de64a4bdfdc364d0527343c611c614576a9adaa15",
+        "annotation": "cdcb42440698753be91071b5a6befa736e3c40dc2712d0654cef73e235108622",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "59901e3ab9e2f58848b45ee51a8b95d26973ef7376d3ea1b7e060a68cb769206",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X05",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X05.png",
+      "source": "data\\xiamen_extra\\images\\05_longtou_road_storefront_glass.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X05.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X05.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "fa8ac7c5cd0c76d7eddd170fc4ebff1a63daf69898c89b44dc4a499b48f43e9d",
+        "mask": "6aaeb1fff3ac1ddf01065de224a00c97dd0afe4ae106dca61f338eea62981a1d",
+        "annotation": "c720ee70046684075a84527ed481adc0bfdf14e3bea9f97d99b2b33ae3bcc5d0",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "2f52062e2e390c8dfcfcea457993865f925762125ed63bcd0dbbc46fc4a8fe18",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X06",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X06.png",
+      "source": "data\\xiamen_extra\\images\\06_zhongshan_road_pedestrian_day.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X06.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X06.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "ae9863424b0fd23896064dda4f56044d3d0be8c96c8d6d76651f641d3858564a",
+        "mask": "9b2d4684e6032504c6378ac499888dec1a8f4ad9a38cc1f3e5f3da1ab4a5dab1",
+        "annotation": "8c1f5d3438da958b0f6a9c9b5ac9944512c73eb250643d4486fd20d654cf238e",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "9e74a751a9127e6e38553d871a0bb63a18cfd10a4ba694cf53a9859498b33668",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X07",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X07.png",
+      "source": "data\\xiamen_extra\\images\\07_gulangyu_east_crowd.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X07.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X07.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "1474369fd09efb51f36d776331d2d97d9e645c839f91f83406c1deca4369016c",
+        "mask": "0e82769d35021b5a6b60c4682e21ff710356f873a1778b9a679a079c72517015",
+        "annotation": "8f36283188ba29b67d0838dc51665bfa860482aafa082a27135c11122aad29de",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "28109a8a41ccded0e949aebd38fdba60cfa25e3509229a842f53e089ced667ed",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X13",
+      "split": "train",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X13.png",
+      "source": "data\\xiamen_extra\\images\\13_xiahe_road_under_brt.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X13.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X13.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "426ceaefe4ecb41cca71f8796a1a64f2a3083a604a46f982deb1ecb9f22b4f67",
+        "mask": "524552226cb2c0a88487807aeeed51dc46fd8419154c63f9c8905893b088a60d",
+        "annotation": "f3ee40b58cbeef40771e9959161e3d5df7c5c4f3b2eb8c850e54f077fabeb58c",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "dc12d5138371ab1f3b8f32087f47fa18d1ee9fea6e6eb31cfc5ce22586211628",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "X14",
+      "split": "val",
+      "image": "data\\xiamen_annotation_pilot_v1\\working_images\\X14.png",
+      "source": "data\\xiamen_extra\\images\\14_lujiang_road_promenade.jpg",
+      "annotation": "data/xiamen_annotation_pilot_v1/annotations/X14.json",
+      "mask": "data/xiamen_annotation_pilot_v1/masks/X14.png",
+      "schema": "data/xiamen_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "approval_record": "results/xiamen_annotation_pilot_v1/human_review_remaining_six.json",
+      "approval_record_sha256": "a0b59cbf69aeef7417f79e56f7524042220bd51e9728d2b6d0af0b5442e88775",
+      "binding": {
+        "image": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f",
+        "mask": "a69b786a12a56c78b38ec1d2456dbedb0fcc89e18a7a2f57f445bd9eeee111a0",
+        "annotation": "20df120670179e0adf0cd9a00d24c94b2467ad22605bcd1073843b814b1cf1fa",
+        "schema": "ced422bdc1ddc22ce0bc31a08ca3df687ccf2d2527a5ba92405b64f10ba6d7de",
+        "source": "3be2d5d91eea5558bdcd3c467f1d4d2a8692f55b57b388d68d3c2844a93b80a9",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "C01",
+      "split": "excluded_pending",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C01.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V004_f000754.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C01.json",
+      "mask": "data/campus_annotation_pilot_v1/masks/C01.png",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "binding": {
+        "image": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "mask": "78e006948ee9f9b787ffa499c1cde00d8097ba1d4d5b1480cadb1b9db83d9d9d",
+        "annotation": "68df8ee656eb5f18ae4a4c29b91746cd8a25641ab2dc15f6ddcdc129950784e4",
+        "schema": "8417676da0ddc0d06008d4c777a0086290f8bec8f9aaf072b3647b41cf6bf8da",
+        "source": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "C02",
+      "split": "excluded_pending",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C02.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V006_f001576.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C02.json",
+      "mask": "data/campus_annotation_pilot_v1/masks/C02.png",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "binding": {
+        "image": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "mask": "fa5c0111380408f4eb575d3bbb68234760775ff4b1219dd6d8b328f85598826a",
+        "annotation": "f3ee7a05dea1565ff1396e7a9e340a510f5bde0a1bf77e6dcee44fb1954b27d5",
+        "schema": "8417676da0ddc0d06008d4c777a0086290f8bec8f9aaf072b3647b41cf6bf8da",
+        "source": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "C03",
+      "split": "excluded_pending",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C03.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_same_day_01_originals_v1/C01O_V001_f001696.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C03.json",
+      "mask": "data/campus_annotation_pilot_v1/masks/C03.png",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "binding": {
+        "image": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "mask": "349f8082a487614222fbacd7d91a6a504531ef1eae5dfaac99b1d9ee0bd7d68c",
+        "annotation": "54d677bc15822089c5b0372d826c98fac7764cb69003381f1c9f5171f568aca7",
+        "schema": "8417676da0ddc0d06008d4c777a0086290f8bec8f9aaf072b3647b41cf6bf8da",
+        "source": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    },
+    {
+      "id": "C04",
+      "split": "excluded_pending",
+      "image": "data\\campus_annotation_pilot_v1\\working_images\\C04.png",
+      "source": "data/xiamen_capture_v1/annotation_candidates/campus_C_evening_originals_v1/C01O_V009_cvf000006.png",
+      "annotation": "data/campus_annotation_pilot_v1/annotations/C04.json",
+      "mask": "data/campus_annotation_pilot_v1/masks/C04.png",
+      "schema": "data/campus_annotation_pilot_v1/label_schema_draft.json",
+      "provenance": "configs/training_pilot_v1/source_groups.json",
+      "binding": {
+        "image": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "mask": "7654994deba17d5fd62ce416f7ac83e372a88b5653e00ab8f852c7e436599c0f",
+        "annotation": "9881aaa5a27fd452ee11f0dbf78178cc22f90942bfcb821dd74964ec26c2856d",
+        "schema": "8417676da0ddc0d06008d4c777a0086290f8bec8f9aaf072b3647b41cf6bf8da",
+        "source": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "provenance": "a78977c25976196150f32ed0aa386299401201e2d3594dbbbe1911461fa3ead0"
+      }
+    }
+  ],
+  "representative_coverage_verified": false,
+  "training_contract": {
+    "path": "configs\\training_pilot_v1\\smoke_debug.json",
+    "sha256": "c72fdf3b50154a062c956b2c0ac09fb2efe2e6aefb4787239e86f73e00228fb5"
+  },
+  "initialization": {
+    "path": "models/yolo26n-sem.pt",
+    "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+    "license": "AGPL-3.0",
+    "license_version": "3.0",
+    "scope": "本地研究与工程链路检查；未核产品分发许可边界"
+  }
+}

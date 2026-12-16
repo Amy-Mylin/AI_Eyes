@@ -1,0 +1,150 @@
+--- a/camera-imx708-validation/app/dual_rgb_depth_check.py
++++ b/camera-imx708-validation/app/dual_rgb_depth_check.py
+@@ -1,18 +1,56 @@
+ """D435i 仅开 Z16 深度流，与 SC0874 同机并采。按盒端到帧时间近邻配对。"""
++import argparse
+ import json
++import sys
+ import subprocess
+ import time
+ from concurrent.futures import ThreadPoolExecutor
+ from pathlib import Path
+ import cv2
+ import numpy as np
++parser = argparse.ArgumentParser()
++parser.add_argument('--device', action='store_true')
++parser.add_argument('--profiles', type=Path)
++args = parser.parse_args()
++if not args.device:
++    print('只读预检：未指定 --device，未导入焦点控制或打开设备。')
++    raise SystemExit(0)
++if args.profiles is None:
++    parser.error('--device 需要本轮 --profiles')
++profiles = json.loads(args.profiles.read_text(encoding='utf8'))
++if profiles.get('rgb', {}).get('size_hw') != [540, 960] or profiles.get('depth', {}).get('size_hw') != [480, 640]:
++    parser.error('profile 必须对应现行 BGR 960x540 和 Z16 640x480 输出；不能直接套传感器 2304x1296 内参')
++for name in ('rgb', 'depth'):
++    stream = profiles[name]
++    if not stream.get('device_id') or not stream.get('identity_kind'):
++        parser.error(name + ' 缺本轮物理设备身份')
++    k = stream.get('intrinsics')
++    if k and k.get('size_hw') != stream['size_hw']:
++        parser.error(name + ' 内参与实际输出尺寸不符')
++if not profiles.get('run_id') or not profiles.get('session_id'):
++    parser.error('本轮 run_id/session_id 缺失')
++run_id = profiles['run_id']
++# 校验路径在任何 mkdir、焦点模块导入、相机枚举或 I²C 调用之前完成。
++sys.path.insert(0, str(Path(__file__).absolute().parents[2]))  # /home/mylin/Desktop/Eyes
++from sensor_input.owner_path import validate_run_directory
++try:
++    output_path = validate_run_directory(run_id, __file__)
++except ValueError as error:
++    parser.error(str(error))
+ from imx708_focus import CONFIG, motor_write, set_focus
++from sensor_input.input import RECEIVE_TIMEBASE_ID, RecordWriter
++from sensor_input.owner_hook import DualOwnerHook
+ 
+ root = Path(__file__).resolve().parents[1]
+-out = root / "results" / "rgb-depth-check" / time.strftime("%Y%m%d-%H%M%S")
++run_id, session_id = profiles['run_id'], profiles['session_id']
++# 两路均由当前 owner 的 time.monotonic_ns() 标记到帧，物理设备身份来自本轮 profile。
++profiles['rgb']['host_timebase_id'] = RECEIVE_TIMEBASE_ID
++profiles['depth']['host_timebase_id'] = RECEIVE_TIMEBASE_ID
++out = output_path
+ out.mkdir(parents=True)
+ settings = json.loads((CONFIG / "focus-capture.json").read_text())
+-scale = json.loads(Path("/home/mylin/Desktop/Eyes/d435i/results/door-depth-20261109-121424/scale.json").read_text())["meters_per_unit"]
++scale = (profiles['depth'].get('depth_scale_m')
++         if profiles['depth'].get('scale_provenance') == 'current_profile' else None)
+ device = "/dev/video1"
+ assert "RealSense" in Path("/sys/class/video4linux/video1/name").read_text()
+ formats = subprocess.check_output(["v4l2-ctl","-d",device,"--list-formats"],text=True)
+@@ -25,41 +63,71 @@
+             'appsink max-buffers=1 drop=true sync=false')
+     return cv2.VideoCapture(pipe,cv2.CAP_GSTREAMER)
+ 
++active_depth_proc = [None]
++
+ def depth_frames():
+-    cmd = ["v4l2-ctl","-d",device,"--set-fmt-video=width=640,height=480,pixelformat=Z16 ",
++    # 防止 worker 尚未登记进程时主线程异常，stdout.read 永久阻塞。
++    cmd = ["timeout","--signal=TERM","--kill-after=3s","25s",
++           "v4l2-ctl","-d",device,"--set-fmt-video=width=640,height=480,pixelformat=Z16 ",
+            "--set-parm=15","--stream-mmap=4","--stream-count=180","--stream-to=-"]
+     frames = []
+     with (out/"depth.log").open("wb") as log:
+         proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=log)
++        active_depth_proc[0] = proc
+         try:
+             while True:
+                 data = proc.stdout.read(640*480*2)
+                 if not data: break
+                 if len(data) != 640*480*2: raise IOError("深度帧不完整")
+-                frames.append((time.monotonic(),np.frombuffer(data,"<u2").reshape(480,640)))
++                arrived_ns = time.monotonic_ns()
++                hook.on_depth_bytes(data, width=640, height=480, host_arrival_ns=arrived_ns)
++                frames.append((arrived_ns/1e9,np.frombuffer(data,"<u2").reshape(480,640)))
+             if proc.wait(timeout=3): raise IOError("深度流退出异常")
+         finally:
+             if proc.poll() is None: proc.kill()
+             proc.wait()
++            active_depth_proc[0] = None
+     return frames
+ 
+ cap = color()
+ assert cap.isOpened()
+ colors = []
++hook = DualOwnerHook(run_id=run_id, session_id=session_id, profiles=profiles, allow_device=True)
++record = None
+ try:
+     for _ in range(12): assert cap.read()[0]
+     motor_write(2,0)
+     set_focus(settings["focus_position"])
+-    with ThreadPoolExecutor(max_workers=1) as pool:
++    record = RecordWriter(out / 'sensor-record')
++    hook.start([record.write])
++    pool = ThreadPoolExecutor(max_workers=1)
++    try:
+         future = pool.submit(depth_frames)
+         until = time.monotonic()+22
+         while not future.done() and time.monotonic()<until:
+             ok, pic = cap.read()
+             assert ok
+-            colors.append((time.monotonic(),cv2.imencode(".jpg",pic)[1]))
++            arrived_ns = time.monotonic_ns()
++            hook.on_color_read(ok, pic, host_arrival_ns=arrived_ns)
++            colors.append((arrived_ns/1e9,cv2.imencode(".jpg",pic)[1]))
+         depths = future.result(timeout=3)
++    except Exception as error:
++        owned = active_depth_proc[0]
++        if owned is not None and owned.poll() is None:
++            owned.kill()  # 仅结束本轮启动的 v4l2-ctl，解除 stdout.read 阻塞。
++        hook.fail(error)
++        raise
++    finally:
++        pool.shutdown(wait=False, cancel_futures=True)
++except Exception as error:
++    hook.fail(error)
++    raise
+ finally:
+     cap.release()
++    try:
++        hook.stop()
++    finally:
++        if record is not None: record.close()
+ 
+ times = np.array([t for t,_ in colors])
+ rows = []
+@@ -72,9 +140,10 @@
+     valid = (depth>0) & (depth<65535)
+     roi = depth[220:261,300:341]
+     patch = roi[(roi>0) & (roi<65535)]
+-    center_m = float(np.median(patch)*scale) if patch.size else None
++    center_m = float(np.median(patch)*scale) if patch.size and scale is not None else None
+     rows.append(dict(index=i,t=t,arrival_gap_ms=1000*abs(t-times[j]),valid_fraction=float(valid.mean()),center_m=center_m))
+-    vis = cv2.applyColorMap(np.uint8(np.clip(depth.astype(float)*scale/4,0,1)*255),cv2.COLORMAP_TURBO)
++    visual_fraction = depth.astype(float)*scale/4 if scale is not None else depth.astype(float)/65535
++    vis = cv2.applyColorMap(np.uint8(np.clip(visual_fraction,0,1)*255),cv2.COLORMAP_TURBO)
+     vis[~valid]=0
+     cv2.rectangle(vis,(300,220),(340,260),(255,255,255),1)
+     rgbview = cv2.copyMakeBorder(cv2.resize(rgb,(640,360)),60,60,0,0,cv2.BORDER_CONSTANT)

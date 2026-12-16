@@ -1,0 +1,140 @@
+{
+  "fake_only": true,
+  "device_access": false,
+  "rollback": {
+    "normal": {
+      "ok": true,
+      "old_restored": true,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "no_grant": {
+      "ok": true,
+      "old_restored": true,
+      "calls": [
+        [
+          "wait",
+          null
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "grant_failed": {
+      "ok": false,
+      "old_restored": true,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "swapped_after_grant": {
+      "ok": false,
+      "old_restored": true,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "pre_grant_swap": {
+      "ok": false,
+      "old_restored": true,
+      "calls": [],
+      "replacement_touched": false
+    },
+    "cancel": {
+      "ok": false,
+      "old_restored": true,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "timeout": {
+      "ok": false,
+      "old_restored": true,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    },
+    "restore_failed": {
+      "ok": false,
+      "old_restored": false,
+      "calls": [
+        [
+          "grant",
+          "original"
+        ],
+        [
+          "wait",
+          null
+        ],
+        [
+          "restore",
+          "original"
+        ]
+      ],
+      "replacement_touched": false
+    }
+  },
+  "eof": {
+    "supervisor_forced": true,
+    "pipe_eof_rollback": true
+  },
+  "occupancy_cases": 5,
+  "identity_checks": 7,
+  "preflight_cases": 3,
+  "source": {
+    "protected_once.py": "1819b55746a8be984cc25eaf3b2af354c05191604696114c78b2aa357e35b3ad",
+    "check_protected.py": "c013a7ae5d60aba981d4316b8526cba8cbd2f4739bb32304089938d988440347"
+  }
+}

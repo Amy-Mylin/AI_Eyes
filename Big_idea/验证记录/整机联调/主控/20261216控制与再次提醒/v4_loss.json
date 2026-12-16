@@ -1,0 +1,34 @@
+{
+  "version": "v4",
+  "case": "loss",
+  "zip_sha256": "035b3bea3160b93e7119878130815baecbab1b9cb10e9751b70bfb20c3914fc0",
+  "isolated": true,
+  "real_hardware": false,
+  "real_audio": false,
+  "real_app_js": true,
+  "chromium": true,
+  "start_requests": 1,
+  "keep_count": 20,
+  "injected_pause_at_s": null,
+  "last_keep_s": 1.484,
+  "end": "ended",
+  "why": "disconnected",
+  "exit_code": 0,
+  "opens": 0,
+  "completed": 0,
+  "browser": {},
+  "errors": [],
+  "archive": {
+    "browser_totals": {
+      "ok": 19,
+      "http": 0,
+      "timeout": 0,
+      "network": 0,
+      "response": 0,
+      "terminal": 0
+    },
+    "largest_keep_gap_ms": 78,
+    "episode_count": 0,
+    "completed_count": 0
+  }
+}

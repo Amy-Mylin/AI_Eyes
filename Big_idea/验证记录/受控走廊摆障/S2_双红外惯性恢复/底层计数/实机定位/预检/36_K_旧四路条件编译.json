@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T18:44:09.423+08:00",
+  "end": "2026-12-15T18:44:26.719+08:00",
+  "returncode": 0,
+  "stdout": "{\n  \"loaded\": {\n    \"counter\": {\n      \"inode\": 14587491,\n      \"path\": \"/home/mylin/Desktop/Eyes/corridor/s2_hid_20261215_k/private/libs2counts.so\",\n      \"size\": 70848\n    },\n    \"sdk\": {\n      \"inode\": 14587489,\n      \"path\": \"/home/mylin/Desktop/Eyes/corridor/s2_hid_20261215_k/private/librealsense2.so.2.58\",\n      \"size\": 14616848\n    },\n    \"units\": 3,\n    \"version\": 25801\n  },\n  \"binaries\": {\n    \"librealsense2.so.2.58\": \"9e50e4a70e23f09c7a285ece9fc13e120a6a78895167f6451111aa049c3903d2\",\n    \"libs2counts.so\": \"6ee4dd871b1b025b659884e4ccec919162afa2f5e4f1fa5b5e0e07846e032588\",\n    \"ir_imu_counted\": \"40726e2f0dce8c4274faf47e2622bd42fd4d9a30637cc1a656c804cb2ebefab5\"\n  }\n}\n1226dcb34f109d9be726e4dc3d115b132c43eea975d15ef1c9b84f4c69330e2c  private/build.json\n\tlibrealsense2.so.2.58 => /home/mylin/Desktop/Eyes/corridor/s2_hid_20261215_k/private/librealsense2.so.2.58 (0x0000ffff83900000)\n\tlibs2counts.so => /home/mylin/Desktop/Eyes/corridor/s2_hid_20261215_k/private/libs2counts.so (0x0000ffff838d0000)\n\tlibusb-1.0.so.0 => /lib/aarch64-linux-gnu/libusb-1.0.so.0 (0x0000ffff83320000)\n2026-12-15T18:44:27,499289001+08:00\n",
+  "stderr": ""
+}

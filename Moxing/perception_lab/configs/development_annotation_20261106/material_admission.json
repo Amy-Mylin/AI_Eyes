@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-06",
+  "source": "本聊天用户：好的，就按你说的，加入进去",
+  "scope": "7段整组同场地新批次开发素材；非新标签批准",
+  "source_facts": "data/xiamen_capture_incoming/development_next/phone_originals_20261106/source_facts.json",
+  "new_drafts": 4,
+  "human_approved_new_labels": 0,
+  "training_allowed": false,
+  "next_action": "集中真人复核，批准后固定三候选评测"
+}

@@ -1,0 +1,374 @@
+{
+ "camera_height_m": 0.788,
+ "camera_pitch_deg": 1.8,
+ "frames": 26,
+ "rows": [
+  {
+   "frame": "original_004",
+   "zone_cells": 216,
+   "zone_seen": 24,
+   "zone_occupied": 2,
+   "zone_ground_evidence": 22,
+   "occupied_total": 701
+  },
+  {
+   "frame": "original_005",
+   "zone_cells": 216,
+   "zone_seen": 24,
+   "zone_occupied": 3,
+   "zone_ground_evidence": 21,
+   "occupied_total": 819
+  },
+  {
+   "frame": "original_006",
+   "zone_cells": 216,
+   "zone_seen": 24,
+   "zone_occupied": 5,
+   "zone_ground_evidence": 19,
+   "occupied_total": 865
+  },
+  {
+   "frame": "original_007",
+   "zone_cells": 216,
+   "zone_seen": 26,
+   "zone_occupied": 8,
+   "zone_ground_evidence": 18,
+   "occupied_total": 905
+  },
+  {
+   "frame": "original_008",
+   "zone_cells": 216,
+   "zone_seen": 28,
+   "zone_occupied": 9,
+   "zone_ground_evidence": 19,
+   "occupied_total": 914
+  },
+  {
+   "frame": "original_009",
+   "zone_cells": 216,
+   "zone_seen": 29,
+   "zone_occupied": 9,
+   "zone_ground_evidence": 20,
+   "occupied_total": 955
+  },
+  {
+   "frame": "original_010",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 19,
+   "occupied_total": 973
+  },
+  {
+   "frame": "original_011",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 20,
+   "occupied_total": 1015
+  },
+  {
+   "frame": "original_012",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 20,
+   "occupied_total": 1023
+  },
+  {
+   "frame": "original_013",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 20,
+   "occupied_total": 1035
+  },
+  {
+   "frame": "original_014",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 20,
+   "occupied_total": 1050
+  },
+  {
+   "frame": "higher_000",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1059
+  },
+  {
+   "frame": "higher_001",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 11,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1064
+  },
+  {
+   "frame": "higher_002",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 17,
+   "occupied_total": 1077
+  },
+  {
+   "frame": "higher_003",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 18,
+   "occupied_total": 1077
+  },
+  {
+   "frame": "higher_004",
+   "zone_cells": 216,
+   "zone_seen": 33,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 20,
+   "occupied_total": 1080
+  },
+  {
+   "frame": "higher_005",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 17,
+   "occupied_total": 1082
+  },
+  {
+   "frame": "higher_006",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 17,
+   "occupied_total": 1089
+  },
+  {
+   "frame": "higher_007",
+   "zone_cells": 216,
+   "zone_seen": 32,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1096
+  },
+  {
+   "frame": "higher_008",
+   "zone_cells": 216,
+   "zone_seen": 29,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 16,
+   "occupied_total": 1100
+  },
+  {
+   "frame": "higher_009",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 18,
+   "occupied_total": 1100
+  },
+  {
+   "frame": "higher_010",
+   "zone_cells": 216,
+   "zone_seen": 30,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 17,
+   "occupied_total": 1102
+  },
+  {
+   "frame": "higher_011",
+   "zone_cells": 216,
+   "zone_seen": 31,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 18,
+   "occupied_total": 1104
+  },
+  {
+   "frame": "higher_012",
+   "zone_cells": 216,
+   "zone_seen": 32,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1105
+  },
+  {
+   "frame": "higher_013",
+   "zone_cells": 216,
+   "zone_seen": 32,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1105
+  },
+  {
+   "frame": "higher_014",
+   "zone_cells": 216,
+   "zone_seen": 32,
+   "zone_occupied": 13,
+   "zone_ground_evidence": 19,
+   "occupied_total": 1106
+  }
+ ],
+ "floor_only": [
+  {
+   "frame": "original_004",
+   "occupied_cells": 95,
+   "ground_cells": 100,
+   "touched_cells": 195
+  },
+  {
+   "frame": "original_005",
+   "occupied_cells": 120,
+   "ground_cells": 85,
+   "touched_cells": 205
+  },
+  {
+   "frame": "original_006",
+   "occupied_cells": 136,
+   "ground_cells": 74,
+   "touched_cells": 210
+  },
+  {
+   "frame": "original_007",
+   "occupied_cells": 151,
+   "ground_cells": 66,
+   "touched_cells": 217
+  },
+  {
+   "frame": "original_008",
+   "occupied_cells": 156,
+   "ground_cells": 60,
+   "touched_cells": 216
+  },
+  {
+   "frame": "original_009",
+   "occupied_cells": 160,
+   "ground_cells": 60,
+   "touched_cells": 220
+  },
+  {
+   "frame": "original_010",
+   "occupied_cells": 181,
+   "ground_cells": 44,
+   "touched_cells": 225
+  },
+  {
+   "frame": "original_011",
+   "occupied_cells": 184,
+   "ground_cells": 44,
+   "touched_cells": 228
+  },
+  {
+   "frame": "original_012",
+   "occupied_cells": 186,
+   "ground_cells": 45,
+   "touched_cells": 231
+  },
+  {
+   "frame": "original_013",
+   "occupied_cells": 187,
+   "ground_cells": 40,
+   "touched_cells": 227
+  },
+  {
+   "frame": "original_014",
+   "occupied_cells": 191,
+   "ground_cells": 41,
+   "touched_cells": 232
+  },
+  {
+   "frame": "higher_000",
+   "occupied_cells": 197,
+   "ground_cells": 35,
+   "touched_cells": 232
+  },
+  {
+   "frame": "higher_001",
+   "occupied_cells": 202,
+   "ground_cells": 35,
+   "touched_cells": 237
+  },
+  {
+   "frame": "higher_002",
+   "occupied_cells": 202,
+   "ground_cells": 39,
+   "touched_cells": 241
+  },
+  {
+   "frame": "higher_003",
+   "occupied_cells": 203,
+   "ground_cells": 35,
+   "touched_cells": 238
+  },
+  {
+   "frame": "higher_004",
+   "occupied_cells": 206,
+   "ground_cells": 31,
+   "touched_cells": 237
+  },
+  {
+   "frame": "higher_005",
+   "occupied_cells": 206,
+   "ground_cells": 31,
+   "touched_cells": 237
+  },
+  {
+   "frame": "higher_006",
+   "occupied_cells": 208,
+   "ground_cells": 30,
+   "touched_cells": 238
+  },
+  {
+   "frame": "higher_007",
+   "occupied_cells": 211,
+   "ground_cells": 28,
+   "touched_cells": 239
+  },
+  {
+   "frame": "higher_008",
+   "occupied_cells": 211,
+   "ground_cells": 28,
+   "touched_cells": 239
+  },
+  {
+   "frame": "higher_009",
+   "occupied_cells": 211,
+   "ground_cells": 28,
+   "touched_cells": 239
+  },
+  {
+   "frame": "higher_010",
+   "occupied_cells": 211,
+   "ground_cells": 31,
+   "touched_cells": 242
+  },
+  {
+   "frame": "higher_011",
+   "occupied_cells": 212,
+   "ground_cells": 28,
+   "touched_cells": 240
+  },
+  {
+   "frame": "higher_012",
+   "occupied_cells": 213,
+   "ground_cells": 26,
+   "touched_cells": 239
+  },
+  {
+   "frame": "higher_013",
+   "occupied_cells": 213,
+   "ground_cells": 26,
+   "touched_cells": 239
+  },
+  {
+   "frame": "higher_014",
+   "occupied_cells": 214,
+   "ground_cells": 24,
+   "touched_cells": 238
+  }
+ ],
+ "floor_only_note": "只输入纯地砖像素；occupied_cells 全部为噪声造成的虚假占用"
+}

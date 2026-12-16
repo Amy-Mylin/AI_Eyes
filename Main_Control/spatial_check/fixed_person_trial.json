@@ -1,0 +1,15 @@
+{
+  "kind": "single-person-development-envelope",
+  "description": "按一位测试者站姿尺寸固定的几何试验，穿戴及摆动占用未核验",
+  "body": {
+    "source": "固定单人开发轮廓",
+    "width_m": 0.497,
+    "width_source": "用户报告站姿外肩宽，作为本次试验横向占用",
+    "depth_m": 0.245,
+    "depth_source": "用户报告站姿胸厚，作为本次试验前后占用",
+    "height_m": 1.78,
+    "height_source": "测试者身高，作为本次试验高度",
+    "clearance_m": 0.05,
+    "clearance_source": "开发对照假设，每侧5厘米"
+  }
+}

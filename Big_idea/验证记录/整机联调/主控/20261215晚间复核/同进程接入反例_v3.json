@@ -1,0 +1,15 @@
+{
+  "camera_started": false,
+  "mock_only": true,
+  "package": "44cd218387f0dfb356d9dd401bc5494eba922c470712e232e08abd680f33b956",
+  "entry": "18810a8de5d42baad981fc2f872185cdd982eb1955b1d6d12bd1ef459ad98286",
+  "shadow": "b924f550eadaa303cf00ddf586f663b793dac166b37a6a43e56bf713bab2c6eb",
+  "spawn_transport": "serializable",
+  "fake_completion_accepted": true,
+  "pushes_before_any_clear_after_complete": [
+    [
+      "shadow_old",
+      48480
+    ]
+  ]
+}

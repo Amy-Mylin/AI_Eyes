@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>本地GPU真实模型比较</title>
+<style>body{margin:0;background:#101615;color:white;font:15px system-ui}canvas{display:block;width:100vw!important;height:100vh!important}#panel{position:fixed;left:12px;top:10px;padding:10px;background:#13241de8;max-width:720px}a{color:#a6ead4}button,select{font:inherit;margin:4px;padding:5px}#status{white-space:pre-wrap}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<div id="panel">历史采集模型 · 非当前现场，移动椅子不会自动更新<br><a href="?mode=gaussian">高斯GPU</a>　<a href="?mode=cloud">真实深度点云GPU</a>　<select id="poses"></select><button id="test">测30秒</button><div id="status">加载中…</div></div>
+<script type="module">
+import * as THREE from 'three';
+import * as GS from './node_modules/@mkkellogg/gaussian-splats-3d/build/gaussian-splats-3d.module.js';
+import {PLYLoader} from 'three/addons/loaders/PLYLoader.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const root='../captures/20261109_165408/reconstruction/',mode=new URLSearchParams(location.search).get('mode')||'gaussian';
+const status=document.querySelector('#status'),t0=performance.now();
+const renderer=new THREE.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(1920,1080);document.body.append(renderer.domElement);
+const gl=renderer.getContext(),dbg=gl.getExtension('WEBGL_debug_renderer_info');
+const hardware=dbg?gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER);
+const camera=new THREE.PerspectiveCamera(2*Math.atan(240/604.67)*180/Math.PI,1920/1080,.01,5000);
+const metadata=await(await fetch(root+'cameras.json')).json();
+const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;
+let pose, viewer,scene=new THREE.Scene();scene.background=new THREE.Color('#111918');
+function setPose(key){pose=metadata.views[key];const C=new THREE.Vector3(...pose.C),forward=new THREE.Vector3(...pose.R[2]);camera.position.copy(C);camera.up.set(...pose.R[1]).negate();controls.target.copy(C.clone().addScaledVector(forward,100));camera.lookAt(controls.target);controls.update();}
+for(const k of Object.keys(metadata.views).sort())document.querySelector('#poses').add(new Option(k,k));
+document.querySelector('#poses').value='f00055.png';setPose('f00055.png');document.querySelector('#poses').onchange=e=>setPose(e.target.value);
+try{
+if(mode==='gaussian'){
+viewer=new GS.Viewer({selfDrivenMode:false,renderer,camera,useBuiltInControls:false,sharedMemoryForWorkers:false,gpuAcceleratedSort:false,integerBasedSort:false,sphericalHarmonicsDegree:1,sceneRevealMode:GS.SceneRevealMode.Instant,renderMode:GS.RenderMode.Always});
+await viewer.addSplatScene(root+'fit/export_2100.ply',{showLoadingUI:false,progressiveLoad:false,splatAlphaRemovalThreshold:1});
+}else{const geometry=await new PLYLoader().loadAsync(root+'depth_fused.ply');scene.add(new THREE.Points(geometry,new THREE.PointsMaterial({size:1,sizeAttenuation:false,vertexColors:true})));}
+window.debug=()=>({renderCount:viewer?.splatRenderCount,ready:viewer?.splatRenderReady,initialized:viewer?.initialized,camera:camera.position.toArray(),calls:renderer.info.render.calls,geometryCount:viewer?.splatMesh?.geometry?.instanceCount});window.viewer=viewer;const draw=()=>{if(viewer){viewer.update();viewer.render();}else renderer.render(scene,camera);};
+for(let i=0;i<240;i++){draw();if(!viewer||viewer.splatMesh.geometry.instanceCount>0)break;await new Promise(requestAnimationFrame);}draw();gl.finish();if(viewer&&viewer.splatMesh.geometry.instanceCount===0)throw Error("模型未出图，不能计入性能结果");window.loadResult={mode,hardware,load_ms:performance.now()-t0,width:gl.drawingBufferWidth,height:gl.drawingBufferHeight};window.ready=true;
+let bench=null,prev=0,initial=0;
+function loop(now){
+ if(bench){const t=(now-initial)/1000;camera.position.fromArray(pose.C).addScaledVector(new THREE.Vector3(...pose.R[0]),3*Math.sin(t*.8));camera.lookAt(controls.target);if(prev&&t>2)bench.push(now-prev);prev=now;}
+ controls.update();draw();
+ // 只在测试时同步GPU，确保每次计入的帧已经绘制完成。
+ if(bench)gl.finish();
+ requestAnimationFrame(loop);
+}requestAnimationFrame(loop);
+window.benchmark=async(seconds=30)=>{setPose('f00055.png');bench=[];prev=0;initial=performance.now();status.textContent='正在测量：相同虚拟横移，1920×1080';await new Promise(r=>setTimeout(r,seconds*1000));const values=bench;bench=null;values.sort((a,b)=>a-b);const mean=values.reduce((a,b)=>a+b,0)/values.length;window.result={...window.loadResult,duration_s:seconds,warmup_excluded_s:2,frames:values.length,fps:1000/mean,frame_median_ms:values[Math.floor(values.length*.5)],frame_p95_ms:values[Math.floor(values.length*.95)],over_33ms:values.filter(x=>x>33.33).length,js_heap:performance.memory?.usedJSHeapSize,scope:'浏览器RAF帧间隔，测试期间gl.finish同步GPU；不是显示器扫描测量'};status.textContent=`${mode} · 本地历史模型\n加载 ${(window.result.load_ms/1000).toFixed(2)} 秒；渲染循环 ${window.result.fps.toFixed(1)} 帧/秒\nP95帧间隔 ${window.result.frame_p95_ms.toFixed(2)} 毫秒 · ${seconds}秒短测\n此结果不代表现场模型持续更新或长时间稳定性`;return window.result;};
+document.querySelector('#test').onclick=()=>window.benchmark();status.textContent=`${mode} · 1920×1080\n${hardware}\n加载并首帧完成 ${(window.loadResult.load_ms/1000).toFixed(2)} 秒；拖动旋转、滚轮缩放`;
+}catch(e){window.failure=String(e);status.textContent=String(e);throw e;}
+</script></html>
+
+
+
+

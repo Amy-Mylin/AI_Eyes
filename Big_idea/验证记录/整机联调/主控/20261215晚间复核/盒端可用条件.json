@@ -1,0 +1,124 @@
+{
+  "check_local": "2026-12-15 19:41 UTC+8",
+  "boot_same": true,
+  "uid": 2002,
+  "kernel": "6.8.12-1021-tegra",
+  "arch": "aarch64",
+  "only_stat": false,
+  "python": "3.12.3",
+  "checks": {
+    "usbmon2": {
+      "exists": false,
+      "reason": 2
+    },
+    "usbmon_module": {
+      "exists": false,
+      "reason": 2
+    },
+    "capture_lock": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o600",
+      "type": "file"
+    },
+    "motion_lock": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o600",
+      "type": "file"
+    },
+    "sensor_sdk": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o664",
+      "type": "file"
+    },
+    "route_batch": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o700",
+      "type": "dir"
+    },
+    "arm_dir": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o700",
+      "type": "dir"
+    }
+  },
+  "route_files": {
+    "A_c5570f5f": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o600",
+      "type": "file"
+    },
+    "B_7be29ec9": {
+      "exists": true,
+      "readable": true,
+      "mode": "0o664",
+      "type": "file"
+    }
+  },
+  "route_raw": {
+    "A_c5570f5f": {
+      "manifest_sha256": "16f19e8a174cc4ad8f68dda2d5fb65f89818681b8281af4a1fd997db1ac5af69",
+      "raw_path": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o700",
+        "type": "dir"
+      },
+      "cam0": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      },
+      "cam1": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      },
+      "calibration": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      }
+    },
+    "B_7be29ec9": {
+      "manifest_sha256": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+      "raw_path": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o700",
+        "type": "dir"
+      },
+      "cam0": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      },
+      "cam1": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      },
+      "calibration": {
+        "exists": true,
+        "readable": true,
+        "mode": "0o600",
+        "type": "file"
+      }
+    }
+  },
+  "scope": "stat, boot and archived manifests only",
+  "ran_camera": false,
+  "read_device_payloads": false,
+  "route_folder": "online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc",
+  "pc_archived_manifests_match": true
+}

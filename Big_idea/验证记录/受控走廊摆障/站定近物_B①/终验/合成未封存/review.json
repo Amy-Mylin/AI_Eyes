@@ -1,0 +1,11 @@
+{
+  "archive": "C:\\Users\\Amy\\AppData\\Local\\Temp\\tmpsor7g6ey\\capture",
+  "guidance": false,
+  "permission": false,
+  "integrity": false,
+  "usable_for_alignment": false,
+  "errors": [
+    "ValueError('录制未封存，保留中断现场')"
+  ],
+  "warnings": []
+}

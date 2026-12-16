@@ -1,0 +1,30 @@
+{
+  "local_start": "2026-12-15T22:15:49.651+08:00",
+  "local_end": "2026-12-15T22:15:50.684+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T22:15:51.025+08:00",
+    "same": {
+      "boot": true,
+      "usb": true,
+      "service": true,
+      "locks": true,
+      "acl": true,
+      "ext4_errors": true,
+      "aer": true
+    },
+    "free": true,
+    "related": 0,
+    "run_exists": false,
+    "acl": [
+      "user::rw-",
+      "group::rw-",
+      "other::r--"
+    ],
+    "node": "/dev/bus/usb/002/002",
+    "candidate": "152d06eeb3bec05a435f2a4514c528240c1633eb2df0ae4498e9c003ce82d01f",
+    "before": "16c2395df32842555670419030b6497a45e1f99e9b47d2374768a13541b3c60d",
+    "supervisor": "1819b55746a8be984cc25eaf3b2af354c05191604696114c78b2aa357e35b3ad"
+  },
+  "stderr": ""
+}

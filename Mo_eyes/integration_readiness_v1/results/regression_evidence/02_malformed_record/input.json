@@ -1,0 +1,91 @@
+{
+  "schema": "glasses-design-input.v1",
+  "version": "synthetic-test-1",
+  "evidence_kind": "synthetic_fixture",
+  "source_root": "E:\\AI_Eyes\\Mo_eyes\\integration_readiness_v1\\results\\regression_evidence\\synthetic_sources",
+  "sources": [
+    {
+      "id": "r1_front",
+      "path": "front.svg",
+      "sha256": "90c2de54d776a5175bca1b88bac4e74e91fee7e0242a6789820fe3f169bbe9cd",
+      "evidence_type": "r1_view",
+      "scope": "front"
+    },
+    {
+      "id": "r1_top",
+      "path": "top.svg",
+      "sha256": "8bb705aadf83ee8333cff4d02bde711c85df633498fc93d613aa43e3a0340eb2",
+      "evidence_type": "r1_view",
+      "scope": "top"
+    },
+    {
+      "id": "r1_left",
+      "path": "left.svg",
+      "sha256": "ec1828258f725dd7e0c6d76f7c15e3a68ee7eccb3d759aaaa9d3c93bc19cec20",
+      "evidence_type": "r1_view",
+      "scope": "left"
+    },
+    {
+      "id": "r1_right",
+      "path": "right.svg",
+      "sha256": "1d5abbdd9562fbd91be9049cec9a1a703d9e807895346eb64df526df0a135729",
+      "evidence_type": "r1_view",
+      "scope": "right"
+    },
+    {
+      "id": "r1_rear",
+      "path": "rear.svg",
+      "sha256": "ab41c1f6d95d58b6a8e51b54df27b37cea0adb5e052615cb1d49385f0e2beecc",
+      "evidence_type": "r1_view",
+      "scope": "rear"
+    }
+  ],
+  "parts": [
+    "bad-record"
+  ],
+  "connections": [],
+  "supports": {
+    "points_mm": [
+      [
+        0,
+        50,
+        0
+      ],
+      [
+        -50,
+        -50,
+        0
+      ],
+      [
+        50,
+        -50,
+        0
+      ]
+    ],
+    "cable_force_n": [
+      0,
+      0,
+      0
+    ],
+    "cable_application_mm": [
+      0,
+      0,
+      0
+    ]
+  },
+  "approvals": {
+    "appearance_confirmed": false,
+    "formal_cad_authorized": false
+  },
+  "design_checks": [
+    {
+      "id": "all_components_included",
+      "category": "coverage",
+      "status": "documented",
+      "source_ids": [
+        "r1_front"
+      ],
+      "detail": "合成测试只有一个质量块；清单完整性仅对合成模型成立"
+    }
+  ]
+}

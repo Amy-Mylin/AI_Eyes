@@ -1,0 +1,1 @@
+{"state": "preflight", "message": "计算盒已重连，正在检查六路传感器组合。采集尚未开始。", "checks": [{"label": "本机控制服务", "ok": true}, {"label": "计算盒连接与采集包", "ok": true}, {"label": "六路档位正在核对", "ok": false}]}

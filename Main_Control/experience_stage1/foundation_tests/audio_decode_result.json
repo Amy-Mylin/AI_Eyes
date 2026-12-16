@@ -1,0 +1,131 @@
+{
+  "mode": "real_KWS_and_ASR_Piper_audio_file_replay",
+  "physical_audio": false,
+  "cases": [
+    {
+      "case": "welcome_proposed",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "你好欢迎使用智能眼镜",
+          "keyword_hit": false,
+          "own_speech": true,
+          "decision": null
+        }
+      ],
+      "kws_hits": []
+    },
+    {
+      "case": "road",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "这条小路怎么走",
+          "keyword_hit": true,
+          "own_speech": false,
+          "decision": null
+        }
+      ],
+      "kws_hits": [
+        11420
+      ]
+    },
+    {
+      "case": "look",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "前方有什么",
+          "keyword_hit": false,
+          "own_speech": false,
+          "decision": null
+        }
+      ],
+      "kws_hits": []
+    },
+    {
+      "case": "short",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "小",
+          "keyword_hit": true,
+          "own_speech": false,
+          "decision": {
+            "action": "wake_ack"
+          }
+        }
+      ],
+      "kws_hits": [
+        31100
+      ]
+    },
+    {
+      "case": "look",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "前方有什么",
+          "keyword_hit": false,
+          "own_speech": false,
+          "decision": {
+            "action": "ask",
+            "question": "前方有什么"
+          }
+        }
+      ],
+      "kws_hits": []
+    },
+    {
+      "case": "double",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "小鹿小鹿",
+          "keyword_hit": true,
+          "own_speech": false,
+          "decision": {
+            "action": "wake_ack"
+          }
+        }
+      ],
+      "kws_hits": [
+        51100
+      ]
+    },
+    {
+      "case": "look",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "前方有什么",
+          "keyword_hit": false,
+          "own_speech": false,
+          "decision": {
+            "action": "ask",
+            "question": "前方有什么"
+          }
+        }
+      ],
+      "kws_hits": []
+    },
+    {
+      "case": "combined",
+      "synthetic_voice": true,
+      "utterances": [
+        {
+          "text": "小路前方有什么",
+          "keyword_hit": true,
+          "own_speech": false,
+          "decision": {
+            "action": "ask",
+            "question": "前方有什么"
+          }
+        }
+      ],
+      "kws_hits": [
+        71100
+      ]
+    }
+  ]
+}

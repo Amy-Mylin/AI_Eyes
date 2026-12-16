@@ -1,0 +1,111 @@
+{
+  "source_sha256": "2626af6a9accd69d8a36326bf73777bcb1f2087ddb8bfc466795fc4be7cd5d1d",
+  "same_boot_device_and_sdk": true,
+  "evidence_files": 11,
+  "window": {
+    "lock_start_ns": 1270597606623,
+    "lock_end_ns": 1330597606623,
+    "startup_ms": 191.538,
+    "request_stop_minus_end_ms": 12.683,
+    "first_inertial_before_first_image": true,
+    "first_accel_next_2p2s": {
+      "gyro": 432,
+      "accel": 565,
+      "left": 31,
+      "right": 31
+    },
+    "samples": {
+      "gyro": {
+        "received": 12053,
+        "window_samples": 12021,
+        "interval_s": 60.008336,
+        "domains": {
+          "Global Time": 12023
+        },
+        "missed": 0,
+        "repeated_or_reversed": 0,
+        "rate_hz": 200.33695,
+        "host_max_ms": 6.00208,
+        "sensor_max_ms": 5.03906,
+        "late_host": 0,
+        "late_sensor": 0,
+        "covered": true,
+        "valid": true
+      },
+      "accel": {
+        "received": 15241,
+        "window_samples": 15182,
+        "interval_s": 60.003278,
+        "domains": {
+          "Global Time": 15184
+        },
+        "missed": 0,
+        "repeated_or_reversed": 0,
+        "rate_hz": 253.0345,
+        "host_max_ms": 4.99071,
+        "sensor_max_ms": 3.99097,
+        "late_host": 0,
+        "late_sensor": 0,
+        "covered": true,
+        "valid": true
+      },
+      "left": {
+        "received": 901,
+        "window_samples": 899,
+        "interval_s": 60.011604,
+        "domains": {
+          "Global Time": 901
+        },
+        "missed": 0,
+        "repeated_or_reversed": 0,
+        "rate_hz": 14.99674,
+        "host_max_ms": 67.46762,
+        "sensor_max_ms": 67.23096,
+        "late_host": 0,
+        "late_sensor": 0,
+        "covered": true,
+        "valid": true
+      },
+      "right": {
+        "received": 901,
+        "window_samples": 899,
+        "interval_s": 60.01159,
+        "domains": {
+          "Global Time": 901
+        },
+        "missed": 0,
+        "repeated_or_reversed": 0,
+        "rate_hz": 14.99674,
+        "host_max_ms": 67.47085,
+        "sensor_max_ms": 67.23096,
+        "late_host": 0,
+        "late_sensor": 0,
+        "covered": true,
+        "valid": true
+      }
+    },
+    "pairs": {
+      "received": 901,
+      "window_samples": 899,
+      "interval_s": 60.01159,
+      "domains": {
+        "Global Time": 901
+      },
+      "missed": 0,
+      "repeated_or_reversed": 0,
+      "rate_hz": 14.99674,
+      "host_max_ms": 67.47085,
+      "sensor_max_ms": 67.23096,
+      "late_host": 0,
+      "late_sensor": 0,
+      "covered": true,
+      "valid": true
+    }
+  },
+  "raw_software_exit": 1,
+  "raw_software_pass": false,
+  "restoration_verified_independently": true,
+  "controlled_streams_60s_verified": true,
+  "walking_validated": false,
+  "six_streams_verified": false
+}

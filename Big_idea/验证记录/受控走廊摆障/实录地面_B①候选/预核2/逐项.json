@@ -1,0 +1,681 @@
+{
+ "measured_empty_full": {
+  "n": 12,
+  "cells": 60,
+  "first": {
+   "sdk": 13,
+   "cells": [
+    [
+     22,
+     17
+    ],
+    [
+     24,
+     17
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     26,
+     20
+    ],
+    [
+     27,
+     22
+    ],
+    [
+     29,
+     21
+    ],
+    [
+     29,
+     22
+    ],
+    [
+     30,
+     21
+    ],
+    [
+     30,
+     22
+    ]
+   ]
+  },
+  "first_miss": null,
+  "instant_hits": 204,
+  "prior_block_cell_frames": 412,
+  "candidate_block_cell_frames": 348,
+  "original_observed": 1,
+  "candidate_observed": 1,
+  "whole_recoveries": 0,
+  "transitions": 12,
+  "final_single": 14,
+  "final_single_cleared": 7,
+  "final_missing": 19,
+  "final_released": [
+   [
+    21,
+    18
+   ],
+   [
+    24,
+    17
+   ],
+   [
+    24,
+    18
+   ],
+   [
+    24,
+    19
+   ],
+   [
+    25,
+    17
+   ],
+   [
+    25,
+    19
+   ],
+   [
+    28,
+    17
+   ]
+  ],
+  "renewed_and_hit_again": [
+   {
+    "cell": [
+     22,
+     22
+    ],
+    "hit": 19,
+    "confirmed": [
+     25,
+     32
+    ],
+    "kind": "原层恢复",
+    "rays": 21,
+    "levels": [
+     1
+    ],
+    "status": "未知"
+   },
+   {
+    "cell": [
+     28,
+     18
+    ],
+    "hit": 19,
+    "confirmed": [
+     25,
+     32
+    ],
+    "kind": "原层恢复",
+    "rays": 5,
+    "levels": [
+     1
+    ],
+    "status": "未知"
+   },
+   {
+    "cell": [
+     22,
+     20
+    ],
+    "hit": 25,
+    "confirmed": [
+     38,
+     44
+    ],
+    "kind": "原层恢复",
+    "rays": 25,
+    "levels": [
+     1
+    ],
+    "status": "未知"
+   },
+   {
+    "cell": [
+     21,
+     17
+    ],
+    "hit": 25,
+    "confirmed": [
+     44,
+     50
+    ],
+    "kind": "原层恢复",
+    "rays": 3,
+    "levels": [
+     1
+    ],
+    "status": "未知"
+   },
+   {
+    "cell": [
+     29,
+     17
+    ],
+    "hit": 50,
+    "confirmed": [
+     56,
+     62
+    ],
+    "kind": "原层恢复",
+    "rays": 3,
+    "levels": [
+     7
+    ],
+    "status": "未知"
+   }
+  ],
+  "last": {
+   "sdk": 74,
+   "t": 4.464417724609375,
+   "file": "00023.png",
+   "masked_sha": "b16a24a16b2b81c19437f8e51d9e5d3479173546c884a4dad31200fdbea49f89",
+   "positive": 18,
+   "negative": 6,
+   "current": 21,
+   "retained_positive": 21,
+   "retained_drop": 22,
+   "immediate_missed": 0,
+   "original": {
+    "block": 48,
+    "history": 27,
+    "observed": 0,
+    "unknown": 12,
+    "floor": 51,
+    "levels": 180
+   },
+   "candidate": {
+    "block": 41,
+    "history": 20,
+    "observed": 0,
+    "unknown": 19,
+    "floor": 51,
+    "levels": 173
+   },
+   "partial": 7,
+   "changed": [
+    [
+     21,
+     18
+    ],
+    [
+     24,
+     17
+    ],
+    [
+     24,
+     18
+    ],
+    [
+     24,
+     19
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     28,
+     17
+    ]
+   ],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ },
+ "measured_empty_train_only": {
+  "n": 12,
+  "cells": 60,
+  "first": {
+   "sdk": 13,
+   "cells": [
+    [
+     22,
+     17
+    ],
+    [
+     24,
+     17
+    ],
+    [
+     25,
+     17
+    ]
+   ]
+  },
+  "first_miss": null,
+  "instant_hits": 16,
+  "prior_block_cell_frames": 105,
+  "candidate_block_cell_frames": 74,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 5,
+  "final_single": 7,
+  "final_single_cleared": 4,
+  "final_missing": 53,
+  "final_released": [
+   [
+    21,
+    18
+   ],
+   [
+    24,
+    17
+   ],
+   [
+    24,
+    18
+   ],
+   [
+    24,
+    19
+   ]
+  ],
+  "renewed_and_hit_again": [
+   {
+    "cell": [
+     21,
+     17
+    ],
+    "hit": 25,
+    "confirmed": [
+     44,
+     50
+    ],
+    "kind": "原层恢复",
+    "rays": 3,
+    "levels": [
+     1
+    ],
+    "status": "未知"
+   }
+  ],
+  "last": {
+   "sdk": 74,
+   "t": 4.464417724609375,
+   "file": "00023.png",
+   "masked_sha": "379d29af355d982cab6851348037d9c7afd01cae136f500e8136065ee9e70be5",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 3,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 11,
+    "history": 11,
+    "observed": 0,
+    "unknown": 49,
+    "floor": 16,
+    "levels": 12
+   },
+   "candidate": {
+    "block": 7,
+    "history": 7,
+    "observed": 0,
+    "unknown": 53,
+    "floor": 16,
+    "levels": 8
+   },
+   "partial": 4,
+   "changed": [
+    [
+     21,
+     18
+    ],
+    [
+     24,
+     17
+    ],
+    [
+     24,
+     18
+    ],
+    [
+     24,
+     19
+    ]
+   ],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ },
+ "measured_empty_ideal": {
+  "n": 12,
+  "cells": 60,
+  "first": null,
+  "first_miss": null,
+  "instant_hits": 0,
+  "prior_block_cell_frames": 0,
+  "candidate_block_cell_frames": 0,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 0,
+  "final_single": 0,
+  "final_single_cleared": 0,
+  "final_missing": 60,
+  "final_released": [],
+  "renewed_and_hit_again": [],
+  "last": {
+   "sdk": 74,
+   "t": 4.464417724609375,
+   "file": "00023.png",
+   "masked_sha": "389dae04274782f7bdaa1d116fb8cf54c46cb77283fddbed25423dddca180753",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 60,
+    "floor": 15,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ },
+ "left_wheel": {
+  "n": 26,
+  "cells": 4400,
+  "first": {
+   "sdk": 30,
+   "cells": [
+    [
+     24,
+     12
+    ],
+    [
+     24,
+     13
+    ]
+   ]
+  },
+  "first_miss": null,
+  "instant_hits": 52,
+  "prior_block_cell_frames": 52,
+  "candidate_block_cell_frames": 52,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 0,
+  "final_single": 0,
+  "final_single_cleared": 0,
+  "final_missing": 4398,
+  "final_released": [],
+  "renewed_and_hit_again": [],
+  "last": {
+   "sdk": 198,
+   "t": 11.199381103515625,
+   "file": "higher_014_depth.png",
+   "masked_sha": "651b2cbb819986ecf461500960c0d7d73ee7c1875f7c47c7afaa21f581328ffc",
+   "positive": 2,
+   "negative": 0,
+   "current": 2,
+   "retained_positive": 2,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 2,
+    "history": 0,
+    "observed": 0,
+    "unknown": 4398,
+    "floor": 0,
+    "levels": 2
+   },
+   "candidate": {
+    "block": 2,
+    "history": 0,
+    "observed": 0,
+    "unknown": 4398,
+    "floor": 0,
+    "levels": 2
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": 0.052364828206700076,
+   "permission": false
+  }
+ },
+ "left_seat": {
+  "n": 26,
+  "cells": 4400,
+  "first": {
+   "sdk": 30,
+   "cells": [
+    [
+     22,
+     10
+    ],
+    [
+     23,
+     9
+    ],
+    [
+     23,
+     10
+    ],
+    [
+     23,
+     11
+    ],
+    [
+     23,
+     12
+    ],
+    [
+     24,
+     10
+    ],
+    [
+     24,
+     11
+    ],
+    [
+     25,
+     9
+    ],
+    [
+     25,
+     10
+    ]
+   ]
+  },
+  "first_miss": null,
+  "instant_hits": 162,
+  "prior_block_cell_frames": 319,
+  "candidate_block_cell_frames": 319,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 0,
+  "final_single": 3,
+  "final_single_cleared": 0,
+  "final_missing": 4385,
+  "final_released": [],
+  "renewed_and_hit_again": [],
+  "last": {
+   "sdk": 198,
+   "t": 11.199381103515625,
+   "file": "higher_014_depth.png",
+   "masked_sha": "b136c27b36194255b9b06223f7ec330ca77332c0943c90b909a3ebeccd504aa6",
+   "positive": 8,
+   "negative": 0,
+   "current": 8,
+   "retained_positive": 12,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 15,
+    "history": 7,
+    "observed": 0,
+    "unknown": 4385,
+    "floor": 0,
+    "levels": 21
+   },
+   "candidate": {
+    "block": 15,
+    "history": 7,
+    "observed": 0,
+    "unknown": 4385,
+    "floor": 0,
+    "levels": 21
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ },
+ "core_inside": {
+  "n": 26,
+  "cells": 17,
+  "first": {
+   "sdk": 36,
+   "cells": [
+    [
+     28,
+     20
+    ]
+   ]
+  },
+  "first_miss": null,
+  "instant_hits": 59,
+  "prior_block_cell_frames": 199,
+  "candidate_block_cell_frames": 191,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 1,
+  "final_single": 4,
+  "final_single_cleared": 1,
+  "final_missing": 6,
+  "final_released": [
+   [
+    22,
+    20
+   ]
+  ],
+  "renewed_and_hit_again": [],
+  "last": {
+   "sdk": 198,
+   "t": 11.199381103515625,
+   "file": "higher_014_depth.png",
+   "masked_sha": "1584f791758af98caaa4619891805538f5a927fd91e821ac58f0a0a5e4d3558f",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 5,
+   "retained_drop": 5,
+   "immediate_missed": 0,
+   "original": {
+    "block": 12,
+    "history": 12,
+    "observed": 0,
+    "unknown": 5,
+    "floor": 14,
+    "levels": 18
+   },
+   "candidate": {
+    "block": 11,
+    "history": 11,
+    "observed": 0,
+    "unknown": 6,
+    "floor": 14,
+    "levels": 17
+   },
+   "partial": 1,
+   "changed": [
+    [
+     22,
+     20
+    ]
+   ],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ },
+ "ideal_plane": {
+  "n": 26,
+  "cells": 17,
+  "first": null,
+  "first_miss": null,
+  "instant_hits": 0,
+  "prior_block_cell_frames": 0,
+  "candidate_block_cell_frames": 0,
+  "original_observed": 0,
+  "candidate_observed": 0,
+  "whole_recoveries": 0,
+  "transitions": 0,
+  "final_single": 0,
+  "final_single_cleared": 0,
+  "final_missing": 17,
+  "final_released": [],
+  "renewed_and_hit_again": [],
+  "last": {
+   "sdk": 198,
+   "t": 11.199381103515625,
+   "file": "higher_014_depth.png",
+   "masked_sha": "c9fb282f78f6484b2311c5456b983df0645920ba71cef8af01f91991dbf6874d",
+   "positive": 0,
+   "negative": 0,
+   "current": 0,
+   "retained_positive": 0,
+   "retained_drop": 0,
+   "immediate_missed": 0,
+   "original": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 17,
+    "floor": 17,
+    "levels": 0
+   },
+   "candidate": {
+    "block": 0,
+    "history": 0,
+    "observed": 0,
+    "unknown": 17,
+    "floor": 17,
+    "levels": 0
+   },
+   "partial": 0,
+   "changed": [],
+   "new_observed": [],
+   "wheel_h_m": null,
+   "permission": false
+  }
+ }
+}

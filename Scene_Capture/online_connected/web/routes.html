@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>教室路线与量距</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#132229;color:#eff5f6}*{box-sizing:border-box}body{margin:0}main{max-width:1480px;margin:auto;padding:15px 20px}header,.tools,.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{font-size:1.4rem;margin:0 auto 2px 0}h2{font-size:1.1rem;margin:0 0 9px}p{margin:6px 0;color:#c4d2d8}a{color:#8adbd3}button,input,select{background:#23383f;color:#eef5f6;border:1px solid #516770;border-radius:5px;padding:6px 9px;font:inherit}button{cursor:pointer}button:disabled{opacity:.5}input[type=text]{width:14em;max-width:100%}input[type=number]{width:7em}details{margin:6px 0}.tools{margin:12px 0}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:14px}.panel{padding:12px;background:#1a2d35;border-radius:7px}.view3d{display:block;width:100%;height:clamp(300px,51vh,570px);touch-action:none;background:#10222a}.photo{position:relative;line-height:0;display:inline-block;width:100%;margin-top:9px}.photo img{width:100%;display:block;cursor:crosshair}.photo svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.photo svg circle{fill:#f58e44;stroke:white;stroke-width:1}.photo svg line{stroke:#ffd38c;stroke-width:2}#notice{min-height:1.5em;color:#ffe4b3}label{display:inline-block;margin:3px 0}.items{display:grid;gap:6px;margin:10px 0}.item{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid #3b5057;padding:6px 0}.item span{flex:1;min-width:120px}.error{color:#ffb3a3}small{color:#b5c9cd}summary{cursor:pointer}.tools select{max-width:100%}[hidden]{display:none!important}@media(max-width:850px){main{padding:10px}.layout{grid-template-columns:1fr}.view3d{height:320px}}
+.photo-scroll{overflow:auto;max-height:530px}.photo-scroll.zoomed .photo{width:max-content}.photo-scroll.zoomed img{width:auto;max-width:none}
+</style></head><body><main>
+<header><h1>教室路线与量距</h1><span id="localHint" hidden>电脑已存副本</span><a id="editOnBox" hidden>在盒端编辑</a><a id="scanBack" href="index.html">返回扫描</a></header>
+<div class="tools"><label>已存记录 <select id="session"></select></label><button id="rename" disabled>给路线命名</button><button id="rebuild" disabled>回放这次录像建模</button><a id="gaussian" hidden>看电脑精修高斯</a><a id="export" hidden>导出路线和标注</a></div>
+<p id="info" role="status">正在读取已结束的扫描…</p>
+<div class="layout">
+ <section class="panel"><h2>采集轨迹与路线标注</h2>
+  <canvas class="view3d"></canvas>
+  <div class="actions"><label>三维内容 <select id="asset"></select></label><button id="overview">整体</button><button id="top">俯视</button><button id="recordedView">从实拍机位看</button><label><input id="showmodel" type="checkbox" checked> 教室模型</label><label><input id="showroute" type="checkbox" checked> 采集轨迹</label><a id="assetDownload" hidden>下载所选模型</a></div>
+  <p id="assetNote" aria-live="polite"></p>
+  <p>青线是扫描轨迹，橙点标出当前机位。黄箭头表示看向哪里，蓝箭头表示有连续位移依据的行进方向。紫点是采后核验的机位。</p>
+  <div class="actions"><button id="playRoute">回看这段路线</button><span id="playInfo" aria-live="polite"></span></div>
+  <details><summary>查看定位中断时间与实拍参照</summary><p id="gaps"></p><div id="gapMovieBox" hidden><p id="clipTitle"></p><video id="clip" controls playsinline preload="none" style="width:min(100%,600px)"></video></div><div id="returns" class="actions"></div><img id="returnPhoto" hidden alt="所选断点之前的已定位实拍" style="width:min(100%,480px)"></details>
+  <div id="proposalBox" hidden><h2>待核对的物品建议</h2><p>同一位置在两个实拍视角中均有检测和深度依据。确认后才写入物品标注。</p><div class="items" id="proposals"></div></div>
+  <h2>已存标注</h2><div class="items" id="items"></div>
+ </section>
+ <section class="panel"><h2 id="editHeading">新增标注</h2>
+  <label>类型 <select id="kind"><option value="waypoint">路线地标</option><option value="object">物品位置</option><option value="spacing">物品间距</option></select></label>
+  <label>名称 <input type="text" id="name" maxlength="80" placeholder="例如 门口、转弯处或桌间净距"></label>
+  <div id="pathpick"><label>用途 <select id="role"><option>地标</option><option>起点</option><option>转弯</option><option>终点</option></select></label><label>选路线机位 <input type="range" id="node" min="0" max="0" value="0"></label><p id="nodeinfo"></p></div>
+  <div id="imagepick" hidden><label>选实拍视角 <select id="frame"></select></label>
+   <p id="pickhint"></p><label><input type="checkbox" id="photozoom"> 按原图大小选点</label>
+   <div class="photo-scroll" id="photowrap"><div class="photo"><img id="photo" alt="选定机位的实拍照片"><svg id="pixels"></svg></div></div>
+   <div class="actions"><button id="undo">撤回最后一点</button><button id="resetpoints">重选端点</button></div>
+   <div id="tapeBox" hidden><label>测量用途 <select id="method"><option>两点直线距离</option><option>指定断面净距估计</option></select></label><label id="axisBox" hidden>宽度方向 <select id="axis"><option value="camera_horizontal">正面拍摄，沿镜头横向</option><option value="measured_line">沿另一条实物横线</option></select></label><label>同一断面的卷尺值（可选，厘米） <input type="number" id="tape" min="0.1" max="2000" step="any"></label></div>
+  </div>
+  <div class="actions"><button id="save">保存标注</button><button id="cancel" hidden>取消修改</button></div>
+  <p id="notice" aria-live="polite"></p>
+ </section>
+</div></main><script type="module" src="routes.bundle.js?v=20261116trackball"></script></body></html>

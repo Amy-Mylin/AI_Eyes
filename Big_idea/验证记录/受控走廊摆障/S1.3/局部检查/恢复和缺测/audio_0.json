@@ -1,0 +1,388 @@
+{
+ "cases": [
+  {
+   "duration_ms": null,
+   "events": [
+    {
+     "seq": 64,
+     "kind": "guidance.event",
+     "text": "停下，前方受阻。",
+     "id": "event-s1-reason_switch-1"
+    },
+    {
+     "seq": 72,
+     "kind": "output.cancel",
+     "text": null,
+     "id": null
+    },
+    {
+     "seq": 72,
+     "kind": "guidance.event",
+     "text": "停下，前方受阻。",
+     "id": "event-s1-reason_switch-3"
+    },
+    {
+     "seq": 80,
+     "kind": "output.cancel",
+     "text": null,
+     "id": null
+    },
+    {
+     "seq": 80,
+     "kind": "guidance.event",
+     "text": "停下，前方受阻。",
+     "id": "event-s1-reason_switch-5"
+    },
+    {
+     "seq": 88,
+     "kind": "output.cancel",
+     "text": null,
+     "id": null
+    }
+   ],
+   "last": {
+    "old": null,
+    "events": [],
+    "current": null,
+    "preempted_ordinary": false,
+    "resume": null,
+    "risk": {
+     "id": "event-s1-reason_switch-5",
+     "identity": [
+      "review12",
+      "sim-Z16",
+      1,
+      "stop",
+      "normal"
+     ],
+     "state": "expired",
+     "attempts": 3,
+     "started": false,
+     "closed_ms": 6766,
+     "issued_ms": 6287,
+     "cause": [
+      "review12",
+      "sim-Z16",
+      1,
+      "right_wall"
+     ],
+     "source_seq": 80,
+     "until_ms": 6766
+    },
+    "error": "OUTPUT_UNAVAILABLE",
+    "ordinary_active": false,
+    "mode": "synthetic_silent"
+   }
+  },
+  {
+   "duration_ms": 200,
+   "events": [
+    {
+     "seq": 64,
+     "kind": "guidance.event",
+     "text": "停下，前方受阻。",
+     "id": "event-s1-reason_switch-1"
+    },
+    {
+     "id": "event-s1-reason_switch-1",
+     "state": "started",
+     "accepted": true
+    },
+    {
+     "id": "event-s1-reason_switch-1",
+     "state": "completed",
+     "accepted": true
+    }
+   ],
+   "last": {
+    "old": null,
+    "events": [],
+    "current": null,
+    "preempted_ordinary": false,
+    "resume": null,
+    "risk": {
+     "id": "event-s1-reason_switch-1",
+     "identity": [
+      "review12",
+      "sim-Z16",
+      1,
+      "stop",
+      "normal"
+     ],
+     "state": "completed",
+     "attempts": 1,
+     "started": true,
+     "closed_ms": -1,
+     "issued_ms": 5220,
+     "cause": [
+      "review12",
+      "sim-Z16",
+      1,
+      "right_wall"
+     ],
+     "source_seq": 64,
+     "until_ms": 5700
+    },
+    "error": null,
+    "ordinary_active": false,
+    "mode": "synthetic_silent"
+   }
+  }
+ ],
+ "upgrade": [
+  {
+   "old": null,
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-escalation-1",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-escalation"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4220,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-escalation-1",
+      "sequence": 1,
+      "priority": "emergency",
+      "issued_mono_ms": 4220,
+      "valid_until_mono_ms": 4700,
+      "state_id": "9",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-escalation-1",
+      "state": "started",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-escalation-1",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-escalation-1",
+    "identity": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "stop",
+     "normal"
+    ],
+    "state": "started",
+    "attempts": 1,
+    "started": true,
+    "closed_ms": -1,
+    "issued_ms": 4220,
+    "cause": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "passage_blocked"
+    ],
+    "source_seq": 9,
+    "until_ms": 4700
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  {
+   "old": "event-s1-escalation-1",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-escalation-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-escalation-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-escalation"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4620,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-escalation-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "停步空间或复查不足"
+     },
+     "deadline_mono_ms": 5620,
+     "simulated_ack": {
+      "id": "event-s1-escalation-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-escalation-3",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-escalation"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4620,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-escalation-3",
+      "sequence": 3,
+      "priority": "emergency",
+      "issued_mono_ms": 4620,
+      "valid_until_mono_ms": 5100,
+      "state_id": "10",
+      "text": "停下，前方受阻。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-escalation-3",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-escalation-3",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-escalation-3",
+    "identity": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "stop",
+     "body_occupied"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 4620,
+    "cause": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "passage_blocked"
+    ],
+    "source_seq": 10,
+    "until_ms": 5100
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  },
+  {
+   "old": "event-s1-escalation-3",
+   "events": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-escalation-4",
+     "reply_to": null,
+     "request_id": "cancel-s1-escalation-4",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-escalation"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 5020,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-escalation-3",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "深度、定位或重力缺失"
+     },
+     "deadline_mono_ms": 6020,
+     "simulated_ack": {
+      "id": "event-s1-escalation-3",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    },
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "guidance.event",
+     "message_id": "s1-escalation-5",
+     "reply_to": null,
+     "request_id": null,
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-escalation"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 5020,
+     "evidence_mode": "synthetic",
+     "data": {
+      "event_id": "event-s1-escalation-5",
+      "sequence": 5,
+      "priority": "emergency",
+      "issued_mono_ms": 5020,
+      "valid_until_mono_ms": 5500,
+      "state_id": "11",
+      "text": "停下，暂时看不清。",
+      "interrupt_policy": "preempt_ordinary",
+      "supersedes_event_id": null
+     },
+     "simulated_ack": {
+      "id": "event-s1-escalation-5",
+      "state": "queued",
+      "accepted": true
+     }
+    }
+   ],
+   "current": "event-s1-escalation-5",
+   "preempted_ordinary": false,
+   "resume": null,
+   "risk": {
+    "id": "event-s1-escalation-5",
+    "identity": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "observation_lost"
+    ],
+    "state": "queued",
+    "attempts": 1,
+    "started": false,
+    "closed_ms": -1,
+    "issued_ms": 5020,
+    "cause": [
+     "escalation",
+     "sim-Z16",
+     1,
+     "observation_lost"
+    ],
+    "source_seq": 11,
+    "until_ms": 5500
+   },
+   "error": null,
+   "ordinary_active": false,
+   "mode": "synthetic_silent"
+  }
+ ]
+}

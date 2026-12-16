@@ -1,0 +1,49 @@
+{
+  "sample_ids": [
+    "240",
+    "248",
+    "255",
+    "263",
+    "270"
+  ],
+  "normal": [
+    "seen",
+    "seen",
+    "confirmed"
+  ],
+  "repeat_same_timestamp": [
+    "seen",
+    "rejected",
+    "rejected"
+  ],
+  "changed_capture_in_active_session": [
+    "seen",
+    "seen",
+    "rejected"
+  ],
+  "only_retimestamped_same_frame": [
+    "seen",
+    "seen",
+    "confirmed"
+  ],
+  "matched_lists_removed": [
+    "seen",
+    "seen",
+    "confirmed"
+  ],
+  "reversed_control_time_accepted": true,
+  "changed_capture_after_resume": [
+    "seen",
+    "confirmed"
+  ],
+  "sha256": {
+    "target_route.py": "e1e27c3131caba1397057a2e4696c12d2ec8b4170e2562df548f16b5a07e1cd3",
+    "segment_route.py": "5a84878d273f2c419f2c38d23523e5d74afd680f484bb2c31bf8122a56fb5b6f",
+    "cross_trip.py": "202437c21f396522b24922411abf0cd1a4445430425eb531693d37fb085c9b7c",
+    "route_package.npz": "6471857615216f94338de83c46da1774b92fc30af1a43325311d19584a9f457d",
+    "place_catalog.json": "e532ca97a658caacb7205d17b71a4a13d64ee418a1fd880d9f8e26efed84aa10",
+    "requests_demo.json": "b20155097af0d30445adda07b29a30a2f1a8021046e724460e41e0f873780f6d"
+  },
+  "test_only": true,
+  "movement_permission": false
+}

@@ -1,0 +1,30 @@
+{
+  "legacy_reader_simulated_unwritten_bytes": 34,
+  "mode": "simulated_process_only",
+  "hardware": false,
+  "network": false,
+  "server_sha256": "ea1c5857d6021fc1790eeb27354e706f853af0af44a1cddc5cdb8786beafe650",
+  "cases": [
+    {
+      "scenario": "limit",
+      "spawns": 1,
+      "status": "done",
+      "same_ticket_reload": "done",
+      "extra_start": false
+    },
+    {
+      "scenario": "early",
+      "spawns": 1,
+      "status": "done",
+      "same_ticket_reload": "done",
+      "extra_start": false
+    },
+    {
+      "scenario": "lost",
+      "spawns": 1,
+      "status": "done",
+      "same_ticket_reload": "done",
+      "extra_start": false
+    }
+  ]
+}

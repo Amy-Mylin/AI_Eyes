@@ -1,0 +1,53 @@
+{
+  "source_kind": "owner_file",
+  "mode": "file",
+  "file_batch": "Scene_Capture\\captures\\20261109_165408",
+  "counts": {
+    "frames": 112,
+    "temporal_valid": 112,
+    "depth_geometry_valid": 112,
+    "cross_pixel_valid": 0,
+    "imu_present": 0
+  },
+  "first_original_timestamps": {
+    "rgb_ms": 1794214449096.1606,
+    "depth_ms": 1794214449106.5916,
+    "rgb_clock": "timestamp_domain.system_time",
+    "depth_clock": "timestamp_domain.system_time",
+    "pair_basis": "original_clock",
+    "rgb_pair_ms": null,
+    "depth_pair_ms": null,
+    "rgb_host_arrival_ns": null,
+    "depth_host_arrival_ns": null
+  },
+  "last_original_timestamps": {
+    "rgb_ms": 1794214508338.9436,
+    "depth_ms": 1794214508349.1973,
+    "rgb_clock": "timestamp_domain.system_time",
+    "depth_clock": "timestamp_domain.system_time",
+    "pair_basis": "original_clock",
+    "rgb_pair_ms": null,
+    "depth_pair_ms": null,
+    "rgb_host_arrival_ns": null,
+    "depth_host_arrival_ns": null
+  },
+  "status": {
+    "state": "eof",
+    "last_frame_reused": false
+  },
+  "runtime": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0"
+  },
+  "source_hashes": {
+    "capture_json_sha256": "ebf76b1281fc12cff82b77ee455b0e3439fd38aadd43a6c40292052a17f4289e",
+    "input_py_sha256": "50584c119eaed479a86571a7f11cc1bc51023d6a5a892ee76efb63b606eeb80a",
+    "producer_py_sha256": "d768d7bf4784554560a8268a9b9a38af963b6d640fc72a05aaa3156228e3c26a",
+    "owner_hook_py_sha256": "e12184cbade66e74c9bedf43f4a3817b36b65e2f7377a8ad9131fcc1ef9ccac9",
+    "owner_integration_patch_sha256": "bb6a517dcecbbd405898779db262ce30b85ec59cd02777e3f4b8ad56777d9f13",
+    "dual_rgb_depth_check.py.txt": "8323b5e0f61ca3aa9d8e20ab4d6f4b6d3124ed31330ccc44278728b3389c0170",
+    "focus-capture.json": "e44a7a51b23836cfcc62ebfb7384dbd1744f2e644601017425ab766cb55b67ad",
+    "imx708_focus.py.txt": "bd5d40b32c3dd1ab33363dcc6ef67ef348a7bf59a8c6d2d95eca7d4dd98f30fb"
+  }
+}

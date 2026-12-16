@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C102 门牌原地试听</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f4f6f1;color:#193829;font:17px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+    main{max-width:640px;margin:8vh auto;padding:clamp(16px,4vw,36px)}
+    h1{font-size:clamp(24px,6vw,34px);line-height:1.25}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 12px}
+    button{padding:10px 16px;border:1px solid #376148;border-radius:7px;background:white;color:#193829;font:inherit;cursor:pointer}
+    #next{background:#264e36;color:white}
+    button:disabled{opacity:.55;cursor:default}
+    :focus-visible{outline:3px solid #ac4318;outline-offset:3px}
+    #status{min-height:1.65em}
+    details{margin-top:18px;border-top:1px solid #b7c8b4;padding-top:12px}
+    summary{cursor:pointer}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>C102 门牌原地试听</h1>
+    <p>请坐着听。假设你要找 C102，每次播放一段已录画面的识读结果。听完请用自己的话说说，眼镜知道了什么，你接下来会怎么做。</p>
+    <p id="keys">按 Tab 选择按钮，按回车播放。试听中可按 R 重听，按 Esc 随时结束。</p>
+    <div class="actions" role="group" aria-label="控制试听">
+      <button type="button" id="next">开始试听</button>
+      <button type="button" id="repeat" aria-keyshortcuts="R" disabled>重听这句</button>
+      <button type="button" id="stop" aria-keyshortcuts="Escape" disabled>结束试听</button>
+    </div>
+    <p id="progress" aria-live="off" hidden></p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <details id="source" hidden>
+      <summary>核对本段文字和素材</summary>
+      <p id="phrase"></p>
+      <p id="evidence"></p>
+    </details>
+  </main>
+  <script type="application/json" id="observations">__DOOR_LISTENING_DATA__</script>
+  <script>
+    const data=JSON.parse(document.getElementById('observations').textContent);
+    const el=id=>document.getElementById(id);
+    const players=new Map(Object.entries(data.audio).map(([phrase,src])=>{
+      const audio=new Audio();
+      audio.preload='auto';
+      audio.src=src;
+      return [phrase,audio];
+    }));
+    let current=-1, player=null, playbackId=0;
+
+    function silence(){
+      playbackId++;
+      const old=player;
+      player=null;
+      if(old){
+        old.onended=null;
+        old.pause();
+        if(old.readyState>=1)old.currentTime=0;
+      }
+    }
+    function end(){
+      silence();
+      current=-1;
+      el('next').textContent='重新开始试听';
+      el('repeat').disabled=el('stop').disabled=true;
+      el('source').hidden=true;
+      el('source').open=false;
+      el('progress').hidden=true;
+      el('status').textContent='试听已结束。';
+      el('next').focus();
+    }
+    async function play(index){
+      silence();
+      current=index;
+      const row=data.cases[index];
+      el('next').textContent=index+1===data.cases.length?'听完并结束':'听下一段';
+      el('repeat').disabled=el('stop').disabled=false;
+      el('source').hidden=false;
+      el('phrase').textContent=row.phrase;
+      el('evidence').textContent=row.source+'，原片第 '+row.time+' 秒。'+row.note;
+      // 播放时仅更新可查询的进度，避免读屏状态消息盖住识读结果。
+      el('status').textContent='';
+      el('progress').hidden=false;
+      el('progress').textContent='第 '+(index+1)+' 段，共 '+data.cases.length+' 段。';
+      const active=players.get(row.phrase), id=playbackId;
+      player=active;
+      active.onended=()=>{
+        if(playbackId===id)el('status').textContent='第 '+(index+1)+' 段已播完。';
+      };
+      try{await active.play();}
+      catch{
+        if(playbackId===id)el('status').textContent='这句未能播放，请重听或核对文字。';
+      }
+    }
+    el('next').onclick=()=>current+1<data.cases.length?play(current+1):end();
+    el('repeat').onclick=()=>{if(current>=0)play(current);};
+    el('stop').onclick=end;
+    document.addEventListener('keydown',event=>{
+      if(current<0||event.altKey||event.ctrlKey||event.metaKey)return;
+      if(event.key==='Escape'){event.preventDefault();end();}
+      if(event.key.toLowerCase()==='r'&&!event.repeat){event.preventDefault();play(current);}
+    });
+    document.addEventListener('visibilitychange',()=>{if(document.hidden&&current>=0)end();});
+    window.addEventListener('pagehide',silence);
+  </script>
+</body>
+</html>

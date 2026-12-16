@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:8796/",
+  "same_tunnel_pid": 25624,
+  "server_pid": 8464,
+  "phase": "idle",
+  "can_start": true,
+  "live_verified": true,
+  "fixture": false,
+  "output_mode": "computer_speaker",
+  "trial_tickets_at_box_status": 0,
+  "agent_mutation_requests": 0
+}

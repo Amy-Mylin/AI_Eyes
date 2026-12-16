@@ -1,0 +1,1 @@
+{"port": 64450, "isolated": true, "rejected_invalid": 8, "concurrent": [200, 409, 409, 409, 409, 409, 409, 409], "simulated_calls": ["begin", "halt"], "restart": "aborted", "real_device_calls": 0}

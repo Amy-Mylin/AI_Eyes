@@ -1,0 +1,283 @@
+{
+  "offline_only": true,
+  "source": {
+    "check_summary.py": "07ddad9066caf1b4c61cd75c7f85e0ac0a008849270cfb34ca4e6499c602388f",
+    "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+    "protected_four.py": "e535517ea1c0537d7182d158e43aed5b44f2568d4f56821ed687788ffc9913a3",
+    "stream_eval.py": "3498ec57fdbd00a7d2b86feb4f6e7d4195115bf34817b73580467cbe1debaeea"
+  },
+  "inputs": {
+    "metadata.json": "2626af6a9accd69d8a36326bf73777bcb1f2087ddb8bfc466795fc4be7cd5d1d",
+    "protected_result.json": "94aa03e2060168981200b2e64c0e7b78f9b9d8c27ca09c0b39292edf54c9cbee",
+    "acl_guard.json": "77398161b4699eefc1f9fb55f8d18dbdf06ca1f7d4f34bceeb2c3674cf535e0f",
+    "emitter_recovery.json": "ef64758136e0d01d33b5c10372a76bdfd65d312c14dfa654a2b400571543d83f"
+  },
+  "original_exit_code": 1,
+  "original_candidate_pass": false,
+  "recomputed": {
+    "restoration_checks": {
+      "video_stop": true,
+      "motion_stop": true,
+      "video_close": true,
+      "motion_close": true,
+      "emitter_restore": true,
+      "ordered_checkpoints": true,
+      "options_match": true,
+      "same_node": true,
+      "node_free": true,
+      "service_inactive": true,
+      "acl_restored": true,
+      "independent_emitter": true,
+      "native_exited": true,
+      "guardian_exited": true,
+      "execution_tracked": true
+    },
+    "restored": true,
+    "emitter_verified": true,
+    "assessment": {
+      "streams": {
+        "gyro": {
+          "raw": 12053,
+          "domain": [
+            "Global Time"
+          ],
+          "first": [
+            1270409237751,
+            1,
+            1797344833013.429,
+            "Global Time"
+          ],
+          "last": [
+            1330607007125,
+            12053,
+            1797344943582.5732,
+            "Global Time"
+          ],
+          "common_samples": 12021,
+          "common_source_hz": 200.3369536053104,
+          "max_sensor_gap_ms": 5.0390625,
+          "max_host_gap_ms": 6.002076,
+          "retained_span_s": 60.008335769,
+          "established_span_s": 60.008335769,
+          "frame_gaps": 0,
+          "frame_repeats_or_regressions": 0,
+          "time_domains": {
+            "Global Time": 12023
+          },
+          "transitions": [
+            [
+              1270409237751,
+              1,
+              "Global Time"
+            ]
+          ],
+          "valid": true
+        },
+        "accel": {
+          "raw": 15241,
+          "domain": [
+            "Global Time"
+          ],
+          "first": [
+            1270409605138,
+            1,
+            1797344833014.791,
+            "Global Time"
+          ],
+          "last": [
+            1330608257659,
+            15241,
+            1797344943583.8022,
+            "Global Time"
+          ],
+          "common_samples": 15182,
+          "common_source_hz": 253.03450143086735,
+          "max_sensor_gap_ms": 3.990966796875,
+          "max_host_gap_ms": 4.990709,
+          "retained_span_s": 60.003278001,
+          "established_span_s": 60.003278001,
+          "frame_gaps": 0,
+          "frame_repeats_or_regressions": 0,
+          "time_domains": {
+            "Global Time": 15184
+          },
+          "transitions": [
+            [
+              1270409605138,
+              1,
+              "Global Time"
+            ]
+          ],
+          "valid": true
+        },
+        "left": {
+          "raw": 901,
+          "domain": [
+            "Global Time"
+          ],
+          "first": [
+            1270594783833,
+            0,
+            1797344883560.495,
+            "Global Time"
+          ],
+          "last": [
+            1330606387764,
+            900,
+            1797344943573.5498,
+            "Global Time"
+          ],
+          "common_samples": 899,
+          "common_source_hz": 14.996737038074137,
+          "max_sensor_gap_ms": 67.23095703125,
+          "max_host_gap_ms": 67.467618,
+          "retained_span_s": 60.011603931,
+          "established_span_s": 60.011603931,
+          "frame_gaps": 0,
+          "frame_repeats_or_regressions": 0,
+          "time_domains": {
+            "Global Time": 901
+          },
+          "transitions": [
+            [
+              1270594783833,
+              0,
+              "Global Time"
+            ]
+          ],
+          "valid": true
+        },
+        "right": {
+          "raw": 901,
+          "domain": [
+            "Global Time"
+          ],
+          "first": [
+            1270594807229,
+            0,
+            1797344883560.495,
+            "Global Time"
+          ],
+          "last": [
+            1330606396885,
+            900,
+            1797344943573.5498,
+            "Global Time"
+          ],
+          "common_samples": 899,
+          "common_source_hz": 14.996737038074137,
+          "max_sensor_gap_ms": 67.23095703125,
+          "max_host_gap_ms": 67.47085,
+          "retained_span_s": 60.011589656,
+          "established_span_s": 60.011589656,
+          "frame_gaps": 0,
+          "frame_repeats_or_regressions": 0,
+          "time_domains": {
+            "Global Time": 901
+          },
+          "transitions": [
+            [
+              1270594807229,
+              0,
+              "Global Time"
+            ]
+          ],
+          "valid": true
+        }
+      },
+      "full_common_60": true,
+      "first_imu": 1270409237751,
+      "first_ir": 1270594783833,
+      "first_raw_pair": [
+        1270594807229,
+        0,
+        1797344883560.495
+      ],
+      "window_start_ns": 1270597606623,
+      "window_end_ns": 1330597606623,
+      "imu_before_images": true,
+      "first_accel_ns": 1270409605138,
+      "first_2p2s": {
+        "gyro": 432,
+        "accel": 565,
+        "left": 31,
+        "right": 31
+      },
+      "ir_pair_valid": true,
+      "ir_pairs_all": 901,
+      "ir_pairs_in_common": 899,
+      "ir_pair_bracket": [
+        [
+          1270594807229,
+          0,
+          1797344883560.495
+        ],
+        [
+          1330606396885,
+          900,
+          1797344943573.5498
+        ]
+      ],
+      "ir_pair_max_host_gap_ms": 67.47085,
+      "candidate_pass": true,
+      "reason": "limit"
+    }
+  },
+  "rejections": {
+    "metadata.json:video_stop:missing": "video_stop",
+    "metadata.json:video_stop:false": "video_stop",
+    "metadata.json:motion_stop:missing": "motion_stop",
+    "metadata.json:motion_stop:false": "motion_stop",
+    "metadata.json:video_close:missing": "video_close",
+    "metadata.json:video_close:false": "video_close",
+    "metadata.json:motion_close:missing": "motion_close",
+    "metadata.json:motion_close:false": "motion_close",
+    "metadata.json:emitter_restore:missing": "emitter_restore",
+    "metadata.json:emitter_restore:false": "emitter_restore",
+    "metadata.json:options_before:missing": "options_match",
+    "metadata.json:options_before:false": "options_match",
+    "metadata.json:options_after:missing": "options_match",
+    "metadata.json:options_after:false": "options_match",
+    "metadata.json:options_restored:missing": "options_match",
+    "metadata.json:options_restored:false": "options_match",
+    "metadata.json:events/emitter_restore:missing": "ordered_checkpoints",
+    "metadata.json:events/emitter_restore:false": "ordered_checkpoints",
+    "metadata.json:errors:missing": "native_exited",
+    "metadata.json:errors:false": "native_exited",
+    "protected_result.json:independent/same_node:missing": "same_node",
+    "protected_result.json:independent/same_node:false": "same_node",
+    "protected_result.json:independent/free:missing": "node_free",
+    "protected_result.json:independent/free:false": "node_free",
+    "protected_result.json:independent/service:missing": "service_inactive",
+    "protected_result.json:independent/service:false": "service_inactive",
+    "protected_result.json:acl_restored:missing": "acl_restored",
+    "protected_result.json:acl_restored:false": "acl_restored",
+    "acl_guard.json:restored:missing": "acl_restored",
+    "acl_guard.json:restored:false": "acl_restored",
+    "acl_guard.json:emitter_verified:missing": "independent_emitter",
+    "acl_guard.json:emitter_verified:false": "independent_emitter",
+    "emitter_recovery.json:emitter_restored:missing": "independent_emitter",
+    "emitter_recovery.json:emitter_restored:false": "independent_emitter",
+    "emitter_recovery.json:options_after:missing": "independent_emitter",
+    "emitter_recovery.json:options_after:false": "independent_emitter",
+    "emitter_recovery.json:errors:missing": "independent_emitter",
+    "emitter_recovery.json:errors:false": "independent_emitter",
+    "protected_result.json:guard/returncode:missing": "native_exited",
+    "protected_result.json:guard/returncode:false": "native_exited",
+    "protected_result.json:guard/forced_ns:missing": "native_exited",
+    "protected_result.json:guard/forced_ns:false": "native_exited",
+    "protected_result.json:guard/exit_checked_ns:missing": "native_exited",
+    "protected_result.json:guard/exit_checked_ns:false": "native_exited",
+    "protected_result.json:guardian_rc:missing": "guardian_exited",
+    "protected_result.json:guardian_rc:false": "guardian_exited",
+    "acl_guard.json:exit_reason:missing": "guardian_exited",
+    "acl_guard.json:exit_reason:false": "guardian_exited",
+    "acl_guard.json:errors:missing": "guardian_exited",
+    "acl_guard.json:errors:false": "guardian_exited",
+    "protected_result.json:started:missing": "execution_tracked",
+    "protected_result.json:started:false": "execution_tracked",
+    "protected_result.json:errors:missing": "execution_tracked",
+    "protected_result.json:errors:false": "execution_tracked",
+    "emitter_inconsistent": "options_match"
+  }
+}

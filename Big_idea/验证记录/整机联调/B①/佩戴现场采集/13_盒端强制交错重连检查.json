@@ -1,0 +1,7 @@
+{
+  "local_start": "2026-12-16T08:40:23.359+08:00",
+  "local_end": "2026-12-16T08:40:29.397+08:00",
+  "ssh_exitcode": 255,
+  "output": "",
+  "stderr": "ssh: connect to host 192.168.2.72 port 22: Connection timed out\r\n"
+}

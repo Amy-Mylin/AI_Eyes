@@ -1,0 +1,495 @@
+{
+  "purpose": "engineering_smoke_only",
+  "engineering_smoke_allowed": true,
+  "execution_basis": "原任务已授权试标复核后先做1至3轮链路检查；本次24张像素批准只作数据依据，不扩大为完整训练批准",
+  "full_training_allowed": false,
+  "epochs": 1,
+  "max_optimizer_steps": 26,
+  "train_ids": [
+    "X04",
+    "X05",
+    "X06",
+    "X07",
+    "X08",
+    "X13",
+    "X17",
+    "X22",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20"
+  ],
+  "seen_dev_ids": [
+    "X01",
+    "X14"
+  ],
+  "independent_test": [],
+  "model": "YOLO26n-sem",
+  "nc": 13,
+  "schema_version": "pilot-v0.3-draft1",
+  "names": {
+    "0": "步行硬质表面候选",
+    "1": "车行道路",
+    "2": "自然地面",
+    "3": "台阶结构",
+    "4": "路沿或地面突变边缘候选",
+    "5": "其他静态实体",
+    "6": "人",
+    "7": "车辆",
+    "8": "其他植被物体",
+    "9": "其他明确背景",
+    "10": "椅子",
+    "11": "纸箱",
+    "12": "树木"
+  },
+  "source": {
+    "path": "models/ade20k_candidate_v1/yolo26n-sem-ade20k.pt",
+    "sha256": "68ac71bef2868c987fff7cd7c49cb656922f6d8447ad21af3893305577435000",
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem-ade20k.pt",
+    "release": "v8.4.0",
+    "native_classes": 150,
+    "license": "AGPL-3.0 / enterprise路线，沿用个人本地研发许可范围"
+  },
+  "license_scope": {
+    "path": "results/pretrain_source_R1_v1/license_scope.json",
+    "sha256": "022a3c8b029b2d29ad5fc20de9c954deb19043ea7f2859c86f4c9fbc912ee88f"
+  },
+  "initialization": "预训练小模型初始化，不是完全从零训练；不使用D/E已训练权重",
+  "seed": 20261103,
+  "batch": 1,
+  "long_side": 960,
+  "stride": 32,
+  "precision": "FP32",
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "loss": "现有SemanticSegmentationLoss，CE+Dice+辅助CE；不加新类别权重",
+  "loss_source": {
+    "path": "E:\\AI_Eyes\\Moxing\\perception_lab\\.venv\\Lib\\site-packages\\ultralytics\\utils\\loss.py",
+    "sha256": "81ed31723046120aa8c471ad0494d5bd7c33a0a547c9af6fc75e0a65fccac4dd"
+  },
+  "class_weights": null,
+  "augmentation": "none",
+  "batch_norm": "冻结运行统计、训练仿射参数",
+  "paper_box_positive_images": 0,
+  "paper_box_quality_claim": false,
+  "independent_generalization_claim": false,
+  "no_deployment": true,
+  "stop_on_nonfinite_or_oom": true,
+  "wall_time_limit_seconds": 600,
+  "software": {
+    "torch": "2.9.1+cu128",
+    "ultralytics": "8.4.194",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "Pillow": "12.0.0"
+  },
+  "items": [
+    {
+      "id": "X04",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X04/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X04.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X04.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "8e0fd839ce160ba7f8c73f6d66bc6c308bfd9ce87a4d42d193318eb3e41d82f7",
+        "mask": "fc62e8feeb8704533111b778a3139eafbf90ed0f45027ba219519b202718a3d3",
+        "annotation": "f85150478c5aa424900fb1df5b735a3f81960835cb91df1c8e3206bc37d17898",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X05",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X05/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X05.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X05.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "fa8ac7c5cd0c76d7eddd170fc4ebff1a63daf69898c89b44dc4a499b48f43e9d",
+        "mask": "6aaeb1fff3ac1ddf01065de224a00c97dd0afe4ae106dca61f338eea62981a1d",
+        "annotation": "7411a675080d2647effac3db5ea693acafdc37832d36092f9d90c3af9e0dbff7",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X06",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X06/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X06.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X06.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ae9863424b0fd23896064dda4f56044d3d0be8c96c8d6d76651f641d3858564a",
+        "mask": "c4428828ed10e21f3d150a79a8d9406783b9d48fa28216bff46abad983e72cdf",
+        "annotation": "3e5b091e17b6c3fe475955e6ec89e3d0c496bd39a8621aa8bd194de0fc752b42",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X07",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X07/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X07.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X07.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "1474369fd09efb51f36d776331d2d97d9e645c839f91f83406c1deca4369016c",
+        "mask": "fc1f57fd1e6461b1674d1f6f7ae972849217fd671ef43cc475e177499a64b109",
+        "annotation": "b2307e2c93c112f273b67dba2fb5464e9d0c1f72120a59dab7c99a2b5c0184ed",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X08",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X08/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X08.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X08.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "8d1cbf5ce4f04c678da1902473e85cb32e06cb29d00fe2b901cc2a579bbde356",
+        "mask": "350160f4b52fd428315086669c712f36e787726eda73b49f22d0344b4c9115d0",
+        "annotation": "4d49235355dfa6b3c6d208b36a92346c7a9401524a0d67f4abcd832a5da74aab",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X13",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X13/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X13.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X13.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "426ceaefe4ecb41cca71f8796a1a64f2a3083a604a46f982deb1ecb9f22b4f67",
+        "mask": "76fdc51fe7294fec49b795ade0b12f410317d47202c10a5ee6fd66b3e664f00f",
+        "annotation": "138383d08b21ebae57ac9a2e82faca440f064587485a39f73777ed0db13b297e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X17",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X17/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X17.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X17.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "9e51b88b605d1199f2ffcd9a8bfe9c8489fbc90333f3cc8d5951bc4487d6e2ee",
+        "mask": "36dfdd2f4725fc58157d2453e3b36736600e88558d463b6066ce69561a56df1d",
+        "annotation": "6ad64f99d7eac285fec1f93249b1427523fcddc55595b784312327b95d171c0c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X22",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/X22/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X22.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X22.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ec46a7c2d3e63bfd6245d9b76fdc7a7598482d50b479ebd470ce56aad2d5378a",
+        "mask": "2e8274d74a45d65754b921e79b7bfe74e25ccbd7a52defe6a057ef1b8484108b",
+        "annotation": "f622a6f05a980280bf2f2919bc533b5c518abeafc662e878e7c2a44fb245282a",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C01",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C01/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C01.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C01.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5e20c3209f6883d68c698e97aff0eedb0b8cfc75bb0edca201400469cf698742",
+        "mask": "b6c1a1085fcf877e01dc6383a3f67e091315550edc34f5c010cf40bfd1cf9fc5",
+        "annotation": "5aabaced66778c67defa8ed99ae4d7ca0e3a809f3dfd9183287f37aa49b34bb0",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C02",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C02/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C02.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C02.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "d41e5895ec2f1fdc5e48f8e593e434549f17db6b1ced9481e686cb436628b1d6",
+        "mask": "aa8e6cc17b5a1594eccc42b73ec0db10ecbe2245b769fad049a7f6e812f81a92",
+        "annotation": "229a483121215ec35cf7971c8671eb0912c7d8c5516e8dc39a82eb734ae01b27",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C03",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C03/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C03.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C03.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b",
+        "mask": "349f8082a487614222fbacd7d91a6a504531ef1eae5dfaac99b1d9ee0bd7d68c",
+        "annotation": "976254e6f77c336e80467da0a41ee4c1f67088c38836db0cfafbb04250dca175",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C04",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C04/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C04.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C04.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5121ee0af15c45fba482e303a3991e82be813f998aff7c6e84248cb40aafac92",
+        "mask": "7654994deba17d5fd62ce416f7ac83e372a88b5653e00ab8f852c7e436599c0f",
+        "annotation": "e15f98cd92ecb276d93fbbc4441d9c2987f8c1ac1911491a9c562c72edadf11c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C05",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C05/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C05.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C05.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "6506e90636cb5a491103e250a3af836da0c4ee93fc1bc453789c50f7f7e03053",
+        "mask": "9c8780f18921cc6b40de10ef0ba608d47e8917dbe1d0277ee99f66388b9485a5",
+        "annotation": "70b58cdaf68ad97805ef261aeeac65404224c4251c65c431fffcc6a20c83114b",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      }
+    },
+    {
+      "id": "C06",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C06/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C06.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C06.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "8e9092593589df3dfae1100b0afe74246105e9df15cfa68475a323ac7710b69d",
+        "mask": "e691a04a944618b63ed521830c2d18cb0bc6ce5d0aa292ac2c09c1222a0fb49f",
+        "annotation": "d13f638858563906e3c4d08f0734ec7ca2a34b118e24b088e883eb03e55b4b6f",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      }
+    },
+    {
+      "id": "C07",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C07/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C07.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C07.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ba36180db8705f90004d6c9b647fe2daf15e8e64663655b3fd84fcfd3cc436b6",
+        "mask": "8b05665e48f21de2fc4923295539ca2284570fe02da8d98cf0033ddbe957153d",
+        "annotation": "24717b5cf99734e36ac000af2f044adc9d83a2362bbd5138ed0e6c7561afefe7",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C10",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C10/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C10.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C10.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "994b3965f2d9984563738398fd3d96236db7bb30f55cfb1e5a1eb856623e4acb",
+        "mask": "12e60a93c3ddf2de671b6528dae2d8b182cdef93a6bfd49bd1d74a04f0c34d42",
+        "annotation": "fb573d66ccfd1a85491cad91235695ad79196288efc8985c4381f86e00ba3e6e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C11",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C11/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C11.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C11.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "2279a2e2e116c480640efe7d906d1e2d2fff3c87029321f937601656f34f272f",
+        "mask": "1842ea47aae1d2fcbff235b3f8f22590d2c03d31466e1959ce7b6dc1c27ec6dc",
+        "annotation": "340373d319ad37bfe54aeeebfc748836866899dbb9dda41e3c5d7ea76d7fa904",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C12",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C12/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C12.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C12.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "63064162a023eeb88098c1f8329b3c6b293e66d75388e2712c394f3e7d9c4fe9",
+        "mask": "880c2194be1614b54b50cf3a178c5b85d5381313ef29e1c1936b2f9f70bd7b7d",
+        "annotation": "ea7cb38fa8bf7f77687ac7b14a0a1283616a6081713161b51b8f34caa058f30e",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C13",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C13/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C13.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C13.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "239a05ce0a5dd0d32d8b4a0f2e92fddfd0e381bcd01099fa3316757b8070c6ea",
+        "mask": "b4ff486f529e5ff10ca12b0a9c0ba0785caf7b78898398414d88dfed2c9b128c",
+        "annotation": "5b6e547b09008ea0713c1f6914ab4117247c7281e5037498c891ce5722e3980a",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C14",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C14/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C14.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C14.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "da48a24d612cf6ac4fa11ccd7e3e9c092983d7b3976a69e63ec502547670f814",
+        "mask": "c4626214368265ebbeb32fa9f17fe1f72f47c1c007e4c3c001b2cbe115c47c83",
+        "annotation": "fa6e81f85bb376a87e261b3a71b15e5811ae061e1d82e41f569da857eca0544f",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C15",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C15/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C15.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C15.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "5f0d29a45ef4bcd9a79ae09a3c5a0a05687d98977420626bd5569606b906cbc9",
+        "mask": "722e2fb2490487ee6b01c5032f889265b9594716ecc62fc195c3985cc03cc244",
+        "annotation": "2ae5be220885711cd3cb6986e1f6ef90742c3c6b1f743015d430b2d7c42fde13",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C16",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C16/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C16.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C16.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "676c827d3b5d5ae44146e47ca3c80911031145e3707fb75b60316de541cf8069",
+        "mask": "32d9d0d6e8241ea6b95cafc2e04a70d93eddfd88a87007f95764f5e8c6d3b4c5",
+        "annotation": "6146ab4e3cc37df047b9344d1fff6e31c2b03d83760972b7b435ab736259e20c",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C17",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C17/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/C17.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/C17.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210",
+        "mask": "57405211ea386f1c6792b09e2c21d4c3017f5b68278f5749ee5c0c9c6c214d33",
+        "annotation": "b4846a19a2bb262d5df4966d401cb22be9fc928a30959526520614af1eee1c31",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      }
+    },
+    {
+      "id": "C18",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C18/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C18.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C18.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "2fedec7223360e2f59beda8f8910ae833fae7d66d4aecbb68265864775396d09",
+        "mask": "209043e5bcc9d5e0150328a0bc052d3dc61c04eaf97b28704dbede1f24bbc41c",
+        "annotation": "5a17299dca61a36eb9e281317cf8bac21253b797b18ba8d28080e9479f9eedb2",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C19",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C19/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C19.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C19.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "bb9a1fe5900d4afda75aa4aebe9af56048b18d8a9a454470b8b1ef7156cff5bb",
+        "mask": "cc2efb42a5ebe5b7757f88d63a350a5102add89ef2b050be25083de64ff668dc",
+        "annotation": "c773e81fe76fb3c67693c42c414cbeb8cb93cbab369dd9ef681b4bffc8cf5114",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "C20",
+      "split": "train",
+      "image": "results/development_pilot_v1/frozen_inputs/C20/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/C20.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/C20.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "e130ffc0707df78abccdcd18f9fe4815bbb2408240342697125b1716cb368603",
+        "mask": "32c521f9a095c90676f81c1f20a24127f41c982ca6c9db2c9cad0501f18695a9",
+        "annotation": "56154df1241dcd9b38793492a921e5ae5ed59b09832435c5ec9787c062732573",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X01",
+      "split": "seen",
+      "image": "results/development_pilot_v1/frozen_inputs/X01/image.png",
+      "mask": "data/semantic13_expansion_v1/masks/X01.png",
+      "annotation": "data/semantic13_expansion_v1/annotations/X01.json",
+      "approval": "results/semantic13_expansion_v1/human_review_new24_20261103.json",
+      "binding": {
+        "image": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e",
+        "mask": "6e32ccc23a26b4f7b061c716ce6ef3aece3c81481cf1570c118ba61506848e0d",
+        "annotation": "53fadfede9957f31063987672dac99b58ce0b7415afdf6c8bd955ab4ba3203d1",
+        "approval": "4eb284730ad30e71c495c20b5f8ae79db975a0ea88d4adadcc87ce2ccc171491"
+      }
+    },
+    {
+      "id": "X14",
+      "split": "seen",
+      "image": "results/development_pilot_v1/frozen_inputs/X14/image.png",
+      "mask": "data/semantic13_annotation_pilot_v1/masks/X14.png",
+      "annotation": "data/semantic13_annotation_pilot_v1/annotations/X14.json",
+      "approval": "results/semantic13_annotation_pilot_v1/human_review_first_four_20261102.json",
+      "binding": {
+        "image": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f",
+        "mask": "0fbbaa46d1a8aec02e740accb35b768638e6bc8c02acbb622527b367ad74e384",
+        "annotation": "6b4c755bc21dfa09d477479bd6dcce31cc8932a7f3489511e448c67a387fb5e6",
+        "approval": "daca12c1cdb12e005e2a457492daf3a4ea8362c33c6c7e3bddcc17553aac3803"
+      }
+    }
+  ]
+}

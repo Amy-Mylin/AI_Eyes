@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "normal": "passed",
+  "pending": [
+    {
+      "mode": "equal_deadline",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": null,
+      "pushes": []
+    },
+    {
+      "mode": "after_deadline",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": null,
+      "pushes": []
+    },
+    {
+      "mode": "cancelled",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": true,
+      "pushes": []
+    },
+    {
+      "mode": "ended",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": null,
+      "pushes": []
+    },
+    {
+      "mode": "session_changed",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": null,
+      "pushes": []
+    },
+    {
+      "mode": "generation_changed",
+      "response": {
+        "accepted": false,
+        "reason": "cancelled_or_expired_during_interrupt"
+      },
+      "cancelled": null,
+      "pushes": []
+    }
+  ],
+  "replacement": {
+    "old": {
+      "accepted": false,
+      "reason": "cancelled_or_expired_during_interrupt"
+    },
+    "new": {
+      "accepted": true,
+      "state": "queued",
+      "audio_device_started": false,
+      "wearer_heard": null
+    },
+    "pushes": [
+      [
+        "push",
+        "guidance_new",
+        200
+      ]
+    ]
+  },
+  "no_loss": {
+    "status": "completed_offline",
+    "emergency_count": 0,
+    "navigation_count": 3
+  },
+  "live_actionable": false,
+  "movement_permission": false
+}

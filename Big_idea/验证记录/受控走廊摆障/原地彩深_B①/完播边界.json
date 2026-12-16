@@ -1,0 +1,312 @@
+{
+  "持续": {
+    "frames": 18,
+    "status": {
+      "unknown": 2,
+      "blocked": 16
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [],
+    "rejects": []
+  },
+  "未知": {
+    "frames": 19,
+    "status": {
+      "unknown": 5,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "lost_evidence",
+        "at_ns": 456000000,
+        "seq": 7,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": []
+  },
+  "一帧远景": {
+    "frames": 19,
+    "status": {
+      "unknown": 5,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "lost_evidence",
+        "at_ns": 456000000,
+        "seq": 7,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": []
+  },
+  "两帧远景": {
+    "frames": 20,
+    "status": {
+      "unknown": 6,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "lost_evidence",
+        "at_ns": 456000000,
+        "seq": 7,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": []
+  },
+  "断流": {
+    "frames": 18,
+    "status": {
+      "unknown": 4,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "expired",
+        "at_ns": 890000000,
+        "seq": null,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": []
+  },
+  "重放旧帧": {
+    "frames": 18,
+    "status": {
+      "unknown": 4,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "duplicate_or_regression",
+        "at_ns": 391000000,
+        "seq": 6,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": [
+      "duplicate_or_regression"
+    ]
+  },
+  "来源改变": {
+    "frames": 18,
+    "status": {
+      "unknown": 4,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "identity",
+        "at_ns": 456000000,
+        "seq": 7,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": [
+      "identity"
+    ]
+  },
+  "送达过期": {
+    "frames": 20,
+    "status": {
+      "unknown": 6,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "lost_evidence",
+        "at_ns": 456000000,
+        "seq": 7,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": [
+      "delivery_time_or_pair"
+    ]
+  },
+  "异源清空": {
+    "frames": 18,
+    "status": {
+      "unknown": 4,
+      "blocked": 14
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "foreign_source",
+        "at_ns": 456000000,
+        "seq": null,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": [
+      "foreign_source",
+      "foreign_source",
+      "foreign_source"
+    ]
+  },
+  "中止": {
+    "frames": 6,
+    "status": {
+      "unknown": 2,
+      "blocked": 4
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6
+    ],
+    "withdrawals": [
+      {
+        "reason": "aborted",
+        "at_ns": 391000000,
+        "seq": null,
+        "last_seq": 6,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": false
+      }
+    ],
+    "rejects": []
+  },
+  "停喂过期": {
+    "frames": 7,
+    "status": {
+      "unknown": 2,
+      "blocked": 5
+    },
+    "background": [],
+    "opens": [
+      5
+    ],
+    "ids": [
+      "synthetic-test:7:5"
+    ],
+    "refresh": [
+      6,
+      7
+    ],
+    "withdrawals": [
+      {
+        "reason": "expired",
+        "at_ns": 955000000,
+        "seq": null,
+        "last_seq": 7,
+        "candidate_id": "synthetic-test:7:5",
+        "cancel_pending": true
+      }
+    ],
+    "rejects": []
+  }
+}

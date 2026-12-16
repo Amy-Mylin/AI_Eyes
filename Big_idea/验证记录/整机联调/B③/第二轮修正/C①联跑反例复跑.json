@@ -1,0 +1,1495 @@
+{
+  "基准": {
+    "mode": "unchanged",
+    "aggregate": "completed_offline",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "route_and_passage_confirmed",
+      "task_phase": "on_route",
+      "task_reason": "route_and_passage_confirmed",
+      "destination": "已知合成终点",
+      "valid_until_ms": 1130.0,
+      "actionable": true,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "retained",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "replaced",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1050.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-0.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1100,
+        "state": null,
+        "reason": "preempted",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-5"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-5"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-5"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-5"
+      }
+    ]
+  },
+  "原观测换帧": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "current_connected_passage_unverified",
+      "task_phase": "blocked",
+      "task_reason": "current_connected_passage_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "wrong_frame_id",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "missing_receipt",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "current_connected_passage_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  },
+  "回执换帧": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "current_connected_passage_unverified",
+      "task_phase": "blocked",
+      "task_reason": "current_connected_passage_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "source_mismatch:frame_id",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "current_connected_passage_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  },
+  "回执过期": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "current_connected_passage_unverified",
+      "task_phase": "blocked",
+      "task_reason": "current_connected_passage_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "receipt_expired_or_extended",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "current_connected_passage_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  },
+  "原观测停步否决": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "current_connected_passage_unverified",
+      "task_phase": "blocked",
+      "task_reason": "current_connected_passage_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "passage_denied",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "passage_denied",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "current_connected_passage_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  },
+  "回执停步否决": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "current_connected_passage_unverified",
+      "task_phase": "blocked",
+      "task_reason": "current_connected_passage_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "stopping_space_denied",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "current_connected_passage_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  },
+  "回执方向矛盾": {
+    "mode": "synthetic_receipt_injection",
+    "aggregate": "joint_expectation_failed",
+    "baseline": [
+      "control-0",
+      "route_and_passage_confirmed",
+      1080
+    ],
+    "second": {
+      "frame_id": "control-0.5",
+      "source_capture": "synthetic",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1050.0,
+      "local_tracking": null,
+      "local_reason": null,
+      "route_status": "localized",
+      "route_reason": "synthetic_location",
+      "navigation_state": "on_route",
+      "navigation_reason": "body_direction_unverified",
+      "task_phase": "awaiting_evidence",
+      "task_reason": "body_direction_unverified",
+      "destination": "已知合成终点",
+      "valid_until_ms": null,
+      "actionable": false,
+      "live_actionable": false,
+      "movement_permission": false,
+      "receipt_diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5920.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7006.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "body_vector_receipt_mismatch",
+        "spatial": "retained",
+        "actionable": false,
+        "live_actionable": false
+      },
+      "stage": "progress",
+      "input_kind": "independent_synthetic_control"
+    },
+    "events": [
+      {
+        "type": "guidance.event",
+        "time": 1000,
+        "state": null,
+        "reason": null,
+        "frame": "control-0",
+        "text": "已确认这段路线和通路。",
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1000,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1001,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1050.0,
+        "state": null,
+        "reason": "body_direction_unverified",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "playback.status",
+        "time": 1050.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-1"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1100,
+        "state": null,
+        "reason": null,
+        "frame": "control-1",
+        "text": "停下，当前位置暂时无法确认。",
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1100,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1101,
+        "state": "started",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "playback.status",
+        "time": 1102,
+        "state": "completed",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-2"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1150.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-1.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1150.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "playback.status",
+        "time": 1230.0,
+        "state": "dropped_stale",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-3"
+      },
+      {
+        "type": "guidance.event",
+        "time": 1250.0,
+        "state": null,
+        "reason": null,
+        "frame": "control-2.5",
+        "text": "路线已重新确认。",
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1250.0,
+        "state": "queued",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "output.cancel",
+        "time": 1260.0,
+        "state": null,
+        "reason": "user_ended",
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      },
+      {
+        "type": "playback.status",
+        "time": 1260.0,
+        "state": "cancelled",
+        "reason": null,
+        "frame": null,
+        "text": null,
+        "id": "event-joint-second-round-4"
+      }
+    ]
+  }
+}

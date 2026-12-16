@@ -1,0 +1,35 @@
+{
+  "image": "data/eyeview_structure_batch_v1/working_images/O01.png",
+  "objects": [
+    {
+      "id": "upper_carton",
+      "class_id": 11,
+      "bbox": [
+        138,
+        224,
+        321,
+        459
+      ]
+    },
+    {
+      "id": "lower_carton",
+      "class_id": 11,
+      "bbox": [
+        165,
+        406,
+        341,
+        559
+      ]
+    },
+    {
+      "id": "whole_chair",
+      "class_id": 10,
+      "bbox": [
+        317,
+        143,
+        681,
+        639
+      ]
+    }
+  ]
+}

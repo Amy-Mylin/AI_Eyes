@@ -1,0 +1,56 @@
+{
+  "artifact_role": "engineering_debug_only",
+  "input_shape": [
+    1,
+    3,
+    480,
+    640
+  ],
+  "output_shape": [
+    1,
+    10,
+    60,
+    80
+  ],
+  "input_name": "images",
+  "output_name": "logits",
+  "dtype": "float32",
+  "preprocess": "RGB/255; aspect-fit; pad114; no crop",
+  "restore": "two cv2.INTER_LINEAR logits resizes; crop padding; numpy argmax",
+  "model": {
+    "path": "semantic10_debug_only.onnx",
+    "sha256": "5111fa8a8c6ab79a05f0d875ae2ab1cb9875e3668ef8eb694d955b4893ff56b5"
+  },
+  "schema": {
+    "path": "schema.json",
+    "sha256": "e9121a27f84af4dbb0b40e9c52030aefd6fa327cd3906f1354d975b8dd4d9584"
+  },
+  "samples": [
+    {
+      "id": "X01",
+      "image": {
+        "path": "images/X01.png",
+        "sha256": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e"
+      },
+      "wh": [
+        1357,
+        2048
+      ],
+      "input_tensor_sha256": "daaffe2ffe6e8bf7acaf88f8c741c47e55e65ab9625332949bc9adbd40e33734"
+    },
+    {
+      "id": "X14",
+      "image": {
+        "path": "images/X14.png",
+        "sha256": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f"
+      },
+      "wh": [
+        2048,
+        1535
+      ],
+      "input_tensor_sha256": "418c0a775be3202c2196aa44f05f0c57fdccb7f371216d9febcf0b3b61620dc2"
+    }
+  ],
+  "source_checkpoint_sha256": "d12451c1b3bc1acf393ea8d12ee112b768abfb823bb4a0bde32d793fe8444b52",
+  "trained_optimizer_steps": 8
+}

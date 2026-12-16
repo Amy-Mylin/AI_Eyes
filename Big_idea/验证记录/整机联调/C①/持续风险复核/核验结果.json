@@ -1,0 +1,1331 @@
+{
+  "recorded_session": "classroom_live_20261115T064209Z_62d5",
+  "scale_m": 0.0010000000474974513,
+  "frames": 26,
+  "match_archive_status": 26,
+  "time_basis": "observedNs / emittedNs / validUntilNs, floor(ns / 1000000)",
+  "control_fixture": true,
+  "live_actionable": false,
+  "movement_permission": false,
+  "first": {
+    "first_id": "event-c1-offline-2",
+    "start_ms": 76982857,
+    "first_until_ms": 76983311,
+    "last_until_ms": 76983725,
+    "first_budget_ms": 454,
+    "last_budget_ms": 868,
+    "refresh_count": 6,
+    "withdraw_ms": 76983303,
+    "strict_window_ms": 446
+  },
+  "second": {
+    "first_id": "event-c1-offline-10",
+    "start_ms": 76983536,
+    "first_until_ms": 76983977,
+    "last_until_ms": 76984241,
+    "first_budget_ms": 441,
+    "last_budget_ms": 705,
+    "refresh_count": 4
+  },
+  "end_ticks": [
+    {
+      "ms": 76983977,
+      "active": "event-c1-offline-10",
+      "outputs": []
+    },
+    {
+      "ms": 76984240,
+      "active": "event-c1-offline-10",
+      "outputs": []
+    },
+    {
+      "ms": 76984241,
+      "active": null,
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-15",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-15",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76984241,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-10",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76985241
+        }
+      ]
+    }
+  ],
+  "no_sink_second": [
+    {
+      "seq": 3451,
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-2",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983536,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 2,
+            "priority": "emergency",
+            "issued_mono_ms": 76983536,
+            "valid_until_mono_ms": 76983977,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:2:seq3451",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null
+          }
+        }
+      ]
+    },
+    {
+      "seq": 3452,
+      "outputs": []
+    },
+    {
+      "seq": 3453,
+      "outputs": []
+    },
+    {
+      "seq": 3454,
+      "outputs": []
+    },
+    {
+      "seq": 3455,
+      "outputs": []
+    },
+    {
+      "ms": 76983977,
+      "outputs": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983977,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984977
+        }
+      ]
+    }
+  ],
+  "simulated_started_cross_gap": {
+    "same_id": "event-c1-offline-2",
+    "until_ms": 76984241
+  },
+  "scene_tests": {
+    "same": {
+      "pre": [],
+      "at_input": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 3,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983374,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ],
+      "tick_at_first_deadline": []
+    },
+    "no_main": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "no_sink": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "no_frame": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "duplicate": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "late_equal": {
+      "pre": [],
+      "at_input": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ],
+      "tick_at_first_deadline": []
+    },
+    "late_after": {
+      "pre": [],
+      "at_input": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983312,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984312
+        }
+      ],
+      "tick_at_first_deadline": []
+    },
+    "beyond_origin": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "other_id": {
+      "pre": [],
+      "at_input": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "emergency_preempt"
+          },
+          "deadline_mono_ms": 76983913
+        },
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-4",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-4",
+            "sequence": 4,
+            "priority": "emergency",
+            "issued_mono_ms": 76982913,
+            "valid_until_mono_ms": 76983374,
+            "state_id": "other",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": "event-c1-offline-2"
+          }
+        }
+      ],
+      "tick_at_first_deadline": []
+    },
+    "other_epoch": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76983311,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired_event"
+          },
+          "deadline_mono_ms": 76984311
+        }
+      ]
+    },
+    "other_session_same_keys": {
+      "pre": [],
+      "at_input": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982913,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-2",
+            "sequence": 3,
+            "priority": "emergency",
+            "issued_mono_ms": 76982857,
+            "valid_until_mono_ms": 76983374,
+            "state_id": "classroom_live_20261115T064209Z_62d5:epoch1:front_surface:1:seq3441",
+            "text": "停下。",
+            "interrupt_policy": "preempt_ordinary",
+            "supersedes_event_id": null,
+            "refresh": true
+          }
+        }
+      ],
+      "tick_at_first_deadline": []
+    },
+    "end": {
+      "pre": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982912,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "user_ended"
+          },
+          "deadline_mono_ms": 76983912
+        },
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-4",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982912,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-4",
+            "sequence": 4,
+            "priority": "information",
+            "issued_mono_ms": 76982912,
+            "valid_until_mono_ms": 76985412,
+            "state_id": "ended",
+            "text": "已结束。",
+            "interrupt_policy": "replace_navigation",
+            "supersedes_event_id": null
+          }
+        }
+      ],
+      "at_input": [],
+      "tick_at_first_deadline": []
+    },
+    "pause": {
+      "pre": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982912,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "user_paused"
+          },
+          "deadline_mono_ms": 76983912
+        },
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "guidance.event",
+          "message_id": "c1-offline-4",
+          "reply_to": null,
+          "request_id": null,
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982912,
+          "evidence_mode": "synthetic",
+          "data": {
+            "event_id": "event-c1-offline-4",
+            "sequence": 4,
+            "priority": "information",
+            "issued_mono_ms": 76982912,
+            "valid_until_mono_ms": 76985412,
+            "state_id": "paused",
+            "text": "已暂停。",
+            "interrupt_policy": "replace_navigation",
+            "supersedes_event_id": null
+          }
+        }
+      ],
+      "at_input": [],
+      "tick_at_first_deadline": []
+    },
+    "completed": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": []
+    },
+    "disconnect": {
+      "pre": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "c1-offline-3",
+          "reply_to": null,
+          "request_id": "cancel-c1-offline-3",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "c1-offline"
+          },
+          "clock_id": "c1-archive-62d5-monotonic",
+          "timestamp_mono_ms": 76982912,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-c1-offline-2",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "output_disconnected"
+          },
+          "deadline_mono_ms": 76983912
+        }
+      ],
+      "at_input": [],
+      "tick_at_first_deadline": []
+    },
+    "rollback": {
+      "pre": [],
+      "at_input": [],
+      "tick_at_first_deadline": []
+    }
+  },
+  "policy_tests": {
+    "same": [
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 1,
+          "observed_mono_ms": 100000000,
+          "valid_until_mono_ms": 100000500,
+          "source_ref": "fixture-frame-1",
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-A",
+            "source_ref": "fixture-frame-1",
+            "valid_until_mono_ms": 100000500
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-2",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000001,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 2,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000500,
+              "state_id": "req-start:collision:risk-A",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      },
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 2,
+          "observed_mono_ms": 100000066,
+          "valid_until_mono_ms": 100000566,
+          "source_ref": "fixture-frame-2",
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-A",
+            "source_ref": "fixture-frame-2",
+            "valid_until_mono_ms": 100000566
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000566,
+              "state_id": "req-start:collision:risk-A",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null,
+              "refresh": true
+            }
+          }
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 1,
+          "observed_mono_ms": 100000000,
+          "valid_until_mono_ms": 100000500,
+          "source_ref": "fixture-frame-1",
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-A",
+            "source_ref": "fixture-frame-1",
+            "valid_until_mono_ms": 100000500
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-2",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000001,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 2,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000500,
+              "state_id": "req-start:collision:risk-A",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      },
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 2,
+          "observed_mono_ms": 100000066,
+          "valid_until_mono_ms": 100000566,
+          "source_ref": "fixture-frame-2",
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-B",
+            "source_ref": "fixture-frame-2",
+            "valid_until_mono_ms": 100000566
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "output.cancel",
+            "message_id": "c1-offline-3",
+            "reply_to": null,
+            "request_id": "cancel-c1-offline-3",
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "scope": "guidance_event",
+              "target_request_id": null,
+              "target_event_id": "event-c1-offline-2",
+              "old_generation": null,
+              "new_generation": null,
+              "reason": "policy_action_changed"
+            },
+            "deadline_mono_ms": 100001067
+          },
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-4",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-4",
+              "sequence": 4,
+              "priority": "emergency",
+              "issued_mono_ms": 100000067,
+              "valid_until_mono_ms": 100000566,
+              "state_id": "req-start:collision:risk-B",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      }
+    ],
+    "safety_stop": [
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 1,
+          "observed_mono_ms": 100000000,
+          "valid_until_mono_ms": 100000500,
+          "source_ref": "fixture-frame-1",
+          "motion": {
+            "source_ref": "fixture-frame-1",
+            "valid_until_mono_ms": 100000500,
+            "state": "moving",
+            "approaching_unknown": true,
+            "distance_to_unknown_m": 0.5,
+            "stop_budget_m": 0.6
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-2",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000001,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 2,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000500,
+              "state_id": "req-start:safety_stop:policy-fixture",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      },
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 2,
+          "observed_mono_ms": 100000066,
+          "valid_until_mono_ms": 100000566,
+          "source_ref": "fixture-frame-2",
+          "motion": {
+            "source_ref": "fixture-frame-2",
+            "valid_until_mono_ms": 100000566,
+            "state": "moving",
+            "approaching_unknown": true,
+            "distance_to_unknown_m": 0.5,
+            "stop_budget_m": 0.6
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "output.cancel",
+            "message_id": "c1-offline-3",
+            "reply_to": null,
+            "request_id": "cancel-c1-offline-3",
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "scope": "guidance_event",
+              "target_request_id": null,
+              "target_event_id": "event-c1-offline-2",
+              "old_generation": null,
+              "new_generation": null,
+              "reason": "policy_basis_withdrawn"
+            },
+            "deadline_mono_ms": 100001067
+          }
+        ]
+      }
+    ],
+    "no_risk_id": [
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 1,
+          "observed_mono_ms": 100000000,
+          "valid_until_mono_ms": 100000500,
+          "source_ref": "fixture-frame-1",
+          "hazard": {
+            "kind": "imminent_collision",
+            "source_ref": "fixture-frame-1",
+            "valid_until_mono_ms": 100000500
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-2",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000001,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 2,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000500,
+              "state_id": "req-start:collision:None",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      },
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 2,
+          "observed_mono_ms": 100000066,
+          "valid_until_mono_ms": 100000566,
+          "source_ref": "fixture-frame-2",
+          "hazard": {
+            "kind": "imminent_collision",
+            "source_ref": "fixture-frame-2",
+            "valid_until_mono_ms": 100000566
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000566,
+              "state_id": "req-start:collision:None",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null,
+              "refresh": true
+            }
+          }
+        ]
+      }
+    ],
+    "no_refs": [
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 1,
+          "observed_mono_ms": 100000000,
+          "valid_until_mono_ms": 100000500,
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-A",
+            "valid_until_mono_ms": 100000500
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-2",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000001,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 2,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000500,
+              "state_id": "req-start:collision:risk-A",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            }
+          }
+        ]
+      },
+      {
+        "fact": {
+          "schema": "guidance-policy.v1",
+          "clock_id": "c1-archive-62d5-monotonic",
+          "session_id": "policy-fixture",
+          "source_epoch": 1,
+          "sequence": 2,
+          "observed_mono_ms": 100000066,
+          "valid_until_mono_ms": 100000566,
+          "hazard": {
+            "kind": "imminent_collision",
+            "risk_id": "risk-A",
+            "valid_until_mono_ms": 100000566
+          }
+        },
+        "outputs": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "c1-offline-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "c1-offline"
+            },
+            "clock_id": "c1-archive-62d5-monotonic",
+            "timestamp_mono_ms": 100000067,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-c1-offline-2",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 100000001,
+              "valid_until_mono_ms": 100000566,
+              "state_id": "req-start:collision:risk-A",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null,
+              "refresh": true
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "adapter_fixture": {
+    "simulated": true,
+    "results": [
+      {
+        "accepted": true,
+        "state": "queued",
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      {
+        "accepted": false,
+        "reason": "duplicate_or_expired"
+      }
+    ],
+    "pushes": 1,
+    "clears": 1,
+    "tick_ms": 76983311,
+    "trace": [
+      {
+        "type": "queued",
+        "event_id": "event-c1-offline-2",
+        "source": "test_fixture",
+        "deadline_ms": 76983311,
+        "audio_device_started": false,
+        "wearer_heard": null
+      },
+      {
+        "type": "cancelled",
+        "event_id": "event-c1-offline-2",
+        "reason": "expired",
+        "device_stopped": null,
+        "queue_cleared": true,
+        "wearer_heard": null
+      }
+    ],
+    "active_at_original_deadline": false
+  },
+  "history": {
+    "schema": "saved-rgbd-to-nuo-private.v1",
+    "evidence_mode": "synthetic",
+    "actualAudioPlayed": false,
+    "captureSession": "classroom_live_20261114T065926Z_921f",
+    "frameRange": [
+      3187,
+      3249
+    ],
+    "attemptedFrames": 41,
+    "skippedFrames": [
+      3193,
+      3197,
+      3201,
+      3205,
+      3209,
+      3212,
+      3215,
+      3217,
+      3219,
+      3222,
+      3224,
+      3226,
+      3228,
+      3230,
+      3232,
+      3235,
+      3237,
+      3239,
+      3241,
+      3244,
+      3246,
+      3248
+    ],
+    "firstRisk": {
+      "schema_version": "interaction.v0.1",
+      "type": "guidance.event",
+      "message_id": "ground-replay-4b2403acc0-2",
+      "reply_to": null,
+      "request_id": null,
+      "session_id": null,
+      "producer": {
+        "role": "test_fixture",
+        "instance_id": "ground-replay-4b2403acc0"
+      },
+      "clock_id": "aieyes-monotonic-boot",
+      "timestamp_mono_ms": 14553586,
+      "evidence_mode": "synthetic",
+      "data": {
+        "event_id": "event-ground-replay-4b2403acc0-2",
+        "sequence": 2,
+        "priority": "emergency",
+        "issued_mono_ms": 14553586,
+        "valid_until_mono_ms": 14553952,
+        "state_id": "classroom_live_20261114T065926Z_921f:epoch1:ground:1:seq3189",
+        "text": "前下方有凸起，请停下。",
+        "interrupt_policy": "preempt_ordinary",
+        "supersedes_event_id": null
+      }
+    },
+    "initialRiskEvents": 1,
+    "refreshEvents": 24,
+    "riskPlaybackReceiptStates": {
+      "queued": 1,
+      "started": 1,
+      "completed": 1
+    }
+  },
+  "orin_silent": [
+    {
+      "mode": "expiry",
+      "consumed": 28800,
+      "total": 48480,
+      "cleared_after": 505,
+      "handoffs_ms": [
+        1,
+        201,
+        401
+      ]
+    },
+    {
+      "mode": "explicit_cancel",
+      "consumed": 19200,
+      "total": 48480,
+      "cleared_after": 223,
+      "handoffs_ms": [
+        1,
+        201
+      ]
+    }
+  ],
+  "short_silent_arithmetic_only": [
+    {
+      "name": "longan_trim_140",
+      "text": "请停步。",
+      "poll_delays_ms": [
+        480,
+        486,
+        485,
+        484,
+        485
+      ],
+      "arithmetic_only_remaining_ms": [
+        -34,
+        -40,
+        -39,
+        -38,
+        -39
+      ]
+    },
+    {
+      "name": "xiaoxiao_trim_120",
+      "text": "停下。",
+      "poll_delays_ms": [
+        440,
+        438,
+        439,
+        439,
+        438
+      ],
+      "arithmetic_only_remaining_ms": [
+        6,
+        8,
+        7,
+        7,
+        8
+      ]
+    }
+  ]
+}

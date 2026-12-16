@@ -1,0 +1,135 @@
+{
+  "local_start": "2026-12-15T20:26:47.403+08:00",
+  "local_end": "2026-12-15T20:26:48.448+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "at": "2026-12-15T20:26:48.772+08:00",
+    "hostname": "ai-eyes",
+    "uid": 2002,
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+    "arch": "aarch64",
+    "kernel": "6.8.12-1021-tegra",
+    "python": "3.12.3",
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "ntp": "yes",
+    "locks": [
+      {
+        "name": "capture.lock",
+        "inode": 14580218,
+        "mode": "0o600",
+        "private": true,
+        "free": true
+      },
+      {
+        "name": "device.lock",
+        "inode": 139584,
+        "mode": "0o600",
+        "private": true,
+        "free": true
+      }
+    ],
+    "sdk": {
+      "__init__.py": "d7fc970d3c42db955f3ec1cd2aaaff920edd8f77ed5b81c32e26cafa877d742f",
+      "pyrealsense2.cpython-312-aarch64-linux-gnu.so": "9af16a91b2f9310343bece86f8a2cae96c143f85e4d5464a737f27d612571332"
+    },
+    "dev_root": true,
+    "free_bytes": 60193001472,
+    "disk_state": "live",
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    },
+    "core_policy": "|/usr/share/apport/apport",
+    "usb": [
+      {
+        "serial": "047423052069",
+        "product": "Intel(R) RealSense(TM) Depth Camera 435i",
+        "speed": "5000",
+        "node": "/dev/bus/usb/002/002",
+        "inode": 174,
+        "mode": "0o664"
+      }
+    ],
+    "video": {
+      "video0": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8440,
+        "mode": "0o660",
+        "rw": true
+      },
+      "video1": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8441,
+        "mode": "0o660",
+        "rw": true
+      },
+      "video2": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8870,
+        "mode": "0o660",
+        "rw": true
+      },
+      "video3": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8871,
+        "mode": "0o660",
+        "rw": true
+      },
+      "video4": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8872,
+        "mode": "0o660",
+        "rw": true
+      },
+      "video5": {
+        "name": "Intel(R) RealSense(TM) Depth Ca",
+        "inode": 8873,
+        "mode": "0o660",
+        "rw": true
+      }
+    },
+    "nodes_free": true,
+    "fuser_status": 1,
+    "ready": true,
+    "temp_mC": [
+      45850,
+      39850,
+      39850
+    ],
+    "core_limit": "0",
+    "references": {
+      "route_package.npz": "f8be4ff3c0e59fbeea6e7343209473ca8fc5bf6dd354a372ce8c18e7d1c6f9f9",
+      "route_catalog.json": "e2a2f6136ed00f64565bf426c6c0fad4f5de81646181985cc472f647e1a304a7",
+      "query_request_B2.json": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca",
+      "route_package.json": "5f52263d387b77fcaec90c630fd80382dd88519586e992d3f5330c719ac9c8ac"
+    },
+    "route_bundle_readable": true,
+    "compared": {
+      "boot": true,
+      "uid": true,
+      "hostname": true,
+      "service": true,
+      "ntp": true,
+      "sdk": true,
+      "usb": true,
+      "video": true,
+      "locks": true,
+      "aer": true,
+      "ext4_errors": true,
+      "disk_state": true,
+      "nodes_free": true,
+      "references": true
+    },
+    "bundle_unchanged": true,
+    "other_session_processes": 0,
+    "restored": true
+  },
+  "stderr": ""
+}

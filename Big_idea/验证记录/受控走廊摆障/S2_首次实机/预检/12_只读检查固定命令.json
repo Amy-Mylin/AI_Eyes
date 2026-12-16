@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:19:48.970+08:00",
+  "end": "2026-12-15T16:19:52.323+08:00",
+  "returncode": 0,
+  "stdout": "/usr/bin/getfacl\n/usr/bin/setfacl\n/usr/bin/fuser\n/dev/bus/usb/002/002 174 bd 81\n/usr/bin/setfacl -m u:mylin:rw /dev/bus/usb/002/002\nuser::rw-\ngroup::rw-\nother::r--\n\n{\n  \"critical_warning\":0,\n  \"temperature\":313,\n  \"avail_spare\":100,\n  \"spare_thresh\":1,\n  \"percent_used\":2,\n  \"endurance_grp_critical_warning_summary\":0,\n  \"data_units_read\":2103821,\n  \"data_units_written\":3917103,\n  \"host_read_commands\":21099995,\n  \"host_write_commands\":58087820,\n  \"controller_busy_time\":455,\n  \"power_cycles\":194,\n  \"power_on_hours\":639,\n  \"unsafe_shutdowns\":177,\n  \"media_errors\":0,\n  \"num_err_log_entries\":0,\n  \"warning_temp_time\":0,\n  \"critical_comp_time\":0,\n  \"temperature_sensor_1\":313,\n  \"temperature_sensor_2\":324,\n  \"thm_temp1_trans_count\":0,\n  \"thm_temp2_trans_count\":0,\n  \"thm_temp1_total_time\":0,\n  \"thm_temp2_total_time\":0\n}\n-rw------- 1 mylin mylin 0 Nov 28 11:14 /home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock\n2026-12-15T16:19:50,940206181+08:00\n2.58.1\nRSUSB with mylin (read-only) 1\n",
+  "stderr": ""
+}

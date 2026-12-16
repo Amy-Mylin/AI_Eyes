@@ -1,0 +1,276 @@
+{
+  "files_checked": 91,
+  "independent_observations": {
+    "62d5": {
+      "frames": 26,
+      "states": {
+        "unknown": 10,
+        "blocked": 16
+      },
+      "seq_minus_sdk": [
+        1
+      ],
+      "groups": [
+        {
+          "start": 3441,
+          "last": 3447,
+          "count": 7,
+          "first_remaining_ms": 454,
+          "last_observation_after_ms": 409,
+          "end_reason": "withdraw",
+          "max_continuous_ms": 446
+        },
+        {
+          "start": 3451,
+          "last": 3455,
+          "count": 5,
+          "first_remaining_ms": 441,
+          "last_observation_after_ms": 248,
+          "end_reason": "expiry",
+          "max_continuous_ms": 705
+        }
+      ]
+    },
+    "d00d_叠箱": {
+      "frames": 75,
+      "states": {
+        "unknown": 2,
+        "blocked": 73
+      },
+      "seq_minus_sdk": [
+        -23
+      ],
+      "groups": [
+        {
+          "start": 3159,
+          "last": 3229,
+          "count": 71,
+          "first_remaining_ms": 468,
+          "last_observation_after_ms": 4687,
+          "end_reason": "expiry",
+          "max_continuous_ms": 5147
+        }
+      ]
+    },
+    "d00d_变化": {
+      "frames": 151,
+      "states": {
+        "unknown": 111,
+        "blocked": 40
+      },
+      "seq_minus_sdk": [
+        -23
+      ],
+      "groups": [
+        {
+          "start": 3524,
+          "last": 3556,
+          "count": 33,
+          "first_remaining_ms": 465,
+          "last_observation_after_ms": 2142,
+          "end_reason": "withdraw",
+          "max_continuous_ms": 2207
+        },
+        {
+          "start": 3561,
+          "last": 3563,
+          "count": 3,
+          "first_remaining_ms": 469,
+          "last_observation_after_ms": 128,
+          "end_reason": "withdraw",
+          "max_continuous_ms": 199
+        }
+      ]
+    },
+    "d00d_空地": {
+      "frames": 75,
+      "states": {
+        "unknown": 75
+      },
+      "seq_minus_sdk": [
+        -12
+      ],
+      "groups": []
+    },
+    "d00d_移箱后": {
+      "frames": 75,
+      "states": {
+        "unknown": 75
+      },
+      "seq_minus_sdk": [
+        -23
+      ],
+      "groups": []
+    }
+  },
+  "fixture_only": true,
+  "controls_agree": true,
+  "started": [
+    [
+      3441,
+      1,
+      "guidance.event",
+      false,
+      76982857,
+      76983311,
+      null
+    ],
+    [
+      3442,
+      1,
+      "guidance.event",
+      true,
+      76982913,
+      76983374,
+      null
+    ],
+    [
+      3443,
+      1,
+      "guidance.event",
+      true,
+      76982984,
+      76983446,
+      null
+    ],
+    [
+      3444,
+      1,
+      "guidance.event",
+      true,
+      76983039,
+      76983500,
+      null
+    ],
+    [
+      3445,
+      1,
+      "guidance.event",
+      true,
+      76983120,
+      76983571,
+      null
+    ],
+    [
+      3446,
+      1,
+      "guidance.event",
+      true,
+      76983204,
+      76983637,
+      null
+    ],
+    [
+      3447,
+      1,
+      "guidance.event",
+      true,
+      76983266,
+      76983725,
+      null
+    ],
+    [
+      3448,
+      1,
+      "output.cancel",
+      false,
+      76983303,
+      null,
+      "risk_withdrawn"
+    ],
+    [
+      3451,
+      2,
+      "guidance.event",
+      false,
+      76983536,
+      76983977,
+      null
+    ],
+    [
+      3452,
+      2,
+      "guidance.event",
+      true,
+      76983588,
+      76984038,
+      null
+    ],
+    [
+      3453,
+      2,
+      "guidance.event",
+      true,
+      76983663,
+      76984103,
+      null
+    ],
+    [
+      3454,
+      2,
+      "guidance.event",
+      true,
+      76983725,
+      76984180,
+      null
+    ],
+    [
+      3455,
+      2,
+      "guidance.event",
+      true,
+      76983784,
+      76984241,
+      null
+    ],
+    [
+      null,
+      2,
+      "output.cancel",
+      false,
+      76984241,
+      null,
+      "risk_withdrawn"
+    ]
+  ],
+  "started_no_refresh": [
+    [
+      3441,
+      1,
+      "guidance.event",
+      false,
+      76982857,
+      76983311,
+      null
+    ],
+    [
+      3448,
+      1,
+      "output.cancel",
+      false,
+      76983303,
+      null,
+      "risk_withdrawn"
+    ],
+    [
+      3451,
+      2,
+      "guidance.event",
+      false,
+      76983536,
+      76983977,
+      null
+    ],
+    [
+      null,
+      2,
+      "output.cancel",
+      false,
+      76983977,
+      null,
+      "risk_withdrawn"
+    ]
+  ],
+  "actual_audio_proven": false,
+  "movement_permission": false
+}

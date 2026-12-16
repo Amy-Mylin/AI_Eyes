@@ -1,0 +1,11 @@
+{
+  "schema": "controlled-single-chair-trial.v1",
+  "status": "prepared_not_confirmed",
+  "bounds_task_xz_m": [-2.0, 2.0, -0.4, 6.1],
+  "scene_duration_s": 20.0,
+  "static_floor_ttl_s": 10.0,
+  "static_free_ttl_s": 10.0,
+  "static_structure_ttl_s": 10.0,
+  "source": "受控单椅开发短验预置范围与保留预算；非现场量测或物理稳定性保证，须本轮独立确认后启用",
+  "operator_statement": "起步后方0.4米至前方6.1米、左右各2米的试走区内，只有一把固定椅子，20秒内无其他人或物移动"
+}

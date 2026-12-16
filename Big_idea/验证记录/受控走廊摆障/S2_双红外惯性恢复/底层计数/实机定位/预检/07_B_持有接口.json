@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T18:30:03.472+08:00",
+  "end": "2026-12-15T18:30:13.763+08:00",
+  "returncode": 0,
+  "stdout": "2026-12-15T18:30:04,808214418+08:00\n{\"times\": {\"request_s\": 2.203015608, \"stop_s\": 2.215689341, \"close_s\": 3.416343611, \"exit_s\": 3.75653785, \"exit_after_close_s\": 0.340194239}, \"verdict\": {\"code\": \"no_return\", \"next_step\": \"核对目标端点、提交到停止的等待时间和设备状态。\"}, \"counts\": {\"gyro\": 0, \"accel\": 0, \"cam0\": 31, \"cam1\": 31}, \"stop_within_limit\": true, \"close_within_limit\": true, \"powerdown_confirmed\": true, \"diagnostic_only\": true, \"permission\": false}\n2026-12-15T18:30:14,439136621+08:00\n2f2f81ae21fdc25e29cf8b5b7cb65aa6ca82acec3e56f78315851ceb59292661  run/proof.json\n705a4f88904100cb226e00e543349b2446d0ac71b1460fe19127cbecc0ff7178  run/closed.json\nbbeaefe55f7feb3d70201086d1d899a86edddc16e6d3525718433ff24869cc9f  run/stopped.json\n0a21bc5270c1239cb402a0e50ffbd36029134df63a943128b320cfa750e1f09d  run/metadata.json\n",
+  "stderr": ""
+}

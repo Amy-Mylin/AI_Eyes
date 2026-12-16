@@ -1,0 +1,1813 @@
+{
+  "sources": {
+    "A_Eyes_Online/联网链路测试/短路线导航/跨趟复认/v3/route_events.jsonl": "99c7f06eb00f403c76c96ad78aa1b15f128a058b33de3429030a59adee0c98b5",
+    "A_Eyes_Online/联网链路测试/盒端复验/佩戴运动估计_20261128/B2_侧拍参照.json": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+    "联网链路测试/数据/20261128_111411_029fbccc_运动复验/sideB.jsonl": "c7e4346cbf9a81e4ea67fcdb712c38884cbe7985372b7fe3d1c64db3aaca5002",
+    "Big_idea/验证记录/20261130-眼镜记路与隔次复用/双目跨次复认.py": "22294d35e48bb4b6a5fc82a8ed753dc6933feb0501d1f038c8acb95e7e820c99",
+    "联网链路测试/数据/20261128_111411_029fbccc_运动复验/side_review.py": "10ed8bf2d4376d31ddfa40d88a3ca8b6ab3e47f1b42e85256fea8ac3e57ce738"
+  },
+  "version": "c4af5f580751989895cbffe409d052408195decfb24200a2a9e15188a6b19d68",
+  "frames": 115,
+  "scored": 66,
+  "not_scored": {
+    "outside_reference": 49
+  },
+  "confirmed_unscored": 6,
+  "near_n": 58,
+  "confirmed_scored": 19,
+  "confirmed_near_correct": 19,
+  "wrong_or_far": [],
+  "visits": [
+    {
+      "name": "C",
+      "near": 20,
+      "correct": 8,
+      "first_near_s": 0.2283,
+      "first_confirmed_s": 0.2283
+    },
+    {
+      "name": "B",
+      "near": 12,
+      "correct": 6,
+      "first_near_s": 10.6858,
+      "first_confirmed_s": 13.6824
+    },
+    {
+      "name": "A",
+      "near": 15,
+      "correct": 5,
+      "first_near_s": 18.2121,
+      "first_confirmed_s": 20.2096
+    },
+    {
+      "name": "B",
+      "near": 11,
+      "correct": 0,
+      "first_near_s": 27.7338,
+      "first_confirmed_s": null
+    }
+  ],
+  "evidence": "offline_development_only",
+  "permission": false,
+  "rows": [
+    {
+      "id": "0",
+      "t": -13.29,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "7",
+      "t": -12.8203,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "15",
+      "t": -12.2847,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "22",
+      "t": -11.8158,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "30",
+      "t": -11.2813,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "37",
+      "t": -10.8146,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "45",
+      "t": -10.2828,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "52",
+      "t": -9.8166,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "60",
+      "t": -9.2834,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "67",
+      "t": -8.8177,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "75",
+      "t": -8.2874,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "82",
+      "t": -7.8232,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "90",
+      "t": -7.2919,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "98",
+      "t": -6.7604,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "105",
+      "t": -6.2952,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "113",
+      "t": -5.7633,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "120",
+      "t": -5.2977,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "128",
+      "t": -4.7654,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "135",
+      "t": -4.2995,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "143",
+      "t": -3.767,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "150",
+      "t": -3.3011,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "158",
+      "t": -2.7687,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": "start_recognized",
+      "revoke": false
+    },
+    {
+      "id": "165",
+      "t": -2.3028,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "173",
+      "t": -1.7701,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "180",
+      "t": -1.3038,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "188",
+      "t": -0.7709,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "195",
+      "t": -0.3046,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "203",
+      "t": 0.2283,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9695,
+        "B": 2.5869,
+        "C": 0.587
+      },
+      "error_m": 0.587,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "210",
+      "t": 0.6945,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9633,
+        "B": 2.5708,
+        "C": 0.571
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "218",
+      "t": 1.2272,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9639,
+        "B": 2.574,
+        "C": 0.5741
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "225",
+      "t": 1.6933,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9685,
+        "B": 2.5933,
+        "C": 0.5933
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "233",
+      "t": 2.2262,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9666,
+        "B": 2.5949,
+        "C": 0.5949
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "240",
+      "t": 2.6927,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9603,
+        "B": 2.578,
+        "C": 0.578
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "248",
+      "t": 3.2259,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9621,
+        "B": 2.576,
+        "C": 0.5761
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "255",
+      "t": 3.6923,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9634,
+        "B": 2.5712,
+        "C": 0.5714
+      },
+      "error_m": 0.5714,
+      "event": "landmark_recognized",
+      "revoke": false
+    },
+    {
+      "id": "263",
+      "t": 4.2254,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9605,
+        "B": 2.5651,
+        "C": 0.5653
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "270",
+      "t": 4.6918,
+      "visit": 0,
+      "status": "candidate",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.958,
+        "B": 2.5556,
+        "C": 0.5559
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "278",
+      "t": 5.2247,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9618,
+        "B": 2.5539,
+        "C": 0.5545
+      },
+      "error_m": 0.5545,
+      "event": "landmark_recognized",
+      "revoke": false
+    },
+    {
+      "id": "285",
+      "t": 5.6908,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9635,
+        "B": 2.5621,
+        "C": 0.5625
+      },
+      "error_m": 0.5625,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "293",
+      "t": 6.2236,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9648,
+        "B": 2.5733,
+        "C": 0.5735
+      },
+      "error_m": 0.5735,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "300",
+      "t": 6.6901,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9609,
+        "B": 2.5646,
+        "C": 0.5648
+      },
+      "error_m": 0.5648,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "308",
+      "t": 7.2231,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.9103,
+        "B": 2.4733,
+        "C": 0.474
+      },
+      "error_m": 0.474,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "315",
+      "t": 7.6892,
+      "visit": 0,
+      "status": "confirmed",
+      "reported": "C",
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.8164,
+        "B": 2.3184,
+        "C": 0.3198
+      },
+      "error_m": 0.3198,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "323",
+      "t": 8.2219,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.689,
+        "B": 2.1059,
+        "C": 0.1096
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "330",
+      "t": 8.6881,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.5959,
+        "B": 1.9846,
+        "C": 0.0155
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "338",
+      "t": 9.2208,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.4301,
+        "B": 1.6823,
+        "C": 0.3179
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "345",
+      "t": 9.6869,
+      "visit": 0,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "C",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.2908,
+        "B": 1.3334,
+        "C": 0.6667
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "353",
+      "t": 10.2197,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1847,
+        "B": 0.9657,
+        "C": 1.0355
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "360",
+      "t": 10.6858,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0932,
+        "B": 0.6877,
+        "C": 1.3125
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "368",
+      "t": 11.2185,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0639,
+        "B": 0.4501,
+        "C": 1.5513
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "375",
+      "t": 11.6847,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0645,
+        "B": 0.1835,
+        "C": 1.8274
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "383",
+      "t": 12.2174,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0736,
+        "B": 0.1052,
+        "C": 1.9253
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "390",
+      "t": 12.6836,
+      "visit": 1,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1114,
+        "B": 0.1117,
+        "C": 1.9938
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "398",
+      "t": 13.2163,
+      "visit": 1,
+      "status": "candidate",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1167,
+        "B": 0.1174,
+        "C": 2.0166
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "405",
+      "t": 13.6824,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1207,
+        "B": 0.1212,
+        "C": 2.0151
+      },
+      "error_m": 0.1212,
+      "event": "landmark_recognized",
+      "revoke": false
+    },
+    {
+      "id": "413",
+      "t": 14.2152,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1187,
+        "B": 0.1203,
+        "C": 2.0237
+      },
+      "error_m": 0.1203,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "420",
+      "t": 14.6813,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0404,
+        "B": 0.045,
+        "C": 2.0202
+      },
+      "error_m": 0.045,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "428",
+      "t": 15.2141,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.8651,
+        "B": 0.135,
+        "C": 2.0069
+      },
+      "error_m": 0.135,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "435",
+      "t": 15.681,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.6398,
+        "B": 0.3607,
+        "C": 2.0146
+      },
+      "error_m": 0.3607,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "443",
+      "t": 16.2146,
+      "visit": 1,
+      "status": "confirmed",
+      "reported": "B",
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.2868,
+        "B": 0.7133,
+        "C": 2.1188
+      },
+      "error_m": 0.7133,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "450",
+      "t": 16.6807,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 1.9063,
+        "B": 1.0939,
+        "C": 2.2657
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "458",
+      "t": 17.2134,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 1.5354,
+        "B": 1.465,
+        "C": 2.4609
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "465",
+      "t": 17.6795,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 1.123,
+        "B": 1.8773,
+        "C": 2.729
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "473",
+      "t": 18.2121,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.7137,
+        "B": 2.288,
+        "C": 3.0102
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "480",
+      "t": 18.6782,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.4345,
+        "B": 2.579,
+        "C": 3.2019
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "488",
+      "t": 19.2109,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.2098,
+        "B": 2.865,
+        "C": 3.403
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "495",
+      "t": 19.677,
+      "visit": 2,
+      "status": "candidate",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.2486,
+        "B": 3.1234,
+        "C": 3.5882
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "503",
+      "t": 20.2096,
+      "visit": 2,
+      "status": "confirmed",
+      "reported": "A",
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.3579,
+        "B": 3.2975,
+        "C": 3.7468
+      },
+      "error_m": 0.3579,
+      "event": "landmark_recognized",
+      "revoke": false
+    },
+    {
+      "id": "511",
+      "t": 20.7423,
+      "visit": 2,
+      "status": "confirmed",
+      "reported": "A",
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.5122,
+        "B": 3.5021,
+        "C": 3.9784
+      },
+      "error_m": 0.5122,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "518",
+      "t": 21.2084,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.506,
+        "B": 3.5059,
+        "C": 4.0293
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "526",
+      "t": 21.7411,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.5612,
+        "B": 3.5609,
+        "C": 4.075
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "533",
+      "t": 22.2072,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.5933,
+        "B": 3.5933,
+        "C": 4.1092
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "541",
+      "t": 22.7398,
+      "visit": 2,
+      "status": "candidate",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.4212,
+        "B": 3.4194,
+        "C": 3.9823
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "548",
+      "t": 23.2059,
+      "visit": 2,
+      "status": "confirmed",
+      "reported": "A",
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.3122,
+        "B": 3.3062,
+        "C": 3.8971
+      },
+      "error_m": 0.3122,
+      "event": "landmark_recognized",
+      "revoke": false
+    },
+    {
+      "id": "556",
+      "t": 23.7386,
+      "visit": 2,
+      "status": "confirmed",
+      "reported": "A",
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.3953,
+        "B": 3.3917,
+        "C": 3.9662
+      },
+      "error_m": 0.3953,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "563",
+      "t": 24.2047,
+      "visit": 2,
+      "status": "confirmed",
+      "reported": "A",
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.2685,
+        "B": 3.264,
+        "C": 3.8546
+      },
+      "error_m": 0.2685,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "571",
+      "t": 24.7374,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.0696,
+        "B": 2.9537,
+        "C": 3.5959
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": true
+    },
+    {
+      "id": "578",
+      "t": 25.2035,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "A",
+      "unscored": null,
+      "distances_m": {
+        "A": 0.4749,
+        "B": 2.529,
+        "C": 3.2586
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "586",
+      "t": 25.7362,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 0.8302,
+        "B": 2.1703,
+        "C": 2.9674
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "593",
+      "t": 26.2023,
+      "visit": 2,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 1.2133,
+        "B": 1.7869,
+        "C": 2.6948
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "601",
+      "t": 26.735,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 1.6755,
+        "B": 1.325,
+        "C": 2.4208
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "608",
+      "t": 27.2011,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": null,
+      "distances_m": {
+        "A": 2.039,
+        "B": 0.961,
+        "C": 2.2214
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "616",
+      "t": 27.7338,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.4262,
+        "B": 0.5739,
+        "C": 2.0912
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "623",
+      "t": 28.1999,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.7899,
+        "B": 0.2117,
+        "C": 2.0356
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "631",
+      "t": 28.7326,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 2.9677,
+        "B": 0.0533,
+        "C": 1.958
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "638",
+      "t": 29.1987,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.0808,
+        "B": 0.1043,
+        "C": 1.9349
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "646",
+      "t": 29.7313,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1406,
+        "B": 0.1564,
+        "C": 1.935
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "653",
+      "t": 30.1974,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1483,
+        "B": 0.1637,
+        "C": 1.9346
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "661",
+      "t": 30.7301,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1581,
+        "B": 0.1718,
+        "C": 1.9374
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "668",
+      "t": 31.1962,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1637,
+        "B": 0.1736,
+        "C": 1.9476
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "676",
+      "t": 31.7293,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1682,
+        "B": 0.175,
+        "C": 1.9573
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "683",
+      "t": 32.1958,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1765,
+        "B": 0.1811,
+        "C": 1.9661
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "691",
+      "t": 32.7286,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": "B",
+      "unscored": null,
+      "distances_m": {
+        "A": 3.1783,
+        "B": 0.1831,
+        "C": 1.9649
+      },
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "698",
+      "t": 33.1947,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "706",
+      "t": 33.7275,
+      "visit": 3,
+      "status": "candidate",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "713",
+      "t": 34.1936,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "721",
+      "t": 34.7263,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "728",
+      "t": 35.1925,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "736",
+      "t": 35.7252,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "743",
+      "t": 36.1914,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "751",
+      "t": 36.7242,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "758",
+      "t": 37.1903,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "766",
+      "t": 37.7232,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "773",
+      "t": 38.1895,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "781",
+      "t": 38.7224,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "788",
+      "t": 39.1887,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "796",
+      "t": 39.7217,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "803",
+      "t": 40.1881,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "811",
+      "t": 40.7211,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "818",
+      "t": 41.1875,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "826",
+      "t": 41.7206,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "833",
+      "t": 42.187,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "841",
+      "t": 42.7201,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "848",
+      "t": 43.1866,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    },
+    {
+      "id": "856",
+      "t": 43.7197,
+      "visit": 3,
+      "status": "unlocated",
+      "reported": null,
+      "reference": null,
+      "unscored": "outside_reference",
+      "distances_m": {},
+      "error_m": null,
+      "event": null,
+      "revoke": false
+    }
+  ]
+}

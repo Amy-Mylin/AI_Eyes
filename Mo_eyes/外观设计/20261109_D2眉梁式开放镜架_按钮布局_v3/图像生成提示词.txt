@@ -1,0 +1,22 @@
+Use case: precise-object-edit / product-mockup.
+Input image 1 is the latest user-corrected D2 custom-enclosure AI glasses concept board. Edit this same design to include the previously omitted PHYSICAL CONTROL BUTTON. Preserve every essential invariant: original D435i factory silver case is REMOVED; internal components are conceptually installed inside our continuous custom matte graphite brow enclosure. NO external camera box, no silver perimeter, no external retaining cage. Keep the original four brow optical apertures and their relative centers/spacing, separate SC0874 pod at wearer's RIGHT front (viewer LEFT), open eye area, no spectacle lenses or lower rims, wide soft nose pads, ear hooks, independent two-lead rearward cable route, realistic medium-thickness body. Do not miniaturize components or add fictional verified internal electronics.
+
+BUTTON POSITION: prior design placed the regular user button on the OUTER TEMPLE FACE near its FRONT junction. This review proposes wearer's LEFT temple (the clearly visible long arm on IMAGE RIGHT in the large front three-quarter view; the arm away from the external RGB pod). Put exactly ONE physical main interaction button in that arm's forward-to-middle outside surface, immediately behind the thick front junction and well before the ear. It is NOT on the front brow, NOT on top facing sky, NOT on the ear hook or cable, NOT on the opposite RGB pod. No new hinge is being specified; do not add a folding joint.
+BUTTON DESIGN: small elongated rounded rectangle along the temple length, visibly about finger-pad size, medium-charcoal silicone/rubber cap slightly lighter than the graphite frame, shallow concave surface with ONE small tactile central raised dot; a narrow slightly protective surrounding rim and tiny mechanical clearance seam make it clearly pressable, but not a deep hole hard to reach. No power symbol, no +/−, no microphone icon, no touchscreen strip or capacitive slider. Specific press functions are not frozen. Soft button visual, subtle contrast and clear tactile distinction, elegant restrained industrial form.
+ERGONOMIC / ROUTING: The dual cable groove remains along the UPPER outside edge of that temple, while the button is LOWER on the outer face, with visible solid separation and space behind it implied by the current temple thickness. No wire overlaps the button. Keep a contiguous support surface around the key. Buttons should not be mistaken for nose pads, camera lenses or cable clips. Ear hooks and cable outlet remain BEHIND the ear, never dropping in front of ear. Do not reduce structural thickness as a claimed engineering optimization.
+
+BOARD: same warm off-white background, dark Chinese sans-serif, landscape approx 3:2. Large three-quarter hero view at LEFT ~60% and two smaller panels RIGHT. Replace the upper-right old front view with a LARGE detailed close-up of the SAME wearer's LEFT temple outside face, showing one button, its tactile dot, guard rim, and separated cable groove. Keep lower-right neutral gray mannequin side-ear view; it MUST show the same button in front of the ear in the same exterior temple location, and the cable exiting behind the ear. The hero view must also clearly show the button at this matching location. Maintain consistent product shape and side across all three views. No hand blocking the button, no exploded cutaway or invented PCB.
+
+EXACT CHINESE TEXT:
+Title "D2 · 眉梁式开放镜架"
+Subtitle "按钮布局优化 v3｜自设计外壳"
+Panel titles "整体形态", "左镜腿按键特写", "佩戴位置"
+Three unobtrusive callouts in hero or close-up:
+"01 镜腿外侧主按键" leader MUST end on the button cap.
+"02 触摸凸点与保护边" leader ends on dot/rim in close-up.
+"03 耳后出线" leader ends behind the ear.
+Small close-up note "佩戴者左侧 · 位置建议"
+Footer "原厂外壳后续拆除；按钮、内部组件与走线一并设计。"
+Footer small line "外观概念 · 按键尺寸与按法待定 · 未进入建模"
+No other text, logos, weight or dimension figures, silver module shell, LEDs, battery in glasses, optical rearrangement, or manufacturing validation claims.
+Polish the temple-to-brow transition and service seam subtly while preserving silhouette. Deliver a legible high quality photorealistic industrial concept board focused on how the button looks and where the finger can find it.

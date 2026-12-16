@@ -1,0 +1,63 @@
+{
+  "imports_ms": 416.92889999831095,
+  "session_load_ms": 59.681500017177314,
+  "first_frame": {
+    "id": "X04",
+    "read_ms": 1.0494000161997974,
+    "decode_ms": 14.757300028577447,
+    "reference_resize_ms": 0.009599956683814526,
+    "preprocess_ms": 4.067900008521974,
+    "forward_ms": 23.27330003026873,
+    "restore_ms": 50.42039998807013,
+    "overlay_ms": 19.353699986822903,
+    "frame_ms": 112.9316000151448,
+    "source_hw": [
+      961,
+      1280
+    ],
+    "transform": {
+      "reference_hw": [
+        961,
+        1280
+      ],
+      "tensor_hw": [
+        480,
+        640
+      ],
+      "valid_hw": [
+        480,
+        639
+      ],
+      "pad_top_left": [
+        0,
+        0
+      ],
+      "reference_to_input": [
+        [
+          0.49921875,
+          0,
+          0
+        ],
+        [
+          0,
+          0.4994797086368366,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "process_to_first_frame_ms": 677.8735999832861,
+  "memory": {
+    "proc_status_kib": {},
+    "process_threads": null,
+    "ru_maxrss": null,
+    "windows_rss_bytes": 111960064,
+    "windows_peak_working_set_bytes": 233074688
+  },
+  "scope": "fresh process; no OS page-cache flush; first frame not included in warm percentiles"
+}

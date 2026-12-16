@@ -1,0 +1,219 @@
+{
+  "joint_sha256": "241d977546779bfe10ba7801601fde7faf8b10b05c7646a696331b1d180ee657",
+  "cases": {
+    "原时刻": {
+      "lost_ms": [
+        1100
+      ],
+      "emergency_ms": [
+        1100
+      ],
+      "events": [
+        {
+          "time_ms": 1000,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "已确认这段路线和通路。"
+        },
+        {
+          "time_ms": 1100,
+          "type": "output.cancel",
+          "reason": "expired",
+          "priority": null,
+          "text": null
+        },
+        {
+          "time_ms": 1100,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "emergency",
+          "text": "停下，当前位置暂时无法确认。"
+        },
+        {
+          "time_ms": 1150.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1250.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1260.0,
+          "type": "output.cancel",
+          "reason": "user_ended",
+          "priority": null,
+          "text": null
+        }
+      ],
+      "original_check": "completed_offline"
+    },
+    "提前一帧": {
+      "lost_ms": [
+        1050.0
+      ],
+      "emergency_ms": [
+        1050.0
+      ],
+      "events": [
+        {
+          "time_ms": 1000,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "已确认这段路线和通路。"
+        },
+        {
+          "time_ms": 1050.0,
+          "type": "output.cancel",
+          "reason": "preempted",
+          "priority": null,
+          "text": null
+        },
+        {
+          "time_ms": 1050.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "emergency",
+          "text": "停下，当前位置暂时无法确认。"
+        },
+        {
+          "time_ms": 1100,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1250.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1260.0,
+          "type": "output.cancel",
+          "reason": "user_ended",
+          "priority": null,
+          "text": null
+        }
+      ],
+      "original_check": "completed_offline"
+    },
+    "延后一帧": {
+      "lost_ms": [
+        1150.0
+      ],
+      "emergency_ms": [
+        1150.0
+      ],
+      "events": [
+        {
+          "time_ms": 1000,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "已确认这段路线和通路。"
+        },
+        {
+          "time_ms": 1100,
+          "type": "output.cancel",
+          "reason": "expired",
+          "priority": null,
+          "text": null
+        },
+        {
+          "time_ms": 1100,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "已确认这段路线和通路。"
+        },
+        {
+          "time_ms": 1150.0,
+          "type": "output.cancel",
+          "reason": "preempted",
+          "priority": null,
+          "text": null
+        },
+        {
+          "time_ms": 1150.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "emergency",
+          "text": "停下，当前位置暂时无法确认。"
+        },
+        {
+          "time_ms": 1250.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1260.0,
+          "type": "output.cancel",
+          "reason": "user_ended",
+          "priority": null,
+          "text": null
+        }
+      ],
+      "original_check": "completed_offline"
+    },
+    "连续三帧": {
+      "lost_ms": [
+        1050.0,
+        1100,
+        1150.0
+      ],
+      "emergency_ms": [
+        1050.0
+      ],
+      "events": [
+        {
+          "time_ms": 1000,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "已确认这段路线和通路。"
+        },
+        {
+          "time_ms": 1050.0,
+          "type": "output.cancel",
+          "reason": "preempted",
+          "priority": null,
+          "text": null
+        },
+        {
+          "time_ms": 1050.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "emergency",
+          "text": "停下，当前位置暂时无法确认。"
+        },
+        {
+          "time_ms": 1250.0,
+          "type": "guidance.event",
+          "reason": null,
+          "priority": "navigation",
+          "text": "路线已重新确认。"
+        },
+        {
+          "time_ms": 1260.0,
+          "type": "output.cancel",
+          "reason": "user_ended",
+          "priority": null,
+          "text": null
+        }
+      ],
+      "original_check": "completed_offline"
+    }
+  }
+}

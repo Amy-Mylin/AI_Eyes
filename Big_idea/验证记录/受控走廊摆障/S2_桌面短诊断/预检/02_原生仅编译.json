@@ -1,0 +1,7 @@
+{
+  "begin": "2026-12-15T16:47:41.783+08:00",
+  "end": "2026-12-15T16:47:47.935+08:00",
+  "returncode": 0,
+  "stdout": "8cc0c25b876f491f1bcf0d3e58d8c4e21cd4974b7a1ab86034ffdc4658b89797  native\n4c04da2dc0f57b696639cfd64b189d003cbfdf9a7b068baff4dbdf071e31b1a9  native.cpp\nf88e2917008eee15572c74c1f64c8f31d28e24b4ff6411b86f6477205a2bd969  sdk/pyrealsense2.so\n7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd  /home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58.1\n\tlibrealsense2.so.2.58 => /home/mylin/Desktop/Eyes/classroom_scan/vendor/wearable_imu/librealsense-2.58.1/build-rsusb/Release/librealsense2.so.2.58 (0x0000ffffa5f10000)\n",
+  "stderr": "cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead\n"
+}

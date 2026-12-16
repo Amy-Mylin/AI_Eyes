@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>引入微光 · 佩戴观察台</title><link rel="stylesheet" href="style.css"><script defer src="assets/data.js"></script><script defer src="app.js"></script></head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 10h4l5-4v12l-5-4H3zM16 9q4 3 0 6m2-10q8 7 0 14"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M4 4h13l3 3v13H4zM8 9h8m-8 4h8"/></symbol>
+</defs></svg>
+<header><div class="brand"><img src="assets/logo.png" alt=""><b>引入微光</b><i></i><span>AI 眼镜观察台</span></div><div class="head-tools"><span class="device-state">计算盒 · 未连接</span><span class="mode"><i></i> 离线回放</span><button id="sources"><svg><use href="#book"/></svg>素材说明</button><button id="full" aria-label="进入全屏" title="全屏"><svg><use href="#expand"/></svg></button></div></header>
+<main><div class="intro"><div><div class="overline"><i></i> WEARABLE OBSERVATION</div><h1>佩戴观察<span> / </span>近椅停步</h1></div><div class="session"><small>采集会话 · UTC+8</small><strong>2026.11.15 <span>14:42</span></strong></div></div>
+<div class="workspace">
+ <section class="panel hero"><div class="bar"><h2><svg><use href="#camera"/></svg>佩戴者第一视角</h2><span class="micro">D435i <b>/</b> RGB</span></div>
+ <div class="stage"><div class="rail left"></div><div class="rail right"></div><div class="photo"><img id="rgb" alt="佩戴试走同帧彩色实拍"><img id="mask" alt="" hidden><div class="cropmark tl"></div><div class="cropmark br"></div></div>
+ <span class="hud frame">实拍存档 <em></em> <b id="seq"></b></span><button id="overlay" class="hud toggle" aria-pressed="true">投影点 · 开</button></div>
+ <div class="caption"><span class="dot"></span><strong id="caption"></strong><span id="captionDetail"></span></div>
+ <div class="events"><div class="event-head"><span>同轮关键帧</span><small>手动回看</small></div><nav id="events" aria-label="选择历史事件"></nav></div></section>
+ <aside><section class="panel dep"><div class="bar"><h2><svg><use href="#layers"/></svg>深度与空间判断</h2><span class="tag cyan">同帧 Z16</span></div>
+ <div class="dep-body"><div class="dep-img"><img id="depth" alt="原生深度图"><svg id="depthSvg" viewBox="0 0 640 480" aria-label="日志中的深度证据框"><rect id="box"/></svg></div>
+ <div class="readout"><small>近表面轴向深度</small><div><strong id="meters">—</strong> <span>m</span></div><b id="spaceState"></b><small id="spaceNote"></small><small id="legend"></small></div></div></section>
+ <section class="panel cue"><div class="bar"><h2><svg><use href="#sound"/></svg>提示与播放回执</h2><span class="micro">AUDIO</span></div>
+ <div class="cue-body"><div class="cue-line"><strong id="phrase"></strong><span class="tag" id="receipt"></span></div><p id="cueText"></p><div class="audio-facts" id="audioFacts"></div></div></section>
+ <section class="panel scene"><div class="bar"><h2><svg><use href="#cube"/></svg>高斯场景</h2><span class="tag">独立采集</span></div><button class="scene-card" id="sceneOpen"><img id="sceneImg" alt="预采集场景的高斯渲染"><span><strong>局部空间重建</strong><small>11.09 预采集 · 查看素材 ↗</small></span></button></section></aside>
+</div>
+<footer><div><i class="dot neutral"></i> 设备连接 <b>离线</b></div><div>画面时间 <b id="time"></b></div><div>处理状态 <b>读取历史结果</b></div><button id="logs" aria-expanded="false">运行日志 <span>⌃</span></button></footer>
+<section id="logPanel" hidden><h2>本帧运行日志</h2><ol id="logItems"></ol></section>
+</main>
+<dialog id="dialog"><div class="bar"><h2 id="dialogTitle">素材说明</h2><button id="closeDialog" aria-label="关闭">关闭 ×</button></div><div id="dialogBody"></div></dialog>
+</body></html>

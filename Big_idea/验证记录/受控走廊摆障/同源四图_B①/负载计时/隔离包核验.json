@@ -1,0 +1,57 @@
+{
+  "base_sha256": "e39dbe4de6d80a921639ba2e65afae99724ea9b580c33b55c82028c3a3baaa1d",
+  "sha256": "9a51b24426ba45bcdfad49a315ec85a72220f0ac263c2b68929becfcaf9440b7",
+  "byte_count": 67922,
+  "changed": [
+    "lib/corridor/four_source.py",
+    "lib/corridor/four_route.py",
+    "observe_four.py",
+    "lib/corridor/four_timing.py"
+  ],
+  "files": {
+    "lib/corridor/standing_rgbd.py": "3e82bada01f5c361a6f910dd6a8c8494c4b6caa0f28b8170524e3e17da2c0361",
+    "lib/corridor/standing_source.py": "6ccb6d8ab29069d4499bef0798f9f9484ca2798561d31a9dd8fa072dfefc7cbc",
+    "lib/corridor/near_surface.py": "e74a97854de720625b2c7ccf546ea460b1c0bd1529c58ba9486507692a7cf1d1",
+    "lib/experience_stage1/camera_source.py": "e2889822a0246c3f0e183a235fa5eda94b632e688169b974b86f9a8f01598513",
+    "lib/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "lib/short_route/segment_route.py": "5a84878d273f2c419f2c38d23523e5d74afd680f484bb2c31bf8122a56fb5b6f",
+    "lib/short_route/memory_live_cached.py": "6974985e80d72f0dd48e297870d0d9030b721b7b8021419f85f9fc40de8a03f3",
+    "lib/short_route/match_cache.py": "335bff07ea1533224a530d660b3fb2642d1a2d3238624bed062560c9f21d431a",
+    "lib/short_route/target_route.py": "e1e27c3131caba1397057a2e4696c12d2ec8b4170e2562df548f16b5a07e1cd3",
+    "lib/short_route/first_record.py": "d5dfa8d6eae32ff0cc1205e9270fd5dc5004a4c47625428b78b44c5745e66455",
+    "lib/short_route/cross_trip.py": "202437c21f396522b24922411abf0cd1a4445430425eb531693d37fb085c9b7c",
+    "lib/corridor/four_source.py": "1be9b4a6a30eb2d31572e00484a2a0b25881b30a6b1ffb73a79c51a48be09872",
+    "lib/corridor/four_match.py": "9f5fa5498b384da3f8767877e84efca8d92e0729a8652cd477a5e629d75ce5ec",
+    "lib/corridor/four_route.py": "003f64e151570f499c1f4a21b4ebbbf5961dc66a542fff9ac637fcb0a2994b64",
+    "lib/corridor/four_proof.py": "5573423b8e5d1ae840072be19ce8d98d885f5b47ecc61497e54ab08db20e2f73",
+    "observe_four.py": "d886f16ed2de7bfcc66af28b585cba104580f1a031ee07d54f5d2d23e5bacd8e",
+    "lib/corridor/four_timing.py": "f74b3bc16d37c41b83428fe56ca9a427ada247b62a41fc6b2afa0e8d0f1ed5cd"
+  },
+  "preflight": {
+    "phase": "preflight",
+    "static_ok": false,
+    "checks": {
+      "linux": false,
+      "account": false,
+      "package": false,
+      "boot": false,
+      "locks": false,
+      "sdk": false,
+      "sdk_not_loaded": true
+    },
+    "streams_started": 0,
+    "numpy": "2.4.6",
+    "opencv": "5.0.0",
+    "device_checked": false,
+    "output_authorized": false
+  },
+  "tests": {
+    "A_Eyes_Online/联网链路测试/受控走廊/同源四图/负载计时/bundle.py": "ac148661615c28402612d539d5dfa671c2b19fd7888a3a3c3474a1cea984c5a5",
+    "A_Eyes_Online/联网链路测试/受控走廊/同源四图/负载计时/check_timing.py": "f81d39beeada36b51252a7a18cc3efaa4ef7da1d656cfa56ba7f901b17c342a4",
+    "A_Eyes_Online/联网链路测试/受控走廊/同源四图/verify_four.py": "4c55841b09eca64ff3fe521f92a50cb826e45cc6b6c8679426f61beeb626aea8",
+    "A_Eyes_Online/联网链路测试/受控走廊/同源四图/pair_checks.py": "5b775ecb6b9b8b521eaeb6ff0d8b3074c8e44a0f5b65474a837fb6ae3174ac26",
+    "A_Eyes_Online/联网链路测试/受控走廊/原地彩深/fault_cases.py": "6ca7c64e596c661d86901187924849d288bba3e9c32fb8d52fa52888fd974d39"
+  },
+  "initial_result_sha256": "dca4d59a1260f40c4cfc03135df588680e289d05bdfe88159295509511c1b53e",
+  "real_device_run": false
+}

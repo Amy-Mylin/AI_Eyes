@@ -1,0 +1,25 @@
+{
+  "image": "results/allowed_material_visual_audit_v1/classroom_10_5.png",
+  "objects": [
+    {
+      "id": "central_chair",
+      "class_id": 10,
+      "bbox": [
+        724,
+        372,
+        866,
+        531
+      ]
+    },
+    {
+      "id": "left_mid_chair",
+      "class_id": 10,
+      "bbox": [
+        286,
+        337,
+        398,
+        513
+      ]
+    }
+  ]
+}

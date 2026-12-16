@@ -1,0 +1,33 @@
+{
+  "head": "66c595f22cd7aac7feebc5a1ee086033a170c999",
+  "files": {
+    "A_Eyes_Online/Main_Control/corridor/space.py": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60",
+    "A_Eyes_Online/Main_Control/fixed_foot/d435.py": "37fea4eeaaa910d2fcfdc054e0ef0ad57fab4e4300462a5d99d2a4d168f5d83a",
+    "A_Eyes_Online/Main_Control/fixed_foot/record.py": "948f86aab544672e224dbaa23af63094f62ad84071abe8f0846bf3307627ab2f",
+    "A_Eyes_Online/Main_Control/fixed_foot/review.py": "86b8c85833b39f23834af11736913623747e1e03cd1b6b3c9624c56951531280",
+    "A_Eyes_Online/Main_Control/motion/device_config.py": "096c7f7b499c0a2c83cb172e5915e6125e6277366ce7f5bad65e5b366cd02eab",
+    "A_Eyes_Online/Main_Control/motion/prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+    "A_Eyes_Online/Main_Control/spatial_check/contract_candidate/front_surface.py": "8eface833bbc8be654cba3536d0ea0925d18ecc1562c182d269526c484f53c02",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/coverage_fixed.py": "1ca76d08a28cc0b43b3d6dc67ea3bc6b009f0c10fca7b3b35d54e759e4381b18",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/fixture.py": "3fac9b09c8db6145c24bc548fc7b480ff79ed9a2aec4d14d28f2a88a6b16d1cd",
+    "A_Eyes_Online/联网链路测试/受控走廊/S2固定足位/verify.py": "62be159344145d01f928ad79d93cd5df035f01b61f14f114e56487b8a46c084b",
+    "A_Eyes_Online/联网链路测试/受控走廊/scenes.py": "cd97fb12a3c74b21310e5ca8a2fea9b06b9534731628c73a2308941fcb00d0a1",
+    "Main_Control/spatial_check/check.py": "59c2438055ffdc846abd01f6adbea5ea4f218eb126e84227c6da1cd934f8e049",
+    "Main_Control/spatial_check/engine.py": "60e7a3cb9ce6a95a89f0b8fb3c3cf19f722b0426b875680985948cb42abe1969",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/faults.json": "26ef95db0185c1ba3969d800abf596471a31c025984c1beea8881898eac16863",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/recorded.json": "fd5780ab80cca8e3e04dad4ac8a6aced8e7bc7d56acda11a27df89c71d11ec38",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/rejections.json": "fbfd3d3e127c0cc9b5ef8ef22cef66f4dcb73774069321f3a8bb74ca7f7ea768",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/synthetic.zip": "1bfa08a562e189d338d568e01732cda79eaa4ab5aa6685231cefcc238eba56b3",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/cell_sources.npz": "ba68432576f8858d1e663947609cff4d514c52dfec72ffb80d09ed154428f34e",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/coverage.json": "288dd0db3c818658f99ff7c4b542a4f80226d06f88a6e773b52218ae02f9d458",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/coverage.jsonl": "6b9320242fb8f1f496d998a6dc5d2e7e31cfdd18fdac8edf004297cce3299edb",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/timing/review.json": "4b18b8556155884b9ba4481c0f2754b5164f22d3fc01e6a6d6e3cdbaa2e75340",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/timing/stereo.input": "4e833f213dd65fc1c7d41410f80142a9981cd3220189011fb9a67a4aa440ede0",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/zones/timing/timeline.jsonl": "77868384157de6ecd817986db5e761d1b2197d612ffb4c319e02fec00237e39e",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/终验/summary.json": "225a8d40f8a7864f4cd0ca157ed0dd0c74678da59974cdd2277c0673bac53836",
+    "Big_idea/验证记录/受控走廊摆障/S2_固定足位本机/本机采集与离线复验.md": "5471352fdc8dc029f9977349aff2b7f90bba05bee061056066158b53f2249590",
+    "Big_idea/验证记录/受控走廊摆障/S1.3/S2固定足位最小采集安排.md": "67217b6895fc85459bdb03f5635398e1e9aaf31744e6b468ab26a87c16ad872b",
+    "Big_idea/验证记录/受控走廊摆障/S1.4_主控复核/复核结论.md": "df31c39c3adadca459f45d180216d10528f4383488a51dd7eea5d0f4cea554f4"
+  },
+  "errors": []
+}

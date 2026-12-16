@@ -1,0 +1,57 @@
+{
+ "tests": {
+  "fork_1.json": {
+   "same_depth": true,
+   "same_pose": true,
+   "continue": true,
+   "0.0": true,
+   "0.5": true,
+   "0.9": true,
+   "1.0": true,
+   "1.25": true,
+   "1.5": true
+  },
+  "fork_-1.json": {
+   "same_depth": true,
+   "same_pose": true,
+   "continue": true,
+   "0.0": true,
+   "0.5": true,
+   "0.9": true,
+   "1.0": true,
+   "1.25": true,
+   "1.5": true
+  },
+  "pace_15.json": {
+   "0.2_prior": true,
+   "0.2_22.5": true,
+   "0.2_23.1": true,
+   "0.2_45.0": true,
+   "0.35_prior": true,
+   "0.35_22.5": true,
+   "0.35_23.1": true,
+   "0.35_45.0": true
+  },
+  "pace_30.json": {
+   "0.2_prior": true,
+   "0.2_22.5": true,
+   "0.2_23.1": true,
+   "0.2_45.0": true,
+   "0.35_prior": true,
+   "0.35_22.5": true,
+   "0.35_23.1": true,
+   "0.35_45.0": true
+  },
+  "audio_0.json": {
+   "queued": true,
+   "complete_once": true,
+   "upgrade": true
+  },
+  "ambiguous_0.json": {
+   "turn": true,
+   "pace": true
+  }
+ },
+ "failed": [],
+ "checks": 39
+}

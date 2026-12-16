@@ -1,0 +1,14 @@
+{
+  "weight": "models/yolo26n-sem.pt",
+  "weight_sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+  "input_hw": [480, 640],
+  "reference_long_side": 1280,
+  "opset": 17,
+  "cpu_threads": 4,
+  "sample_ids": ["X04", "X05", "X06", "X14"],
+  "rgb": true,
+  "input_range": [0, 1],
+  "padding_rgb": [114, 114, 114],
+  "output": "float32 NCHW 19-class low-resolution logits; external reference-coordinate restore",
+  "class_names": ["road", "sidewalk", "building", "wall", "fence", "pole", "traffic light", "traffic sign", "vegetation", "terrain", "sky", "person", "rider", "car", "truck", "bus", "train", "motorcycle", "bicycle"]
+}

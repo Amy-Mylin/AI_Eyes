@@ -1,0 +1,37 @@
+{
+  "version": "frozen-development-manifest-v1",
+  "purpose": "new_development",
+  "status": "pending_real_inputs_and_human_approval",
+  "groups": [
+    {
+      "id": "<完整采集组唯一ID>",
+      "capture_batch": "<真人确认的日期与完整拍摄批次>",
+      "site": "<真人确认的场地及与已知场地关系>",
+      "room": "<真人确认的房间；室外填写具体区域>",
+      "site_relation": "<same_site_new_batch或reported_new_site；同场地新批次可作开发，不称新场地独立>",
+      "complete_capture_group": "<同场地/房间连续拍摄整体组，不能只写某一帧>"
+    }
+  ],
+  "items": [
+    {
+      "id": "NEW001",
+      "split": "new_development",
+      "group": "<与groups.id相同>",
+      "image": "data/xiamen_capture_incoming/development_next/NEW001.png",
+      "mask": "data/xiamen_capture_incoming/development_next/NEW001_mask.png",
+      "binding": {"image": "<图像文件SHA256>", "mask": "<标签文件SHA256>"},
+      "source": {
+        "kind": "video",
+        "identity": "<源视频稳定ID，转码和相邻帧沿用同一来源>",
+        "path": "data/xiamen_capture_incoming/development_next/<源视频文件>",
+        "sha256": "<源文件SHA256>",
+        "timestamp_seconds": null,
+        "extraction": "<解码PTS、方向与原图到标签参考图的变换说明；静态图也说明原图关系>"
+      },
+      "approval": {
+        "path": "data/xiamen_capture_incoming/development_next/human_approval.json",
+        "sha256": "<真人批准记录文件SHA256>"
+      }
+    }
+  ]
+}

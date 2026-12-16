@@ -1,0 +1,111 @@
+{
+  "geometry_scenarios": [
+    {
+      "variable": "top_stack",
+      "input_mm": 25,
+      "outer_xyz_mm": [
+        201.8,
+        121.8,
+        96.2
+      ],
+      "battery_Wh": null
+    },
+    {
+      "variable": "top_stack",
+      "input_mm": 35,
+      "outer_xyz_mm": [
+        201.8,
+        121.8,
+        96.2
+      ],
+      "battery_Wh": null
+    },
+    {
+      "variable": "top_stack",
+      "input_mm": 45,
+      "outer_xyz_mm": [
+        201.8,
+        121.8,
+        96.2
+      ],
+      "battery_Wh": null
+    },
+    {
+      "variable": "top_stack",
+      "input_mm": 55,
+      "outer_xyz_mm": [
+        201.8,
+        121.8,
+        96.2
+      ],
+      "battery_Wh": null
+    },
+    {
+      "variable": "battery_volume",
+      "input_xyz_mm": [
+        72,
+        112,
+        53.8
+      ],
+      "input_cm3": 433.84319999999997,
+      "outer_xyz_mm": [
+        200.8,
+        126.8,
+        79.0
+      ],
+      "battery_Wh": null,
+      "note": "包络依赖计算；更大电池需按新尺寸重建抽盒/锁条，不能沿用本基准STL"
+    },
+    {
+      "variable": "battery_volume",
+      "input_xyz_mm": [
+        73,
+        107,
+        71
+      ],
+      "input_cm3": 554.581,
+      "outer_xyz_mm": [
+        201.8,
+        121.8,
+        96.2
+      ],
+      "battery_Wh": null,
+      "note": "包络依赖计算；更大电池需按新尺寸重建抽盒/锁条，不能沿用本基准STL"
+    },
+    {
+      "variable": "battery_volume",
+      "input_xyz_mm": [
+        80,
+        140,
+        75
+      ],
+      "input_cm3": 840.0,
+      "outer_xyz_mm": [
+        208.8,
+        154.8,
+        100.2
+      ],
+      "battery_Wh": null,
+      "note": "包络依赖计算；更大电池需按新尺寸重建抽盒/锁条，不能沿用本基准STL"
+    }
+  ],
+  "energy_scenarios": [
+    {
+      "whole_system_W": 25,
+      "hours": 2,
+      "required_nameplate_Wh": 74.07
+    },
+    {
+      "whole_system_W": 35,
+      "hours": 2,
+      "required_nameplate_Wh": 103.7
+    },
+    {
+      "whole_system_W": 45,
+      "hours": 2,
+      "required_nameplate_Wh": 133.33
+    }
+  ],
+  "capacity_of_placeholder_battery_Wh": null,
+  "whole_system_mass_g": null
+}

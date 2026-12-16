@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="white"/>
+<polygon points="8,8 412,8 412,289 8,289" fill="none" stroke="#6b7782" stroke-width="0.3"/>
+<text x="14" y="19" fill="#26303a" font-size="5" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">AI_Eyes · D2 开放眉梁 / R1</text>
+<text x="14" y="28" fill="#26303a" font-size="4" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">设计依据与重量边界</text>
+<text x="405" y="19" fill="#8a5a31" font-size="3.2" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="end">五视图设计稿 · 条件布局</text>
+<text x="405" y="28" fill="#6b7782" font-size="2.8" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="end">本页是条件分析，非整机重量计算报告</text>
+<line x1="8" y1="34" x2="412" y2="34" stroke="#6b7782" stroke-width="0.2"/>
+<text x="17" y="48" fill="#26303a" font-size="4" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">本轮改变</text>
+<text x="17" y="59" fill="#26303a" font-size="3.1" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">1. 保持D2开放眉梁与自设计外壳；后盖和鼻耳支撑作为独立维护/受力部分表达。</text>
+<text x="17" y="66" fill="#26303a" font-size="3.1" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">2. SC0874中心由R0的右侧约66.7移动到本轮右侧54 [D]，减少单件横向力臂。</text>
+<text x="17" y="73" fill="#26303a" font-size="3.1" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">3. 主键只设在佩戴者左侧；取消外露双线筋，画出内侧维修盖和两侧独立引线候选。</text>
+<text x="17" y="80" fill="#26303a" font-size="3.1" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">4. 相机/处理板内部版次、真实叠层和线端仍待核；本轮没有把处理板移进活动镜腿。</text>
+<line x1="15" y1="90" x2="405" y2="90" stroke="#6b7782" stroke-width="0.2"/>
+<text x="17" y="102" fill="#26303a" font-size="3.7" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">单件横向质量矩示例（只说明SC0874位置变化）</text>
+<text x="17" y="113" fill="#176989" font-size="3.2" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">原厂约4 g参考 × 66.7 mm = 266.8 g·mm；本轮 × 54 mm = 216 g·mm。</text>
+<text x="17" y="123" fill="#8a5a31" font-size="3.1" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">此单件参考质量矩减少约19%；不含舱壳、线端等，不能推成整副偏重减少19%。</text>
+<line x1="15" y1="133" x2="405" y2="133" stroke="#6b7782" stroke-width="0.2"/>
+<text x="17" y="145" fill="#26303a" font-size="3.7" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">完整质量/受力目前无法给出的原因</text>
+<text x="19" y="157" fill="#26303a" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">D435i拆壳内部件</text>
+<text x="139" y="157" fill="#6b7782" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">实际版次、完整质量及质量中心尚未实测</text>
+<line x1="17" y1="161" x2="403" y2="161" stroke="#6b7782" stroke-width="0.12"/>
+<text x="19" y="170" fill="#26303a" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">框壳、内架、热件与紧固</text>
+<text x="139" y="170" fill="#6b7782" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">只绘制外形和分件界面；尚无实体体积、材料和真实固定</text>
+<line x1="17" y1="174" x2="403" y2="174" stroke="#6b7782" stroke-width="0.12"/>
+<text x="19" y="183" fill="#26303a" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">音频、振动、按钮和线材</text>
+<text x="139" y="183" fill="#6b7782" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">完整选件与连接配套未齐，不按零体积/零质量处理</text>
+<line x1="17" y1="187" x2="403" y2="187" stroke="#6b7782" stroke-width="0.12"/>
+<text x="19" y="196" fill="#26303a" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">鼻托、耳部与衣领支撑</text>
+<text x="139" y="196" fill="#6b7782" font-size="3.0" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">接触位置、刚度、牵拉和实际佩戴条件未测</text>
+<line x1="17" y1="200" x2="403" y2="200" stroke="#6b7782" stroke-width="0.12"/>
+<text x="17" y="218" fill="#8a5a31" font-size="3.2" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">完整总重、三维重心、鼻耳反力：TBD；不得以对称轮廓或另一侧按钮宣布配平。</text>
+<text x="17" y="230" fill="#6b7782" font-size="2.9" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">绘图参考：结构主方案第3、4、16、17节；SC0874约4 g为原厂参考，非本次称重。</text>
+<text x="17" y="241" fill="#6b7782" font-size="2.9" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">本稿输出PDF/SVG/PNG；未建立BRep装配实体，未导出STEP/STL，未执行拆机或实测。</text>
+<line x1="8" y1="261" x2="412" y2="261" stroke="#6b7782" stroke-width="0.2"/>
+<text x="14" y="269" fill="#6b7782" font-size="2.6" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">[D] 暂定绘图参数；[R] 原厂参考。TBD = 待测。单位：mm。</text>
+<text x="14" y="278" fill="#8a5a31" font-size="2.8" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">未完成实际装配、重量平衡或佩戴验证；本稿不能直接用于加工。</text>
+<text x="14" y="285" fill="#6b7782" font-size="2.5" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="start">光孔、盖缝、软垫和出线形状为设计表达，内部器件与机构仍需核实。</text>
+<text x="406" y="269" fill="#26303a" font-size="2.8" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="end">D2-R1-007 / 2026-11-09</text>
+<text x="406" y="280" fill="#6b7782" font-size="3" font-family="Microsoft YaHei,SimHei,sans-serif" text-anchor="end">7 / 7</text>
+</svg>

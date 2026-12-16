@@ -1,0 +1,941 @@
+{
+  "session": "synthetic-only",
+  "evidence": "synthetic_sdk_callbacks",
+  "diagnostic_only": true,
+  "permission": false,
+  "actions": [
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "open",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "open",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "gyro+accel",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "depth+cam0+cam1",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "start",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 30000000000,
+      "group": "color",
+      "method": "start",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "color",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "color",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "depth+cam0+cam1",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "depth+cam0+cam1",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "gyro+accel",
+      "method": "stop",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "gyro+accel",
+      "method": "stop",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "color",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "color",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "depth+cam0+cam1",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "depth+cam0+cam1",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "gyro+accel",
+      "method": "close",
+      "phase": "begin",
+      "error": null
+    },
+    {
+      "ns": 35001000000,
+      "group": "gyro+accel",
+      "method": "close",
+      "phase": "end",
+      "error": null
+    }
+  ],
+  "callback": {
+    "depth": 7,
+    "color": 0,
+    "cam0": 8,
+    "cam1": 8,
+    "gyro": 0,
+    "accel": 1
+  },
+  "accepted": {
+    "depth": 7,
+    "color": 0,
+    "cam0": 8,
+    "cam1": 8,
+    "gyro": 0,
+    "accel": 1
+  },
+  "unqueued": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 0
+  },
+  "after_stop": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 0,
+    "cam1": 0,
+    "gyro": 0,
+    "accel": 0
+  },
+  "at_stop_tick": {
+    "depth": 1,
+    "color": 0,
+    "cam0": 2,
+    "cam1": 2,
+    "gyro": 0,
+    "accel": 0
+  },
+  "dequeued": {
+    "depth": 7,
+    "color": 0,
+    "cam0": 6,
+    "cam1": 6,
+    "gyro": 0,
+    "accel": 1
+  },
+  "csv": {
+    "depth": 7,
+    "color": 0,
+    "cam0": 6,
+    "cam1": 6,
+    "gyro": 0,
+    "accel": 1
+  },
+  "pending": {
+    "depth": 0,
+    "color": 0,
+    "cam0": 2,
+    "cam1": 2,
+    "gyro": 0,
+    "accel": 0
+  },
+  "queue_balanced": true,
+  "disk_matches_dequeue": true,
+  "csv_matches_manifest": true,
+  "pending_rows": [
+    {
+      "channel": "cam0",
+      "frame": 1,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000
+    },
+    {
+      "channel": "cam1",
+      "frame": 1,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000
+    },
+    {
+      "channel": "cam0",
+      "frame": 2,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000
+    },
+    {
+      "channel": "cam1",
+      "frame": 2,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000
+    }
+  ],
+  "discontinuities": [
+    {
+      "channel": "depth",
+      "prev": 4,
+      "frame": 0,
+      "host_ns": 30620000000,
+      "delta_ns": 323333376
+    },
+    {
+      "channel": "cam0",
+      "prev": 4,
+      "frame": 0,
+      "host_ns": 30620000000,
+      "delta_ns": 323333376
+    },
+    {
+      "channel": "cam1",
+      "prev": 4,
+      "frame": 0,
+      "host_ns": 30620000000,
+      "delta_ns": 323333376
+    }
+  ],
+  "camera_error": null,
+  "callbacks": [
+    {
+      "group": "gyro+accel",
+      "enter_ns": 30001000000,
+      "channel": "accel",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000000000999936,
+      "host_ns": 30001000000,
+      "profile": 105,
+      "domain": "Global Time",
+      "metadata": {},
+      "offer_ns": 30001000000,
+      "accepted_ns": 30001000000,
+      "exit_ns": 30001000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30030000000,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000030000128,
+      "host_ns": 30030000000,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 30000,
+        "frame_timestamp": 30000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30030000000,
+      "accepted_ns": 30030000000,
+      "exit_ns": 30030000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30030000000,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000030000128,
+      "host_ns": 30030000000,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 30000,
+        "frame_timestamp": 30000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30030000000,
+      "accepted_ns": 30030000000,
+      "exit_ns": 30030000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30030000000,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000030000128,
+      "host_ns": 30030000000,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 30000,
+        "frame_timestamp": 30000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30030000000,
+      "accepted_ns": 30030000000,
+      "exit_ns": 30030000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30096666667,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000000096666624,
+      "host_ns": 30096666667,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 96666,
+        "frame_timestamp": 96666,
+        "frame_counter": 1
+      },
+      "offer_ns": 30096666667,
+      "accepted_ns": 30096666667,
+      "exit_ns": 30096666667
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30096666667,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000000096666624,
+      "host_ns": 30096666667,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 96666,
+        "frame_timestamp": 96666,
+        "frame_counter": 1
+      },
+      "offer_ns": 30096666667,
+      "accepted_ns": 30096666667,
+      "exit_ns": 30096666667
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30096666667,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000000096666624,
+      "host_ns": 30096666667,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 96666,
+        "frame_timestamp": 96666,
+        "frame_counter": 1
+      },
+      "offer_ns": 30096666667,
+      "accepted_ns": 30096666667,
+      "exit_ns": 30096666667
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30163333334,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 2,
+      "sensor_ns": 1700000000163333376,
+      "host_ns": 30163333334,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 163333,
+        "frame_timestamp": 163333,
+        "frame_counter": 2
+      },
+      "offer_ns": 30163333334,
+      "accepted_ns": 30163333334,
+      "exit_ns": 30163333334
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30163333334,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 2,
+      "sensor_ns": 1700000000163333376,
+      "host_ns": 30163333334,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 163333,
+        "frame_timestamp": 163333,
+        "frame_counter": 2
+      },
+      "offer_ns": 30163333334,
+      "accepted_ns": 30163333334,
+      "exit_ns": 30163333334
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30163333334,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 2,
+      "sensor_ns": 1700000000163333376,
+      "host_ns": 30163333334,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 163333,
+        "frame_timestamp": 163333,
+        "frame_counter": 2
+      },
+      "offer_ns": 30163333334,
+      "accepted_ns": 30163333334,
+      "exit_ns": 30163333334
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30230000001,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 3,
+      "sensor_ns": 1700000000230000128,
+      "host_ns": 30230000001,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 230000,
+        "frame_timestamp": 230000,
+        "frame_counter": 3
+      },
+      "offer_ns": 30230000001,
+      "accepted_ns": 30230000001,
+      "exit_ns": 30230000001
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30230000001,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 3,
+      "sensor_ns": 1700000000230000128,
+      "host_ns": 30230000001,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 230000,
+        "frame_timestamp": 230000,
+        "frame_counter": 3
+      },
+      "offer_ns": 30230000001,
+      "accepted_ns": 30230000001,
+      "exit_ns": 30230000001
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30230000001,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 3,
+      "sensor_ns": 1700000000230000128,
+      "host_ns": 30230000001,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 230000,
+        "frame_timestamp": 230000,
+        "frame_counter": 3
+      },
+      "offer_ns": 30230000001,
+      "accepted_ns": 30230000001,
+      "exit_ns": 30230000001
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30296666668,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 4,
+      "sensor_ns": 1700000000296666624,
+      "host_ns": 30296666668,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 296666,
+        "frame_timestamp": 296666,
+        "frame_counter": 4
+      },
+      "offer_ns": 30296666668,
+      "accepted_ns": 30296666668,
+      "exit_ns": 30296666668
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30296666668,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 4,
+      "sensor_ns": 1700000000296666624,
+      "host_ns": 30296666668,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 296666,
+        "frame_timestamp": 296666,
+        "frame_counter": 4
+      },
+      "offer_ns": 30296666668,
+      "accepted_ns": 30296666668,
+      "exit_ns": 30296666668
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30296666668,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 4,
+      "sensor_ns": 1700000000296666624,
+      "host_ns": 30296666668,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 296666,
+        "frame_timestamp": 296666,
+        "frame_counter": 4
+      },
+      "offer_ns": 30296666668,
+      "accepted_ns": 30296666668,
+      "exit_ns": 30296666668
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30620000000,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000620000000,
+      "host_ns": 30620000000,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 620000,
+        "frame_timestamp": 620000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30620000000,
+      "accepted_ns": 30620000000,
+      "exit_ns": 30620000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30620000000,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000620000000,
+      "host_ns": 30620000000,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 620000,
+        "frame_timestamp": 620000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30620000000,
+      "accepted_ns": 30620000000,
+      "exit_ns": 30620000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 30620000000,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 0,
+      "sensor_ns": 1700000000620000000,
+      "host_ns": 30620000000,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 620000,
+        "frame_timestamp": 620000,
+        "frame_counter": 0
+      },
+      "offer_ns": 30620000000,
+      "accepted_ns": 30620000000,
+      "exit_ns": 30620000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 35001000000,
+      "channel": "depth",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000,
+      "profile": 100,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 5001000,
+        "frame_timestamp": 5001000,
+        "frame_counter": 1
+      },
+      "offer_ns": 35001000000,
+      "accepted_ns": 35001000000,
+      "exit_ns": 35001000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 35001000000,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 5001000,
+        "frame_timestamp": 5001000,
+        "frame_counter": 1
+      },
+      "offer_ns": 35001000000,
+      "accepted_ns": 35001000000,
+      "exit_ns": 35001000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 35001000000,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 1,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 5001000,
+        "frame_timestamp": 5001000,
+        "frame_counter": 1
+      },
+      "offer_ns": 35001000000,
+      "accepted_ns": 35001000000,
+      "exit_ns": 35001000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 35001000000,
+      "channel": "cam0",
+      "in_cleanup": false,
+      "frame": 2,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000,
+      "profile": 102,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 5001000,
+        "frame_timestamp": 5001000,
+        "frame_counter": 2
+      },
+      "offer_ns": 35001000000,
+      "accepted_ns": 35001000000,
+      "exit_ns": 35001000000
+    },
+    {
+      "group": "depth+cam0+cam1",
+      "enter_ns": 35001000000,
+      "channel": "cam1",
+      "in_cleanup": false,
+      "frame": 2,
+      "sensor_ns": 1700000005000999936,
+      "host_ns": 35001000000,
+      "profile": 103,
+      "domain": "Global Time",
+      "metadata": {
+        "actual_exposure": 6500,
+        "gain_level": 32,
+        "sensor_timestamp": 5001000,
+        "frame_timestamp": 5001000,
+        "frame_counter": 2
+      },
+      "offer_ns": 35001000000,
+      "accepted_ns": 35001000000,
+      "exit_ns": 35001000000
+    }
+  ],
+  "dequeues": [
+    {
+      "ns": 30001000000,
+      "channel": "accel",
+      "frame": 1,
+      "host_ns": 30001000000,
+      "sensor_ns": 1700000000000999936
+    },
+    {
+      "ns": 30030000000,
+      "channel": "depth",
+      "frame": 0,
+      "host_ns": 30030000000,
+      "sensor_ns": 1700000000030000128
+    },
+    {
+      "ns": 30030000000,
+      "channel": "cam0",
+      "frame": 0,
+      "host_ns": 30030000000,
+      "sensor_ns": 1700000000030000128
+    },
+    {
+      "ns": 30030000000,
+      "channel": "cam1",
+      "frame": 0,
+      "host_ns": 30030000000,
+      "sensor_ns": 1700000000030000128
+    },
+    {
+      "ns": 30096666667,
+      "channel": "depth",
+      "frame": 1,
+      "host_ns": 30096666667,
+      "sensor_ns": 1700000000096666624
+    },
+    {
+      "ns": 30096666667,
+      "channel": "cam0",
+      "frame": 1,
+      "host_ns": 30096666667,
+      "sensor_ns": 1700000000096666624
+    },
+    {
+      "ns": 30096666667,
+      "channel": "cam1",
+      "frame": 1,
+      "host_ns": 30096666667,
+      "sensor_ns": 1700000000096666624
+    },
+    {
+      "ns": 30163333334,
+      "channel": "depth",
+      "frame": 2,
+      "host_ns": 30163333334,
+      "sensor_ns": 1700000000163333376
+    },
+    {
+      "ns": 30163333334,
+      "channel": "cam0",
+      "frame": 2,
+      "host_ns": 30163333334,
+      "sensor_ns": 1700000000163333376
+    },
+    {
+      "ns": 30163333334,
+      "channel": "cam1",
+      "frame": 2,
+      "host_ns": 30163333334,
+      "sensor_ns": 1700000000163333376
+    },
+    {
+      "ns": 30230000001,
+      "channel": "depth",
+      "frame": 3,
+      "host_ns": 30230000001,
+      "sensor_ns": 1700000000230000128
+    },
+    {
+      "ns": 30230000001,
+      "channel": "cam0",
+      "frame": 3,
+      "host_ns": 30230000001,
+      "sensor_ns": 1700000000230000128
+    },
+    {
+      "ns": 30230000001,
+      "channel": "cam1",
+      "frame": 3,
+      "host_ns": 30230000001,
+      "sensor_ns": 1700000000230000128
+    },
+    {
+      "ns": 30296666668,
+      "channel": "depth",
+      "frame": 4,
+      "host_ns": 30296666668,
+      "sensor_ns": 1700000000296666624
+    },
+    {
+      "ns": 30296666668,
+      "channel": "cam0",
+      "frame": 4,
+      "host_ns": 30296666668,
+      "sensor_ns": 1700000000296666624
+    },
+    {
+      "ns": 30296666668,
+      "channel": "cam1",
+      "frame": 4,
+      "host_ns": 30296666668,
+      "sensor_ns": 1700000000296666624
+    },
+    {
+      "ns": 30620000000,
+      "channel": "depth",
+      "frame": 0,
+      "host_ns": 30620000000,
+      "sensor_ns": 1700000000620000000
+    },
+    {
+      "ns": 30620000000,
+      "channel": "cam0",
+      "frame": 0,
+      "host_ns": 30620000000,
+      "sensor_ns": 1700000000620000000
+    },
+    {
+      "ns": 30620000000,
+      "channel": "cam1",
+      "frame": 0,
+      "host_ns": 30620000000,
+      "sensor_ns": 1700000000620000000
+    },
+    {
+      "ns": 35001000000,
+      "channel": "depth",
+      "frame": 1,
+      "host_ns": 35001000000,
+      "sensor_ns": 1700000005000999936
+    }
+  ],
+  "capture_errors": [
+    "TimeoutError(\"六路未共同就绪 {'color': {'count': 0, 'domain': None}, 'gyro': {'count': 0, 'domain': None}, 'accel': {'count': 1, 'domain': 'Global Time'}}\")"
+  ],
+  "ready_ns": null,
+  "stop_requested_ns": 35001000000,
+  "original_completed": false
+}

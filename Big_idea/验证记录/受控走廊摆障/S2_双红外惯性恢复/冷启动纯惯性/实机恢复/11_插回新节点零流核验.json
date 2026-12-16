@@ -1,0 +1,139 @@
+{
+  "local_start": "2026-12-15T22:19:33.042+08:00",
+  "local_end": "2026-12-15T22:19:33.793+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "state": {
+      "at": "2026-12-15T22:19:34.130+08:00",
+      "hostname": "ai-eyes",
+      "uid": 2002,
+      "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+      "model": "NVIDIA Jetson Orin NX Engineering Reference Developer Kit",
+      "arch": "aarch64",
+      "kernel": "6.8.12-1021-tegra",
+      "python": "3.12.3",
+      "usb": {
+        "idVendor": "8086",
+        "idProduct": "0b3a",
+        "serial": "047423052069",
+        "speed": "5000",
+        "busnum": "2",
+        "devnum": "3",
+        "dev": "189:130",
+        "product": "Intel(R) RealSense(TM) Depth Camera 435i",
+        "bcdDevice": "5113",
+        "port": "2-1",
+        "node": "/dev/bus/usb/002/003",
+        "uid": 0,
+        "gid": 0,
+        "mode": "0o664",
+        "port_inode": 63303,
+        "node_inode": 1111,
+        "rdev": 48514,
+        "read": true,
+        "write": false
+      },
+      "service": {
+        "MainPID": "0",
+        "ActiveState": "inactive"
+      },
+      "locks": [
+        {
+          "path": "/home/mylin/Desktop/Eyes/corridor/fixed_foot/capture.lock",
+          "inode": 14580218,
+          "free": true
+        },
+        {
+          "path": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/device.lock",
+          "inode": 139584,
+          "free": true
+        }
+      ],
+      "free_bytes": 60190199808,
+      "fuser": {
+        "nodes": [
+          "/dev/bus/usb/002/003",
+          "/dev/video5",
+          "/dev/video3",
+          "/dev/video1",
+          "/dev/video4",
+          "/dev/video2",
+          "/dev/video0",
+          "/dev/hidraw0"
+        ],
+        "free": true,
+        "code": 1
+      },
+      "acl": [
+        "user::rw-",
+        "group::rw-",
+        "other::r--"
+      ],
+      "disk_state": "live",
+      "ext4_errors": 0,
+      "aer": {
+        "aer_dev_nonfatal": 0,
+        "aer_dev_correctable": 0,
+        "aer_dev_fatal": 0
+      },
+      "ntp": "yes",
+      "environment_ok": true
+    },
+    "preflight": {
+      "ready": true,
+      "prepare_ok": true,
+      "needs_acl": true,
+      "allowed": {
+        "fuser": true,
+        "grant": true,
+        "restore": true
+      },
+      "static": {
+        "checks": {
+          "host": true,
+          "private": true,
+          "locks": true,
+          "original_sdk": true,
+          "executable": true,
+          "unused": true,
+          "camera_node": false
+        },
+        "target": {
+          "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+          "port": "2-1",
+          "bus": 2,
+          "address": 3,
+          "port_inode": 63303,
+          "node": "/dev/bus/usb/002/003",
+          "node_inode": 1111,
+          "rdev": 48514,
+          "uid": 0,
+          "gid": 0,
+          "mode": 436
+        },
+        "error": null,
+        "static_ok": false,
+        "sdk_loaded": false,
+        "streams_started": 0
+      },
+      "streams_started": 0,
+      "same_enumeration": false,
+      "new_enumeration": true,
+      "applied_acl": false
+    },
+    "pins": {
+      "before.json": "16c2395df32842555670419030b6497a45e1f99e9b47d2374768a13541b3c60d",
+      "imu_once": "152d06eeb3bec05a435f2a4514c528240c1633eb2df0ae4498e9c003ce82d01f",
+      "once.py": "c8dc998a68770f115af55a3f77add32f4859c4ac7b787a157a6639e6d3e6a0b6",
+      "protected_once.py": "1819b55746a8be984cc25eaf3b2af354c05191604696114c78b2aa357e35b3ad",
+      "original_sdk": "7d42e1e5ac0045981fde147eb0ab9a8cacc3f2c9cacd1b8e41a4562d6ebfdcfd"
+    },
+    "old_address": 2,
+    "new_address": 3,
+    "endpoint": {
+      "address": "86",
+      "type": "Interrupt"
+    }
+  },
+  "stderr": ""
+}

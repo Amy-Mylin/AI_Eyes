@@ -1,0 +1,765 @@
+{
+  "scope": "B2 archived input. Separate motion and place replays, no parallel live proof.",
+  "action": false,
+  "annotation_sha256": "2c085490dc059bb3767a0ee23289875cc451281cbab3e1418c2e5021f3010f60",
+  "visual_digest": "5fb17d2c3b67a3a229572fd325ee9ecb2383727c60e5a77f07a5fbd786e6f320",
+  "recorded_config": {
+    "source_hash": "aa88cea11fe5b44df076147249bd287a05141fbb168fe0e11e86e03525d2d167",
+    "version": {
+      "timing_source": "recorded_arrivals",
+      "poses_sha256": "b1d13902306f37268b88296734c0b906b32c8ee9f358ce202f16995db00dd1b9",
+      "travel_sha256": "25246c5f4de5e962e6ec06ef93965dd44e667e47361d812a9dfe0016bc0723f2",
+      "estimator_sha256": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "settings_sha256": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+      "travel_code_sha256": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+      "heading_code_sha256": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0"
+    },
+    "published": 858,
+    "epochs": {
+      "1": 272,
+      "2": 586
+    },
+    "pose_states": {
+      "initializing": 639,
+      "lost": 66,
+      "tracked": 153
+    },
+    "with_direction": 117,
+    "p95_ms": 83.500883,
+    "labeled_walk_only_percent": 0.0,
+    "phases": [
+      {
+        "action": "still",
+        "seconds": [
+          0,
+          0.45
+        ],
+        "available_percent": 100.0,
+        "direction_ms": 450.0,
+        "reasons": {
+          "moving": 7
+        },
+        "directly_after_walking": true,
+        "last_active_to_ms": 450.0
+      },
+      {
+        "action": "head_turn",
+        "seconds": [
+          0.45,
+          3.45
+        ],
+        "available_percent": 77.36,
+        "direction_ms": 2320.94,
+        "reasons": {
+          "moving": 34,
+          "lost": 11
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          3.45,
+          7.1
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "lost": 21,
+          "initializing": 34
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          7.1,
+          12.45
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 80
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          12.45,
+          13.05
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 9
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          13.05,
+          14.55
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 23
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          14.55,
+          18.55
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 60
+        }
+      },
+      {
+        "action": "walk_head_turn",
+        "seconds": [
+          18.55,
+          20.1
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 23
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          20.1,
+          21.27
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 17
+        }
+      },
+      {
+        "action": "lost",
+        "seconds": [
+          21.27,
+          21.74
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 7
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          21.74,
+          22.45
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 11
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          22.45,
+          23.75
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 20
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          23.75,
+          29.35
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 84
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          29.35,
+          32.9
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "initializing": 53
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      }
+    ],
+    "visual_events": [
+      {
+        "frame": 168,
+        "event": "start_confirmed",
+        "edge": null,
+        "matching_motion_valid": true,
+        "at_visual_result": 171,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 308.791
+      },
+      {
+        "frame": 248,
+        "event": "route_position_recovered",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 299.504
+      },
+      {
+        "frame": 360,
+        "event": null,
+        "edge": "mark_c->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 265.644
+      },
+      {
+        "frame": 368,
+        "event": null,
+        "edge": "mark_c->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 286.632
+      },
+      {
+        "frame": 400,
+        "event": "next_checkpoint_confirmed",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 549.85
+      },
+      {
+        "frame": 480,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 805.413
+      },
+      {
+        "frame": 488,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 614.19
+      },
+      {
+        "frame": 496,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 470.539
+      },
+      {
+        "frame": 544,
+        "event": "next_checkpoint_confirmed",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 325.498
+      },
+      {
+        "frame": 616,
+        "event": null,
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 504.975
+      },
+      {
+        "frame": 624,
+        "event": null,
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 508.046
+      },
+      {
+        "frame": 656,
+        "event": "next_checkpoint_confirmed",
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 672.177
+      }
+    ],
+    "published_coverage_all_walking_including_turns_pct": 0.0
+  },
+  "device_default": {
+    "source_hash": "0e97b5e84f7d471fff701f7d7c72134ac311aa67e46eaea4ad19c93745f563eb",
+    "version": {
+      "timing_source": "recorded_arrivals",
+      "poses_sha256": "879d5a5ff7b8a0671bb10e0f1c5fd27cf867d179ec00390b9c427bd476094dd0",
+      "travel_sha256": "b8de79520bb5e44657112d753d45e1d3b221d9384c9726ea4cdd17c203a97417",
+      "estimator_sha256": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+      "settings_sha256": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+      "travel_code_sha256": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+      "heading_code_sha256": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0"
+    },
+    "published": 858,
+    "epochs": {
+      "1": 858
+    },
+    "pose_states": {
+      "initializing": 183,
+      "lost": 89,
+      "tracked": 586
+    },
+    "with_direction": 278,
+    "p95_ms": 124.391365,
+    "labeled_walk_only_percent": 91.44,
+    "phases": [
+      {
+        "action": "still",
+        "seconds": [
+          0,
+          0.45
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "lost": 7
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "head_turn",
+        "seconds": [
+          0.45,
+          3.45
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "lost": 7,
+          "insufficient_displacement": 3,
+          "still_or_starting": 16,
+          "turn_or_still": 18
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          3.45,
+          7.1
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "turn_or_still": 10,
+          "incoherent_motion": 1,
+          "stopping": 2,
+          "confirmed_braking": 6,
+          "still_or_starting": 36
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          7.1,
+          12.45
+        ],
+        "available_percent": 88.22,
+        "direction_ms": 4719.78,
+        "reasons": {
+          "still_or_starting": 7,
+          "moving": 71,
+          "stopping": 2
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          12.45,
+          13.05
+        ],
+        "available_percent": 32.44,
+        "direction_ms": 194.63,
+        "reasons": {
+          "stopping": 3,
+          "turn_or_still": 3,
+          "moving": 3
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          13.05,
+          14.55
+        ],
+        "available_percent": 0.06,
+        "direction_ms": 0.87,
+        "reasons": {
+          "stopping": 9,
+          "confirmed_braking": 6,
+          "turn_or_still": 3,
+          "still_or_starting": 5
+        },
+        "directly_after_walking": true,
+        "last_active_to_ms": 0.87
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          14.55,
+          18.55
+        ],
+        "available_percent": 87.63,
+        "direction_ms": 3505.33,
+        "reasons": {
+          "still_or_starting": 6,
+          "stationary_pivot": 1,
+          "moving": 53
+        }
+      },
+      {
+        "action": "walk_head_turn",
+        "seconds": [
+          18.55,
+          20.1
+        ],
+        "available_percent": 100.0,
+        "direction_ms": 1550.0,
+        "reasons": {
+          "moving": 23
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          20.1,
+          21.27
+        ],
+        "available_percent": 65.0,
+        "direction_ms": 760.54,
+        "reasons": {
+          "moving": 11,
+          "turn_or_still": 1,
+          "lost": 6
+        }
+      },
+      {
+        "action": "lost",
+        "seconds": [
+          21.27,
+          21.74
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "lost": 7
+        }
+      },
+      {
+        "action": "turn",
+        "seconds": [
+          21.74,
+          22.45
+        ],
+        "available_percent": 38.56,
+        "direction_ms": 273.77,
+        "reasons": {
+          "lost": 3,
+          "insufficient_displacement": 3,
+          "moving": 4,
+          "stopping": 1
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          22.45,
+          23.75
+        ],
+        "available_percent": 0.0,
+        "direction_ms": 0.0,
+        "reasons": {
+          "stopping": 15,
+          "turn_or_still": 2,
+          "direction_uncertain": 1,
+          "still_or_starting": 1
+        },
+        "directly_after_walking": false,
+        "last_active_to_ms": null
+      },
+      {
+        "action": "walk",
+        "seconds": [
+          23.75,
+          29.35
+        ],
+        "available_percent": 94.87,
+        "direction_ms": 5312.69,
+        "reasons": {
+          "still_or_starting": 4,
+          "moving": 80
+        }
+      },
+      {
+        "action": "still",
+        "seconds": [
+          29.35,
+          32.9
+        ],
+        "available_percent": 0.77,
+        "direction_ms": 27.47,
+        "reasons": {
+          "stopping": 7,
+          "confirmed_braking": 8,
+          "still_or_starting": 20,
+          "turn_or_still": 18
+        },
+        "directly_after_walking": true,
+        "last_active_to_ms": 27.47
+      }
+    ],
+    "visual_events": [
+      {
+        "frame": 168,
+        "event": "start_confirmed",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 308.791
+      },
+      {
+        "frame": 248,
+        "event": "route_position_recovered",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 299.504
+      },
+      {
+        "frame": 360,
+        "event": null,
+        "edge": "mark_c->mark_b",
+        "matching_motion_valid": true,
+        "at_visual_result": 362,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 265.644
+      },
+      {
+        "frame": 368,
+        "event": null,
+        "edge": "mark_c->mark_b",
+        "matching_motion_valid": true,
+        "at_visual_result": 370,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 286.632
+      },
+      {
+        "frame": 400,
+        "event": "next_checkpoint_confirmed",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 549.85
+      },
+      {
+        "frame": 480,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": true,
+        "at_visual_result": 490,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 805.413
+      },
+      {
+        "frame": 488,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": true,
+        "at_visual_result": 495,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 614.19
+      },
+      {
+        "frame": 496,
+        "event": null,
+        "edge": "mark_b->mark_a",
+        "matching_motion_valid": true,
+        "at_visual_result": 501,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 470.539
+      },
+      {
+        "frame": 544,
+        "event": "next_checkpoint_confirmed",
+        "edge": null,
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 325.498
+      },
+      {
+        "frame": 616,
+        "event": null,
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": true,
+        "at_visual_result": 621,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 504.975
+      },
+      {
+        "frame": 624,
+        "event": null,
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": true,
+        "at_visual_result": 630,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 508.046
+      },
+      {
+        "frame": 656,
+        "event": "next_checkpoint_confirmed",
+        "edge": "mark_a->mark_b",
+        "matching_motion_valid": false,
+        "at_visual_result": null,
+        "overlap_same_frame": false,
+        "age_at_visual_ms": 672.177
+      }
+    ],
+    "published_coverage_all_walking_including_turns_pct": 85.97
+  },
+  "anchor_crosscheck": [
+    {
+      "frame": 266,
+      "attitude_difference_deg": 0.0
+    },
+    {
+      "frame": 276,
+      "attitude_difference_deg": 0.0
+    },
+    {
+      "frame": 285,
+      "attitude_difference_deg": 2e-06
+    },
+    {
+      "frame": 297,
+      "attitude_difference_deg": 2e-06
+    },
+    {
+      "frame": 635,
+      "attitude_difference_deg": 0.0
+    }
+  ],
+  "current_offline_angle_check": {
+    "source_time_covered_pct": 85.411,
+    "annotated_s": 18.98,
+    "angle_evaluable_s": 15.878,
+    "approx_angle_p90_deg": 14.28,
+    "reference_yaw_deg": -176.9738054928647,
+    "unverified": [
+      "没有本候选同轮现场采集至发布的计时",
+      "原地点头和整个人转身已拍到，双脚固定时左右转头再回正没有单独确证"
+    ],
+    "by_segment": [
+      {
+        "phase": "walk",
+        "seconds": [
+          7.1,
+          12.45
+        ],
+        "scored_s": 4.728,
+        "approx_angle_p90_deg": 29.522
+      },
+      {
+        "phase": "turn",
+        "seconds": [
+          12.45,
+          13.05
+        ],
+        "scored_s": 0.0,
+        "approx_angle_p90_deg": null
+      },
+      {
+        "phase": "walk",
+        "seconds": [
+          14.55,
+          18.55
+        ],
+        "scored_s": 3.6023,
+        "approx_angle_p90_deg": 14.191
+      },
+      {
+        "phase": "walk_head_turn",
+        "seconds": [
+          18.55,
+          20.1
+        ],
+        "scored_s": 1.4884,
+        "approx_angle_p90_deg": 9.991
+      },
+      {
+        "phase": "turn",
+        "seconds": [
+          20.1,
+          21.27
+        ],
+        "scored_s": 0.5992,
+        "approx_angle_p90_deg": 16.169
+      },
+      {
+        "phase": "turn",
+        "seconds": [
+          21.74,
+          22.45
+        ],
+        "scored_s": 0.1332,
+        "approx_angle_p90_deg": 84.444
+      },
+      {
+        "phase": "walk",
+        "seconds": [
+          23.75,
+          29.35
+        ],
+        "scored_s": 5.3269,
+        "approx_angle_p90_deg": 12.084
+      }
+    ]
+  }
+}

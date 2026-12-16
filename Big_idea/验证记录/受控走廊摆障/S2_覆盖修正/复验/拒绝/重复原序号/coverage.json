@@ -1,0 +1,9 @@
+{
+  "permission": false,
+  "guidance": false,
+  "diagnostic_only": true,
+  "available": false,
+  "session": "test-None",
+  "evidence": "synthetic_sdk_callbacks",
+  "error": "逐帧配准缺失、重复或越界"
+}

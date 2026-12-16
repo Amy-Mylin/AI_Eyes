@@ -1,0 +1,1 @@
+{"status":"passed","synthetic_b1":true,"first_three_ms":[0,5,45],"actual_v9_chunks":26,"focus_bytes":48480,"every_25ms_phase":25,"zero_delay_pass":25,"small_jitter_pass":25,"worst_scheduled_lead_ms":140,"revoked_cleared":2,"disconnect_cleared":2,"expired_scheduled":0,"stale_status_kept_owner":true,"actual_audio":false}

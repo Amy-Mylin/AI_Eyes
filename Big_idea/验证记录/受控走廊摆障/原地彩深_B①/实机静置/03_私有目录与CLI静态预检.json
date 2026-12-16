@@ -1,0 +1,41 @@
+{
+  "local_start": "2026-12-15T19:55:13.872+08:00",
+  "local_end": "2026-12-15T19:55:15.502+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "directory": "/home/mylin/Desktop/Eyes/corridor/stationary_20261215_440dc792",
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "zip_sha256": "440dc792dce13afa4f80edb0afd956a45e27a330fce910d507e71b5b77367316",
+    "zip_bytes": 22109,
+    "files": {
+      "observe.py": true,
+      "lib/corridor/standing_rgbd.py": true,
+      "lib/corridor/standing_source.py": true,
+      "lib/corridor/near_surface.py": true,
+      "lib/experience_stage1/camera_source.py": true,
+      "lib/spatial_check/contract_candidate/front_surface.py": true
+    },
+    "returncode": 0,
+    "preflight": {
+      "phase": "preflight",
+      "static_ok": true,
+      "checks": {
+        "linux": true,
+        "account": true,
+        "package": true,
+        "boot": true,
+        "locks": true,
+        "sdk": true,
+        "sdk_not_loaded": true
+      },
+      "streams_started": 0,
+      "numpy": "1.26.4",
+      "opencv": "4.6.0",
+      "device_checked": false,
+      "output_authorized": false
+    },
+    "stderr": "",
+    "static_verified": true
+  },
+  "stderr": ""
+}

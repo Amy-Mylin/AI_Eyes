@@ -1,0 +1,783 @@
+{
+  "failed": [
+    "C02_right_30_mirror/no_stop",
+    "C02_right_irregular_mirror/no_stop",
+    "C02_right_irregular_mirror/join",
+    "C02_right_irregular_mirror/wall",
+    "C02_right_irregular_mirror/slow"
+  ],
+  "cases": {
+    "C02_right_2.5": {
+      "case": "C02_right",
+      "profile": "2.5",
+      "mirror": false,
+      "active": 26,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        34
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        34
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_2.5": {
+      "case": "C06_stop_margin",
+      "profile": "2.5",
+      "mirror": false,
+      "active": 7,
+      "first_rejected": 14,
+      "rejects": 2,
+      "runs": [
+        {
+          "first": 14,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              0.4499979202144961,
+              3.300000283606447
+            ],
+            "end": [
+              1.0634008643404598,
+              4.121195648996194
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 109,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 8
+          },
+          "last": 15
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_2.5_mirror": {
+      "case": "C02_right",
+      "profile": "2.5",
+      "mirror": true,
+      "active": 26,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        34
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        34
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_2.5_mirror": {
+      "case": "C06_stop_margin",
+      "profile": "2.5",
+      "mirror": true,
+      "active": 7,
+      "first_rejected": 14,
+      "rejects": 2,
+      "runs": [
+        {
+          "first": 14,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              -0.4500020797853252,
+              3.299999716392243
+            ],
+            "end": [
+              -1.0669579407406524,
+              4.118529169517096
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=5",
+            "cells": 95,
+            "hit": [
+              42,
+              5,
+              1
+            ],
+            "frame": 8
+          },
+          "last": 15
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_15": {
+      "case": "C02_right",
+      "profile": "15",
+      "mirror": false,
+      "active": 151,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        199
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        199
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_15": {
+      "case": "C06_stop_margin",
+      "profile": "15",
+      "mirror": false,
+      "active": 37,
+      "first_rejected": 79,
+      "rejects": 7,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              0.4499979202144961,
+              3.300000283606447
+            ],
+            "end": [
+              0.9988787812601114,
+              4.010096087268054
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 109,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_15_mirror": {
+      "case": "C02_right",
+      "profile": "15",
+      "mirror": true,
+      "active": 151,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        199
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        199
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_15_mirror": {
+      "case": "C06_stop_margin",
+      "profile": "15",
+      "mirror": true,
+      "active": 37,
+      "first_rejected": 79,
+      "rejects": 7,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              -0.4500020797853252,
+              3.299999716392243
+            ],
+            "end": [
+              -0.9993250523942148,
+              4.009753562288222
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=41 col=5",
+            "cells": 81,
+            "hit": [
+              41,
+              5,
+              1
+            ],
+            "frame": 44
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_30": {
+      "case": "C02_right",
+      "profile": "30",
+      "mirror": false,
+      "active": 301,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        397
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        397
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_30": {
+      "case": "C06_stop_margin",
+      "profile": "30",
+      "mirror": false,
+      "active": 73,
+      "first_rejected": 156,
+      "rejects": 14,
+      "runs": [
+        {
+          "first": 156,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              0.43749793196846404,
+              3.2833336107284756
+            ],
+            "end": [
+              0.9954510129850962,
+              3.986323375507485
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=41 col=34",
+            "cells": 95,
+            "hit": [
+              41,
+              34,
+              1
+            ],
+            "frame": 88
+          },
+          "last": 169
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_30_mirror": {
+      "case": "C02_right",
+      "profile": "30",
+      "mirror": true,
+      "active": 301,
+      "first_rejected": 330,
+      "rejects": 10,
+      "runs": [
+        {
+          "first": 330,
+          "reason": "深度运动和定位不相容",
+          "first_stop": {
+            "start": [
+              -0.5733370761388319,
+              5.940832973412364
+            ],
+            "end": [
+              -1.4708370761388319,
+              5.940832973412364
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=61 col=4",
+            "cells": 4,
+            "hit": [
+              61,
+              4,
+              1
+            ],
+            "frame": 207
+          },
+          "last": 339,
+          "resumed": 340,
+          "basis": "斜回及接续已核实"
+        }
+      ],
+      "joined": [
+        397
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        397
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": false,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_30_mirror": {
+      "case": "C06_stop_margin",
+      "profile": "30",
+      "mirror": true,
+      "active": 73,
+      "first_rejected": 157,
+      "rejects": 13,
+      "runs": [
+        {
+          "first": 157,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              -0.4500020797853252,
+              3.299999716392243
+            ],
+            "end": [
+              -1.0088295048028035,
+              4.0022946395180865
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=41 col=5",
+            "cells": 81,
+            "hit": [
+              41,
+              5,
+              1
+            ],
+            "frame": 88
+          },
+          "last": 169
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_irregular": {
+      "case": "C02_right",
+      "profile": "irregular",
+      "mirror": false,
+      "active": 151,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        199
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        199
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_irregular": {
+      "case": "C06_stop_margin",
+      "profile": "irregular",
+      "mirror": false,
+      "active": 37,
+      "first_rejected": 79,
+      "rejects": 7,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              0.4529979176935434,
+              3.30400028549716
+            ],
+            "end": [
+              0.9978351461763353,
+              4.017203373305387
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 109,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 46
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_irregular_mirror": {
+      "case": "C02_right",
+      "profile": "irregular",
+      "mirror": true,
+      "active": 151,
+      "first_rejected": 176,
+      "rejects": 5,
+      "runs": [
+        {
+          "first": 176,
+          "reason": "深度运动和定位不相容",
+          "first_stop": {
+            "start": [
+              -0.2933372636346938,
+              6.2383331498789465
+            ],
+            "end": [
+              -1.1908372636346938,
+              6.2383331498789465
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=64 col=4",
+            "cells": 1,
+            "hit": [
+              64,
+              4,
+              1
+            ],
+            "frame": 115
+          },
+          "last": 180,
+          "resumed": 181,
+          "basis": "当前侧可继续"
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": false,
+        "join": false,
+        "wall": false,
+        "slow": false
+      }
+    },
+    "C06_stop_margin_irregular_mirror": {
+      "case": "C06_stop_margin",
+      "profile": "irregular",
+      "mirror": true,
+      "active": 37,
+      "first_rejected": 79,
+      "rejects": 7,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              -0.45300208230627653,
+              3.303999714501528
+            ],
+            "end": [
+              -0.9971197489090962,
+              4.017751922827851
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=5",
+            "cells": 95,
+            "hit": [
+              42,
+              5,
+              1
+            ],
+            "frame": 46
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_drop": {
+      "case": "C02_right",
+      "profile": "drop",
+      "mirror": false,
+      "active": 121,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        199
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        199
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_drop": {
+      "case": "C06_stop_margin",
+      "profile": "drop",
+      "mirror": false,
+      "active": 29,
+      "first_rejected": 79,
+      "rejects": 5,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              0.4499979202144961,
+              3.300000283606447
+            ],
+            "end": [
+              0.9988787812601114,
+              4.010096087268054
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=42 col=34",
+            "cells": 109,
+            "hit": [
+              42,
+              34,
+              1
+            ],
+            "frame": 47
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    },
+    "C02_right_drop_mirror": {
+      "case": "C02_right",
+      "profile": "drop",
+      "mirror": true,
+      "active": 121,
+      "first_rejected": null,
+      "rejects": 0,
+      "runs": [],
+      "joined": [
+        199
+      ],
+      "conflicts": [],
+      "slow_joined": [
+        199
+      ],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "no_stop": true,
+        "join": true,
+        "wall": true,
+        "slow": true
+      }
+    },
+    "C06_stop_margin_drop_mirror": {
+      "case": "C06_stop_margin",
+      "profile": "drop",
+      "mirror": true,
+      "active": 29,
+      "first_rejected": 79,
+      "rejects": 5,
+      "runs": [
+        {
+          "first": 79,
+          "reason": "停步空间或复查不足",
+          "first_stop": {
+            "start": [
+              -0.4500020797853252,
+              3.299999716392243
+            ],
+            "end": [
+              -0.9993250523942148,
+              4.009753562288222
+            ],
+            "status": "受阻",
+            "reason": "身体扫掠遇障碍网格 row=41 col=5",
+            "cells": 81,
+            "hit": [
+              41,
+              5,
+              1
+            ],
+            "frame": 44
+          },
+          "last": 85
+        }
+      ],
+      "joined": [],
+      "conflicts": [],
+      "slow_joined": [],
+      "checks": {
+        "first_side": true,
+        "no_conflicts": true,
+        "no_permission": true,
+        "stops": true,
+        "no_restart": true
+      }
+    }
+  },
+  "outputs": {
+    "C02_right_15.jsonl": "090442647f7ab6e2dce39e6e2d7d19add7c107b6a24694a1e3d49ecda9a354fb",
+    "C02_right_15_extra.jsonl": "7430ac0ac66c6dede23ea7588e51f106808153b27e6e85f0b73b6221513251d4",
+    "C02_right_15_mirror.jsonl": "121bc97d5b75468a6ce150509b42acb794cd2565c911593de2a780e3e205aa4a",
+    "C02_right_15_mirror_extra.jsonl": "f38cfef62b7521da34e00fe44e1c0a8dd095bc76f5b00a2b12c2fbdf3e97b2a5",
+    "C02_right_2.5.jsonl": "260bbe8a3912af0e790173387834512d2034ae005553133ee52ce9e9c0df2116",
+    "C02_right_2.5_extra.jsonl": "476a36d0e1e6eb46a1b96b53cde1937ad7bdee0c0f5ce8382a91a82333d7fa63",
+    "C02_right_2.5_mirror.jsonl": "511535778d47e724e5d7c0653e845ab9ce9766762a0cd141f0f9407f56ef130a",
+    "C02_right_2.5_mirror_extra.jsonl": "3523f16a6ca7337d013b1a9470c3d1f19b4c7380c8ac9bd0a24ef0890d6dc4c9",
+    "C02_right_30.jsonl": "55b5e03203960aea7c93a394c08653695b57212e1ca4f634e8a1bb5343386476",
+    "C02_right_30_extra.jsonl": "e25c5ff39b5764cd2a1eb00d22271fb53725e1b3b4dacf9e80fe4658d2192b96",
+    "C02_right_30_mirror.jsonl": "76b15f0f67a99d00ccd544391c66476447a5002652d2a3d80ffb443db3082261",
+    "C02_right_30_mirror_extra.jsonl": "76bb99b448950d1c79dda4b983be053881e213320982e613bf1dbf4c70b661d4",
+    "C02_right_drop.jsonl": "7690836c2ecfbbd470a92129565d7afce7939e15b548395a0e151da87f9256af",
+    "C02_right_drop_extra.jsonl": "cee2b9c543540074791b5fa66d4dfca40590bd39bf8cf2055d890a605e2af46a",
+    "C02_right_drop_mirror.jsonl": "066eeedff571e715f7ecec5d26cb7a1e1b3b0fd3bbfd3d88c4a56e99eff727a9",
+    "C02_right_drop_mirror_extra.jsonl": "82604f9bbbcb7a23bc434dfc5dce2809ab824c6c435b5df035f9bf8ded80e060",
+    "C02_right_irregular.jsonl": "d91844e892988d689d4004b42cb12a18c13475b3de03314ecd70e6710251bb72",
+    "C02_right_irregular_extra.jsonl": "dce7b73e2c1a6a96db782cb5e5bbd6185c5c2924a1bf6b519c85e51df782b535",
+    "C02_right_irregular_mirror.jsonl": "6d3934dcd5c011ab90b339b525ddb80ebac4b6f304363a8849a4ae44516afdb9",
+    "C02_right_irregular_mirror_extra.jsonl": "889178ec779da71e5503e08c11c733df184804f2af1e463b4059ccee4f3a9784",
+    "C06_stop_margin_15.jsonl": "955a9e35bb9c33df043a979d9abf4350262cc0f287a4b60c3d1a33fa374f5753",
+    "C06_stop_margin_15_mirror.jsonl": "6494f54baa03167d9a51fec4e91fdb40b85371d700cacfb9efcfed14d7f86ab5",
+    "C06_stop_margin_2.5.jsonl": "a9f0ac2722c20907b0333b63233cc885d9fd99f199246ec8091157938c5f80cc",
+    "C06_stop_margin_2.5_mirror.jsonl": "e21bf6ed74b7865734bc81b33f42742d25d5a05f5c9d756cb93805cd40391010",
+    "C06_stop_margin_30.jsonl": "1a420b00c199ffb14bb7411832fec62eb7fb1f30ecde6034883ffdd71cddeed2",
+    "C06_stop_margin_30_mirror.jsonl": "5e44b2bf4aa1a0bed07d8e2374cfa6c8bbab5ef56452d834e86d5bd8023a9746",
+    "C06_stop_margin_drop.jsonl": "9df6f4388755c2af4e9742521d7c943d158de23345b992d33f372b5d45333783",
+    "C06_stop_margin_drop_mirror.jsonl": "0d21e1c5d4f18241ebcdd1e691b0f23bfec4d4075b5ed45f0b2bccc89a618f00",
+    "C06_stop_margin_irregular.jsonl": "855925a98aaffab07671024604fade0fd20b980d32bfa49449b598463286d1af",
+    "C06_stop_margin_irregular_mirror.jsonl": "3f753c560eb51f456b2b71dc02d1ef9dbe615e4a594abe0a4f6c33b16f29743a"
+  }
+}

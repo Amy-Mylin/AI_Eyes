@@ -1,0 +1,11 @@
+{
+  "key": "9ccbead9dc38",
+  "bundle": "E:\\AI_Eyes\\Main_Control\\spatial_check\\bundles\\side-space-9ccbead9dc38.zip",
+  "sha256": "4baf87247c2a5f0868b29f099597637a4c79dbd4615004513697d9e9b98b5a0b",
+  "sources": {
+    "side_space.py": "28f786a317a20507c5ff3bdc9ca1ae0bb3c4613e17985be033cf298bbdbd371a",
+    "replay_side_space.py": "c0963321edf4638280d5f7fecd9b7bcafb53a5d1b668ba3b325e31dbb2e76fe4",
+    "check.py": "a982b78dc1c095703b2146f47e2634bd10fa3ad8221291a181076ab71c18aef8",
+    "test_side_space.py": "5247f17aa3a5ec5b7b997572c638af21bf95b94f2047f7ae4cb2401555731ef9"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "image": "results/xiamen_ns_v1/reference/X18.png",
+  "objects": [
+    {
+      "id": "brown_coat_person",
+      "class_id": 6,
+      "bbox": [
+        1094,
+        528,
+        1171,
+        684
+      ]
+    }
+  ]
+}

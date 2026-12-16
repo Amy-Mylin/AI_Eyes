@@ -1,0 +1,47 @@
+{
+  "sources": {
+    "A_Eyes_Online/联网链路测试/受控走廊/整机第二轮/verify.py": "6194d0a6744181b8ab7a4c67119e3811034834fa1385ec7e22d05b66abaf70f8",
+    "A_Eyes_Online/Main_Control/corridor/route_evidence.py": "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096",
+    "A_Eyes_Online/Main_Control/short_route/checked.py": "fe935f41f8f87c4ddb0a6fbc7b0c6fa6358706433ac1e462ca77c8ff266be78f",
+    "A_Eyes_Online/Main_Control/short_route/__init__.py": "acdc9766f2f156968d95997d565c2f66c1e02957c50891037006bedf132fff89",
+    "A_Eyes_Online/Main_Control/wearable_session/joint.py": "b1737f8d5eee2d4e708c663eaf41779ff44cb9ac8b8f0675ba9d0f0bb7105300",
+    "A_Eyes_Online/Main_Control/wearable_session/run.py": "fd14164ffc24bc9be65c58a0b90ea97617bafdae0accb036d6291080badef801",
+    "A_Eyes_Online/Main_Control/corridor/space.py": "186567870afe77b8fa6d16decd065a6a7231e85245c4e3fdbc73da5069942d60",
+    "A_Eyes_Online/Main_Control/a_eyes_online/intent.py": "115a1821884d9850af140e3d1b74538cc627945ac457099fa2d1f1ffc1ab9cb3",
+    "A_Eyes_Online/联网链路测试/受控走廊/scenes.py": "cd97fb12a3c74b21310e5ca8a2fea9b06b9534731628c73a2308941fcb00d0a1",
+    "Main_Control/route_navigation/navigation.py": "88b98871a2e1979b0dbda86997a2c7398fa21913fa52ca973db161114a0ef431",
+    "Main_Control/integration/route_rejoin.py": "5e71467ce51abe2776a6f52acf85c26e73c0fd74170673fceaadc28e84fc8896",
+    "Main_Control/integration/replay_route_rejoin.py": "e9153977f79d616b8b052addf6df11c1462dfc434c1b2ad45e078fbd80a71576",
+    "Main_Control/spatial_check/check.py": "59c2438055ffdc846abd01f6adbea5ea4f218eb126e84227c6da1cd934f8e049",
+    "Main_Control/spatial_check/engine.py": "60e7a3cb9ce6a95a89f0b8fb3c3cf19f722b0426b875680985948cb42abe1969",
+    "Main_Control/spatial_check/results/resume-20261110/round5-final/real_record_audit.py": "686bc6661dff18a2ef4a0ea5724c3b5a03ce5d89ceb5fd1bfcdd3fbae267f25f",
+    "Scene_Capture/captures/20261109_165408/capture.json": "ebf76b1281fc12cff82b77ee455b0e3439fd38aadd43a6c40292052a17f4289e",
+    "Scene_Capture/captures/20261109_165408/source.db3": "4042f640bfc97029fb07dd656b4268ae24d036442570d66d6b5e5106140a9dc7",
+    "Scene_Capture/captures/20261109_165408/结果说明.md": "ba3fff191d05043ac74d6b7a90c799367ab0be4b97d1a3f8f79564e2c49428e9",
+    "Main_Control/route_navigation/evidence/development_route.json": "1fc194b62dce6f65e93d858ee29b6174e1ad4f682bf955ad69ddea4b01b38b15",
+    "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json": "487ceaa16d17607257b1b97ba140229a301fa1be12ca9d055c8c11367b46b42f",
+    "Main_Control/integration/results/moving_replay_current_all.json": "bc7344d82fe8c7edcd59e33e8d67fa8b6fc2596a97eb9f9e548fd102538845ed",
+    "A_Eyes_Online/联网链路测试/短路线导航/20261215_本机回放_v2.json": "838e1d10eb96f42639effffaae4b52f14349462010d160d886bacebe4fb2e735",
+    "Scene_Capture/captures/20261109_165408/rgb/f00069.png": "47f681fee929f4ad948a298200396a039e751c699d1ff3908d8b9f28e5917a83",
+    "Scene_Capture/captures/20261109_165408/depth/f00069.png": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+    "Scene_Capture/captures/20261109_165408/rgb/f00070.png": "ad04a4a446becde1ee6875881accd5e1ef9a03a057b9736114c0b2604e3d1d28",
+    "Scene_Capture/captures/20261109_165408/depth/f00070.png": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0"
+  },
+  "outputs": {
+    "archive.json": "115d3678de0b54bc14dd2187bb49ce588549973cf7731694b955f814a319b915",
+    "joint.json": "95e0ad0653dba77d32e3896df9e0d78df406d2e5534703c47b7c2c4cf0b3f980",
+    "recorded.json": "bbeabf0f656b624796c5185b9d2e08147a5e44a05f76ec94fdb4e183296e5fba",
+    "synthetic.json": "9be63ffe2d0c86fdc4d8f428b174e35aa496059d780ef3e064a28863a6f1ea9b"
+  },
+  "real": 2,
+  "first_missing": "f00069",
+  "synthetic": [
+    "on_route",
+    "blocked",
+    "on_route"
+  ],
+  "extra": 15,
+  "joint": "completed_offline",
+  "movement_permission": false,
+  "live_actionable": false
+}

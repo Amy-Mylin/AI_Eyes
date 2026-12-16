@@ -1,0 +1,223 @@
+{
+ "source": "联网链路测试\\数据\\20261128_153636_1a60b7f6_B3复验\\V_4ddc13df\\raw",
+ "frames": 1865,
+ "tracked": 1373,
+ "status": {
+  "initializing": 324,
+  "lost": 168,
+  "tracked": 1373
+ },
+ "features_when_tracked": {
+  "p10": 22.0,
+  "p50": 50.0
+ },
+ "still_frame_step_mm": {
+  "n": 73,
+  "p50": 2.650522577912111,
+  "p95": 15.413129386921446,
+  "max": 18.09036705873234
+ },
+ "still_intervals": [
+  {
+   "start_s": 28.96,
+   "dur_s": 2.95,
+   "frames": 31,
+   "net_mm": 237.6,
+   "label_len_mm": 229.7
+  },
+  {
+   "start_s": 47.56,
+   "dur_s": 0.75,
+   "frames": 11,
+   "net_mm": 9.8,
+   "label_len_mm": 65.5
+  },
+  {
+   "start_s": 57.21,
+   "dur_s": 2.3,
+   "frames": 34,
+   "net_mm": 22.8,
+   "label_len_mm": 68.0
+  }
+ ],
+ "walk_segments": [
+  {
+   "start_s": 33.82,
+   "dur_s": 9.3,
+   "label_len_m": 3.361470537774919,
+   "vio_net_m": 3.172,
+   "vio_path_m": 3.363,
+   "label_speed": 0.361
+  },
+  {
+   "start_s": 46.56,
+   "dur_s": 1.0,
+   "label_len_m": 0.3508790896150181,
+   "vio_net_m": 0.169,
+   "vio_path_m": 0.174,
+   "label_speed": 0.351
+  },
+  {
+   "start_s": 48.32,
+   "dur_s": 2.12,
+   "label_len_m": 0.332629271529993,
+   "vio_net_m": 0.449,
+   "vio_path_m": 0.483,
+   "label_speed": 0.157
+  },
+  {
+   "start_s": 50.43,
+   "dur_s": 6.78,
+   "label_len_m": 3.252831629204926,
+   "vio_net_m": 2.614,
+   "vio_path_m": 2.729,
+   "label_speed": 0.48
+  }
+ ],
+ "walk_speed_04s": {
+  "n": 212,
+  "p10": 0.2988486889014057,
+  "p50": 0.4096331349793252,
+  "p90": 0.5043119223646231
+ },
+ "walk_dir_04_vs_12_deg": {
+  "n": 212,
+  "p50": 12.849537023488246,
+  "p90": 23.790406667731617,
+  "p99": 35.176873799601005
+ },
+ "walk_detrended_resid_mm": {
+  "n": 498,
+  "p50": 0.5215649434573422,
+  "p95": 1.8587308105188909
+ },
+ "s13_model": {
+  "per_pose_error_mm": 35,
+  "pair_error_mm": 70,
+  "note": "S1.3 把相邻两帧的相对误差上界取 70 毫米；0.20 m/s、15 帧/秒每帧真实位移 13.3 毫米"
+ },
+ "lost_runs": [
+  {
+   "start_s": 0.0,
+   "dur_s": 5.0,
+   "status": "initializing",
+   "label": "None"
+  },
+  {
+   "start_s": 5.39,
+   "dur_s": 0.27,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 7.19,
+   "dur_s": 1.73,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 8.99,
+   "dur_s": 20.91,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 62.53,
+   "dur_s": 0.07,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 77.64,
+   "dur_s": 0.07,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 79.31,
+   "dur_s": 1.13,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 101.68,
+   "dur_s": 0.2,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 120.39,
+   "dur_s": 0.87,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 121.39,
+   "dur_s": 0.87,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 122.32,
+   "dur_s": 0.87,
+   "status": "lost",
+   "label": "None"
+  },
+  {
+   "start_s": 123.39,
+   "dur_s": 0.8,
+   "status": "lost",
+   "label": "None"
+  }
+ ],
+ "imu_walking": {
+  "windows_walking": 212,
+  "windows_not_walking": 79,
+  "std_mag_walking": {
+   "p01": 0.1467097366445867,
+   "p50": 0.3036795967078902
+  },
+  "std_mag_not_walking": {
+   "p50": 0.18790022707055168,
+   "p99": 0.3019376009100051,
+   "max": 0.3023025391955245
+  },
+  "auc": 0.8368163362789587,
+  "threshold": 0.2243236687772959,
+  "errors_at_threshold": {
+   "walking_called_rest": 41,
+   "rest_called_walking": 34
+  },
+  "head_turn_only": {
+   "n": 47,
+   "max": 0.3023025391955245
+  },
+  "transitions": [
+   {
+    "at_s": 18.06,
+    "to": "走",
+    "delay_s": 0.05
+   },
+   {
+    "at_s": 28.96,
+    "to": "停",
+    "delay_s": 0.25
+   },
+   {
+    "at_s": 47.56,
+    "to": "停",
+    "delay_s": 0.05
+   },
+   {
+    "at_s": 48.32,
+    "to": "走",
+    "delay_s": 1.6
+   },
+   {
+    "at_s": 57.21,
+    "to": "停",
+    "delay_s": 0.6
+   }
+  ]
+ }
+}

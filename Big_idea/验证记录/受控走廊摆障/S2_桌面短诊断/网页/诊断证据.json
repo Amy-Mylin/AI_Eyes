@@ -1,0 +1,246 @@
+{
+  "session": "桌面短诊断",
+  "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+  "groups": [
+    {
+      "mode": "python",
+      "errors": [],
+      "restored": true,
+      "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+      "events": [
+        [
+          "imu.open",
+          2192500448284
+        ],
+        [
+          "imu.start",
+          2192542720664
+        ],
+        [
+          "imu.running",
+          2192546532930
+        ],
+        [
+          "imu.stop",
+          2194763659479
+        ],
+        [
+          "imu.close",
+          2195294497054
+        ]
+      ],
+      "rows": [],
+      "t0": 2192542374441,
+      "stop_ns": 2194745437795,
+      "closed_ns": 2195294504224,
+      "stopped": true,
+      "closed": true,
+      "clock_restored": true,
+      "cancelled": false,
+      "elapsed_s": 2.203063354,
+      "closed_s": 2.752129783,
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "depth": 0,
+        "cam0": 0,
+        "cam1": 0,
+        "color": 0
+      },
+      "tail": 0,
+      "continuous": {
+        "gyro": false,
+        "accel": false
+      },
+      "stages": [
+        {
+          "stage": "imu",
+          "from_ms": 0.0,
+          "to_ms": 2203.063354,
+          "counts": {
+            "gyro": 0,
+            "accel": 0,
+            "depth": 0,
+            "cam0": 0,
+            "cam1": 0,
+            "color": 0
+          },
+          "sustained": {
+            "gyro": false,
+            "accel": false
+          }
+        }
+      ],
+      "acl_restored": true,
+      "released": true,
+      "profile_after": {
+        "serial": "045322072127",
+        "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+        "version": "2.58.1",
+        "rates": {
+          "gyro": 200,
+          "accel": 250,
+          "depth": 15,
+          "cam0": 15,
+          "cam1": 15,
+          "color": 15
+        },
+        "indices": {
+          "cam0": 0,
+          "cam1": 0,
+          "depth": 0,
+          "color": 1,
+          "accel": 2,
+          "gyro": 2
+        },
+        "global_time": [
+          1,
+          1,
+          1
+        ],
+        "emitter": 1.0,
+        "active": 0
+      },
+      "inactive": true,
+      "released_after_query": true
+    },
+    {
+      "mode": "native",
+      "errors": [
+        "timing_limit",
+        "restore:PermissionError"
+      ],
+      "restored": false,
+      "acl_before": "user::rw-\ngroup::rw-\nother::r--\n\n",
+      "cancelled": true,
+      "clock_restored": true,
+      "closed": true,
+      "closed_ns": 2206167928067,
+      "events": [
+        [
+          "imu.open",
+          2203331958818
+        ],
+        [
+          "imu.start",
+          2203390397485
+        ],
+        [
+          "imu.running",
+          2203398430113
+        ],
+        [
+          "imu.stop",
+          2205606379086
+        ],
+        [
+          "imu.close",
+          2206167923842
+        ]
+      ],
+      "rows": [],
+      "stop_ns": 2205591951996,
+      "stopped": true,
+      "t0": 2203390208065,
+      "elapsed_s": 2.201743931,
+      "closed_s": 2.777720002,
+      "counts": {
+        "gyro": 0,
+        "accel": 0,
+        "depth": 0,
+        "cam0": 0,
+        "cam1": 0,
+        "color": 0
+      },
+      "tail": 0,
+      "continuous": {
+        "gyro": false,
+        "accel": false
+      },
+      "stages": [
+        {
+          "stage": "imu",
+          "from_ms": 0.0,
+          "to_ms": 2201.743931,
+          "counts": {
+            "gyro": 0,
+            "accel": 0,
+            "depth": 0,
+            "cam0": 0,
+            "cam1": 0,
+            "color": 0
+          },
+          "sustained": {
+            "gyro": false,
+            "accel": false
+          }
+        }
+      ],
+      "acl_restored": true,
+      "released": true
+    }
+  ],
+  "errors": [
+    "post:PermissionError"
+  ],
+  "restored": false,
+  "before": {
+    "critical_warning": 0,
+    "media_errors": 0,
+    "num_err_log_entries": 0,
+    "unsafe_shutdowns": 177,
+    "temperature": 313,
+    "free_bytes": 60375334912,
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    }
+  },
+  "profiles": {
+    "serial": "045322072127",
+    "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "version": "2.58.1",
+    "rates": {
+      "gyro": 200,
+      "accel": 250,
+      "depth": 15,
+      "cam0": 15,
+      "cam1": 15,
+      "color": 15
+    },
+    "indices": {
+      "cam0": 0,
+      "cam1": 0,
+      "depth": 0,
+      "color": 1,
+      "accel": 2,
+      "gyro": 2
+    },
+    "global_time": [
+      1,
+      1,
+      1
+    ],
+    "emitter": 1.0,
+    "active": 0
+  },
+  "after": {
+    "critical_warning": 0,
+    "media_errors": 0,
+    "num_err_log_entries": 0,
+    "unsafe_shutdowns": 177,
+    "temperature": 313,
+    "free_bytes": 60375076864,
+    "ext4_errors": 0,
+    "aer": {
+      "aer_dev_nonfatal": 0,
+      "aer_dev_correctable": 0,
+      "aer_dev_fatal": 0
+    }
+  },
+  "inactive": true,
+  "diagnostic_complete": false,
+  "cancelled": false
+}

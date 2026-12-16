@@ -1,0 +1,37 @@
+{
+  "url": "http://127.0.0.1:8796",
+  "tunnel_pid": 25624,
+  "server": {
+    "pid": 7690,
+    "mode": "unarmed",
+    "can_start": false,
+    "live_verified": false,
+    "phase": "idle",
+    "output_mode": "computer_speaker",
+    "server_address": "127.0.0.1:8796",
+    "entry": "/home/mylin/Desktop/Eyes/corridor/pc_audio_baseline_ce8a62c5_3pzmd9b3/frozen/原地实听准备/电脑音频实听/server.py",
+    "log": "/home/mylin/Desktop/Eyes/corridor/pc_audio_baseline_ce8a62c5_3pzmd9b3/pc_audio_preview_8796.log"
+  },
+  "status_rtt_ms": [
+    193.16,
+    119.55,
+    189.33,
+    113.68,
+    156.19
+  ],
+  "http": {
+    "css": 200,
+    "index": 200,
+    "js": 200
+  },
+  "content_security_policy": [
+    "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'"
+  ],
+  "can_start": false,
+  "live_verified": false,
+  "fixture": false,
+  "output_mode": "computer_speaker",
+  "start_button_initially_disabled": true,
+  "requests": "GET only",
+  "stream_or_audio_started": false
+}

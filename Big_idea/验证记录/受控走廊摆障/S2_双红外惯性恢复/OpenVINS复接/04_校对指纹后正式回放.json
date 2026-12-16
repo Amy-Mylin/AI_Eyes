@@ -1,0 +1,22 @@
+{
+  "local_start": "2026-12-15T22:44:35.503+08:00",
+  "local_end": "2026-12-15T22:45:37.290+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "code": 0,
+    "elapsed_s": 60.808416263,
+    "source_sha256": "a997b45d0d2e70af2a7e7ef6ca433786fdf40dfcc095136c8c598edc19b87289",
+    "launch": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_replay_verified.py",
+      "--output",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2_verified"
+    ],
+    "stdout": "{\"scope\": \"archived_B2_Orin_paced_replay\", \"hardware_started\": false, \"started_ns\": 2267070984267, \"child_elapsed_s\": 58.061254559, \"returncode\": 0, \"stderr_tail\": \"\", \"runner_stdout\": \"{\\\"published\\\": 858, \\\"timing\\\": \\\"recorded_arrivals_original_config\\\"}\\n\", \"reason\": \"published\", \"pose_count\": 858, \"published\": 858, \"states\": {\"initializing\": 639, \"lost\": 66, \"tracked\": 153}, \"directional\": 117, \"first_tracked_ns\": 1795835842306057728, \"last_tracked_ns\": 1795835854482098688, \"delay_p95_ms\": 83.500883, \"provenance\": {\"timing_source\": \"recorded_arrivals\", \"poses_sha256\": \"b1d13902306f37268b88296734c0b906b32c8ee9f358ce202f16995db00dd1b9\", \"travel_sha256\": \"25246c5f4de5e962e6ec06ef93965dd44e667e47361d812a9dfe0016bc0723f2\", \"estimator_sha256\": \"89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249\", \"settings_sha256\": \"43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670\", \"travel_code_sha256\": \"d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d\", \"heading_code_sha256\": \"b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0\"}, \"output_sha256\": \"aa88cea11fe5b44df076147249bd287a05141fbb168fe0e11e86e03525d2d167\", \"process_group\": 11905, \"derived_removed\": true, \"elapsed_s\": 60.735362908}\n",
+    "stderr": "",
+    "output": "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2_verified"
+  },
+  "stderr": ""
+}

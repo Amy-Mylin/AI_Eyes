@@ -1,0 +1,106 @@
+{
+  "scope": "manual background ROI pixel check; not camera metric ground truth",
+  "roi_selection": "original RGB inspection before locator repair; static cabinet/wall patches outside green object and arm",
+  "reference": "f01843",
+  "reference_sha256": "6469962254c053e0d0c4bcd7112c8eed907953cd51b02447d6ca5741380c7028",
+  "patches_xywh": {
+    "wall_ornament": [
+      45,
+      25,
+      115,
+      90
+    ],
+    "cabinet_frame": [
+      205,
+      10,
+      105,
+      125
+    ],
+    "right_cabinet": [
+      535,
+      30,
+      85,
+      210
+    ]
+  },
+  "queries": [
+    {
+      "sample_id": "f01848",
+      "sha256": "34b48f50280cdc5f6c54dfca0cd612831112a1d077c0eb6766cdc506e874a1b8",
+      "patch_results": {
+        "wall_ornament": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9981
+        },
+        "cabinet_frame": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9982
+        },
+        "right_cabinet": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9023
+        }
+      }
+    },
+    {
+      "sample_id": "f01858",
+      "sha256": "27b691c30f630d17531db928ff484cbf35235c62e2d1f503105445fec0aa883c",
+      "patch_results": {
+        "wall_ornament": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9957
+        },
+        "cabinet_frame": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9969
+        },
+        "right_cabinet": {
+          "dx_px": 0,
+          "dy_px": -2,
+          "normalized_correlation": 0.8949
+        }
+      }
+    },
+    {
+      "sample_id": "f01873",
+      "sha256": "00dadba883dea42ce25411d99959833001f6232faaee15b70d38781e0e7327ee",
+      "patch_results": {
+        "wall_ornament": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9942
+        },
+        "cabinet_frame": {
+          "dx_px": 0,
+          "dy_px": 0,
+          "normalized_correlation": 0.9965
+        },
+        "right_cabinet": {
+          "dx_px": 0,
+          "dy_px": -1,
+          "normalized_correlation": 0.8906
+        }
+      }
+    }
+  ],
+  "long_interval_top_band": {
+    "start": "f01568",
+    "end": "f02448",
+    "start_sha256": "a6cd6e9ef98c3946f0dd34f956c95fa6eda027351f6ac093a198f46da7ffd686",
+    "end_sha256": "2de046a25aa2404282f3a6eb4a77080ad184bdc7329406fe17098b7f84c77690",
+    "region": "original RGB y<140, chosen by fixed background visual audit",
+    "method": "ShiTomasi+LK, forward-backward error <0.5px",
+    "valid_points": 87,
+    "flow_median_px": 0.259,
+    "flow_p95_px": 1.1146,
+    "median_dxdy_px": [
+      0.028270000591874123,
+      0.12786999344825745
+    ]
+  }
+}

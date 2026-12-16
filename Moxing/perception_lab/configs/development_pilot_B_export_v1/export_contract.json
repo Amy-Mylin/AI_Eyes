@@ -1,0 +1,277 @@
+{
+  "artifact_role": "development_pilot_only",
+  "trained_optimizer_steps": 520,
+  "source_checkpoint": {
+    "path": "models\\development_pilot_v1\\stage_B\\last_epoch20.pt",
+    "sha256": "6aa4bb35fc13879cc0a15da592e973cf19ac7612ab52de11a6c70ab7432027f3"
+  },
+  "training_contract": {
+    "path": "B_training_contract.json",
+    "sha256": "d818a4850b82f7d87e410e3c17f57ada5a14426690aecdbec6db365444a806f5"
+  },
+  "training_contract_body_sha256": "03d6a371c293966f773c2895da4fba0aa8d298b9956e756e7f92982cefeb9eea",
+  "schema": {
+    "path": "schema.json",
+    "sha256": "e9121a27f84af4dbb0b40e9c52030aefd6fa327cd3906f1354d975b8dd4d9584"
+  },
+  "preprocess": "RGB/255; B long960 stride32; aspect-fit; pad114; no crop",
+  "restore": "two cv2.INTER_LINEAR logits resizes; crop padding; numpy argmax",
+  "unlisted_shapes": "unverified_reject",
+  "profiles": [
+    {
+      "id": "h960_w544",
+      "input_shape": [
+        1,
+        3,
+        960,
+        544
+      ],
+      "output_shape": [
+        1,
+        10,
+        120,
+        68
+      ],
+      "model": {
+        "path": "B_last20_h960_w544_fp32_logits.onnx",
+        "sha256": "7d4e20195a11aaae4901512df0ae7b4f647b69ecd4ced83e9293806a56a4d9ea"
+      }
+    },
+    {
+      "id": "h960_w640",
+      "input_shape": [
+        1,
+        3,
+        960,
+        640
+      ],
+      "output_shape": [
+        1,
+        10,
+        120,
+        80
+      ],
+      "model": {
+        "path": "B_last20_h960_w640_fp32_logits.onnx",
+        "sha256": "1df01e0c3899e20f9748dfd0d5b412b4d62b6a7565eb05e52f1e387930564335"
+      }
+    },
+    {
+      "id": "h736_w960",
+      "input_shape": [
+        1,
+        3,
+        736,
+        960
+      ],
+      "output_shape": [
+        1,
+        10,
+        92,
+        120
+      ],
+      "model": {
+        "path": "B_last20_h736_w960_fp32_logits.onnx",
+        "sha256": "595609a97f87551fe81bf2b8d7c51f4ea9ad88c41d36e9c94a61b6250d190313"
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "C03",
+      "profile": "h960_w544",
+      "image": {
+        "path": "images/C03.png",
+        "sha256": "d6004a10dc654dd656347fbb2a4f8233a69688896c00b6d4be0a896165c2d81b"
+      },
+      "wh": [
+        1080,
+        1920
+      ],
+      "input_tensor_sha256": "6fe166dbfca9068f07cd46664fefd5d891e0a421c4c1e0ca489e1061826b2d70",
+      "transform": {
+        "reference_hw": [
+          1920,
+          1080
+        ],
+        "tensor_hw": [
+          960,
+          544
+        ],
+        "valid_hw": [
+          960,
+          540
+        ],
+        "pad_top_left": [
+          0,
+          2
+        ],
+        "reference_to_input": [
+          [
+            0.5,
+            0,
+            2
+          ],
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "C17",
+      "profile": "h960_w544",
+      "image": {
+        "path": "images/C17.png",
+        "sha256": "eaef4bdb4ce68c58e264b8a97a1ccad1b67bedaaf1956214362ac53642f05210"
+      },
+      "wh": [
+        1080,
+        1920
+      ],
+      "input_tensor_sha256": "9db0e4e2c5f86c53fea762c2326ee783f5c281d783d5f7730ee53bb1b6f61692",
+      "transform": {
+        "reference_hw": [
+          1920,
+          1080
+        ],
+        "tensor_hw": [
+          960,
+          544
+        ],
+        "valid_hw": [
+          960,
+          540
+        ],
+        "pad_top_left": [
+          0,
+          2
+        ],
+        "reference_to_input": [
+          [
+            0.5,
+            0,
+            2
+          ],
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "X01",
+      "profile": "h960_w640",
+      "image": {
+        "path": "images/X01.png",
+        "sha256": "ca044a42d9db60a188889726c2d34363ce122aa0856bced65b1763b3a11e279e"
+      },
+      "wh": [
+        1357,
+        2048
+      ],
+      "input_tensor_sha256": "af69feb3cda9f527669392a2ea1b24d7b70ad366bb0bb8575aefd95aedc505c4",
+      "transform": {
+        "reference_hw": [
+          2048,
+          1357
+        ],
+        "tensor_hw": [
+          960,
+          640
+        ],
+        "valid_hw": [
+          960,
+          636
+        ],
+        "pad_top_left": [
+          0,
+          2
+        ],
+        "reference_to_input": [
+          [
+            0.46868091378039795,
+            0,
+            2
+          ],
+          [
+            0,
+            0.46875,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "X14",
+      "profile": "h736_w960",
+      "image": {
+        "path": "images/X14.png",
+        "sha256": "052331e96d440ce76fe0640c49df5583f882248836919f6298ac8ff828e0362f"
+      },
+      "wh": [
+        2048,
+        1535
+      ],
+      "input_tensor_sha256": "f67477bce14893e1129eb318fd4375909d57e08ba54faea97e1153ed5c05c557",
+      "transform": {
+        "reference_hw": [
+          1535,
+          2048
+        ],
+        "tensor_hw": [
+          736,
+          960
+        ],
+        "valid_hw": [
+          720,
+          960
+        ],
+        "pad_top_left": [
+          8,
+          0
+        ],
+        "reference_to_input": [
+          [
+            0.46875,
+            0,
+            0
+          ],
+          [
+            0,
+            0.46905537459283386,
+            8
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "crop": false
+      }
+    }
+  ]
+}

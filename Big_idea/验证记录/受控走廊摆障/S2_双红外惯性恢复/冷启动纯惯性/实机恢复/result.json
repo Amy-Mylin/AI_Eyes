@@ -1,0 +1,173 @@
+{
+  "target": {
+    "boot": "52bb4736-c530-4dd8-aa7e-7c5b1e2a417b",
+    "port": "2-1",
+    "bus": 2,
+    "address": 3,
+    "port_inode": 63303,
+    "node": "/dev/bus/usb/002/003",
+    "node_inode": 1111,
+    "rdev": 48514,
+    "uid": 0,
+    "gid": 0,
+    "mode": 436
+  },
+  "started": true,
+  "errors": [],
+  "restored": true,
+  "guard": {
+    "returncode": 0,
+    "exit_checked_ns": 808721691708,
+    "stop_signal_ns": null,
+    "forced_ns": null,
+    "supervisor_reason": null
+  },
+  "guardian_rc": 0,
+  "acl_restored": true,
+  "independent": {
+    "same_node": true,
+    "free": true,
+    "service": {
+      "MainPID": "0",
+      "ActiveState": "inactive"
+    }
+  },
+  "assessment": {
+    "streams": {
+      "gyro": {
+        "application_entries": 1986,
+        "rows": 1986,
+        "during_start": 0,
+        "domains": [
+          "Global Time"
+        ],
+        "domain_transitions": [
+          {
+            "host_ns": 796984238473,
+            "frame": 1,
+            "sensor_ms": 1797344409967.9001,
+            "domain": "Global Time"
+          }
+        ],
+        "clock_segments": [
+          {
+            "domain": "Global Time",
+            "count": 1986,
+            "first": [
+              796984238473,
+              1,
+              1797344409967.9001,
+              "Global Time"
+            ],
+            "last": [
+              806889375563,
+              1986,
+              1797344419879.0295,
+              "Global Time"
+            ],
+            "source_hz": 200.27989959401404,
+            "max_gap_ms": 5.049072265625,
+            "monotonic": true
+          }
+        ],
+        "first_delay_ns": 91519669,
+        "first_global_delay_ns": 91519669,
+        "startup_ok": true,
+        "first": [
+          796984238473,
+          1,
+          1797344409967.9001,
+          "Global Time"
+        ],
+        "last": [
+          806889375563,
+          1986,
+          1797344419879.0295,
+          "Global Time"
+        ],
+        "source_hz": 200.27989959401404,
+        "host_hz": 200.40106279841504,
+        "max_sensor_gap_ms": 5.049072265625,
+        "max_host_gap_ms": 15.162918,
+        "tail_ms": 3.343241,
+        "post_start_span_ns": 9905137090,
+        "clock_ok": true,
+        "frame_missing": 0,
+        "frames_ordered": true,
+        "continuous": true,
+        "norm_ok": true
+      },
+      "accel": {
+        "application_entries": 2526,
+        "rows": 2526,
+        "during_start": 0,
+        "domains": [
+          "Global Time"
+        ],
+        "domain_transitions": [
+          {
+            "host_ns": 796917050572,
+            "frame": 1,
+            "sensor_ms": 1797344409893.834,
+            "domain": "Global Time"
+          }
+        ],
+        "clock_segments": [
+          {
+            "domain": "Global Time",
+            "count": 2526,
+            "first": [
+              796917050572,
+              1,
+              1797344409893.834,
+              "Global Time"
+            ],
+            "last": [
+              806888867302,
+              2526,
+              1797344419878.512,
+              "Global Time"
+            ],
+            "source_hz": 252.88747473209744,
+            "max_gap_ms": 4.00146484375,
+            "monotonic": true
+          }
+        ],
+        "first_delay_ns": 24331768,
+        "first_global_delay_ns": 24331768,
+        "startup_ok": true,
+        "first": [
+          796917050572,
+          1,
+          1797344409893.834,
+          "Global Time"
+        ],
+        "last": [
+          806888867302,
+          2526,
+          1797344419878.512,
+          "Global Time"
+        ],
+        "source_hz": 252.88747473209744,
+        "host_hz": 253.2136388350972,
+        "max_sensor_gap_ms": 4.00146484375,
+        "max_host_gap_ms": 14.108485,
+        "tail_ms": 3.851502,
+        "post_start_span_ns": 9971816730,
+        "clock_ok": true,
+        "frame_missing": 0,
+        "frames_ordered": true,
+        "continuous": true,
+        "norm_ok": true
+      }
+    },
+    "anomalies": {},
+    "application_entries": 4515,
+    "full_window": true,
+    "continuous_pair": true,
+    "stationary_norms_ok": true,
+    "cold_diagnostic_pass": true,
+    "usb_transport_observed": false,
+    "hid_status_observed": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "task": "fixed_yoloe26n_PF_object_frontend_3frames_v1",
+  "date": "2026-11-09",
+  "scoped_evaluation_allowed": true,
+  "training_allowed": false,
+  "authorization": {
+    "user_statement": "就按照你说的来做",
+    "controller_decision": "固定PF词表替代许可不适用的文本编码路线；三帧各一次，原匹配协议保持",
+    "scope": "只限本合同三帧一次新增图像前向；不解除旧51审计全局门槛"
+  },
+  "input_manifest": {
+    "path": "results\\object_frontend_inputs_v1\\inputs.json",
+    "sha256": "d1838b827be3795e1b218f7a22e6ea1c5f4fd470cb66089f753ab44105f3f895"
+  },
+  "weight": {
+    "path": "models\\yoloe_object_frontend_v1\\yoloe-26n-seg-pf.pt",
+    "sha256": "ae805a9ac11c85214588b32da8248d68a516e1d071465e1e86a03cbfadb66ba7"
+  },
+  "asset_receipt": {
+    "path": "models\\yoloe_object_frontend_v1\\pf_asset.json",
+    "sha256": "ec2427e433b0a2cf7f31db18dfa70341ffae714f000c4dd2b47fe2a76842bc8d"
+  },
+  "static_inspection": {
+    "path": "results\\yoloe_object_frontend_v1\\pf_static_inspection.json",
+    "sha256": "ac4a643afa185e4737957ab8198a80ae89fc0a13c435da13328f36f0448f1b4e"
+  },
+  "license": {
+    "checkpoint_declaration": "AGPL-3.0 License (https://ultralytics.com/license)",
+    "license_snapshot": {
+      "path": "models\\yoloe_object_frontend_v1\\ULTRALYTICS_LICENSE.txt",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    "source": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+    "scope": "AGPL研发评估边界；产品/企业许可未解决；不加载或使用MobileCLIP及其输出"
+  },
+  "mode": "prompt-free",
+  "native_vocabulary_size": 4585,
+  "native_class_mapping": {
+    "821": {
+      "name": "chair",
+      "project_id": 10
+    },
+    "741": {
+      "name": "cardboard box",
+      "project_id": 11
+    }
+  },
+  "excluded_names": [
+    "box(542)",
+    "armchair",
+    "carton",
+    "office chair",
+    "其他所有近义类"
+  ],
+  "vocabulary_policy": "全原生词表参与模型计算，仅用classes过滤821/741；不set_classes、不编码文本，不事后扩映射",
+  "parameters": {
+    "imgsz": 960,
+    "quantize": 32,
+    "device": 0,
+    "batch": 1,
+    "conf": 0.25,
+    "iou": 0.7,
+    "max_det": 50,
+    "retina_masks": true,
+    "classes": [
+      821,
+      741
+    ],
+    "rect": true,
+    "nms": true,
+    "augment": false,
+    "compile": false,
+    "save": false,
+    "verbose": false
+  },
+  "native_checkpoint_end2end": false,
+  "postprocess": "显式nms=True保持end2end=False，IoU0.7用于实际外部NMS；运行时核对并记录",
+  "forward_budget": {
+    "new_real_images": 3,
+    "automatic_warmup": false,
+    "warmup_image_forwards": 0,
+    "constructor_dummy_forwards": "实际记录",
+    "text_encoder_loading_or_encoding": 0
+  },
+  "matching": {
+    "region": "GT和预测均裁每帧object_eval_valid",
+    "IoU_min": 0.5,
+    "algorithm": "同类别按IoU降序一对一贪婪；并列按预测序号、GT ID升序",
+    "outside_valid_empty_prediction": "未评，不计FP",
+    "other_unmatched_valid_prediction": "FP",
+    "save": [
+      "完整IoU矩阵",
+      "intersection矩阵",
+      "intersection/GT比例矩阵",
+      "匹配/未匹配"
+    ]
+  },
+  "semantic_comparison": "每类所有mask并集，在原semantic-valid上独立二值P/R/IoU；跨类重叠分别计并报告，不最后绘制覆盖",
+  "chair_support": "既有风险ROI可见GT原分母；分别统计任意chair并集和匹配chair实例覆盖，无匹配记未匹配；漏预测不称判地面",
+  "controls": "D07/D11只复用旧三候选地形语义缓存，不调用PF",
+  "software": {
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "ultralytics": "8.4.194",
+    "numpy": "2.2.6",
+    "opencv-python": "4.12.0.88",
+    "Pillow": "12.0.0"
+  },
+  "script_at_freeze": {
+    "path": "app\\yoloe_pf_fixed_eval_v1.py",
+    "sha256": "0460b852c4e5d5020d359ba2465f9593399034881006091c6179e54be06e078f"
+  },
+  "independent_generalization_claim": false,
+  "frame_instance_entries": 9,
+  "no_training_no_hardware": true,
+  "frozen_before_quality_results": true
+}

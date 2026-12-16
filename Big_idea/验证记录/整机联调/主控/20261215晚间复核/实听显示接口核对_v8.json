@@ -1,0 +1,63 @@
+{
+  "package_sha": "4b321347ad393d95430be2b7679fdea28ceb61547507ce2c507b77c348ccf166",
+  "ui_sha": "4e4f32942b9a9c1f2c972438cbeb25b3a0401a57190c8befadbdf8ff2f49179e",
+  "offline_fixture_only": true,
+  "states": [
+    [
+      "waiting",
+      "等待测试开始"
+    ],
+    [
+      "waiting",
+      "先别放纸盒"
+    ],
+    [
+      "ready",
+      "把纸盒移到镜头正中"
+    ],
+    [
+      "waiting",
+      "等下一条提示"
+    ],
+    [
+      "holding",
+      "保持纸盒不动"
+    ],
+    [
+      "player_completed",
+      "现在可以移开纸盒"
+    ],
+    [
+      "cancelled",
+      "现在可以移开纸盒"
+    ],
+    [
+      "ended",
+      "本轮已结束"
+    ]
+  ],
+  "final_eof": "ended",
+  "interruption_eof": "failed",
+  "completion": {
+    "code": "player_completed",
+    "title": "现在可以移开纸盒",
+    "detail": "播放器已结束，请记下耳机里实际听到的内容。",
+    "demo": true,
+    "connected": true,
+    "fresh": true,
+    "age_ms": 32,
+    "no_action_authority": true
+  },
+  "after_move": {
+    "code": "cancelled",
+    "title": "现在可以移开纸盒",
+    "detail": "播放器此前报告结束。请记下耳机里实际听到的内容。",
+    "demo": true,
+    "connected": true,
+    "fresh": true,
+    "age_ms": 31,
+    "no_action_authority": true
+  },
+  "actual_device": false,
+  "actual_hearing": false
+}

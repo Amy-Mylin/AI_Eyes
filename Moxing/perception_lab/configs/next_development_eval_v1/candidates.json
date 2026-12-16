@@ -1,0 +1,114 @@
+{
+  "version": "next-development-v1",
+  "date": "2026-11-05",
+  "candidates": [
+    {
+      "id": "native_B",
+      "role": "显式人物先验、全参数适配",
+      "checkpoint": {
+        "path": "models\\native_person_ab_v1\\B\\fitted_state.pt",
+        "sha256": "18589835bc94ccf200ebf669817ce897a5e654b8b072d3ab6a31dbf76891d8e4"
+      },
+      "contract": {
+        "path": "configs\\native_person_ab_v1\\B_run\\contract.json",
+        "sha256": "c8a6069eef92bf09fdc4d4b26ebcaa84e6be5351d4ef73df9dd984e91c29a148"
+      },
+      "result": {
+        "path": "results\\native_person_ab_v1\\B\\result.json",
+        "sha256": "348c4ea3626429fb7da8e8066379de7b7ecc586e591fd12127638dcde9678a3d"
+      },
+      "artifact_bytes": 19897177,
+      "artifact_note": "training checkpoint includes optimizer; not deployment-weight size",
+      "runtime": "same semantic n architecture, 13 outputs, full frame960, FP32, fixed pair/continuous transforms"
+    },
+    {
+      "id": "native_D",
+      "role": "仅输出层适配，作为地形取舍对照",
+      "checkpoint": {
+        "path": "models\\native_person_ab_v1\\D\\fitted_state.pt",
+        "sha256": "515ad967b89f40a89b83cc0be65f575ca4de0fe9488199fe996e68d1b10f7935"
+      },
+      "contract": {
+        "path": "configs\\native_person_ab_v1\\D_run\\contract.json",
+        "sha256": "e7c4f54da2d9a00440d01e87167077825af4e988e4fdb6fe7c6b7f85a6f61473"
+      },
+      "result": {
+        "path": "results\\native_person_ab_v1\\D\\result.json",
+        "sha256": "1bfa0704134532c185a6eadc9fab20f8b65c31810d02f7b9831861ac599e180d"
+      },
+      "artifact_bytes": 6700613,
+      "artifact_note": "training checkpoint includes optimizer; not deployment-weight size",
+      "runtime": "same semantic n architecture, 13 outputs, full frame960, FP32, fixed pair/continuous transforms"
+    },
+    {
+      "id": "structure53",
+      "role": "当前最新已审真实眼位监督",
+      "checkpoint": {
+        "path": "models\\eyeview_structure53_v1\\fitted_state.pt",
+        "sha256": "963d427c2d5cad5ec4e89701df98f4b45fb1ff7aa037e7cb2c9ee338adc97edf"
+      },
+      "contract": {
+        "path": "configs\\eyeview_structure53_v1\\contract.json",
+        "sha256": "907be17ac7a63713c4a125cdad91bdfbf74f556057b5e4de389f80e61694c0c9"
+      },
+      "result": {
+        "path": "results\\eyeview_structure53_v1\\result.json",
+        "sha256": "4358da5b44fb0c2717313e11d5ad5588e23d0917bbb4e1bf4e4bbaf91d3a9c6a"
+      },
+      "artifact_bytes": 19897177,
+      "artifact_note": "training checkpoint includes optimizer; not deployment-weight size",
+      "runtime": "same semantic n architecture, 13 outputs, full frame960, FP32, fixed pair/continuous transforms"
+    }
+  ],
+  "names": {
+    "0": "步行硬质表面候选",
+    "1": "车行道路",
+    "2": "自然地面",
+    "3": "台阶结构",
+    "4": "路沿或地面突变边缘候选",
+    "5": "其他静态实体",
+    "6": "人",
+    "7": "车辆",
+    "8": "其他植被物体",
+    "9": "其他明确背景",
+    "10": "椅子",
+    "11": "纸箱",
+    "12": "树木"
+  },
+  "independent_test": 0,
+  "new_batch_received": false,
+  "evaluation_launched": false,
+  "extra_model_forwards": 0,
+  "excluded_from_primary_comparison": [
+    "G joint initialization regressed critical terrain/person",
+    "ROI2 had no old-development benefit",
+    "legacy E10 remains default and is not a13class naming baseline"
+  ],
+  "new_data_inbox": "data/xiamen_capture_incoming/development_next",
+  "protected_sources": {
+    "manifest": "data\\xiamen_capture_incoming\\phone_originals_20261104\\scene_groups.json",
+    "manifest_sha256": "edb48a4212901552086241bf22db0d63d6495fe2303699a1951418f47d955bd0",
+    "ids": [
+      "N04V08",
+      "N04V09",
+      "N04V10",
+      "N04V11",
+      "N04V12",
+      "N04V13"
+    ],
+    "source_SHA_verified": true
+  },
+  "frozen_rules": [
+    "split complete site/room/capture-round groups before frame extraction; never split adjacent frames across train/dev/test",
+    "new batch first used only for development; new independent final test remains separate",
+    "unknown room/group metadata remains unknown; no independent-site claim without confirmation",
+    "select12to20 distinct representative frames, full visible target outlines and adjacent ground; no near-frame padding",
+    "assistant/tool draft labels require explicit human approval and hash binding before metrics",
+    "same GT and transforms for all3 candidates; no new training, threshold tuning, best-checkpoint selection or online extra branch during comparison",
+    "report per-class/scene GT denominators, precision/recall, per-target coverage, thin-structure miss pixels, stair/curb/road-to-ground errors and examples",
+    "ignore255 is excluded, not background; partial labels cannot establish frame-wide absence or object-level collision rate",
+    "no fixed safety or passability inference from pixels; no depth, board, temperature, full-system or navigation claim",
+    "if new development is later used for tuning, keep its development role and acquire another independent final test group"
+  ],
+  "reason": "Astra critical review recommends no more recipe search on repeatedly viewed seen2; new capture is the decision gate"
+}

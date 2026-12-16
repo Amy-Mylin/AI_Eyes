@@ -1,0 +1,493 @@
+{
+  "archive_config": {
+    "count": 858,
+    "states": {
+      "initializing": 639,
+      "lost": 66,
+      "tracked": 153
+    },
+    "reasons": {
+      "initializing": 639,
+      "lost": 66,
+      "insufficient_displacement": 11,
+      "still_or_starting": 5,
+      "turn_or_still": 19,
+      "incoherent_motion": 1,
+      "moving": 117
+    },
+    "native_tracked": 153,
+    "direction": 117,
+    "tracked_coverage": 0.17832167832167833,
+    "direction_coverage": 0.13636363636363635,
+    "input_span_s": 57.07638656,
+    "tracks": {
+      "first": 56,
+      "last": 239,
+      "first_s": 3.74003712,
+      "last_s": 15.91607808
+    },
+    "direction_span": {
+      "first": 103,
+      "last": 239,
+      "first_s": 6.86191872,
+      "last_s": 15.91607808
+    },
+    "lost_blocks": [
+      {
+        "first": 53,
+        "last": 55,
+        "first_s": 3.540038656,
+        "last_s": 3.673375488
+      },
+      {
+        "first": 57,
+        "last": 60,
+        "first_s": 3.806695424,
+        "last_s": 4.006644736
+      },
+      {
+        "first": 87,
+        "last": 98,
+        "first_s": 5.798915072,
+        "last_s": 6.529555712
+      },
+      {
+        "first": 122,
+        "last": 125,
+        "first_s": 8.125328128,
+        "last_s": 8.324886272
+      },
+      {
+        "first": 127,
+        "last": 137,
+        "first_s": 8.458016,
+        "last_s": 9.123673344
+      },
+      {
+        "first": 240,
+        "last": 271,
+        "first_s": 15.98272768,
+        "last_s": 18.04838912
+      }
+    ],
+    "initializing_blocks": [
+      {
+        "first": 0,
+        "last": 52,
+        "first_s": 0.0,
+        "last_s": 3.473364992
+      },
+      {
+        "first": 272,
+        "last": 857,
+        "first_s": 18.115020032,
+        "last_s": 57.07638656
+      }
+    ],
+    "tracked_blocks": [
+      {
+        "first": 56,
+        "last": 56,
+        "first_s": 3.74003712,
+        "last_s": 3.74003712
+      },
+      {
+        "first": 61,
+        "last": 86,
+        "first_s": 4.073285888,
+        "last_s": 5.732504832
+      },
+      {
+        "first": 99,
+        "last": 121,
+        "first_s": 6.596034304,
+        "last_s": 8.058823424
+      },
+      {
+        "first": 126,
+        "last": 126,
+        "first_s": 8.391450624,
+        "last_s": 8.391450624
+      },
+      {
+        "first": 138,
+        "last": 239,
+        "first_s": 9.190239488,
+        "last_s": 15.91607808
+      }
+    ],
+    "withdrawals": [
+      {
+        "seq": 122,
+        "prior_seq": 121,
+        "sensor_ns": 1795835846691348736,
+        "output_host_ns": 2276087978210,
+        "epoch": 1,
+        "reason": "lost",
+        "pose_status": "lost"
+      },
+      {
+        "seq": 240,
+        "prior_seq": 239,
+        "sensor_ns": 1795835854548748288,
+        "output_host_ns": 2283927794388,
+        "epoch": 1,
+        "reason": "lost",
+        "pose_status": "lost"
+      }
+    ],
+    "withdrawal_reasons": {
+      "lost": 2
+    },
+    "replay_age_ms": {
+      "count": 858,
+      "p50": 72.07421,
+      "p95": 83.500883,
+      "maximum": 121.191981
+    },
+    "tracked_age_ms": {
+      "count": 153,
+      "p50": 79.746943,
+      "p95": 100.268182,
+      "maximum": 107.79291599999999
+    },
+    "direction_age_ms": {
+      "count": 117,
+      "p50": 80.02024899999999,
+      "p95": 97.29256,
+      "maximum": 107.79291599999999
+    },
+    "first": {
+      "pose_status": "initializing",
+      "reason": "initializing",
+      "epoch": 1
+    },
+    "last": {
+      "pose_status": "initializing",
+      "reason": "initializing",
+      "epoch": 2,
+      "direction_available": false,
+      "incomplete": true,
+      "observed_path_m": 11.289918815800963,
+      "straight_m": null
+    },
+    "output_hash": "aa88cea11fe5b44df076147249bd287a05141fbb168fe0e11e86e03525d2d167",
+    "config_hash": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670"
+  },
+  "default_config": {
+    "count": 858,
+    "states": {
+      "initializing": 183,
+      "lost": 89,
+      "tracked": 586
+    },
+    "reasons": {
+      "initializing": 183,
+      "lost": 89,
+      "insufficient_displacement": 15,
+      "still_or_starting": 116,
+      "turn_or_still": 92,
+      "incoherent_motion": 1,
+      "stopping": 44,
+      "confirmed_braking": 36,
+      "moving": 278,
+      "stationary_pivot": 1,
+      "direction_uncertain": 3
+    },
+    "native_tracked": 586,
+    "direction": 278,
+    "tracked_coverage": 0.682983682983683,
+    "direction_coverage": 0.32400932400932403,
+    "input_span_s": 57.07638656,
+    "tracks": {
+      "first": 213,
+      "last": 857,
+      "first_s": 14.184285184,
+      "last_s": 57.07638656
+    },
+    "direction_span": {
+      "first": 310,
+      "last": 857,
+      "first_s": 20.646271488,
+      "last_s": 57.07638656
+    },
+    "lost_blocks": [
+      {
+        "first": 183,
+        "last": 212,
+        "first_s": 12.18605952,
+        "last_s": 14.117682432
+      },
+      {
+        "first": 512,
+        "last": 527,
+        "first_s": 34.098884608,
+        "last_s": 35.097648128
+      },
+      {
+        "first": 784,
+        "last": 795,
+        "first_s": 52.212254976,
+        "last_s": 52.9450816
+      },
+      {
+        "first": 797,
+        "last": 798,
+        "first_s": 53.078329856,
+        "last_s": 53.144955136
+      },
+      {
+        "first": 801,
+        "last": 801,
+        "first_s": 53.344831744,
+        "last_s": 53.344831744
+      },
+      {
+        "first": 803,
+        "last": 811,
+        "first_s": 53.478084864,
+        "last_s": 54.011094272
+      },
+      {
+        "first": 814,
+        "last": 822,
+        "first_s": 54.210978816,
+        "last_s": 54.744020992
+      },
+      {
+        "first": 824,
+        "last": 833,
+        "first_s": 54.8772864,
+        "last_s": 55.477001216
+      }
+    ],
+    "initializing_blocks": [
+      {
+        "first": 0,
+        "last": 182,
+        "first_s": 0.0,
+        "last_s": 12.11943552
+      }
+    ],
+    "tracked_blocks": [
+      {
+        "first": 213,
+        "last": 511,
+        "first_s": 14.184285184,
+        "last_s": 34.032303872
+      },
+      {
+        "first": 528,
+        "last": 783,
+        "first_s": 35.16423296,
+        "last_s": 52.145639424
+      },
+      {
+        "first": 796,
+        "last": 796,
+        "first_s": 53.011705344,
+        "last_s": 53.011705344
+      },
+      {
+        "first": 799,
+        "last": 800,
+        "first_s": 53.211579904,
+        "last_s": 53.278206208
+      },
+      {
+        "first": 802,
+        "last": 802,
+        "first_s": 53.411457536,
+        "last_s": 53.411457536
+      },
+      {
+        "first": 812,
+        "last": 813,
+        "first_s": 54.077721856,
+        "last_s": 54.14435072
+      },
+      {
+        "first": 823,
+        "last": 823,
+        "first_s": 54.810653952,
+        "last_s": 54.810653952
+      },
+      {
+        "first": 834,
+        "last": 857,
+        "first_s": 55.543636224,
+        "last_s": 57.07638656
+      }
+    ],
+    "withdrawals": [
+      {
+        "seq": 318,
+        "prior_seq": 317,
+        "sensor_ns": 1795835859744996608,
+        "output_host_ns": 2584235902990,
+        "epoch": 1,
+        "reason": "still_or_starting",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 383,
+        "prior_seq": 382,
+        "sensor_ns": 1795835864073454848,
+        "output_host_ns": 2588569684203,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 391,
+        "prior_seq": 390,
+        "sensor_ns": 1795835864606179584,
+        "output_host_ns": 2589107336293,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 394,
+        "prior_seq": 393,
+        "sensor_ns": 1795835864805950208,
+        "output_host_ns": 2589304720441,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 511,
+        "prior_seq": 510,
+        "sensor_ns": 1795835872598324480,
+        "output_host_ns": 2597114393467,
+        "epoch": 1,
+        "reason": "turn_or_still",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 535,
+        "prior_seq": 534,
+        "sensor_ns": 1795835874196347904,
+        "output_host_ns": 2598689333947,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 639,
+        "prior_seq": 638,
+        "sensor_ns": 1795835881121270528,
+        "output_host_ns": 2605631325619,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 710,
+        "prior_seq": 709,
+        "sensor_ns": 1795835885849836288,
+        "output_host_ns": 2610377313180,
+        "epoch": 1,
+        "reason": "direction_uncertain",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 714,
+        "prior_seq": 713,
+        "sensor_ns": 1795835886116200704,
+        "output_host_ns": 2610615922056,
+        "epoch": 1,
+        "reason": "stopping",
+        "pose_status": "tracked"
+      },
+      {
+        "seq": 837,
+        "prior_seq": 836,
+        "sensor_ns": 1795835894309562368,
+        "output_host_ns": 2618800187922,
+        "epoch": 1,
+        "reason": "still_or_starting",
+        "pose_status": "tracked"
+      }
+    ],
+    "withdrawal_reasons": {
+      "still_or_starting": 2,
+      "stopping": 6,
+      "turn_or_still": 1,
+      "direction_uncertain": 1
+    },
+    "replay_age_ms": {
+      "count": 858,
+      "p50": 100.93575299999999,
+      "p95": 124.391365,
+      "maximum": 180.040134
+    },
+    "tracked_age_ms": {
+      "count": 586,
+      "p50": 102.036898,
+      "p95": 122.177796,
+      "maximum": 136.53095399999998
+    },
+    "direction_age_ms": {
+      "count": 278,
+      "p50": 102.93247199999999,
+      "p95": 123.746505,
+      "maximum": 136.53095399999998
+    },
+    "first": {
+      "pose_status": "initializing",
+      "reason": "initializing",
+      "epoch": 1
+    },
+    "last": {
+      "pose_status": "tracked",
+      "reason": "moving",
+      "epoch": 1,
+      "direction_available": true,
+      "incomplete": true,
+      "observed_path_m": 10.231903475150409,
+      "straight_m": null
+    },
+    "output_hash": "0e97b5e84f7d471fff701f7d7c72134ac311aa67e46eaea4ad19c93745f563eb",
+    "config_hash": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359"
+  },
+  "paired_original_records": 858,
+  "shared_input_verified": true,
+  "default_generation": {
+    "source": {
+      "serial": "045322072127",
+      "factory_intrinsics_extrinsics": true,
+      "time_offset_initial_s": 0.0075,
+      "online_time_offset_calibration": false,
+      "time_offset_source": "D435i wearable A; stereo rotations compared with integrated gyroscope",
+      "imu_noise": {
+        "accelerometer_noise_density": 0.04,
+        "gyroscope_noise_density": 0.002,
+        "accelerometer_random_walk": 0.002,
+        "gyroscope_random_walk": 0.0002
+      },
+      "imu_noise_source": "development filter weights, not an Allan measurement"
+    },
+    "settings": {
+      "use_stereo": "true",
+      "max_cameras": "2",
+      "calib_cam_timeoffset": "false",
+      "wearer_metric_bootstrap": "1",
+      "wearer_verified_restart": "1",
+      "num_opencv_threads": "2"
+    },
+    "clock_offsets_s": [
+      0.0075,
+      0.0075
+    ],
+    "files": {
+      "estimator_config.yaml": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+      "kalibr_imu_chain.yaml": "ca654c01f97d64bcee5992ab9c70b2b4793ba4f8932c5de04e2953424614a918",
+      "kalibr_imucam_chain.yaml": "0a01185bb92bf3151ff5efac41cb5ab7238cd461c652a24ce1acc36c0ff7b482",
+      "source.json": "cfe68ae77d8b2c3bfffe9f4e2344e3362c09a46ac11b1cbf82afa39bfb14e7b3"
+    }
+  },
+  "additional_tracked": 433,
+  "additional_directions": 161
+}

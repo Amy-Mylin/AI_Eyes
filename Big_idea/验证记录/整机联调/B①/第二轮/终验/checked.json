@@ -1,0 +1,4808 @@
+{
+  "schema": "b3-short-route-checked.v1",
+  "source_sha256": {
+    "verify": "66b1e25a7fe14db5e8e7b21647c615a8f271aa239750b60e806ec5299e4ca8a0",
+    "checked": "fe935f41f8f87c4ddb0a6fbc7b0c6fa6358706433ac1e462ca77c8ff266be78f",
+    "builder": "01d23a6615c0a66c4abaa827639bd7d95bfdc7cf4a1c02aa45f5f13ac3d3a096",
+    "task": "5e71467ce51abe2776a6f52acf85c26e73c0fd74170673fceaadc28e84fc8896",
+    "navigation": "88b98871a2e1979b0dbda86997a2c7398fa21913fa52ca973db161114a0ef431",
+    "route": "1fc194b62dce6f65e93d858ee29b6174e1ad4f682bf955ad69ddea4b01b38b15",
+    "capture_manifest": "ebf76b1281fc12cff82b77ee455b0e3439fd38aadd43a6c40292052a17f4289e",
+    "rgb_69": "47f681fee929f4ad948a298200396a039e751c699d1ff3908d8b9f28e5917a83",
+    "depth_69": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+    "rgb_70": "ad04a4a446becde1ee6875881accd5e1ef9a03a057b9736114c0b2604e3d1d28",
+    "depth_70": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0"
+  },
+  "real_recorded": [
+    {
+      "frame_id": "f00069",
+      "rgb_timestamp_ms": 1794214485922.994,
+      "route_location": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00069",
+        "rgb_frame_id": 553,
+        "depth_frame_id": 554,
+        "rgb_timestamp_ms": 1794214485922.994,
+        "depth_timestamp_ms": 1794214485933.3823,
+        "clock": "timestamp_domain.system_time",
+        "depth_clock": "timestamp_domain.system_time",
+        "depth_coordinate_frame": "raw_depth_optical",
+        "depth_to_color_mapping": "sdk_raw_depth_to_color_extrinsic",
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "T_convention": "T_anchor_camera maps camera to current local anchor; T_query_reference maps reference to query",
+        "camera_forward_anchor": null,
+        "body_forward_anchor": null,
+        "task_forward_anchor": null,
+        "quality": {
+          "reason": "ok",
+          "matches": 109,
+          "depth_matches": 108,
+          "inliers": 79,
+          "inlier_ratio": 0.731,
+          "reprojection_median_px": 1.398,
+          "inlier_span_px": [
+            432.0,
+            299.8999938964844
+          ],
+          "motion_consensus": "general_pnp",
+          "pre_consensus_depth_matches": 108,
+          "low_flow_depth_consistent_fraction": 0.0,
+          "depth_residual_median_m": 0.027,
+          "translation_m": 0.026,
+          "rotation_deg": 4.19
+        },
+        "T_anchor_camera": null,
+        "valid_until_ms": 1794214486622.994,
+        "revoke_previous": false,
+        "previous_epoch": null,
+        "evidence_mode": "offline_replay",
+        "live_actionable": false,
+        "route_status": "localized",
+        "reason": "ok",
+        "reference_epoch": 3,
+        "route_reference_epoch": 3,
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "reference_frame_id": "f00073",
+        "candidate_count": 3,
+        "T_route_camera": [
+          [
+            0.9227374,
+            -0.0355968,
+            -0.3837819,
+            0.0189234
+          ],
+          [
+            0.0277781,
+            0.9992785,
+            -0.0258981,
+            -0.0050187
+          ],
+          [
+            0.3844269,
+            0.0132365,
+            0.9230605,
+            -0.0247595
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "local_pose": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00069",
+        "rgb_frame_id": 553,
+        "depth_frame_id": 554,
+        "rgb_timestamp_ms": 1794214485922.994,
+        "depth_timestamp_ms": 1794214485933.3823,
+        "clock": "timestamp_domain.system_time",
+        "depth_clock": "timestamp_domain.system_time",
+        "depth_coordinate_frame": "raw_depth_optical",
+        "depth_to_color_mapping": "sdk_raw_depth_to_color_extrinsic",
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "T_convention": "T_anchor_camera maps camera to current local anchor; T_query_reference maps reference to query",
+        "camera_forward_anchor": null,
+        "body_forward_anchor": null,
+        "task_forward_anchor": null,
+        "quality": null,
+        "T_anchor_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1794214486622.994,
+        "revoke_previous": false,
+        "previous_epoch": 0,
+        "evidence_mode": "offline_replay",
+        "live_actionable": false,
+        "reference_epoch": 1,
+        "tracking": "initializing",
+        "reason": "anchor_only_no_motion_evidence"
+      },
+      "candidate": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": null,
+        "diagnostics": {
+          "body_reason": "no_independent_body_direction_evidence",
+          "spatial_reason": "no_verified_passage_and_stop_evidence",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "body_missing": [
+            "无同帧独立身体朝向、安装轴标定和有效期",
+            "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+          ],
+          "spatial_missing": [
+            "无已核地面和人体占用、无全段分层通路",
+            "无真实停步预算及其空间覆盖、无有效截止"
+          ],
+          "local_depth": {
+            "source_capture": "20261109_165408",
+            "frame_id": "f00069",
+            "depth_frame_id": 554,
+            "rgb_frame_id": 553,
+            "depth_timestamp_ms": 1794214485933.3823,
+            "rgb_timestamp_ms": 1794214485922.994,
+            "depth_clock": "timestamp_domain.system_time",
+            "depth_sha256": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+            "center_median_depth_m": 2.2570001072017476,
+            "center_valid_pixels": 961,
+            "spatial_status": "未知",
+            "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+            "original_permission": false,
+            "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+            "valid_until_ms": null
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "no_independent_body_direction_evidence",
+            "spatial_reason": "no_verified_passage_and_stop_evidence",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "body_missing": [
+              "无同帧独立身体朝向、安装轴标定和有效期",
+              "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+            ],
+            "spatial_missing": [
+              "无已核地面和人体占用、无全段分层通路",
+              "无真实停步预算及其空间覆盖、无有效截止"
+            ],
+            "local_depth": {
+              "source_capture": "20261109_165408",
+              "frame_id": "f00069",
+              "depth_frame_id": 554,
+              "rgb_frame_id": 553,
+              "depth_timestamp_ms": 1794214485933.3823,
+              "rgb_timestamp_ms": 1794214485922.994,
+              "depth_clock": "timestamp_domain.system_time",
+              "depth_sha256": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+              "center_median_depth_m": 2.2570001072017476,
+              "center_valid_pixels": 961,
+              "spatial_status": "未知",
+              "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+              "original_permission": false,
+              "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+              "valid_until_ms": null
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "missing_receipt",
+          "spatial": "missing_receipt",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "navigation": {
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "frame_id": "f00069",
+        "rgb_timestamp_ms": 1794214485922.994,
+        "clock": "timestamp_domain.system_time",
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "reference_epoch": 3,
+        "camera_forward_route": [
+          -0.3837819,
+          -0.0258981,
+          0.9230605
+        ],
+        "body_forward_route": null,
+        "task_forward_route": [
+          -0.7155025985596952,
+          0.2280343522928848,
+          0.6603456410310348
+        ],
+        "segment_index": 0,
+        "reconnect_request": null,
+        "actionable": false,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "valid_until_ms": null,
+        "revoke_previous": true,
+        "previous_epoch": 3,
+        "nearest_segment_index": 0,
+        "segment_fraction": 0.0,
+        "distance_to_route_m": 0.006,
+        "state": "awaiting_start",
+        "reason": "body_direction_unverified"
+      },
+      "task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-second-real",
+        "destination": "开发包末端，非入口",
+        "status": "active",
+        "phase": "awaiting_start",
+        "task_generation": 1,
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "current_segment_index": 0,
+        "route_started": false,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": null,
+        "reason": "body_direction_unverified",
+        "actionable": false,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": true
+      }
+    },
+    {
+      "frame_id": "f00070",
+      "rgb_timestamp_ms": 1794214486456.658,
+      "route_location": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00070",
+        "rgb_frame_id": 561,
+        "depth_frame_id": 562,
+        "rgb_timestamp_ms": 1794214486456.658,
+        "depth_timestamp_ms": 1794214486466.771,
+        "clock": "timestamp_domain.system_time",
+        "depth_clock": "timestamp_domain.system_time",
+        "depth_coordinate_frame": "raw_depth_optical",
+        "depth_to_color_mapping": "sdk_raw_depth_to_color_extrinsic",
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "T_convention": "T_anchor_camera maps camera to current local anchor; T_query_reference maps reference to query",
+        "camera_forward_anchor": null,
+        "body_forward_anchor": null,
+        "task_forward_anchor": null,
+        "quality": {
+          "reason": "ok",
+          "matches": 119,
+          "depth_matches": 115,
+          "inliers": 76,
+          "inlier_ratio": 0.661,
+          "reprojection_median_px": 1.403,
+          "inlier_span_px": [
+            396.0,
+            302.79998779296875
+          ],
+          "motion_consensus": "general_pnp",
+          "pre_consensus_depth_matches": 115,
+          "low_flow_depth_consistent_fraction": 0.0,
+          "depth_residual_median_m": 0.029,
+          "translation_m": 0.0389,
+          "rotation_deg": 5.93
+        },
+        "T_anchor_camera": null,
+        "valid_until_ms": 1794214487156.658,
+        "revoke_previous": false,
+        "previous_epoch": null,
+        "evidence_mode": "offline_replay",
+        "live_actionable": false,
+        "route_status": "localized",
+        "reason": "ok",
+        "reference_epoch": 3,
+        "route_reference_epoch": 3,
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "reference_frame_id": "f00073",
+        "candidate_count": 4,
+        "T_route_camera": [
+          [
+            0.8637895,
+            -0.0424741,
+            -0.5020595,
+            0.0167365
+          ],
+          [
+            0.0292375,
+            0.9989868,
+            -0.0342112,
+            -0.0117513
+          ],
+          [
+            0.5030039,
+            0.0148724,
+            0.8641561,
+            -0.0384379
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "local_pose": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00070",
+        "rgb_frame_id": 561,
+        "depth_frame_id": 562,
+        "rgb_timestamp_ms": 1794214486456.658,
+        "depth_timestamp_ms": 1794214486466.771,
+        "clock": "timestamp_domain.system_time",
+        "depth_clock": "timestamp_domain.system_time",
+        "depth_coordinate_frame": "raw_depth_optical",
+        "depth_to_color_mapping": "sdk_raw_depth_to_color_extrinsic",
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "T_convention": "T_anchor_camera maps camera to current local anchor; T_query_reference maps reference to query",
+        "camera_forward_anchor": [
+          -0.1351415404204101,
+          -0.007598482829005468,
+          0.990797167492669
+        ],
+        "body_forward_anchor": null,
+        "task_forward_anchor": null,
+        "quality": {
+          "reason": "ok",
+          "matches": 147,
+          "depth_matches": 135,
+          "inliers": 123,
+          "inlier_ratio": 0.911,
+          "reprojection_median_px": 1.008,
+          "inlier_span_px": [
+            377.8999938964844,
+            297.70001220703125
+          ],
+          "motion_consensus": "general_pnp",
+          "pre_consensus_depth_matches": 135,
+          "low_flow_depth_consistent_fraction": 0.0,
+          "depth_residual_median_m": 0.032,
+          "translation_m": 0.0044,
+          "rotation_deg": 7.78,
+          "pose_basis": "direct_same_epoch_anchor",
+          "increment_quality": {
+            "reason": "ok",
+            "matches": 147,
+            "depth_matches": 135,
+            "inliers": 123,
+            "inlier_ratio": 0.911,
+            "reprojection_median_px": 1.008,
+            "inlier_span_px": [
+              377.8999938964844,
+              297.70001220703125
+            ],
+            "motion_consensus": "general_pnp",
+            "pre_consensus_depth_matches": 135,
+            "low_flow_depth_consistent_fraction": 0.0,
+            "depth_residual_median_m": 0.032,
+            "translation_m": 0.0044,
+            "rotation_deg": 7.78
+          }
+        },
+        "T_anchor_camera": [
+          [
+            0.9908196,
+            -0.0036573,
+            -0.1351415,
+            -0.002888
+          ],
+          [
+            0.0026547,
+            0.9999676,
+            -0.0075985,
+            -0.0019355
+          ],
+          [
+            0.135165,
+            0.00717,
+            0.9907972,
+            -0.0026211
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1794214487156.658,
+        "revoke_previous": false,
+        "previous_epoch": null,
+        "evidence_mode": "offline_replay",
+        "live_actionable": false,
+        "reference_epoch": 1,
+        "tracking": "tracking",
+        "reason": "ok"
+      },
+      "candidate": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": null,
+        "diagnostics": {
+          "body_reason": "no_independent_body_direction_evidence",
+          "spatial_reason": "no_verified_passage_and_stop_evidence",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "body_missing": [
+            "无同帧独立身体朝向、安装轴标定和有效期",
+            "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+          ],
+          "spatial_missing": [
+            "无已核地面和人体占用、无全段分层通路",
+            "无真实停步预算及其空间覆盖、无有效截止"
+          ],
+          "local_depth": {
+            "source_capture": "20261109_165408",
+            "frame_id": "f00070",
+            "depth_frame_id": 562,
+            "rgb_frame_id": 561,
+            "depth_timestamp_ms": 1794214486466.771,
+            "rgb_timestamp_ms": 1794214486456.658,
+            "depth_clock": "timestamp_domain.system_time",
+            "depth_sha256": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0",
+            "center_median_depth_m": 2.2480001067742705,
+            "center_valid_pixels": 961,
+            "spatial_status": "未知",
+            "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+            "original_permission": false,
+            "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+            "valid_until_ms": null
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "no_independent_body_direction_evidence",
+            "spatial_reason": "no_verified_passage_and_stop_evidence",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "body_missing": [
+              "无同帧独立身体朝向、安装轴标定和有效期",
+              "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+            ],
+            "spatial_missing": [
+              "无已核地面和人体占用、无全段分层通路",
+              "无真实停步预算及其空间覆盖、无有效截止"
+            ],
+            "local_depth": {
+              "source_capture": "20261109_165408",
+              "frame_id": "f00070",
+              "depth_frame_id": 562,
+              "rgb_frame_id": 561,
+              "depth_timestamp_ms": 1794214486466.771,
+              "rgb_timestamp_ms": 1794214486456.658,
+              "depth_clock": "timestamp_domain.system_time",
+              "depth_sha256": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0",
+              "center_median_depth_m": 2.2480001067742705,
+              "center_valid_pixels": 961,
+              "spatial_status": "未知",
+              "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+              "original_permission": false,
+              "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+              "valid_until_ms": null
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "missing_receipt",
+          "spatial": "missing_receipt",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "navigation": {
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "frame_id": "f00070",
+        "rgb_timestamp_ms": 1794214486456.658,
+        "clock": "timestamp_domain.system_time",
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "reference_epoch": 3,
+        "camera_forward_route": [
+          -0.5020595,
+          -0.0342112,
+          0.8641561
+        ],
+        "body_forward_route": null,
+        "task_forward_route": [
+          -0.7155025985596952,
+          0.2280343522928848,
+          0.6603456410310348
+        ],
+        "segment_index": 0,
+        "reconnect_request": null,
+        "actionable": false,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "valid_until_ms": null,
+        "revoke_previous": true,
+        "previous_epoch": 3,
+        "nearest_segment_index": 0,
+        "segment_fraction": 0.0,
+        "distance_to_route_m": 0.021,
+        "state": "awaiting_start",
+        "reason": "body_direction_unverified"
+      },
+      "task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-second-real",
+        "destination": "开发包末端，非入口",
+        "status": "active",
+        "phase": "awaiting_start",
+        "task_generation": 1,
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "current_segment_index": 0,
+        "route_started": false,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": null,
+        "reason": "body_direction_unverified",
+        "actionable": false,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": true
+      }
+    }
+  ],
+  "injected_receipts_on_real_location": {
+    "candidate": {
+      "body_forward_route": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "body_evidence": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00069",
+        "clock": "timestamp_domain.system_time",
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "route_reference_epoch": 3,
+        "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "rgb_timestamp_ms": 1794214485922.994,
+        "observed_ms": 1794214485922.994,
+        "valid_until_ms": 1794214486002.994,
+        "evidence_mode": "synthetic_state",
+        "source_ref": "synthetic-control-only",
+        "verified": true
+      },
+      "spatial": {
+        "source_capture": "20261109_165408",
+        "run_id": "offline-replay",
+        "session_id": "replay-1",
+        "stream_id": "d435i-rgbd",
+        "frame_id": "f00069",
+        "clock": "timestamp_domain.system_time",
+        "route_id": "development_camera_motion_20261109",
+        "route_revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "route_anchor_id": "development_camera_motion_20261109:e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38:20261109_165408:replay-1:3",
+        "route_reference_epoch": 3,
+        "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "rgb_timestamp_ms": 1794214485922.994,
+        "observed_ms": 1794214485922.994,
+        "valid_until_ms": 1794214486002.994,
+        "evidence_mode": "synthetic_state",
+        "source_ref": "synthetic-control-only",
+        "verified": true,
+        "connected_passage_valid": true
+      },
+      "diagnostics": {}
+    },
+    "checked": {
+      "body_forward_route": null,
+      "body_evidence": null,
+      "spatial": null,
+      "diagnostics": {
+        "upstream": {},
+        "location": "retained",
+        "request": null,
+        "body": "synthetic_receipt_on_recorded_input",
+        "spatial": "synthetic_receipt_on_recorded_input",
+        "actionable": false,
+        "live_actionable": false
+      }
+    }
+  },
+  "synthetic_control": [
+    {
+      "stage": "complete_start",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-complete_start",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "on_route",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 1,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": 1180,
+          "reason": "route_and_passage_confirmed",
+          "actionable": true,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": false
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 1,
+          "reconnect_request": null,
+          "actionable": true,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": 1180,
+          "revoke_previous": false,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "route_and_passage_confirmed"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-complete_start",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "wrong_frame",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "old",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "source_mismatch:frame_id",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-wrong_frame",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "awaiting_evidence",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "body_direction_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": null,
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "body_direction_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-wrong_frame",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "expired",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "receipt_expired_or_extended",
+          "spatial": "receipt_expired_or_extended",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-expired",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "awaiting_evidence",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "body_direction_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": null,
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "body_direction_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-expired",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "other_capture",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "other",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "source_mismatch:source_capture",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-other_capture",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "blocked",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "current_connected_passage_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "current_connected_passage_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-other_capture",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "other_route",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "other",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "route_mismatch:route_revision",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-other_route",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "awaiting_evidence",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "body_direction_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": null,
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "body_direction_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-other_route",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "wrong_coordinate",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "other",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "route_coordinate_frame_mismatch",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-wrong_coordinate",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "blocked",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "current_connected_passage_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "current_connected_passage_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-wrong_coordinate",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "old_observation_clock",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1000,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": null,
+        "body_evidence": null,
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "observation_clock_invalid",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-old_observation_clock",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "awaiting_evidence",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "body_direction_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": null,
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "body_direction_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-old_observation_clock",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "pre_resume_old_frame",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-pre_resume_old_frame",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "awaiting_evidence",
+          "task_generation": 3,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "stale_or_pre_resume_frame",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": null,
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-pre_resume_old_frame",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "passage_denied",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": false,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999,
+          "movement_permission": false
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": false,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999,
+          "movement_permission": false
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "passage_denied",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-passage_denied",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "blocked",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 0,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": null,
+          "reason": "current_connected_passage_unverified",
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": true
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 0,
+          "reconnect_request": null,
+          "actionable": false,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": null,
+          "revoke_previous": true,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "current_connected_passage_unverified"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-passage_denied",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    },
+    {
+      "stage": "fake_arrival",
+      "location": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "rgb_timestamp_ms": 1100,
+        "clock": "timestamp_domain.system_time",
+        "reference_epoch": 1,
+        "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "route_status": "localized",
+        "reason": "synthetic_location",
+        "T_route_camera": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.25
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "valid_until_ms": 1800
+      },
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "synthetic_sweep_valid",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "arrived": true
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": true,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": 0.3799999999999999
+        },
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "synthetic_sweep_valid",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "retained",
+          "actionable": false,
+          "live_actionable": false
+        }
+      },
+      "result": {
+        "task": {
+          "schema": "integration-route-task.v1",
+          "task_id": "b3-fake_arrival",
+          "destination": "合成终点",
+          "status": "active",
+          "phase": "on_route",
+          "task_generation": 1,
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "current_segment_index": 1,
+          "route_started": true,
+          "pending_reconnect": null,
+          "pending_reconnect_valid_until_ms": null,
+          "valid_until_ms": 1180,
+          "reason": "route_and_passage_confirmed",
+          "actionable": true,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "revoke_previous": false
+        },
+        "navigation": {
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "reference_epoch": 1,
+          "camera_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "body_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "task_forward_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "segment_index": 1,
+          "reconnect_request": null,
+          "actionable": true,
+          "live_actionable": false,
+          "evidence_mode": "offline_replay",
+          "valid_until_ms": 1180,
+          "revoke_previous": false,
+          "previous_epoch": 1,
+          "nearest_segment_index": 1,
+          "segment_fraction": 0.25,
+          "distance_to_route_m": 0.0,
+          "state": "on_route",
+          "reason": "route_and_passage_confirmed"
+        },
+        "route_location": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "rgb_timestamp_ms": 1100,
+          "clock": "timestamp_domain.system_time",
+          "reference_epoch": 1,
+          "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "route_status": "localized",
+          "reason": "synthetic_location",
+          "T_route_camera": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              1.25
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "valid_until_ms": 1800
+        }
+      },
+      "first_task": {
+        "schema": "integration-route-task.v1",
+        "task_id": "b3-fake_arrival",
+        "destination": "合成终点",
+        "status": "active",
+        "phase": "on_route",
+        "task_generation": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "current_segment_index": 0,
+        "route_started": true,
+        "pending_reconnect": null,
+        "pending_reconnect_valid_until_ms": null,
+        "valid_until_ms": 1080,
+        "reason": "route_and_passage_confirmed",
+        "actionable": true,
+        "live_actionable": false,
+        "evidence_mode": "offline_replay",
+        "revoke_previous": false
+      }
+    }
+  ],
+  "synthetic_reconnect_checks": {
+    "classification": "synthetic_request_geometry_and_injected_old_reply",
+    "location": {
+      "source_capture": "synthetic",
+      "run_id": "synthetic-run",
+      "session_id": "synthetic-session",
+      "stream_id": "synthetic-rgbd",
+      "frame_id": "control-1",
+      "rgb_timestamp_ms": 1100,
+      "clock": "timestamp_domain.system_time",
+      "reference_epoch": 1,
+      "coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+      "route_id": "synthetic-rejoin",
+      "route_revision": "synthetic-only",
+      "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+      "route_status": "localized",
+      "reason": "synthetic_location",
+      "T_route_camera": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.6
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_until_ms": 1800
+    },
+    "request": {
+      "target_segment_index": 1,
+      "from_route_position": [
+        0.6,
+        0.0,
+        1.25
+      ],
+      "target_route_position": [
+        0.0,
+        0.0,
+        1.25
+      ],
+      "suggested_connection_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "valid_until_ms": 1800,
+      "reference_epoch": 1,
+      "route_id": "synthetic-rejoin",
+      "route_revision": "synthetic-only",
+      "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+      "source_capture": "synthetic",
+      "run_id": "synthetic-run",
+      "session_id": "synthetic-session",
+      "stream_id": "synthetic-rgbd",
+      "frame_id": "control-1",
+      "clock": "timestamp_domain.system_time",
+      "rgb_timestamp_ms": 1100,
+      "request_id": "reconnect:cdeee3b1939889831c12676798b55ee137f2a137f61760a63ed777cd624ce734"
+    },
+    "valid": {
+      "body_forward_route": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "body_evidence": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "clock": "timestamp_domain.system_time",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "rgb_timestamp_ms": 1100,
+        "source_ref": "synthetic-control-only:body",
+        "observed_ms": 1100,
+        "valid_until_ms": 1180,
+        "evidence_mode": "synthetic_state",
+        "verified": true,
+        "route_reference_epoch": 1,
+        "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "live_actionable": false,
+        "vector_route": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "spatial": {
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "clock": "timestamp_domain.system_time",
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "rgb_timestamp_ms": 1100,
+        "source_ref": "synthetic-control-only:passage",
+        "observed_ms": 1100,
+        "valid_until_ms": 1180,
+        "evidence_mode": "synthetic_state",
+        "verified": true,
+        "route_reference_epoch": 1,
+        "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+        "live_actionable": false,
+        "direction_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "static_until_ms": 45000.0,
+        "connected_passage_valid": false,
+        "stop_space_valid": true,
+        "path_check": {
+          "status": "已观测",
+          "reason": "完整扫掠有依据",
+          "cells": 220,
+          "distance_m": 1.2774999999999999,
+          "radius_m": 0.40475861120499945,
+          "through_ms": 7056.453174871427,
+          "in_time": true
+        },
+        "stop_check": {
+          "status": "已观测",
+          "reason": "完整扫掠有依据",
+          "cells": 190,
+          "distance_m": 0.8975,
+          "radius_m": 0.40475861120499945,
+          "through_ms": 5970.738889157142,
+          "in_time": true
+        },
+        "stop_margin_m": null,
+        "reconnect_path_valid": false,
+        "movement_permission": false
+      },
+      "diagnostics": {
+        "upstream": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "no_independent_reconnect_path_check",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        },
+        "location": "retained",
+        "request": null,
+        "body": "retained",
+        "spatial": "passage_denied",
+        "actionable": false,
+        "live_actionable": false
+      }
+    },
+    "bad_origin": {
+      "request": {
+        "target_segment_index": 1,
+        "from_route_position": [
+          0.7,
+          0.0,
+          1.25
+        ],
+        "target_route_position": [
+          0.0,
+          0.0,
+          1.25
+        ],
+        "suggested_connection_direction": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "valid_until_ms": 1800,
+        "reference_epoch": 1,
+        "route_id": "synthetic-rejoin",
+        "route_revision": "synthetic-only",
+        "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+        "source_capture": "synthetic",
+        "run_id": "synthetic-run",
+        "session_id": "synthetic-session",
+        "stream_id": "synthetic-rgbd",
+        "frame_id": "control-1",
+        "clock": "timestamp_domain.system_time",
+        "rgb_timestamp_ms": 1100,
+        "request_id": "reconnect:cdeee3b1939889831c12676798b55ee137f2a137f61760a63ed777cd624ce734"
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "no_independent_reconnect_path_check",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": "reconnect_origin_mismatch",
+          "body": "retained",
+          "spatial": "reconnect_origin_mismatch",
+          "actionable": false,
+          "live_actionable": false
+        }
+      }
+    },
+    "bad_reply": {
+      "candidate": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:passage",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "direction_route": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "static_until_ms": 45000.0,
+          "connected_passage_valid": false,
+          "stop_space_valid": true,
+          "path_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 220,
+            "distance_m": 1.2774999999999999,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 7056.453174871427,
+            "in_time": true
+          },
+          "stop_check": {
+            "status": "已观测",
+            "reason": "完整扫掠有依据",
+            "cells": 190,
+            "distance_m": 0.8975,
+            "radius_m": 0.40475861120499945,
+            "through_ms": 5970.738889157142,
+            "in_time": true
+          },
+          "stop_margin_m": null,
+          "reconnect_path_valid": true,
+          "movement_permission": false,
+          "reconnect_request_id": "old_request",
+          "target_segment_index": 1,
+          "from_route_position": [
+            0.6,
+            0.0,
+            1.25
+          ],
+          "target_route_position": [
+            0.0,
+            0.0,
+            1.25
+          ],
+          "connection_direction_route": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "diagnostics": {
+          "body_reason": "independent_synthetic_body",
+          "spatial_reason": "no_independent_reconnect_path_check",
+          "movement_permission": false,
+          "live_actionable": false,
+          "walk_direction": null,
+          "checks": {
+            "stop": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 190,
+              "distance_m": 0.8975,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 5970.738889157142,
+              "in_time": true
+            },
+            "path": {
+              "status": "已观测",
+              "reason": "完整扫掠有依据",
+              "cells": 220,
+              "distance_m": 1.2774999999999999,
+              "radius_m": 0.40475861120499945,
+              "through_ms": 7056.453174871427,
+              "in_time": true
+            }
+          }
+        }
+      },
+      "checked": {
+        "body_forward_route": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "body_evidence": {
+          "source_capture": "synthetic",
+          "run_id": "synthetic-run",
+          "session_id": "synthetic-session",
+          "stream_id": "synthetic-rgbd",
+          "frame_id": "control-1",
+          "clock": "timestamp_domain.system_time",
+          "route_id": "synthetic-rejoin",
+          "route_revision": "synthetic-only",
+          "route_anchor_id": "synthetic-rejoin:synthetic-only:synthetic:reference:1",
+          "rgb_timestamp_ms": 1100,
+          "source_ref": "synthetic-control-only:body",
+          "observed_ms": 1100,
+          "valid_until_ms": 1180,
+          "evidence_mode": "synthetic_state",
+          "verified": true,
+          "route_reference_epoch": 1,
+          "route_coordinate_frame": "rgb_optical_x_right_y_down_z_forward",
+          "live_actionable": false,
+          "vector_route": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "spatial": null,
+        "diagnostics": {
+          "upstream": {
+            "body_reason": "independent_synthetic_body",
+            "spatial_reason": "no_independent_reconnect_path_check",
+            "movement_permission": false,
+            "live_actionable": false,
+            "walk_direction": null,
+            "checks": {
+              "stop": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 190,
+                "distance_m": 0.8975,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 5970.738889157142,
+                "in_time": true
+              },
+              "path": {
+                "status": "已观测",
+                "reason": "完整扫掠有依据",
+                "cells": 220,
+                "distance_m": 1.2774999999999999,
+                "radius_m": 0.40475861120499945,
+                "through_ms": 7056.453174871427,
+                "in_time": true
+              }
+            }
+          },
+          "location": "retained",
+          "request": null,
+          "body": "retained",
+          "spatial": "reconnect_receipt_mismatch:reconnect_request_id",
+          "actionable": false,
+          "live_actionable": false
+        }
+      }
+    }
+  },
+  "real_walk_permission": false,
+  "live_actionable": false,
+  "arrival_confirmed": false
+}

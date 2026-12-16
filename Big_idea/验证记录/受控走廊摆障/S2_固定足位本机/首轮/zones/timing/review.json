@@ -1,0 +1,197 @@
+{
+  "archive": "C:\\Users\\Amy\\AppData\\Local\\Temp\\s2_local_8t7teiwm\\unpacked\\capture",
+  "guidance": false,
+  "permission": false,
+  "integrity": true,
+  "usable_for_alignment": true,
+  "errors": [],
+  "warnings": [],
+  "session": "test-None",
+  "evidence": "synthetic_sdk_callbacks",
+  "boot_id": "fixture-boot",
+  "streams": {
+    "depth": {
+      "count": 32,
+      "span_s": 2.066666752,
+      "observed_hz": 14.999999380645187,
+      "max_sensor_gap_ms": 66.666752,
+      "max_host_gap_ms": 66.666667,
+      "gaps": [],
+      "missing_metadata": {
+        "actual_exposure": 0,
+        "gain_level": 0,
+        "sensor_timestamp": 0,
+        "frame_timestamp": 0,
+        "frame_counter": 0
+      },
+      "excluded_prefix": 0
+    },
+    "color": {
+      "count": 32,
+      "span_s": 2.066666752,
+      "observed_hz": 14.999999380645187,
+      "max_sensor_gap_ms": 66.666752,
+      "max_host_gap_ms": 66.666667,
+      "gaps": [],
+      "missing_metadata": {
+        "actual_exposure": 0,
+        "gain_level": 0,
+        "sensor_timestamp": 0,
+        "frame_timestamp": 0,
+        "frame_counter": 0
+      },
+      "excluded_prefix": 0
+    },
+    "cam0": {
+      "count": 32,
+      "span_s": 2.066666752,
+      "observed_hz": 14.999999380645187,
+      "max_sensor_gap_ms": 66.666752,
+      "max_host_gap_ms": 66.666667,
+      "gaps": [],
+      "missing_metadata": {
+        "actual_exposure": 0,
+        "gain_level": 0,
+        "sensor_timestamp": 0,
+        "frame_timestamp": 0,
+        "frame_counter": 0
+      },
+      "excluded_prefix": 0
+    },
+    "cam1": {
+      "count": 32,
+      "span_s": 2.066666752,
+      "observed_hz": 14.999999380645187,
+      "max_sensor_gap_ms": 66.666752,
+      "max_host_gap_ms": 66.666667,
+      "gaps": [],
+      "missing_metadata": {
+        "actual_exposure": 0,
+        "gain_level": 0,
+        "sensor_timestamp": 0,
+        "frame_timestamp": 0,
+        "frame_counter": 0
+      },
+      "excluded_prefix": 0
+    },
+    "gyro": {
+      "count": 426,
+      "span_s": 2.124999936,
+      "observed_hz": 200.00000602352958,
+      "max_sensor_gap_ms": 5.000192,
+      "max_host_gap_ms": 5.0,
+      "gaps": [],
+      "missing_metadata": null,
+      "excluded_prefix": 0
+    },
+    "accel": {
+      "count": 532,
+      "span_s": 2.124,
+      "observed_hz": 250.0,
+      "max_sensor_gap_ms": 4.0,
+      "max_host_gap_ms": 4.0,
+      "gaps": [],
+      "missing_metadata": null,
+      "excluded_prefix": 0
+    }
+  },
+  "queue_peak": 1,
+  "lag_ms": 0.0,
+  "seal_sha256": "b2d3ca8e2388ad66f3f7cd18ae216301f54a95c5113bec05434361148ef2fb6c",
+  "mount_delta_label_deg": 0,
+  "condition_label": "unspecified",
+  "fixed_foot": "unverified",
+  "physical_sync": "unverified",
+  "exposure_to_host": "not_calibrated",
+  "wall_to_mono_range_ns": 0,
+  "max_clock_span_ns": 800,
+  "depth_frames": 32,
+  "aligned": 32,
+  "invalid_depth_rows": [],
+  "tilt_rows": 10,
+  "first_missing": null,
+  "motion": {
+    "source": "D435i 045322072127",
+    "domain": "Global Time",
+    "startup_skipped": {
+      "cam0": 0,
+      "cam1": 0,
+      "gyro": 0,
+      "accel": 0
+    },
+    "stale_imu_prefix_skipped": {},
+    "arrival_minus_sensor_ms": {
+      "cam0": [
+        -1699999969964.0,
+        -1699999969964.0,
+        -1699999969964.0
+      ],
+      "cam1": [
+        -1699999969964.0,
+        -1699999969964.0,
+        -1699999969964.0
+      ],
+      "gyro": [
+        -1699999969999.0,
+        -1699999969999.0,
+        -1699999969999.0
+      ],
+      "accel": [
+        -1699999969999.0,
+        -1699999969999.0,
+        -1699999969999.0
+      ]
+    },
+    "global_sample_to_callback_ms": {
+      "cam0": [
+        36.0,
+        36.0,
+        36.0
+      ],
+      "cam1": [
+        36.0,
+        36.0,
+        36.0
+      ],
+      "gyro": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "accel": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "within_channel_offset_drift_ms": {
+      "cam0": 0.0,
+      "cam1": 0.0,
+      "gyro": 0.0,
+      "accel": 0.0
+    },
+    "physical_camera_imu_offset": "requires dynamic validation",
+    "accel_interpolation": "bracketed linear in gyro axes",
+    "timing": "paced replay excludes unmeasured USB transport",
+    "raw_counts": {
+      "cam0": 32,
+      "cam1": 32,
+      "gyro": 426,
+      "accel": 532
+    },
+    "overwritten_image_rows": {
+      "cam0": 0,
+      "cam1": 0
+    },
+    "input_counts": {
+      "cam0": 32,
+      "cam1": 32,
+      "gyro": 426,
+      "accel": 532
+    },
+    "left_evaluated": 32,
+    "stereo_pairs": 32,
+    "unusable": 0,
+    "pair_skew_p95_ms": 1.000192
+  }
+}

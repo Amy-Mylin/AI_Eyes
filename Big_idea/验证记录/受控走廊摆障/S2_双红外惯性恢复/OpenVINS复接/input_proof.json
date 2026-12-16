@@ -1,0 +1,59 @@
+{
+  "channels": {
+    "cam0": {
+      "count": 858,
+      "first_stamp": 1795835838566020608,
+      "last_stamp": 1795835895642407168,
+      "index_sha256": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c"
+    },
+    "cam1": {
+      "count": 858,
+      "first_stamp": 1795835838566020608,
+      "last_stamp": 1795835895642407168,
+      "index_sha256": "bc257f7f4acc59ab42ea4ccfb7a4cea3163e54fa63c5c0c62405bc433f451332"
+    },
+    "gyro": {
+      "count": 11469,
+      "first_stamp": 1795835831079873280,
+      "last_stamp": 1795835895729113856,
+      "index_sha256": "bb73d1f7762bb9ed116596a462367ec62075efbf8f17b0dd2fa3abd6cf6c85d5"
+    },
+    "accel": {
+      "count": 14532,
+      "first_stamp": 1795835830883072256,
+      "last_stamp": 1795835895726743040,
+      "index_sha256": "854716f7ffa439294116b8defaffbb810e070319449b31dd065c50f43a76bc9e"
+    }
+  },
+  "manifest_hash": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+  "verified_images": 1716,
+  "calibration_hash": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+  "first_input_host_ns": 1438549191111,
+  "numeric_binary": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+  "config": {
+    "estimator_config.yaml": "43acf2f216b270b2d96624df5f59f6f8b573212bbd1fbe10e782e9e95e0a4670",
+    "kalibr_imu_chain.yaml": "35e3a3b55985c5ec33642f5d98cb8c62b0f5f54c121c72bc5af6de2301a4bf66",
+    "kalibr_imucam_chain.yaml": "cdbb932b3c6e953b05d62293884e59687d6113714573de17de0cba5be92c368c"
+  },
+  "raw": "/home/mylin/Desktop/Eyes/online_realtime/motion_estimation/field_batches/20261128_111411_029fbccc/B_7be29ec9/raw",
+  "executable_binaries": {
+    "vio_replay": "89b6d85b5d82acbcd9ebaf249dceaf411c82e4c70c86f4b10d8afa4cd3dc1249",
+    "replay_arrivals.py": "931b8ca006306150e139b573c9ae852b5645d9aad1be8181a7f049a6431f90fa",
+    "prepare.py": "74929da830a0e2fbdbc61ae0a96033c48feeea3a1a7d3f63647178134010df70",
+    "live.py": "2a16cade3b6d2ff24723f395b2e2bf290e758c17e0ecb8a4bd760470b827129e"
+  },
+  "travel_sha": "d5c19ecf5efb7407a49650bb51857918de6d0c1e0d702fe4f1b367c111bf733d",
+  "heading_sha": "b62ee0090b3e264bf52de84eb53451cac512c1c9a667e2ade0e2a98f96627fd0",
+  "runtime_links": [
+    "libopencv_video.so.406 => /lib/aarch64-linux-gnu/libopencv_video.so.406 (0x0000ffffb9450000)",
+    "libopencv_calib3d.so.406 => /lib/aarch64-linux-gnu/libopencv_calib3d.so.406 (0x0000ffffb92b0000)",
+    "libopencv_imgcodecs.so.406 => /lib/aarch64-linux-gnu/libopencv_imgcodecs.so.406 (0x0000ffffb9240000)",
+    "libopencv_features2d.so.406 => /lib/aarch64-linux-gnu/libopencv_features2d.so.406 (0x0000ffffb9190000)",
+    "libopencv_imgproc.so.406 => /lib/aarch64-linux-gnu/libopencv_imgproc.so.406 (0x0000ffffb8df0000)",
+    "libopencv_core.so.406 => /lib/aarch64-linux-gnu/libopencv_core.so.406 (0x0000ffffb8b00000)",
+    "libov_msckf_lib.so => /home/mylin/Desktop/Eyes/online_realtime/motion_estimation/build/openvins/libov_msckf_lib.so (0x0000ffffb8840000)",
+    "libopencv_dnn.so.406 => /lib/aarch64-linux-gnu/libopencv_dnn.so.406 (0x0000ffffb7f40000)",
+    "libopencv_flann.so.406 => /lib/aarch64-linux-gnu/libopencv_flann.so.406 (0x0000ffffb7eb0000)",
+    "libceres.so.4 => /lib/aarch64-linux-gnu/libceres.so.4 (0x0000ffffb5300000)"
+  ]
+}

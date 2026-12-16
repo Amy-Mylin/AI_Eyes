@@ -1,0 +1,15 @@
+{
+  "frames": 8,
+  "shape": [
+    1296,
+    2304,
+    3
+  ],
+  "elapsed_seconds": 0.5977533639998001,
+  "mean_absolute_frame_change": 8.92742470600423,
+  "settings_path": "/home/mylin/Downloads/peizhi/camera-imx708/focus-capture.json",
+  "settings_sha256": "e44a7a51b23836cfcc62ebfb7384dbd1744f2e644601017425ab766cb55b67ad",
+  "first_sha256": "7041de05acc31b69a815f20973fb083021b0de40f8027e94349c89e4463370ed",
+  "last_sha256": "46f29d4d0bb507186632c8ea1d5c24972cf6ddd44fcdba2dbd0b4f6eede4af1b",
+  "device_action": "SC0874 RGB only; 8 frames; no focus motor write or service restart"
+}

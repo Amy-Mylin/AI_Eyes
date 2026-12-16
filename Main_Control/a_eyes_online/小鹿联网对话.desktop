@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=小鹿联网对话
+Comment=用计算盒的耳机和摄像头聊天看景
+Exec=/home/mylin/Desktop/A_Eyes_Online/start.sh
+Icon=audio-headset
+Terminal=false
+Categories=AudioVideo;

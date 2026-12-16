@@ -1,0 +1,2613 @@
+{
+  "race": [
+    {
+      "start": {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-race-1",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-race"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1020,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-race-1",
+              "sequence": 1,
+              "priority": "emergency",
+              "issued_mono_ms": 1020,
+              "valid_until_mono_ms": 1500,
+              "state_id": "1",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-race-1",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-race-1",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-1",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": -1,
+          "issued_ms": 1020,
+          "source_seq": 1,
+          "until_ms": 1500
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "timer": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "s1-race-2",
+          "reply_to": null,
+          "request_id": "cancel-s1-race-2",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "s1-race"
+          },
+          "clock_id": "s1-sim",
+          "timestamp_mono_ms": 1500,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-s1-race-1",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired"
+          },
+          "deadline_mono_ms": 2500,
+          "simulated_ack": {
+            "id": "event-s1-race-1",
+            "state": "cancelled",
+            "accepted": true
+          },
+          "simulated_cancel": "stopped"
+        }
+      ],
+      "before": {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-race-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-race"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1550,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-race-3",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 1550,
+              "valid_until_mono_ms": 2030,
+              "state_id": "2",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-race-3",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-race-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-3",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1550,
+          "source_seq": 2,
+          "until_ms": 2030
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "late": {
+        "id": "event-s1-race-1",
+        "state": "completed",
+        "accepted": false
+      },
+      "crossed": {
+        "old": "event-s1-race-3",
+        "events": [],
+        "current": "event-s1-race-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-3",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1550,
+          "source_seq": 2,
+          "until_ms": 2030
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "new": {
+        "old": "event-s1-race-3",
+        "events": [],
+        "current": "event-s1-race-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-3",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1550,
+          "source_seq": 2,
+          "until_ms": 2030
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    },
+    {
+      "start": {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-race-1",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-race"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1020,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-race-1",
+              "sequence": 1,
+              "priority": "emergency",
+              "issued_mono_ms": 1020,
+              "valid_until_mono_ms": 1500,
+              "state_id": "1",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-race-1",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-race-1",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-1",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": -1,
+          "issued_ms": 1020,
+          "source_seq": 1,
+          "until_ms": 1500
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "timer": [
+        {
+          "schema_version": "interaction.v0.1",
+          "type": "output.cancel",
+          "message_id": "s1-race-2",
+          "reply_to": null,
+          "request_id": "cancel-s1-race-2",
+          "session_id": null,
+          "producer": {
+            "role": "test_fixture",
+            "instance_id": "s1-race"
+          },
+          "clock_id": "s1-sim",
+          "timestamp_mono_ms": 1500,
+          "evidence_mode": "synthetic",
+          "data": {
+            "scope": "guidance_event",
+            "target_request_id": null,
+            "target_event_id": "event-s1-race-1",
+            "old_generation": null,
+            "new_generation": null,
+            "reason": "expired"
+          },
+          "deadline_mono_ms": 2500,
+          "simulated_ack": {
+            "id": "event-s1-race-1",
+            "state": "cancelled",
+            "accepted": true
+          },
+          "simulated_cancel": "pending"
+        }
+      ],
+      "before": {
+        "old": null,
+        "events": [],
+        "current": null,
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-1",
+          "identity": "same",
+          "state": "expired",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1020,
+          "source_seq": 1,
+          "until_ms": 1500
+        },
+        "error": "OUTPUT_UNAVAILABLE",
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "late": {
+        "id": "event-s1-race-1",
+        "state": "completed",
+        "accepted": false
+      },
+      "crossed": {
+        "old": null,
+        "events": [],
+        "current": null,
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-1",
+          "identity": "same",
+          "state": "expired",
+          "attempts": 1,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1020,
+          "source_seq": 1,
+          "until_ms": 1500
+        },
+        "error": "NEED_FRESH_EVIDENCE",
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      "new": {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-race-3",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-race"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1590,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-race-3",
+              "sequence": 3,
+              "priority": "emergency",
+              "issued_mono_ms": 1590,
+              "valid_until_mono_ms": 2070,
+              "state_id": "4",
+              "text": "停下。",
+              "interrupt_policy": "preempt_ordinary",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-race-3",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-race-3",
+        "preempted_ordinary": false,
+        "resume": null,
+        "risk": {
+          "id": "event-s1-race-3",
+          "identity": "same",
+          "state": "queued",
+          "attempts": 2,
+          "started": false,
+          "closed_ms": 1500,
+          "issued_ms": 1590,
+          "source_seq": 4,
+          "until_ms": 2070
+        },
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    }
+  ],
+  "resume": {
+    "2.5": [
+      {
+        "seq": 10,
+        "t": 4.6,
+        "now": 4.619999999999999,
+        "review": true,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 11,
+        "t": 5.0,
+        "now": 5.02,
+        "review": true,
+        "status": "可通行",
+        "proposal": "通路已重新确认，可以继续。",
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "output.cancel",
+              "message_id": "s1-resume-2",
+              "reply_to": null,
+              "request_id": "cancel-s1-resume-2",
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 4700,
+              "evidence_mode": "synthetic",
+              "data": {
+                "scope": "guidance_event",
+                "target_request_id": null,
+                "target_event_id": "event-s1-resume-1",
+                "old_generation": null,
+                "new_generation": null,
+                "reason": "expired"
+              },
+              "deadline_mono_ms": 5700,
+              "simulated_ack": {
+                "id": "event-s1-resume-1",
+                "state": "cancelled",
+                "accepted": true
+              },
+              "simulated_cancel": "stopped"
+            },
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "guidance.event",
+              "message_id": "s1-resume-3",
+              "reply_to": null,
+              "request_id": null,
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 5020,
+              "evidence_mode": "synthetic",
+              "data": {
+                "event_id": "event-s1-resume-3",
+                "sequence": 3,
+                "priority": "navigation",
+                "issued_mono_ms": 5020,
+                "valid_until_mono_ms": 5500,
+                "state_id": "11",
+                "text": "通路已重新确认，可以继续。",
+                "interrupt_policy": "replace_navigation",
+                "supersedes_event_id": null
+              },
+              "simulated_ack": {
+                "id": "event-s1-resume-3",
+                "state": "queued",
+                "accepted": true
+              }
+            }
+          ],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 5020,
+            "until_ms": 5500,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 12,
+        "t": 5.4,
+        "now": 5.42,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 5020,
+            "until_ms": 5500,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      }
+    ],
+    "15": [
+      {
+        "seq": 10,
+        "t": 4.26666667,
+        "now": 4.28666667,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 11,
+        "t": 4.33333333,
+        "now": 4.35333333,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 12,
+        "t": 4.4,
+        "now": 4.42,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 13,
+        "t": 4.46666667,
+        "now": 4.48666667,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 14,
+        "t": 4.53333333,
+        "now": 4.553333329999999,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 15,
+        "t": 4.6,
+        "now": 4.619999999999999,
+        "review": true,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 16,
+        "t": 4.66666667,
+        "now": 4.686666669999999,
+        "review": true,
+        "status": "可通行",
+        "proposal": "通路已重新确认，可以继续。",
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "output.cancel",
+              "message_id": "s1-resume-2",
+              "reply_to": null,
+              "request_id": "cancel-s1-resume-2",
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 4687,
+              "evidence_mode": "synthetic",
+              "data": {
+                "scope": "guidance_event",
+                "target_request_id": null,
+                "target_event_id": "event-s1-resume-1",
+                "old_generation": null,
+                "new_generation": null,
+                "reason": "参考区内，无需横移"
+              },
+              "deadline_mono_ms": 5687,
+              "simulated_ack": {
+                "id": "event-s1-resume-1",
+                "state": "cancelled",
+                "accepted": true
+              },
+              "simulated_cancel": "stopped"
+            }
+          ],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": null,
+          "error": "NEED_FRESH_EVIDENCE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 17,
+        "t": 4.73333333,
+        "now": 4.753333329999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "guidance.event",
+              "message_id": "s1-resume-3",
+              "reply_to": null,
+              "request_id": null,
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 4753,
+              "evidence_mode": "synthetic",
+              "data": {
+                "event_id": "event-s1-resume-3",
+                "sequence": 3,
+                "priority": "navigation",
+                "issued_mono_ms": 4753,
+                "valid_until_mono_ms": 5233,
+                "state_id": "17",
+                "text": "通路已重新确认，可以继续。",
+                "interrupt_policy": "replace_navigation",
+                "supersedes_event_id": null
+              },
+              "simulated_ack": {
+                "id": "event-s1-resume-3",
+                "state": "queued",
+                "accepted": true
+              }
+            }
+          ],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 18,
+        "t": 4.8,
+        "now": 4.819999999999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 19,
+        "t": 4.86666667,
+        "now": 4.886666669999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 20,
+        "t": 4.93333333,
+        "now": 4.9533333299999995,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 21,
+        "t": 5.0,
+        "now": 5.02,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 22,
+        "t": 5.06666667,
+        "now": 5.08666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 23,
+        "t": 5.13333333,
+        "now": 5.15333333,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 24,
+        "t": 5.2,
+        "now": 5.22,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 25,
+        "t": 5.26666667,
+        "now": 5.28666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "output.cancel",
+              "message_id": "s1-resume-4",
+              "reply_to": null,
+              "request_id": "cancel-s1-resume-4",
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 5233,
+              "evidence_mode": "synthetic",
+              "data": {
+                "scope": "guidance_event",
+                "target_request_id": null,
+                "target_event_id": "event-s1-resume-3",
+                "old_generation": null,
+                "new_generation": null,
+                "reason": "expired"
+              },
+              "deadline_mono_ms": 6233,
+              "simulated_ack": {
+                "id": "event-s1-resume-3",
+                "state": "cancelled",
+                "accepted": true
+              },
+              "simulated_cancel": "stopped"
+            }
+          ],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 26,
+        "t": 5.33333333,
+        "now": 5.35333333,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 27,
+        "t": 5.4,
+        "now": 5.42,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4753,
+            "until_ms": 5233,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      }
+    ],
+    "30": [
+      {
+        "seq": 10,
+        "t": 4.23333333,
+        "now": 4.253333329999999,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 11,
+        "t": 4.26666667,
+        "now": 4.28666667,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 12,
+        "t": 4.3,
+        "now": 4.319999999999999,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 13,
+        "t": 4.33333333,
+        "now": 4.35333333,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 14,
+        "t": 4.36666667,
+        "now": 4.386666669999999,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 15,
+        "t": 4.4,
+        "now": 4.42,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 16,
+        "t": 4.43333333,
+        "now": 4.4533333299999995,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 17,
+        "t": 4.46666667,
+        "now": 4.48666667,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 18,
+        "t": 4.5,
+        "now": 4.52,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 19,
+        "t": 4.53333333,
+        "now": 4.553333329999999,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 20,
+        "t": 4.56666667,
+        "now": 4.58666667,
+        "review": false,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 21,
+        "t": 4.6,
+        "now": 4.619999999999999,
+        "review": true,
+        "status": "受阻",
+        "proposal": "停下，前方受阻。",
+        "reason": "无完整旁路",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [],
+          "current": "event-s1-resume-1",
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": {
+            "id": "event-s1-resume-1",
+            "identity": [
+              "resume",
+              "sim-Z16",
+              1,
+              "passage_blocked"
+            ],
+            "state": "queued",
+            "attempts": 1,
+            "started": false,
+            "closed_ms": -1,
+            "issued_ms": 4220,
+            "source_seq": 9,
+            "until_ms": 4700
+          },
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 22,
+        "t": 4.63333333,
+        "now": 4.65333333,
+        "review": true,
+        "status": "可通行",
+        "proposal": "通路已重新确认，可以继续。",
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-1",
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "output.cancel",
+              "message_id": "s1-resume-2",
+              "reply_to": null,
+              "request_id": "cancel-s1-resume-2",
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 4653,
+              "evidence_mode": "synthetic",
+              "data": {
+                "scope": "guidance_event",
+                "target_request_id": null,
+                "target_event_id": "event-s1-resume-1",
+                "old_generation": null,
+                "new_generation": null,
+                "reason": "参考区内，无需横移"
+              },
+              "deadline_mono_ms": 5653,
+              "simulated_ack": {
+                "id": "event-s1-resume-1",
+                "state": "cancelled",
+                "accepted": true
+              },
+              "simulated_cancel": "stopped"
+            }
+          ],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": null,
+          "risk": null,
+          "error": "NEED_FRESH_EVIDENCE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 23,
+        "t": 4.66666667,
+        "now": 4.686666669999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "guidance.event",
+              "message_id": "s1-resume-3",
+              "reply_to": null,
+              "request_id": null,
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 4687,
+              "evidence_mode": "synthetic",
+              "data": {
+                "event_id": "event-s1-resume-3",
+                "sequence": 3,
+                "priority": "navigation",
+                "issued_mono_ms": 4687,
+                "valid_until_mono_ms": 5166,
+                "state_id": "23",
+                "text": "通路已重新确认，可以继续。",
+                "interrupt_policy": "replace_navigation",
+                "supersedes_event_id": null
+              },
+              "simulated_ack": {
+                "id": "event-s1-resume-3",
+                "state": "queued",
+                "accepted": true
+              }
+            }
+          ],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 24,
+        "t": 4.7,
+        "now": 4.72,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 25,
+        "t": 4.73333333,
+        "now": 4.753333329999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 26,
+        "t": 4.76666667,
+        "now": 4.78666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 27,
+        "t": 4.8,
+        "now": 4.819999999999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 28,
+        "t": 4.83333333,
+        "now": 4.85333333,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 29,
+        "t": 4.86666667,
+        "now": 4.886666669999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 30,
+        "t": 4.9,
+        "now": 4.92,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 31,
+        "t": 4.93333333,
+        "now": 4.9533333299999995,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 32,
+        "t": 4.96666667,
+        "now": 4.98666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 33,
+        "t": 5.0,
+        "now": 5.02,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 34,
+        "t": 5.03333333,
+        "now": 5.053333329999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 35,
+        "t": 5.06666667,
+        "now": 5.08666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 36,
+        "t": 5.1,
+        "now": 5.119999999999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 37,
+        "t": 5.13333333,
+        "now": 5.15333333,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [],
+          "current": "event-s1-resume-3",
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "queued"
+          },
+          "risk": null,
+          "error": null,
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 38,
+        "t": 5.16666667,
+        "now": 5.186666669999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": "event-s1-resume-3",
+          "events": [
+            {
+              "schema_version": "interaction.v0.1",
+              "type": "output.cancel",
+              "message_id": "s1-resume-4",
+              "reply_to": null,
+              "request_id": "cancel-s1-resume-4",
+              "session_id": null,
+              "producer": {
+                "role": "test_fixture",
+                "instance_id": "s1-resume"
+              },
+              "clock_id": "s1-sim",
+              "timestamp_mono_ms": 5166,
+              "evidence_mode": "synthetic",
+              "data": {
+                "scope": "guidance_event",
+                "target_request_id": null,
+                "target_event_id": "event-s1-resume-3",
+                "old_generation": null,
+                "new_generation": null,
+                "reason": "expired"
+              },
+              "deadline_mono_ms": 6166,
+              "simulated_ack": {
+                "id": "event-s1-resume-3",
+                "state": "cancelled",
+                "accepted": true
+              },
+              "simulated_cancel": "stopped"
+            }
+          ],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 39,
+        "t": 5.2,
+        "now": 5.22,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 40,
+        "t": 5.23333333,
+        "now": 5.253333329999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 41,
+        "t": 5.26666667,
+        "now": 5.28666667,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 42,
+        "t": 5.3,
+        "now": 5.319999999999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 43,
+        "t": 5.33333333,
+        "now": 5.35333333,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 44,
+        "t": 5.36666667,
+        "now": 5.386666669999999,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      },
+      {
+        "seq": 45,
+        "t": 5.4,
+        "now": 5.42,
+        "review": false,
+        "status": "可通行",
+        "proposal": null,
+        "reason": "参考区内，无需横移",
+        "output": {
+          "old": null,
+          "events": [],
+          "current": null,
+          "preempted_ordinary": false,
+          "resume": {
+            "id": "event-s1-resume-3",
+            "key": [
+              "resume",
+              "sim-Z16",
+              1
+            ],
+            "issued_ms": 4687,
+            "until_ms": 5166,
+            "state": "expired"
+          },
+          "risk": null,
+          "error": "OUTPUT_UNAVAILABLE",
+          "ordinary_active": false,
+          "mode": "synthetic_silent"
+        }
+      }
+    ]
+  },
+  "completion": [
+    [
+      {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-resume-control-1",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-resume-control"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1020,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-resume-control-1",
+              "sequence": 1,
+              "priority": "navigation",
+              "issued_mono_ms": 1020,
+              "valid_until_mono_ms": 1500,
+              "state_id": "1",
+              "text": "通路已重新确认，可以继续。",
+              "interrupt_policy": "replace_navigation",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-resume-control-1",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-resume-control-1",
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "queued"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      {
+        "id": "event-s1-resume-control-1",
+        "state": "started",
+        "accepted": true
+      },
+      {
+        "old": null,
+        "events": [],
+        "current": null,
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "completed"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      {
+        "id": "event-s1-resume-control-1",
+        "state": "completed",
+        "accepted": true
+      },
+      {
+        "old": null,
+        "events": [],
+        "current": null,
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "completed"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    ],
+    [
+      {
+        "old": null,
+        "events": [
+          {
+            "schema_version": "interaction.v0.1",
+            "type": "guidance.event",
+            "message_id": "s1-resume-control-1",
+            "reply_to": null,
+            "request_id": null,
+            "session_id": null,
+            "producer": {
+              "role": "test_fixture",
+              "instance_id": "s1-resume-control"
+            },
+            "clock_id": "s1-sim",
+            "timestamp_mono_ms": 1020,
+            "evidence_mode": "synthetic",
+            "data": {
+              "event_id": "event-s1-resume-control-1",
+              "sequence": 1,
+              "priority": "navigation",
+              "issued_mono_ms": 1020,
+              "valid_until_mono_ms": 1500,
+              "state_id": "1",
+              "text": "通路已重新确认，可以继续。",
+              "interrupt_policy": "replace_navigation",
+              "supersedes_event_id": null
+            },
+            "simulated_ack": {
+              "id": "event-s1-resume-control-1",
+              "state": "queued",
+              "accepted": true
+            }
+          }
+        ],
+        "current": "event-s1-resume-control-1",
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "queued"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      {
+        "id": "event-s1-resume-control-1",
+        "state": "started",
+        "accepted": true
+      },
+      {
+        "old": "event-s1-resume-control-1",
+        "events": [],
+        "current": "event-s1-resume-control-1",
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "started"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      },
+      {
+        "id": "event-s1-resume-control-1",
+        "state": "completed",
+        "accepted": true
+      },
+      {
+        "old": null,
+        "events": [],
+        "current": null,
+        "preempted_ordinary": false,
+        "resume": {
+          "id": "event-s1-resume-control-1",
+          "key": null,
+          "issued_ms": 1020,
+          "until_ms": 1500,
+          "state": "completed"
+        },
+        "risk": null,
+        "error": null,
+        "ordinary_active": false,
+        "mode": "synthetic_silent"
+      }
+    ]
+  ]
+}

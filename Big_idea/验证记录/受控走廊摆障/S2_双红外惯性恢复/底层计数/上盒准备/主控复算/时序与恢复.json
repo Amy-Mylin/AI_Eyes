@@ -1,0 +1,57 @@
+{
+  "prior_errors": [
+    "timing_limit",
+    "restore:PermissionError"
+  ],
+  "prior_sha": "e108cbe972f3e1d7ea8dad54ff89bcf08513c9702c9313bffe797685f15ee3a0",
+  "stop_s": 2.216171021,
+  "close_s": 2.777715777,
+  "watchdog": {
+    "release_then_wait": null,
+    "close_still_busy": "close_delay",
+    "stop_still_busy": "stop_guard",
+    "user_cancel": "cancel",
+    "exit_not_stream": "slow_exit",
+    "close_hard_guard": "kill_close",
+    "stream_hard_guard": "kill_stream",
+    "exit_hard_guard": "kill_exit"
+  },
+  "synthetic_checks": {
+    "checks": {
+      "acl_readback": {
+        "begin_ns": 377419218000000,
+        "returned": true,
+        "value": true,
+        "end_ns": 377419218000000
+      },
+      "options": {
+        "begin_ns": 377419218000000,
+        "returned": false,
+        "error": "PermissionError",
+        "errno": 13,
+        "returncode": null,
+        "timeout": false,
+        "end_ns": 377419218000000
+      },
+      "idle": {
+        "begin_ns": 377419218000000,
+        "returned": false,
+        "error": "TimeoutExpired",
+        "errno": null,
+        "returncode": null,
+        "timeout": true,
+        "end_ns": 377419218000000
+      },
+      "service": {
+        "begin_ns": 377419218000000,
+        "returned": true,
+        "value": true,
+        "end_ns": 377419218000000
+      }
+    },
+    "errors": [
+      "options",
+      "idle"
+    ]
+  }
+}

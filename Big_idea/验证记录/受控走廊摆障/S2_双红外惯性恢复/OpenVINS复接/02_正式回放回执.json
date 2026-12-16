@@ -1,0 +1,22 @@
+{
+  "local_start": "2026-12-15T22:43:57.858+08:00",
+  "local_end": "2026-12-15T22:43:59.202+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "code": 1,
+    "elapsed_s": 0.078683146,
+    "source_sha256": "0e983ccc060164f9b39b206dc7b90421e41b2f581cb0124a071de68bd00d831b",
+    "launch": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_replay.py",
+      "--output",
+      "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2"
+    ],
+    "stdout": "{\"scope\": \"archived_B2_Orin_paced_replay\", \"hardware_started\": false, \"failure\": \"RuntimeError: development_manifest\", \"elapsed_s\": 0.001936534}\n",
+    "stderr": "",
+    "output": "/home/mylin/Desktop/Eyes/corridor/ir_imu_three_20261215/openvins_B2"
+  },
+  "stderr": ""
+}

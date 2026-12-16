@@ -1,0 +1,3494 @@
+{
+ "cases": {
+  "单点回波复查": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       3
+      ],
+      "whole": [
+       3
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       3,
+       4
+      ],
+      "whole": [
+       3,
+       4
+      ],
+      "restored_by": [
+       3,
+       4
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "单帧突然出现低物": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "e4c9629f6b8a5bb04be69b2d67886a8af14b8171ef37517612b3ea8a729d9f47",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [
+       3
+      ],
+      "whole": [
+       3
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [
+       3,
+       4
+      ],
+      "whole": [
+       3,
+       4
+      ],
+      "restored_by": [
+       3,
+       4
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    }
+   ]
+  },
+  "原射线遮挡": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "a88c67ad90307eb24fd1fb36e5087e4082e31e32a207ba931182fbfecd2e04c9",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线未穿过原上凸位置",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "a88c67ad90307eb24fd1fb36e5087e4082e31e32a207ba931182fbfecd2e04c9",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线未穿过原上凸位置",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4
+      ],
+      "whole": [
+       4
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4,
+       5
+      ],
+      "whole": [
+       4,
+       5
+      ],
+      "restored_by": [
+       4,
+       5
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "缺测和饱和打断": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [
+       2
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "b051fefa724b7fd6b1c161f9521d332f55ec88b9f2cb40f573b0ec14e442f109",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线缺测或不在视野",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4
+      ],
+      "whole": [
+       4
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "f7fc707467d7c6b792c4e855b3551114732d3502df34e27a68b19bc2d8c8d750",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线缺测或不在视野",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 6,
+     "t": 1.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       6
+      ],
+      "whole": [
+       6
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 7,
+     "t": 1.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       6,
+       7
+      ],
+      "whole": [
+       6,
+       7
+      ],
+      "restored_by": [
+       6,
+       7
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "重复低物须受控移除": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "e4c9629f6b8a5bb04be69b2d67886a8af14b8171ef37517612b3ea8a729d9f47",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "e4c9629f6b8a5bb04be69b2d67886a8af14b8171ef37517612b3ea8a729d9f47",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 6,
+     "t": 1.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [
+       6
+      ],
+      "whole": [
+       6
+      ],
+      "restored_by": [],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 7,
+     "t": 1.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [
+       6,
+       7
+      ],
+      "whole": [
+       6,
+       7
+      ],
+      "restored_by": [
+       6,
+       7
+      ],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    }
+   ]
+  },
+  "重见低物立即否决": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [
+       2
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2,
+       3
+      ],
+      "whole": [
+       2,
+       3
+      ],
+      "restored_by": [
+       2,
+       3
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 4,
+      "last": 4,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "复查期间新危险": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [
+       2
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "e4c9629f6b8a5bb04be69b2d67886a8af14b8171ef37517612b3ea8a729d9f47",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 1,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 1,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 113,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 15
+     },
+     "permission": false
+    }
+   ]
+  },
+  "头高单次仍保护": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "81228a022821d76d12cccc9509a8ea4f19f129ff50f7367f6c812e8ed62979ea",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      15
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": true,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       15
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      15
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": true,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       15
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      15
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": true,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       15
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      15
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": true,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       15
+      ],
+      "local": [
+       5
+      ],
+      "whole": [
+       5
+      ],
+      "restored_by": [],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 6,
+     "t": 1.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": true,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       15
+      ],
+      "local": [
+       5,
+       6
+      ],
+      "whole": [
+       5,
+       6
+      ],
+      "restored_by": [
+       5,
+       6
+      ],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    }
+   ]
+  },
+  "躯干单次遮挡": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "8c0d80da4a4c7f52366db206c152c8f43b0e9bb37e475a59d03496ac5e990c71",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      9
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       9
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "8c0d80da4a4c7f52366db206c152c8f43b0e9bb37e475a59d03496ac5e990c71",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      9
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       9
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      9
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       9
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      9
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": false,
+      "repeated_solid": true,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       9
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 0
+     },
+     "permission": false
+    }
+   ]
+  },
+  "近身单次仍保护": {
+   "cell": [
+    17,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0607a20c8c1d154b65faab729cead8429f8eb3827cf278697dd6999ca23ffaa0",
+     "fixed": true,
+     "control": false,
+     "expected": "未知",
+     "original": "未知",
+     "candidate": "未知",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "7dcc340820829841d4f9140325cec816ec4717567a28464151a5e27cf5083d6c",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": true,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0607a20c8c1d154b65faab729cead8429f8eb3827cf278697dd6999ca23ffaa0",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": true,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0607a20c8c1d154b65faab729cead8429f8eb3827cf278697dd6999ca23ffaa0",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": true,
+      "head": false,
+      "protected": true,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "脚下突然落差": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "664e2959c9264c70289dad903da1533d6fb87f2fefc60709342c2e87af5047ca",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 0,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    }
+   ]
+  },
+  "持续落差和受控复查": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": null,
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "664e2959c9264c70289dad903da1533d6fb87f2fefc60709342c2e87af5047ca",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 2,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 0,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "664e2959c9264c70289dad903da1533d6fb87f2fefc60709342c2e87af5047ca",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 3,
+      "frames": 2,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": true,
+      "ground": false,
+      "floor_quadrants": 0,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "664e2959c9264c70289dad903da1533d6fb87f2fefc60709342c2e87af5047ca",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 2,
+      "last": 4,
+      "frames": 3,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": true,
+      "ground": false,
+      "floor_quadrants": 0,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 4,
+      "frames": 3,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 6,
+     "t": 1.2,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "反复命中、近身、头高或落差须受控复查",
+      "first": 2,
+      "last": 4,
+      "frames": 3,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 7,
+     "t": 1.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 4,
+      "frames": 3,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [
+       7
+      ],
+      "whole": [
+       7
+      ],
+      "restored_by": [],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 8,
+     "t": 1.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": true,
+     "expected": "已观测",
+     "original": "已观测",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 2,
+      "last": 4,
+      "frames": 3,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": true,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [
+       7,
+       8
+      ],
+      "whole": [
+       7,
+       8
+      ],
+      "restored_by": [
+       7,
+       8
+      ],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    }
+   ]
+  },
+  "落差落点未核": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "664e2959c9264c70289dad903da1533d6fb87f2fefc60709342c2e87af5047ca",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 0,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "b7c7ac1b1bec9c5ae8aa95061e3d4f2a5850542972424543bd2674748545c1e2",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线缺测或不在视野",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "b7c7ac1b1bec9c5ae8aa95061e3d4f2a5850542972424543bd2674748545c1e2",
+     "fixed": true,
+     "control": true,
+     "expected": "受阻",
+     "original": "已观测",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      0
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "旧射线缺测或不在视野",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": true,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": true,
+      "rays": 150,
+      "levels": [
+       0
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": true,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 10
+     },
+     "permission": false
+    }
+   ]
+  },
+  "下层已复查仍缺头高": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "63abe4982c36f17dcf79c770c400571195a687274032a979fce6e029914a2c27",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "仍缺其他高度",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "63abe4982c36f17dcf79c770c400571195a687274032a979fce6e029914a2c27",
+     "fixed": true,
+     "control": false,
+     "expected": "未知",
+     "original": "受阻",
+     "candidate": "未知",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "原层恢复",
+      "reason": "仍缺其他高度",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2,
+       3
+      ],
+      "whole": [],
+      "restored_by": [
+       2,
+       3
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "未知",
+     "original": "受阻",
+     "candidate": "未知",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "局部已复查，整格未知",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       3,
+       4
+      ],
+      "whole": [
+       4
+      ],
+      "restored_by": [
+       2,
+       3
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4,
+       5
+      ],
+      "whole": [
+       4,
+       5
+      ],
+      "restored_by": [
+       2,
+       3
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "无同一机位凭据": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": false,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": false,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4
+      ],
+      "whole": [
+       4
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 5,
+     "t": 1.0,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       4,
+       5
+      ],
+      "whole": [
+       4,
+       5
+      ],
+      "restored_by": [
+       4,
+       5
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "机位变化不得复用": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "间断必须重新两帧": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [
+       2
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 1.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       3
+      ],
+      "whole": [
+       3
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 1.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "已观测",
+     "original": "受阻",
+     "candidate": "已观测",
+     "hit": false,
+     "occupied": [],
+     "record": {
+      "state": "整格恢复",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       3,
+       4
+      ],
+      "whole": [
+       3,
+       4
+      ],
+      "restored_by": [
+       3,
+       4
+      ],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  },
+  "期限到达不清空": {
+   "cell": [
+    28,
+    20
+   ],
+   "rows": [
+    {
+     "seq": 1,
+     "t": 0.2,
+     "sha256": "bf5ae23f49798d94b2f1ac2613a8e5cc911dd222195d8bbeb5afa28a880391dc",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": true,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "当前否决",
+      "reason": "当帧命中",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 2,
+     "t": 0.4,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "复查证据齐",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [
+       2
+      ],
+      "whole": [
+       2
+      ],
+      "restored_by": [],
+      "explicit": false,
+      "ground": true,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 3,
+     "t": 0.6,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    },
+    {
+     "seq": 4,
+     "t": 0.8,
+     "sha256": "0c5f6b3e62f7ab58834700446c551c5a353696c4a93efc7935da86be9a138876",
+     "fixed": true,
+     "control": false,
+     "expected": "受阻",
+     "original": "受阻",
+     "candidate": "受阻",
+     "hit": false,
+     "occupied": [
+      1
+     ],
+     "record": {
+      "state": "保留",
+      "reason": "缺可信同位置新观测",
+      "first": 1,
+      "last": 1,
+      "frames": 1,
+      "negative": false,
+      "repeated_solid": false,
+      "repeated_drop": false,
+      "near": false,
+      "head": false,
+      "protected": false,
+      "rays": 1,
+      "levels": [
+       1
+      ],
+      "local": [],
+      "whole": [],
+      "restored_by": [],
+      "explicit": false,
+      "ground": false,
+      "floor_quadrants": 15,
+      "required_quadrants": 1
+     },
+     "permission": false
+    }
+   ]
+  }
+ },
+ "all_invalid_held": true,
+ "duplicate_rejected": true,
+ "expired_held": true,
+ "permission": false
+}

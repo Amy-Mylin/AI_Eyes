@@ -1,0 +1,1 @@
+{"no_device": true, "results": ["侧看标记后的 1.00 秒内，保持走向输出。", "左转后走向有中断，首次中断 1.00 秒后恢复，右转后走向有中断，首次中断 1.10 秒后恢复。", "停稳标记时已经没有走向。其后实际观察 3.00 秒，未出现走向输出。"], "reload": true, "double_click": "200/409", "same_origin": true, "wrong_token_rejected": true, "stop_mock": true, "serial_preflight_start": true}

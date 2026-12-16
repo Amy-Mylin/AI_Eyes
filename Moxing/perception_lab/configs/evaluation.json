@@ -1,0 +1,19 @@
+{
+  "batch": 1,
+  "long_sides": [960, 1280],
+  "precision": ["fp32", "fp16"],
+  "warmup": 12,
+  "repeats": 3,
+  "common_classes": ["road", "sidewalk", "building", "wall_fence", "pole", "traffic_light", "traffic_sign", "vegetation", "terrain", "sky", "person", "rider", "vehicle"],
+  "city_to_common": [0,1,2,3,3,4,5,6,7,8,9,10,11,12,12,12,12,12,12],
+  "sanpo_to_common": {"1":0,"3":1,"7":2,"8":3,"24":4,"23":5,"22":6,"28":7,"29":7,"30":8,"27":9,"12":10,"13":11,"21":12},
+  "unmapped_ground_truth": "ignore in common mIoU; retained in candidate ground/risk metrics",
+  "candidate_ground_prediction": [1],
+  "candidate_ground_sanpo": [3,6,17],
+  "risk_sanpo": [2,4,7,8,9,10,11,12,13,14,15,16,18,19,20,21,22,23,24,25,26,28,29],
+  "boundary_tolerance_original_pixels": 3,
+  "expired_result_ms": 300,
+  "quality_degradation_miou_percentage_points": 0.5,
+  "quality_degradation_boundary_f1_percentage_points": 1.0,
+  "geometry_distance_navigation": "unvalidated"
+}

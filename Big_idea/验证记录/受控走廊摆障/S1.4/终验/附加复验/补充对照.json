@@ -1,0 +1,6533 @@
+{
+ "tests": {
+  "indistinguishable_15_1": true,
+  "deadline_15_1": true,
+  "unknown_15_1": true,
+  "straight_15_1": true,
+  "indistinguishable_15_-1": true,
+  "deadline_15_-1": true,
+  "unknown_15_-1": true,
+  "straight_15_-1": true,
+  "indistinguishable_30_1": true,
+  "deadline_30_1": true,
+  "unknown_30_1": true,
+  "straight_30_1": true,
+  "indistinguishable_30_-1": true,
+  "deadline_30_-1": true,
+  "unknown_30_-1": true,
+  "straight_30_-1": true,
+  "missing_axis_15": true,
+  "still_not_rest_15": true,
+  "missing_axis_30": true,
+  "still_not_rest_30": true,
+  "drift_15_0.2_12.9": true,
+  "drift_15_0.2_45.0": true,
+  "drift_15_0.35_12.9": true,
+  "drift_30_0.2_12.9": true,
+  "drift_30_0.2_45.0": true,
+  "drift_30_0.35_12.9": true,
+  "same_input": true,
+  "common_pair": true
+ },
+ "failed": [],
+ "gap": [
+  {
+   "hz": 15,
+   "sign": 1,
+   "previous": {
+    "seq": 15,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "proposal": "向左前方调整。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.04471755811366318,
+       0.04583536915560149
+      ],
+      "left": [
+       -0.000273382433595426,
+       0.00027342365667015756
+      ],
+      "right": [
+       -0.00022831196954276045,
+       0.00022831225332531346
+      ]
+     },
+     "x": [
+      -0.00022831196954276045,
+      0.00022831225332531346
+     ],
+     "z": [
+      0.04471755811366318,
+      0.04583536915560149
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.533333333333333,
+     "to_s": 4.6000000000000005,
+     "dt": 0.06666666666666732,
+     "pose_delta": [
+      6.017310327788294e-08,
+      0.0453333333332937
+     ],
+     "lower_speed": 0.6707633717049412,
+     "directions": [
+      -0.005105600470052645,
+      0.005105606815997451
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.35,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666732,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.6707633717049412,
+      "prior_depth_m_s": 0.6800480502618326,
+      "prior_span_s": 0.7333333333333334,
+      "pose_floor_m_s": 0.5962499999993972,
+      "prior_until_s": 4.533333333333333
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.35,
+    "depth_sha": "4e7c7502f00d252b0041f89d9d11847a43008e652db78e947743718d110a1fb2",
+    "pose_sha": "542a2e9093b3317064bd1923ad4eb0a80e78672d44df76e2b5de9311092ea452",
+    "events": [],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      3.281203926908327e-06,
+      2.471999999997823
+     ],
+     "end": [
+      -0.004578975310152111,
+      3.3694883023869067
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 180,
+     "weakest": [
+      26,
+      15,
+      0
+     ],
+     "frame": 2,
+     "progress_speed_m_s": 0.35,
+     "remaining_m": 1.3022586112049994,
+     "last_s": 1.4,
+     "expires_s": 45.0,
+     "through_s": 9.490738889157143,
+     "issue_before_s": 40.12926111084286
+    },
+    "straight": [
+     {
+      "start": [
+       3.281203926908327e-06,
+       2.471999999997823
+      ],
+      "end": [
+       3.281203926908327e-06,
+       3.749499999997823
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 220,
+      "weakest": [
+       26,
+       15,
+       0
+      ],
+      "frame": 2,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.4,
+      "expires_s": 45.0,
+      "through_s": 10.576453174871428,
+      "issue_before_s": 39.04354682512857
+     }
+    ]
+   },
+   "due": 4720,
+   "timer": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-c13-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-c13-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-c13"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4720,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-c13-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "missing_observation"
+     },
+     "deadline_mono_ms": 5720,
+     "simulated_ack": {
+      "id": "event-s1-c13-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "rows": [
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.12199307793224179,
+        0.12302770002855112
+       ],
+       "left": [
+        0.05040433887419793,
+        0.05099476130638836
+       ],
+       "right": [
+        0.050456658320140346,
+        0.05096245415464484
+       ]
+      },
+      "x": [
+       0.050456658320140346,
+       0.05096245415464484
+      ],
+      "z": [
+       0.12199307793224179,
+       0.12302770002855112
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       0.05071772161105115,
+       0.12244295167741459
+      ],
+      "lower_speed": 0.6600792647897936,
+      "directions": [
+       0.38920370091462414,
+       0.3957127656114731
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099653896612084,
+       "prior_depth_m_s": 0.6724142435080344,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.577428689596317,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.46586600559027164
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        0.7733017950132508,
+        0.7965311316929988
+       ],
+       "last_segment_m": {
+        "x": [
+         0.05000033001379223,
+         0.05141878246099296
+        ],
+        "z": [
+         0.031057733706017998,
+         0.03287866975530146
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034224622976109075,
+         0.0034224622976109075
+        ],
+        "z": [
+         0.6761177270493703,
+         0.6820150816966764
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -0.005105600470052645,
+        1.0274295953439483
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "00ce316c37bf4258cb8360cf5e66c26fe4a8fa64dc4bf2aeca46a5530353e53b",
+     "pose_sha": "340eaa5566c00c06d132e2baa7b75fe3f596309f11a20bbd101bea6ed5985ad6",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       0.05072100281497806,
+       2.5944429516752376
+      ],
+      "end": [
+       0.5108749212224765,
+       3.365004189588374
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=35 col=29",
+      "cells": 104,
+      "hit": [
+       35,
+       29,
+       1
+      ],
+      "frame": 6
+     },
+     "straight": [
+      {
+       "start": [
+        0.05072100281497806,
+        2.5944429516752376
+       ],
+       "end": [
+        0.05072100281497806,
+        3.8719429516752375
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        16,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "弦",
+     "tangent": 22.5,
+     "budget_outer": 1.3489345508392834
+    },
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.12199307793224179,
+        0.12302770002855112
+       ],
+       "left": [
+        0.05040433887419793,
+        0.05099476130638836
+       ],
+       "right": [
+        0.050456658320140346,
+        0.05096245415464484
+       ]
+      },
+      "x": [
+       0.050456658320140346,
+       0.05096245415464484
+      ],
+      "z": [
+       0.12199307793224179,
+       0.12302770002855112
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       0.05071772161105115,
+       0.12244295167741459
+      ],
+      "lower_speed": 0.6600792647897936,
+      "directions": [
+       0.38920370091462414,
+       0.3957127656114731
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099653896612084,
+       "prior_depth_m_s": 0.6724142435080344,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.577428689596317,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.46586600559027164
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        0.7733017950132508,
+        0.7965311316929988
+       ],
+       "last_segment_m": {
+        "x": [
+         0.05000033001379223,
+         0.05141878246099296
+        ],
+        "z": [
+         0.031057733706017998,
+         0.03287866975530146
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034224622976109075,
+         0.0034224622976109075
+        ],
+        "z": [
+         0.6761177270493703,
+         0.6820150816966764
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -0.005105600470052645,
+        1.0274295953439483
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "00ce316c37bf4258cb8360cf5e66c26fe4a8fa64dc4bf2aeca46a5530353e53b",
+     "pose_sha": "340eaa5566c00c06d132e2baa7b75fe3f596309f11a20bbd101bea6ed5985ad6",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       0.05072100281497806,
+       2.5944429516752376
+      ],
+      "end": [
+       0.5108749212224765,
+       3.365004189588374
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=35 col=29",
+      "cells": 104,
+      "hit": [
+       35,
+       29,
+       1
+      ],
+      "frame": 6
+     },
+     "straight": [
+      {
+       "start": [
+        0.05072100281497806,
+        2.5944429516752376
+       ],
+       "end": [
+        0.05072100281497806,
+        3.8719429516752375
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        16,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "圆弧",
+     "tangent": 45.0,
+     "budget_outer": 1.6401045064065416
+    },
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "可通行",
+     "reason": "偏出趋势",
+     "proposal": "向左前方调整。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1355358087858889,
+        0.13661940577019038
+       ],
+       "left": [
+        -0.0002734789139333671,
+        0.00027368245286929493
+       ],
+       "right": [
+        -0.00022859730182045457,
+        0.00022862362917408507
+       ]
+      },
+      "x": [
+       -0.00022859730182045457,
+       0.00022862362917408507
+      ],
+      "z": [
+       0.1355358087858889,
+       0.13661940577019038
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       1.8051930983364883e-07,
+       0.13599999999988022
+      ],
+      "lower_speed": 0.6776790439294439,
+      "directions": [
+       -0.0016866176334222683,
+       0.0016868118793486025
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6776790439294439,
+       "prior_depth_m_s": 0.6724142435080344,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.594374999999399,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.6690069683949789
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.008478842082841987,
+        0.00847922422874985
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.000684925608168577,
+         0.0006849519355222075
+        ],
+        "z": [
+         0.0446004645596651,
+         0.04647037549694072
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034224622976109075,
+         0.0034224622976109075
+        ],
+        "z": [
+         0.6761177270493703,
+         0.6820150816966764
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -0.015355709395202458,
+        0.015356299549278371
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "4d7a62b8ee2b39ce6c6848772d005b7ebdad5e1e0e92a5e46a09baf593250f92",
+     "pose_sha": "d7f5c68bc0772c389af74c590fef66e4cc3c68384cc2c482e25f7c13e7ff7d7b",
+     "events": [],
+     "current": null,
+     "permission": false,
+     "stop": {
+      "start": [
+       3.4617232367419757e-06,
+       2.6079999999977033
+      ],
+      "end": [
+       -0.013777745847628153,
+       3.5053941878092183
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 174,
+      "weakest": [
+       28,
+       15,
+       0
+      ],
+      "frame": 3,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.3022586112049994,
+      "last_s": 1.8,
+      "expires_s": 45.0,
+      "through_s": 9.690738889157142,
+      "issue_before_s": 40.12926111084286
+     },
+     "straight": [
+      {
+       "start": [
+        3.4617232367419757e-06,
+        2.6079999999977033
+       ],
+       "end": [
+        3.4617232367419757e-06,
+        3.885499999997703
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 210,
+       "weakest": [
+        28,
+        15,
+        0
+       ],
+       "frame": 3,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.8,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "直行",
+     "tangent": 0.0,
+     "budget_outer": 0.9547586112049995
+    }
+   ]
+  },
+  {
+   "hz": 15,
+   "sign": -1,
+   "previous": {
+    "seq": 15,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "proposal": "向右前方调整。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.04471767436859064,
+       0.04583551688330001
+      ],
+      "left": [
+       -0.0002282606185806113,
+       0.00022826013825683056
+      ],
+      "right": [
+       -0.0002732117776784726,
+       0.00027316721622350215
+      ]
+     },
+     "x": [
+      -0.0002282606185806113,
+      0.00022826013825683056
+     ],
+     "z": [
+      0.04471767436859064,
+      0.04583551688330001
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.533333333333333,
+     "to_s": 4.6000000000000005,
+     "dt": 0.06666666666666732,
+     "pose_delta": [
+      -6.504611904656343e-08,
+      0.045333333333286596
+     ],
+     "lower_speed": 0.6707651155288531,
+     "directions": [
+      -0.005104438889860333,
+      0.005104428148888834
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.35,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666732,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.6707651155288531,
+      "prior_depth_m_s": 0.6800478912966776,
+      "prior_span_s": 0.7333333333333334,
+      "pose_floor_m_s": 0.5962499999992953,
+      "prior_until_s": 4.533333333333333
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.35,
+    "depth_sha": "8804b7bda798efb0bafe393e7d29236bbd7331daca8a5d69dd05ed83c6a25ec9",
+    "pose_sha": "1dcb9821991eb1a9e17f63742914a67b67cfd31b134fded3a70bab2983dae9bd",
+    "events": [],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -3.5469266096103615e-06,
+      2.4719999999974553
+     ],
+     "end": [
+      -0.004584760936050652,
+      3.3694883077085915
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 180,
+     "weakest": [
+      26,
+      15,
+      0
+     ],
+     "frame": 2,
+     "progress_speed_m_s": 0.35,
+     "remaining_m": 1.3022586112049992,
+     "last_s": 1.4,
+     "expires_s": 45.0,
+     "through_s": 9.49073888915714,
+     "issue_before_s": 40.12926111084286
+    },
+    "straight": [
+     {
+      "start": [
+       -3.5469266096103615e-06,
+       2.4719999999974553
+      ],
+      "end": [
+       -3.5469266096103615e-06,
+       3.749499999997455
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 220,
+      "weakest": [
+       26,
+       15,
+       0
+      ],
+      "frame": 2,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.4,
+      "expires_s": 45.0,
+      "through_s": 10.576453174871428,
+      "issue_before_s": 39.04354682512857
+     }
+    ]
+   },
+   "due": 4720,
+   "timer": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-c13-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-c13-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-c13"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4720,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-c13-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "missing_observation"
+     },
+     "deadline_mono_ms": 5720,
+     "simulated_ack": {
+      "id": "event-s1-c13-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "rows": [
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1219929299073721,
+        0.12302757932509767
+       ],
+       "left": [
+        -0.0509623432632863,
+        -0.050456773771992425
+       ],
+       "right": [
+        -0.05099464832052858,
+        -0.05040450552610354
+       ]
+      },
+      "x": [
+       -0.0509623432632863,
+       -0.050456773771992425
+      ],
+      "z": [
+       0.1219929299073721,
+       0.12302757932509767
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -0.050717734772810275,
+       0.12244294622561425
+      ],
+      "lower_speed": 0.6600788014862883,
+      "directions": [
+       -0.39571242325147904,
+       -0.38920484866010807
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099646495368599,
+       "prior_depth_m_s": 0.6724142966898244,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.57742868278149,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.4658727256075476
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.7965292746518469,
+        -0.7733052584303558
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.051418543965751184,
+         -0.05000057306952754
+        ],
+        "z": [
+         0.03105818170716973,
+         0.03287790096735882
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034215052684866253,
+         0.0034215052684866253
+        ],
+        "z": [
+         0.6761225876830392,
+         0.6820106115015157
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -1.0274211588742834,
+        0.005104428148888834
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "612f550468688994267c9585b2a44b0716265f714f3277e2d278cb6d0b00cef0",
+     "pose_sha": "f2db03c8ee00b303a840f471cd0249f811105b057f357f95d447db7a34fa2a23",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       -0.05072128169941988,
+       2.5944429462230696
+      ],
+      "end": [
+       -0.8189530139965192,
+       3.0584755479783747
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=30 col=10",
+      "cells": 34,
+      "hit": [
+       30,
+       10,
+       1
+      ],
+      "frame": 4
+     },
+     "straight": [
+      {
+       "start": [
+        -0.05072128169941988,
+        2.5944429462230696
+       ],
+       "end": [
+        -0.05072128169941988,
+        3.8719429462230694
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        15,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "弦",
+     "tangent": -22.5,
+     "budget_outer": 1.3489345508392834
+    },
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1219929299073721,
+        0.12302757932509767
+       ],
+       "left": [
+        -0.0509623432632863,
+        -0.050456773771992425
+       ],
+       "right": [
+        -0.05099464832052858,
+        -0.05040450552610354
+       ]
+      },
+      "x": [
+       -0.0509623432632863,
+       -0.050456773771992425
+      ],
+      "z": [
+       0.1219929299073721,
+       0.12302757932509767
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -0.050717734772810275,
+       0.12244294622561425
+      ],
+      "lower_speed": 0.6600788014862883,
+      "directions": [
+       -0.39571242325147904,
+       -0.38920484866010807
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099646495368599,
+       "prior_depth_m_s": 0.6724142966898244,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.57742868278149,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.4658727256075476
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.7965292746518469,
+        -0.7733052584303558
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.051418543965751184,
+         -0.05000057306952754
+        ],
+        "z": [
+         0.03105818170716973,
+         0.03287790096735882
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034215052684866253,
+         0.0034215052684866253
+        ],
+        "z": [
+         0.6761225876830392,
+         0.6820106115015157
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -1.0274211588742834,
+        0.005104428148888834
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "612f550468688994267c9585b2a44b0716265f714f3277e2d278cb6d0b00cef0",
+     "pose_sha": "f2db03c8ee00b303a840f471cd0249f811105b057f357f95d447db7a34fa2a23",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       -0.05072128169941988,
+       2.5944429462230696
+      ],
+      "end": [
+       -0.8189530139965192,
+       3.0584755479783747
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=30 col=10",
+      "cells": 34,
+      "hit": [
+       30,
+       10,
+       1
+      ],
+      "frame": 4
+     },
+     "straight": [
+      {
+       "start": [
+        -0.05072128169941988,
+        2.5944429462230696
+       ],
+       "end": [
+        -0.05072128169941988,
+        3.8719429462230694
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        15,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "圆弧",
+     "tangent": -45.0,
+     "budget_outer": 1.6401045064065416
+    },
+    {
+     "seq": 16,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "可通行",
+     "reason": "偏出趋势",
+     "proposal": "向右前方调整。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.13553568613566203,
+        0.13661928706333004
+       ],
+       "left": [
+        -0.0002284915901202833,
+        0.0002284701223722596
+       ],
+       "right": [
+        -0.0002734177930556747,
+        0.00027319777086853847
+       ]
+      },
+      "x": [
+       -0.0002284915901202833,
+       0.0002284701223722596
+      ],
+      "z": [
+       0.13553568613566203,
+       0.13661928706333004
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -1.951383571396903e-07,
+       0.13599999999986023
+      ],
+      "lower_speed": 0.6776784306783096,
+      "directions": [
+       -0.0016858392071718894,
+       0.001685680815772332
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.06666666666666643,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6776784306783096,
+       "prior_depth_m_s": 0.6724142966898244,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.5943749999992974,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.6690140690318973
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.008476106563232612,
+        0.008475800521404998
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.0006846922925851681,
+         0.0006846708248371444
+        ],
+        "z": [
+         0.04460093793545966,
+         0.04646960870559119
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.0034215052684866253,
+         0.0034215052684866253
+        ],
+        "z": [
+         0.6761225876830392,
+         0.6820106115015157
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.13333333333333375,
+       "angles": [
+        -0.015350316493573228,
+        0.015349835277458052
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "f3338022de63459b99bbc3aba6958f8d8cea2955c7daa966f6a79a113b7ad36e",
+     "pose_sha": "314643173b84e9c02e7a76196a0fe7a530490a298d6eb0bec56c3c511778dac1",
+     "events": [],
+     "current": null,
+     "permission": false,
+     "stop": {
+      "start": [
+       -3.742064966750052e-06,
+       2.6079999999973156
+      ],
+      "end": [
+       -0.013780110077053757,
+       3.5053942621164778
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 174,
+      "weakest": [
+       28,
+       15,
+       0
+      ],
+      "frame": 3,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.3022586112049994,
+      "last_s": 1.8,
+      "expires_s": 45.0,
+      "through_s": 9.690738889157142,
+      "issue_before_s": 40.12926111084286
+     },
+     "straight": [
+      {
+       "start": [
+        -3.742064966750052e-06,
+        2.6079999999973156
+       ],
+       "end": [
+        -3.742064966750052e-06,
+        3.8854999999973154
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 210,
+       "weakest": [
+        28,
+        15,
+        0
+       ],
+       "frame": 3,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.8,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "直行",
+     "tangent": -0.0,
+     "budget_outer": 0.9547586112049995
+    }
+   ]
+  },
+  {
+   "hz": 30,
+   "sign": 1,
+   "previous": {
+    "seq": 21,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "proposal": "向左前方调整。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.022091928002279992,
+       0.02311327501753002
+      ],
+      "left": [
+       -0.0002734171806832997,
+       0.0002734429451050069
+      ],
+      "right": [
+       -0.00022832073831036137,
+       0.00022832073831036137
+      ]
+     },
+     "x": [
+      -0.00022832073831036137,
+      0.00022832073831036137
+     ],
+     "z": [
+      0.022091928002279992,
+      0.02311327501753002
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.566666666666666,
+     "to_s": 4.6000000000000005,
+     "dt": 0.0333333333333341,
+     "pose_delta": [
+      3.0086551694452623e-08,
+      0.02266666666664685
+     ],
+     "lower_speed": 0.6627578400683845,
+     "directions": [
+      -0.010334662036372759,
+      0.010334662036372759
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.35,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.0333333333333341,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.6627578400683845,
+      "prior_depth_m_s": 0.6763898558186477,
+      "prior_span_s": 0.7666666666666666,
+      "pose_floor_m_s": 0.5962499999993972,
+      "prior_until_s": 4.566666666666666
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.35,
+    "depth_sha": "4e7c7502f00d252b0041f89d9d11847a43008e652db78e947743718d110a1fb2",
+    "pose_sha": "542a2e9093b3317064bd1923ad4eb0a80e78672d44df76e2b5de9311092ea452",
+    "events": [],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      3.281203926908327e-06,
+      2.471999999997823
+     ],
+     "end": [
+      -0.009271912865106443,
+      3.3694520715732255
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 176,
+     "weakest": [
+      26,
+      15,
+      0
+     ],
+     "frame": 2,
+     "progress_speed_m_s": 0.35,
+     "remaining_m": 1.3022586112049992,
+     "last_s": 1.4,
+     "expires_s": 45.0,
+     "through_s": 9.49073888915714,
+     "issue_before_s": 40.12926111084286
+    },
+    "straight": [
+     {
+      "start": [
+       3.281203926908327e-06,
+       2.471999999997823
+      ],
+      "end": [
+       3.281203926908327e-06,
+       3.749499999997823
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 220,
+      "weakest": [
+       26,
+       15,
+       0
+      ],
+      "frame": 2,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.4,
+      "expires_s": 45.0,
+      "through_s": 10.576453174871428,
+      "issue_before_s": 39.04354682512857
+     }
+    ]
+   },
+   "due": 4670,
+   "timer": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-c13-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-c13-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-c13"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4670,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-c13-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "missing_observation"
+     },
+     "deadline_mono_ms": 5670,
+     "simulated_ack": {
+      "id": "event-s1-c13-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "rows": [
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.12199307793224179,
+        0.12302770002855112
+       ],
+       "left": [
+        0.05040433887419793,
+        0.05099476130638836
+       ],
+       "right": [
+        0.050456658320140346,
+        0.05096245415464484
+       ]
+      },
+      "x": [
+       0.050456658320140346,
+       0.05096245415464484
+      ],
+      "z": [
+       0.12199307793224179,
+       0.12302770002855112
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       0.05071772161105115,
+       0.12244295167741459
+      ],
+      "lower_speed": 0.6600792647897936,
+      "directions": [
+       0.38920370091462414,
+       0.3957127656114731
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.2248410227612693,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099653896612084,
+       "prior_depth_m_s": 0.6655092997352913,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.577428689596317,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.2248410227612693
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        0.7680727397928755,
+        0.801760193259319
+       ],
+       "last_segment_m": {
+        "x": [
+         0.049315875134702696,
+         0.052103237340082494
+        ],
+        "z": [
+         0.00749470075870895,
+         0.011440826561332912
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006844699112625887,
+         0.006844699112625887
+        ],
+        "z": [
+         0.6695212408033081,
+         0.6869902630411958
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -0.010334662036372759,
+        1.4279329877141793
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.2248410227612693,
+     "depth_sha": "00ce316c37bf4258cb8360cf5e66c26fe4a8fa64dc4bf2aeca46a5530353e53b",
+     "pose_sha": "340eaa5566c00c06d132e2baa7b75fe3f596309f11a20bbd101bea6ed5985ad6",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       0.05072100281497806,
+       2.5944429516752376
+      ],
+      "end": [
+       0.5143464037494596,
+       3.3629204969609416
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=35 col=29",
+      "cells": 104,
+      "hit": [
+       35,
+       29,
+       1
+      ],
+      "frame": 6
+     },
+     "straight": [
+      {
+       "start": [
+        0.05072100281497806,
+        2.5944429516752376
+       ],
+       "end": [
+        0.05072100281497806,
+        3.8719429516752375
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        16,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.2248410227612693,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 13.451991455763748,
+       "issue_before_s": 36.368008544236254
+      }
+     ],
+     "mode": "弦",
+     "tangent": 22.5,
+     "budget_outer": 1.3489345508392834
+    },
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.12199307793224179,
+        0.12302770002855112
+       ],
+       "left": [
+        0.05040433887419793,
+        0.05099476130638836
+       ],
+       "right": [
+        0.050456658320140346,
+        0.05096245415464484
+       ]
+      },
+      "x": [
+       0.050456658320140346,
+       0.05096245415464484
+      ],
+      "z": [
+       0.12199307793224179,
+       0.12302770002855112
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       0.05071772161105115,
+       0.12244295167741459
+      ],
+      "lower_speed": 0.6600792647897936,
+      "directions": [
+       0.38920370091462414,
+       0.3957127656114731
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.2248410227612693,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099653896612084,
+       "prior_depth_m_s": 0.6655092997352913,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.577428689596317,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.2248410227612693
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        0.7680727397928755,
+        0.801760193259319
+       ],
+       "last_segment_m": {
+        "x": [
+         0.049315875134702696,
+         0.052103237340082494
+        ],
+        "z": [
+         0.00749470075870895,
+         0.011440826561332912
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006844699112625887,
+         0.006844699112625887
+        ],
+        "z": [
+         0.6695212408033081,
+         0.6869902630411958
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -0.010334662036372759,
+        1.4279329877141793
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.2248410227612693,
+     "depth_sha": "00ce316c37bf4258cb8360cf5e66c26fe4a8fa64dc4bf2aeca46a5530353e53b",
+     "pose_sha": "340eaa5566c00c06d132e2baa7b75fe3f596309f11a20bbd101bea6ed5985ad6",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       0.05072100281497806,
+       2.5944429516752376
+      ],
+      "end": [
+       0.5143464037494596,
+       3.3629204969609416
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=35 col=29",
+      "cells": 104,
+      "hit": [
+       35,
+       29,
+       1
+      ],
+      "frame": 6
+     },
+     "straight": [
+      {
+       "start": [
+        0.05072100281497806,
+        2.5944429516752376
+       ],
+       "end": [
+        0.05072100281497806,
+        3.8719429516752375
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        16,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.2248410227612693,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 13.451991455763748,
+       "issue_before_s": 36.368008544236254
+      }
+     ],
+     "mode": "圆弧",
+     "tangent": 45.0,
+     "budget_outer": 1.6401045064065416
+    },
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "可通行",
+     "reason": "偏出趋势",
+     "proposal": "向左前方调整。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1355358087858889,
+        0.13661940577019038
+       ],
+       "left": [
+        -0.0002734789139333671,
+        0.00027368245286929493
+       ],
+       "right": [
+        -0.00022859730182045457,
+        0.00022862362917408507
+       ]
+      },
+      "x": [
+       -0.00022859730182045457,
+       0.00022862362917408507
+      ],
+      "z": [
+       0.1355358087858889,
+       0.13661940577019038
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       1.8051930983364883e-07,
+       0.13599999999988022
+      ],
+      "lower_speed": 0.6776790439294439,
+      "directions": [
+       -0.0016866176334222683,
+       0.0016868118793486025
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6776790439294439,
+       "prior_depth_m_s": 0.6655092997352913,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.594374999999399,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.6311229483706837
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.013707897303217295,
+        0.013708285795069964
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.0013693804872581044,
+         0.001369406814611735
+        ],
+        "z": [
+         0.02103743161235605,
+         0.02503253230297217
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006844699112625887,
+         0.006844699112625887
+        ],
+        "z": [
+         0.6695212408033081,
+         0.6869902630411958
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -0.06500086955551874,
+        0.06500211572817495
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "4d7a62b8ee2b39ce6c6848772d005b7ebdad5e1e0e92a5e46a09baf593250f92",
+     "pose_sha": "d7f5c68bc0772c389af74c590fef66e4cc3c68384cc2c482e25f7c13e7ff7d7b",
+     "events": [],
+     "current": null,
+     "permission": false,
+     "stop": {
+      "start": [
+       3.4617232367419757e-06,
+       2.6079999999977033
+      ],
+      "end": [
+       -0.058293746408966965,
+       3.5036046480003753
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 171,
+      "weakest": [
+       28,
+       15,
+       0
+      ],
+      "frame": 3,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.3022586112049992,
+      "last_s": 1.8,
+      "expires_s": 45.0,
+      "through_s": 9.69073888915714,
+      "issue_before_s": 40.12926111084286
+     },
+     "straight": [
+      {
+       "start": [
+        3.4617232367419757e-06,
+        2.6079999999977033
+       ],
+       "end": [
+        3.4617232367419757e-06,
+        3.885499999997703
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 210,
+       "weakest": [
+        28,
+        15,
+        0
+       ],
+       "frame": 3,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.8,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "直行",
+     "tangent": 0.0,
+     "budget_outer": 0.9547586112049995
+    }
+   ]
+  },
+  {
+   "hz": 30,
+   "sign": -1,
+   "previous": {
+    "seq": 21,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "可通行",
+    "reason": "偏出趋势",
+    "proposal": "向右前方调整。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.022092164619134103,
+       0.02311353992099452
+      ],
+      "left": [
+       -0.00022826961714805805,
+       0.00022826961714805805
+      ],
+      "right": [
+       -0.0002732227929169717,
+       0.0002731949420078372
+      ]
+     },
+     "x": [
+      -0.00022826961714805805,
+      0.00022826961714805805
+     ],
+     "z": [
+      0.022092164619134103,
+      0.02311353992099452
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.566666666666666,
+     "to_s": 4.6000000000000005,
+     "dt": 0.0333333333333341,
+     "pose_delta": [
+      -3.252305957879287e-08,
+      0.022666666666643298
+     ],
+     "lower_speed": 0.6627649385740078,
+     "directions": [
+      -0.010332237607356395,
+      0.010332237607356395
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.35,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.0333333333333341,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.6627649385740078,
+      "prior_depth_m_s": 0.6763901391690633,
+      "prior_span_s": 0.7666666666666666,
+      "pose_floor_m_s": 0.5962499999992953,
+      "prior_until_s": 4.566666666666666
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.35,
+    "depth_sha": "8804b7bda798efb0bafe393e7d29236bbd7331daca8a5d69dd05ed83c6a25ec9",
+    "pose_sha": "1dcb9821991eb1a9e17f63742914a67b67cfd31b134fded3a70bab2983dae9bd",
+    "events": [],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -3.5469266096103615e-06,
+      2.4719999999974553
+     ],
+     "end": [
+      -0.009276565186772582,
+      3.3694520940572703
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 176,
+     "weakest": [
+      26,
+      15,
+      0
+     ],
+     "frame": 2,
+     "progress_speed_m_s": 0.35,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.4,
+     "expires_s": 45.0,
+     "through_s": 9.490738889157143,
+     "issue_before_s": 40.12926111084286
+    },
+    "straight": [
+     {
+      "start": [
+       -3.5469266096103615e-06,
+       2.4719999999974553
+      ],
+      "end": [
+       -3.5469266096103615e-06,
+       3.749499999997455
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 220,
+      "weakest": [
+       26,
+       15,
+       0
+      ],
+      "frame": 2,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.4,
+      "expires_s": 45.0,
+      "through_s": 10.576453174871428,
+      "issue_before_s": 39.04354682512857
+     }
+    ]
+   },
+   "due": 4670,
+   "timer": [
+    {
+     "schema_version": "interaction.v0.1",
+     "type": "output.cancel",
+     "message_id": "s1-c13-2",
+     "reply_to": null,
+     "request_id": "cancel-s1-c13-2",
+     "session_id": null,
+     "producer": {
+      "role": "test_fixture",
+      "instance_id": "s1-c13"
+     },
+     "clock_id": "s1-sim",
+     "timestamp_mono_ms": 4670,
+     "evidence_mode": "synthetic",
+     "data": {
+      "scope": "guidance_event",
+      "target_request_id": null,
+      "target_event_id": "event-s1-c13-1",
+      "old_generation": null,
+      "new_generation": null,
+      "reason": "missing_observation"
+     },
+     "deadline_mono_ms": 5670,
+     "simulated_ack": {
+      "id": "event-s1-c13-1",
+      "state": "cancelled",
+      "accepted": true
+     },
+     "simulated_cancel": "stopped"
+    }
+   ],
+   "rows": [
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1219929299073721,
+        0.12302757932509767
+       ],
+       "left": [
+        -0.0509623432632863,
+        -0.050456773771992425
+       ],
+       "right": [
+        -0.05099464832052858,
+        -0.05040450552610354
+       ]
+      },
+      "x": [
+       -0.0509623432632863,
+       -0.050456773771992425
+      ],
+      "z": [
+       0.1219929299073721,
+       0.12302757932509767
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -0.050717734772810275,
+       0.12244294622561425
+      ],
+      "lower_speed": 0.6600788014862883,
+      "directions": [
+       -0.39571242325147904,
+       -0.38920484866010807
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.22488402047047576,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099646495368599,
+       "prior_depth_m_s": 0.665510488346312,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.57742868278149,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.22488402047047576
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.8017570841103144,
+        -0.7680774597128598
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.05210280439562865,
+         -0.04931631263965008
+        ],
+        "z": [
+         0.0074961340156824985,
+         0.01144003771258481
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006842766794054069,
+         0.006842766794054069
+        ],
+        "z": [
+         0.669525249675076,
+         0.6869807753501364
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -1.4279048661844178,
+        0.010332237607356395
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.22488402047047576,
+     "depth_sha": "612f550468688994267c9585b2a44b0716265f714f3277e2d278cb6d0b00cef0",
+     "pose_sha": "f2db03c8ee00b303a840f471cd0249f811105b057f357f95d447db7a34fa2a23",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       -0.05072128169941988,
+       2.5944429462230696
+      ],
+      "end": [
+       -0.9390742973517251,
+       2.7222520600665474
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=28 col=10",
+      "cells": 14,
+      "hit": [
+       28,
+       10,
+       1
+      ],
+      "frame": 3
+     },
+     "straight": [
+      {
+       "start": [
+        -0.05072128169941988,
+        2.5944429462230696
+       ],
+       "end": [
+        -0.05072128169941988,
+        3.8719429462230694
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        15,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.22488402047047576,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 13.450560902840392,
+       "issue_before_s": 36.369439097159606
+      }
+     ],
+     "mode": "弦",
+     "tangent": -22.5,
+     "budget_outer": 1.3489345508392834
+    },
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "未知",
+     "reason": "观测中断，不能排除末端转向或停步空间不足",
+     "proposal": "停下，通路还没看清。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.1219929299073721,
+        0.12302757932509767
+       ],
+       "left": [
+        -0.0509623432632863,
+        -0.050456773771992425
+       ],
+       "right": [
+        -0.05099464832052858,
+        -0.05040450552610354
+       ]
+      },
+      "x": [
+       -0.0509623432632863,
+       -0.050456773771992425
+      ],
+      "z": [
+       0.1219929299073721,
+       0.12302757932509767
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -0.050717734772810275,
+       0.12244294622561425
+      ],
+      "lower_speed": 0.6600788014862883,
+      "directions": [
+       -0.39571242325147904,
+       -0.38920484866010807
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.22488402047047576,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6099646495368599,
+       "prior_depth_m_s": 0.665510488346312,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.57742868278149,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.22488402047047576
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.8017570841103144,
+        -0.7680774597128598
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.05210280439562865,
+         -0.04931631263965008
+        ],
+        "z": [
+         0.0074961340156824985,
+         0.01144003771258481
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006842766794054069,
+         0.006842766794054069
+        ],
+        "z": [
+         0.669525249675076,
+         0.6869807753501364
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -1.4279048661844178,
+        0.010332237607356395
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.22488402047047576,
+     "depth_sha": "612f550468688994267c9585b2a44b0716265f714f3277e2d278cb6d0b00cef0",
+     "pose_sha": "f2db03c8ee00b303a840f471cd0249f811105b057f357f95d447db7a34fa2a23",
+     "events": [
+      {
+       "type": "guidance.event",
+       "ms": 4820,
+       "id": "event-s1-c13-3",
+       "text": "停下，通路还没看清。",
+       "until": 5300
+      }
+     ],
+     "current": "event-s1-c13-3",
+     "permission": false,
+     "stop": {
+      "start": [
+       -0.05072128169941988,
+       2.5944429462230696
+      ],
+      "end": [
+       -0.9390742973517251,
+       2.7222520600665474
+      ],
+      "status": "受阻",
+      "reason": "身体扫掠遇障碍网格 row=28 col=10",
+      "cells": 14,
+      "hit": [
+       28,
+       10,
+       1
+      ],
+      "frame": 3
+     },
+     "straight": [
+      {
+       "start": [
+        -0.05072128169941988,
+        2.5944429462230696
+       ],
+       "end": [
+        -0.05072128169941988,
+        3.8719429462230694
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 198,
+       "weakest": [
+        27,
+        15,
+        0
+       ],
+       "frame": 2,
+       "progress_speed_m_s": 0.22488402047047576,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.4,
+       "expires_s": 45.0,
+       "through_s": 13.450560902840392,
+       "issue_before_s": 36.369439097159606
+      }
+     ],
+     "mode": "圆弧",
+     "tangent": -45.0,
+     "budget_outer": 1.6401045064065416
+    },
+    {
+     "seq": 22,
+     "t": 4.800000000000001,
+     "now": 4.82,
+     "status": "可通行",
+     "reason": "偏出趋势",
+     "proposal": "向右前方调整。",
+     "depth": {
+      "surfaces": {
+       "end": [
+        0.13553568613566203,
+        0.13661928706333004
+       ],
+       "left": [
+        -0.0002284915901202833,
+        0.0002284701223722596
+       ],
+       "right": [
+        -0.0002734177930556747,
+        0.00027319777086853847
+       ]
+      },
+      "x": [
+       -0.0002284915901202833,
+       0.0002284701223722596
+      ],
+      "z": [
+       0.13553568613566203,
+       0.13661928706333004
+      ],
+      "complete": true,
+      "conflict": false,
+      "from_s": 4.6000000000000005,
+      "to_s": 4.800000000000001,
+      "dt": 0.20000000000000018,
+      "pose_delta": [
+       -1.951383571396903e-07,
+       0.13599999999986023
+      ],
+      "lower_speed": 0.6776784306783096,
+      "directions": [
+       -0.0016858392071718894,
+       0.001685680815772332
+      ],
+      "gap": true,
+      "progress_check": {
+       "rest_confirmed": false,
+       "restart": false,
+       "period_s": 0.033333333333333215,
+       "gap": true,
+       "allowed_speed": 0.35,
+       "basis": "近期深度、前段进度和位置共同限制",
+       "end_support": true,
+       "seq_gap": false,
+       "clock_gap": true,
+       "elapsed_s": 0.20000000000000018,
+       "arrival_age_s": 0.019999999999999574,
+       "rest_since_s": null,
+       "last_depth_m_s": 0.6776784306783096,
+       "prior_depth_m_s": 0.665510488346312,
+       "prior_span_s": 0.40000000000000036,
+       "pose_floor_m_s": 0.5943749999992974,
+       "prior_until_s": 4.6000000000000005,
+       "gap_speed_cap_m_s": 0.6311667073191751
+      },
+      "terminal_turn": {
+       "reason": "漏采段的弦、圆弧和末段转向",
+       "arc_rad": [
+        -0.013703916021700175,
+        0.013703599238901059
+       ],
+       "last_segment_m": {
+        "x": [
+         -0.0013689527224626302,
+         0.0013689312547146065
+        ],
+        "z": [
+         0.02103889024397243,
+         0.025031745450817183
+        ]
+       },
+       "incoming_m_s": {
+        "x": [
+         -0.006842766794054069,
+         0.006842766794054069
+        ],
+        "z": [
+         0.669525249675076,
+         0.6869807753501364
+        ]
+       },
+       "incoming_span_s": 0.40000000000000036,
+       "hidden_s": 0.16666666666666696,
+       "angles": [
+        -0.06497612935752904,
+        0.06497511327530997
+       ]
+      }
+     },
+     "at_rest": false,
+     "speed_basis": "近期深度、前段进度和位置共同限制",
+     "still": false,
+     "progress_speed_m_s": 0.35,
+     "depth_sha": "f3338022de63459b99bbc3aba6958f8d8cea2955c7daa966f6a79a113b7ad36e",
+     "pose_sha": "314643173b84e9c02e7a76196a0fe7a530490a298d6eb0bec56c3c511778dac1",
+     "events": [],
+     "current": null,
+     "permission": false,
+     "stop": {
+      "start": [
+       -3.742064966750052e-06,
+       2.6079999999973156
+      ],
+      "end": [
+       -0.05827879274301943,
+       3.5036060900103694
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 171,
+      "weakest": [
+       28,
+       15,
+       0
+      ],
+      "frame": 3,
+      "progress_speed_m_s": 0.35,
+      "remaining_m": 1.3022586112049992,
+      "last_s": 1.8,
+      "expires_s": 45.0,
+      "through_s": 9.69073888915714,
+      "issue_before_s": 40.12926111084286
+     },
+     "straight": [
+      {
+       "start": [
+        -3.742064966750052e-06,
+        2.6079999999973156
+       ],
+       "end": [
+        -3.742064966750052e-06,
+        3.8854999999973154
+       ],
+       "status": "已观测",
+       "reason": "完整扫掠有依据",
+       "cells": 210,
+       "weakest": [
+        28,
+        15,
+        0
+       ],
+       "frame": 3,
+       "progress_speed_m_s": 0.35,
+       "remaining_m": 1.6822586112049993,
+       "last_s": 1.8,
+       "expires_s": 45.0,
+       "through_s": 10.776453174871428,
+       "issue_before_s": 39.04354682512857
+      }
+     ],
+     "mode": "直行",
+     "tangent": -0.0,
+     "budget_outer": 0.9547586112049995
+    }
+   ]
+  }
+ ],
+ "missing_axis": {
+  "15": [
+   {
+    "seq": 10,
+    "t": 4.266666666666667,
+    "now": 4.286666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.2,
+     "to_s": 4.266666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 11,
+    "t": 4.333333333333334,
+    "now": 4.3533333333333335,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.266666666666667,
+     "to_s": 4.333333333333334,
+     "dt": 0.06666666666666732,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666732,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 12,
+    "t": 4.4,
+    "now": 4.42,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.333333333333334,
+     "to_s": 4.4,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 13,
+    "t": 4.466666666666667,
+    "now": 4.486666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.4,
+     "to_s": 4.466666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666732,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 14,
+    "t": 4.533333333333333,
+    "now": 4.553333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.466666666666667,
+     "to_s": 4.533333333333333,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666687,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 15,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.533333333333333,
+     "to_s": 4.6000000000000005,
+     "dt": 0.06666666666666732,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666732,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 16,
+    "t": 4.666666666666667,
+    "now": 4.6866666666666665,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.666666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 17,
+    "t": 4.733333333333333,
+    "now": 4.753333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.666666666666667,
+     "to_s": 4.733333333333333,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 18,
+    "t": 4.8,
+    "now": 4.819999999999999,
+    "status": "未知",
+    "reason": "缺少纵向进度",
+    "proposal": "停下，通路还没看清。",
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002751000109930679,
+       0.0002750931945776358
+      ],
+      "right": [
+       -0.0002776754860793762,
+       0.00027767747524420905
+      ]
+     },
+     "x": [
+      -0.0002751000109930679,
+      0.0002750931945776358
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.733333333333333,
+     "to_s": 4.8,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "7991d0d611745509876a7233fb06d1542ab07732995611af3dc865c54f969cf6",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [
+     {
+      "type": "guidance.event",
+      "ms": 4820,
+      "id": "event-s1-c13-1",
+      "text": "停下，通路还没看清。",
+      "until": 5300
+     }
+    ],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   }
+  ],
+  "30": [
+   {
+    "seq": 10,
+    "t": 4.233333333333333,
+    "now": 4.253333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.2,
+     "to_s": 4.233333333333333,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 11,
+    "t": 4.266666666666667,
+    "now": 4.286666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.233333333333333,
+     "to_s": 4.266666666666667,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 12,
+    "t": 4.3,
+    "now": 4.319999999999999,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.266666666666667,
+     "to_s": 4.3,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.3999999999999999,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 13,
+    "t": 4.333333333333334,
+    "now": 4.3533333333333335,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.3,
+     "to_s": 4.333333333333334,
+     "dt": 0.0333333333333341,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.21666666666666656,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.0333333333333341,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 14,
+    "t": 4.366666666666667,
+    "now": 4.386666666666667,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.333333333333334,
+     "to_s": 4.366666666666667,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.0333333333333341,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 15,
+    "t": 4.4,
+    "now": 4.42,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.366666666666667,
+     "to_s": 4.4,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 16,
+    "t": 4.433333333333334,
+    "now": 4.453333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.4,
+     "to_s": 4.433333333333334,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 17,
+    "t": 4.466666666666667,
+    "now": 4.486666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.433333333333334,
+     "to_s": 4.466666666666667,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 18,
+    "t": 4.5,
+    "now": 4.52,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.466666666666667,
+     "to_s": 4.5,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 19,
+    "t": 4.533333333333333,
+    "now": 4.553333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.5,
+     "to_s": 4.533333333333333,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": false,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 20,
+    "t": 4.566666666666666,
+    "now": 4.586666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.533333333333333,
+     "to_s": 4.566666666666666,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 21,
+    "t": 4.6000000000000005,
+    "now": 4.62,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.566666666666666,
+     "to_s": 4.6000000000000005,
+     "dt": 0.0333333333333341,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.0333333333333341,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 22,
+    "t": 4.633333333333334,
+    "now": 4.653333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.633333333333334,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 23,
+    "t": 4.666666666666667,
+    "now": 4.6866666666666665,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.633333333333334,
+     "to_s": 4.666666666666667,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 24,
+    "t": 4.7,
+    "now": 4.72,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.666666666666667,
+     "to_s": 4.7,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 25,
+    "t": 4.733333333333333,
+    "now": 4.753333333333333,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.7,
+     "to_s": 4.733333333333333,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 26,
+    "t": 4.766666666666667,
+    "now": 4.786666666666666,
+    "status": "未知",
+    "reason": "模拟历史观察，未启动引导",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750984521475708,
+       0.0002750984521475708
+      ],
+      "right": [
+       -0.00027767542739010054,
+       0.00027767542739010054
+      ]
+     },
+     "x": [
+      -0.0002750984521475708,
+      0.0002750984521475708
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.733333333333333,
+     "to_s": 4.766666666666667,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "32e2ad74767ebf2c78fa05dd901f06c229e1405aa2565dcad2d7380784c7aea2",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   },
+   {
+    "seq": 27,
+    "t": 4.8,
+    "now": 4.819999999999999,
+    "status": "未知",
+    "reason": "缺少纵向进度",
+    "proposal": "停下，通路还没看清。",
+    "depth": {
+     "surfaces": {
+      "left": [
+       -0.0002750990513613605,
+       0.000275094182493385
+      ],
+      "right": [
+       -0.00027767521829158426,
+       0.0002776765444014728
+      ]
+     },
+     "x": [
+      -0.0002750990513613605,
+      0.000275094182493385
+     ],
+     "z": [
+      -0.07,
+      0.07
+     ],
+     "complete": false,
+     "conflict": false,
+     "from_s": 4.766666666666667,
+     "to_s": 4.8,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      0.0,
+      0.0
+     ],
+     "lower_speed": 0.0,
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.0,
+      "basis": "缺少纵向进度",
+      "end_support": false,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "缺少纵向进度",
+    "still": true,
+    "progress_speed_m_s": 0.0,
+    "depth_sha": "ee4ebc5b4ab4348baec4da5f77e16c86579e031d727dcc7bbce7424ba4a62559",
+    "pose_sha": "89978cb746c7b8c69f36289ece481f0061e57805dcb65419080db9b3259b0e32",
+    "events": [
+     {
+      "type": "guidance.event",
+      "ms": 4820,
+      "id": "event-s1-c13-1",
+      "text": "停下，通路还没看清。",
+      "until": 5300
+     }
+    ],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.054881116408144e-07,
+      2.199999999999887
+     ],
+     "end": [
+      -0.8975007054881116,
+      2.199999999999887
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 190,
+     "weakest": [
+      23,
+      6,
+      13
+     ],
+     "frame": -1
+    },
+    "straight": [
+     {
+      "start": [
+       -7.054881116408144e-07,
+       2.199999999999887
+      ],
+      "end": [
+       -7.054881116408144e-07,
+       3.477499999999887
+      ],
+      "status": "未知",
+      "reason": "无法估计通过时间",
+      "cells": 220,
+      "weakest": [
+       23,
+       15,
+       0
+      ],
+      "frame": 1
+     }
+    ]
+   }
+  ]
+ },
+ "drift": [
+  {
+   "hz": 15,
+   "speed": 0.2,
+   "limit": 12.9,
+   "actual_end": 14.247959722691663,
+   "row": {
+    "seq": 16,
+    "t": 4.666666666666667,
+    "now": 4.6866666666666665,
+    "status": "未知",
+    "reason": "直行空间不足",
+    "proposal": "停下，通路还没看清。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.01594136620138009,
+       0.016854419225227346
+      ],
+      "left": [
+       -0.0002783781996720247,
+       0.00027515299174551977
+      ],
+      "right": [
+       -0.00027209227403357517,
+       0.00027818076694208216
+      ]
+     },
+     "x": [
+      -0.00027209227403357517,
+      0.00027515299174551977
+     ],
+     "z": [
+      0.01594136620138009,
+      0.016854419225227346
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.666666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      -4.392334405978284e-09,
+      0.013333333333332753
+     ],
+     "lower_speed": 0.23912049302070223,
+     "directions": [
+      -0.017066658689646377,
+      0.01725860059726447
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.19999999999999019,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.23912049302070223,
+      "prior_depth_m_s": 0.23582974902490483,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.30520833333331204,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.19999999999999019,
+    "depth_sha": "1a39f1716d69697451a6763e8b9ceb99afc0a8bf8c1c7fc3a205329c905152b7",
+    "pose_sha": "e3d31e3bff7938a9767a60d32446e12d24b436e837a5eb11f817a638c2fb06f3",
+    "events": [
+     {
+      "type": "guidance.event",
+      "ms": 4687,
+      "id": "event-s1-c13-1",
+      "text": "停下，通路还没看清。",
+      "until": 5166
+     }
+    ],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.291275113923812e-07,
+      2.213333333333214
+     ],
+     "end": [
+      -0.5993402423931596,
+      2.88138901801713
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 198,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.19999999999999019,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.0,
+     "expires_s": 12.9,
+     "through_s": 12.347959722691986,
+     "issue_before_s": 5.238706943974682
+    },
+    "straight": [
+     {
+      "start": [
+       -7.291275113923812e-07,
+       2.213333333333214
+      ],
+      "end": [
+       -7.291275113923812e-07,
+       3.4908333333332138
+      ],
+      "status": "未知",
+      "reason": "最晚通过晚于空间依据",
+      "cells": 210,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.19999999999999019,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 12.9,
+      "through_s": 14.247959722692077,
+      "issue_before_s": 3.338706943974591
+     }
+    ]
+   }
+  },
+  {
+   "hz": 15,
+   "speed": 0.2,
+   "limit": 45.0,
+   "actual_end": 14.247959722691663,
+   "row": {
+    "seq": 16,
+    "t": 4.666666666666667,
+    "now": 4.6866666666666665,
+    "status": "可通行",
+    "reason": "参考区内，无需横移",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.01594136620138009,
+       0.016854419225227346
+      ],
+      "left": [
+       -0.0002783781996720247,
+       0.00027515299174551977
+      ],
+      "right": [
+       -0.00027209227403357517,
+       0.00027818076694208216
+      ]
+     },
+     "x": [
+      -0.00027209227403357517,
+      0.00027515299174551977
+     ],
+     "z": [
+      0.01594136620138009,
+      0.016854419225227346
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.666666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      -4.392334405978284e-09,
+      0.013333333333332753
+     ],
+     "lower_speed": 0.23912049302070223,
+     "directions": [
+      -0.017066658689646377,
+      0.01725860059726447
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.19999999999999019,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.23912049302070223,
+      "prior_depth_m_s": 0.23582974902490483,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.30520833333331204,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.19999999999999019,
+    "depth_sha": "1a39f1716d69697451a6763e8b9ceb99afc0a8bf8c1c7fc3a205329c905152b7",
+    "pose_sha": "e3d31e3bff7938a9767a60d32446e12d24b436e837a5eb11f817a638c2fb06f3",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.291275113923812e-07,
+      2.213333333333214
+     ],
+     "end": [
+      -0.6346290649902058,
+      2.8479616697003722
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 198,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.19999999999999019,
+     "remaining_m": 1.3022586112049994,
+     "last_s": 1.0,
+     "expires_s": 45.0,
+     "through_s": 12.347959722691982,
+     "issue_before_s": 37.338706943974685
+    },
+    "straight": [
+     {
+      "start": [
+       -7.291275113923812e-07,
+       2.213333333333214
+      ],
+      "end": [
+       -7.291275113923812e-07,
+       3.4908333333332138
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 210,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.19999999999999019,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 45.0,
+      "through_s": 14.247959722692077,
+      "issue_before_s": 35.438706943974594
+     }
+    ]
+   }
+  },
+  {
+   "hz": 15,
+   "speed": 0.35,
+   "limit": 12.9,
+   "actual_end": 10.643119841538093,
+   "row": {
+    "seq": 16,
+    "t": 4.666666666666667,
+    "now": 4.6866666666666665,
+    "status": "可通行",
+    "reason": "参考区内，无需横移",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.025475655305168488,
+       0.02660470168216378
+      ],
+      "left": [
+       -0.0002783791302791716,
+       0.0002751469199731016
+      ],
+      "right": [
+       -0.00027209369484815227,
+       0.00027818913202626305
+      ]
+     },
+     "x": [
+      -0.00027209369484815227,
+      0.0002751469199731016
+     ],
+     "z": [
+      0.025475655305168488,
+      0.02660470168216378
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.666666666666667,
+     "dt": 0.06666666666666643,
+     "pose_delta": [
+      -7.686585210461944e-09,
+      0.023333333333332096
+     ],
+     "lower_speed": 0.38213482957752865,
+     "directions": [
+      -0.010680131523035858,
+      0.01079996643651947
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.06666666666666643,
+      "gap": false,
+      "allowed_speed": 0.34999999999998144,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.06666666666666643,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.38213482957752865,
+      "prior_depth_m_s": 0.3851825993108534,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.3848958333333076,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.34999999999998144,
+    "depth_sha": "93b0e8f9ccaf436e6917e79caffd78a5d3ee4bd94470029166d5002967e20d05",
+    "pose_sha": "b3eea697d30ad7ef289a7cb30ab8f149fa4ba18764a8cbd7813c1319d288ba32",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.324217621968649e-07,
+      2.2233333333332133
+     ],
+     "end": [
+      -1.0276992621968596e-06,
+      3.120833333333165
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 180,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.34999999999998144,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.0,
+     "expires_s": 12.9,
+     "through_s": 9.557405555824005,
+     "issue_before_s": 8.029261110842661
+    },
+    "straight": [
+     {
+      "start": [
+       -7.324217621968649e-07,
+       2.2233333333332133
+      ],
+      "end": [
+       -7.324217621968649e-07,
+       3.500833333333213
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 220,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.34999999999998144,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 12.9,
+      "through_s": 10.643119841538347,
+      "issue_before_s": 6.943546825128319
+     }
+    ]
+   }
+  },
+  {
+   "hz": 30,
+   "speed": 0.2,
+   "limit": 12.9,
+   "actual_end": 14.214626389358331,
+   "row": {
+    "seq": 22,
+    "t": 4.633333333333334,
+    "now": 4.653333333333333,
+    "status": "未知",
+    "reason": "直行空间不足",
+    "proposal": "停下，通路还没看清。",
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.007001544471910037,
+       0.007868869783598242
+      ],
+      "left": [
+       -0.0002783772034828935,
+       0.0002783745810144289
+      ],
+      "right": [
+       -0.0002776377040154543,
+       0.00027764179088185514
+      ]
+     },
+     "x": [
+      -0.0002776377040154543,
+      0.00027764179088185514
+     ],
+     "z": [
+      0.007001544471910037,
+      0.007868869783598242
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.633333333333334,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      -2.196167202989142e-09,
+      0.0066666666666663765
+     ],
+     "lower_speed": 0.21004633415730187,
+     "directions": [
+      -0.039633015405567615,
+      0.03963359819842598
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.19999999999998908,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.21004633415730187,
+      "prior_depth_m_s": 0.22984984308748826,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.3244791666666443,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.19999999999998908,
+    "depth_sha": "b4f2b2603afca05dbb5b226f8f621802d9b3da75d3a6b21c7bc997387cf72047",
+    "pose_sha": "31f348f59115c555fd9d951a7b9c4870fa7f293a82e00b7fe10c8dd7f310bc72",
+    "events": [
+     {
+      "type": "guidance.event",
+      "ms": 4653,
+      "id": "event-s1-c13-1",
+      "text": "停下，通路还没看清。",
+      "until": 5133
+     }
+    ],
+    "current": "event-s1-c13-1",
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.269313441893921e-07,
+      2.2066666666665475
+     ],
+     "end": [
+      -0.5993402401969925,
+      2.8747223513504636
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 198,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.19999999999998908,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.0,
+     "expires_s": 12.9,
+     "through_s": 12.314626389358686,
+     "issue_before_s": 5.2387069439746465
+    },
+    "straight": [
+     {
+      "start": [
+       -7.269313441893921e-07,
+       2.2066666666665475
+      ],
+      "end": [
+       -7.269313441893921e-07,
+       3.4841666666665474
+      ],
+      "status": "未知",
+      "reason": "最晚通过晚于空间依据",
+      "cells": 210,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.19999999999998908,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 12.9,
+      "through_s": 14.214626389358791,
+      "issue_before_s": 3.338706943974543
+     }
+    ]
+   }
+  },
+  {
+   "hz": 30,
+   "speed": 0.2,
+   "limit": 45.0,
+   "actual_end": 14.214626389358331,
+   "row": {
+    "seq": 22,
+    "t": 4.633333333333334,
+    "now": 4.653333333333333,
+    "status": "可通行",
+    "reason": "参考区内，无需横移",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.007001544471910037,
+       0.007868869783598242
+      ],
+      "left": [
+       -0.0002783772034828935,
+       0.0002783745810144289
+      ],
+      "right": [
+       -0.0002776377040154543,
+       0.00027764179088185514
+      ]
+     },
+     "x": [
+      -0.0002776377040154543,
+      0.00027764179088185514
+     ],
+     "z": [
+      0.007001544471910037,
+      0.007868869783598242
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.633333333333334,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      -2.196167202989142e-09,
+      0.0066666666666663765
+     ],
+     "lower_speed": 0.21004633415730187,
+     "directions": [
+      -0.039633015405567615,
+      0.03963359819842598
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.19999999999998908,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.21004633415730187,
+      "prior_depth_m_s": 0.22984984308748826,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.3244791666666443,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.19999999999998908,
+    "depth_sha": "b4f2b2603afca05dbb5b226f8f621802d9b3da75d3a6b21c7bc997387cf72047",
+    "pose_sha": "31f348f59115c555fd9d951a7b9c4870fa7f293a82e00b7fe10c8dd7f310bc72",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.269313441893921e-07,
+      2.2066666666665475
+     ],
+     "end": [
+      -0.5993402401969925,
+      2.8747223513504636
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 198,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.19999999999998908,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.0,
+     "expires_s": 45.0,
+     "through_s": 12.314626389358686,
+     "issue_before_s": 37.33870694397464
+    },
+    "straight": [
+     {
+      "start": [
+       -7.269313441893921e-07,
+       2.2066666666665475
+      ],
+      "end": [
+       -7.269313441893921e-07,
+       3.4841666666665474
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 210,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.19999999999998908,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 45.0,
+      "through_s": 14.214626389358791,
+      "issue_before_s": 35.438706943974545
+     }
+    ]
+   }
+  },
+  {
+   "hz": 30,
+   "speed": 0.35,
+   "limit": 12.9,
+   "actual_end": 10.609786508204762,
+   "row": {
+    "seq": 22,
+    "t": 4.633333333333334,
+    "now": 4.653333333333333,
+    "status": "可通行",
+    "reason": "参考区内，无需横移",
+    "proposal": null,
+    "depth": {
+     "surfaces": {
+      "end": [
+       0.012089273761172414,
+       0.012915386711186194
+      ],
+      "left": [
+       -0.0002783777015773481,
+       0.00027837333079716586
+      ],
+      "right": [
+       -0.000277635744427851,
+       0.0002776425558721485
+      ]
+     },
+     "x": [
+      -0.000277635744427851,
+      0.0002776425558721485
+     ],
+     "z": [
+      0.012089273761172414,
+      0.012915386711186194
+     ],
+     "complete": true,
+     "conflict": false,
+     "from_s": 4.6000000000000005,
+     "to_s": 4.633333333333334,
+     "dt": 0.033333333333333215,
+     "pose_delta": [
+      -3.843292605230972e-09,
+      0.011666666666665826
+     ],
+     "lower_speed": 0.3626782128351737,
+     "directions": [
+      -0.02296142480023175,
+      0.022961987931963024
+     ],
+     "gap": false,
+     "progress_check": {
+      "rest_confirmed": false,
+      "restart": false,
+      "period_s": 0.033333333333333215,
+      "gap": false,
+      "allowed_speed": 0.349999999999976,
+      "basis": "近期深度、前段进度和位置共同限制",
+      "end_support": true,
+      "seq_gap": false,
+      "clock_gap": false,
+      "elapsed_s": 0.033333333333333215,
+      "arrival_age_s": 0.019999999999999574,
+      "rest_since_s": null,
+      "last_depth_m_s": 0.3626782128351737,
+      "prior_depth_m_s": 0.3788836771034273,
+      "prior_span_s": 0.40000000000000036,
+      "pose_floor_m_s": 0.3971354166666398,
+      "prior_until_s": 4.6000000000000005
+     }
+    },
+    "at_rest": false,
+    "speed_basis": "近期深度、前段进度和位置共同限制",
+    "still": false,
+    "progress_speed_m_s": 0.349999999999976,
+    "depth_sha": "776b6dc69b8afc94d08c7c8e4fbfecfd96b28eab76eb534d5faf8ef7e2db578c",
+    "pose_sha": "a7711939e598959d55f00b840bc6437d4485c3a199c3d86b296fde3ee07145ac",
+    "events": [],
+    "current": null,
+    "permission": false,
+    "stop": {
+     "start": [
+      -7.285784695916339e-07,
+      2.211666666666547
+     ],
+     "end": [
+      -0.020606796545965013,
+      3.1089300839320226
+     ],
+     "status": "已观测",
+     "reason": "完整扫掠有依据",
+     "cells": 173,
+     "weakest": [
+      24,
+      15,
+      0
+     ],
+     "frame": 1,
+     "progress_speed_m_s": 0.349999999999976,
+     "remaining_m": 1.3022586112049996,
+     "last_s": 1.0,
+     "expires_s": 12.9,
+     "through_s": 9.52407222249073,
+     "issue_before_s": 8.029261110842604
+    },
+    "straight": [
+     {
+      "start": [
+       -7.285784695916339e-07,
+       2.211666666666547
+      ],
+      "end": [
+       -7.285784695916339e-07,
+       3.489166666666547
+      ],
+      "status": "已观测",
+      "reason": "完整扫掠有依据",
+      "cells": 210,
+      "weakest": [
+       24,
+       15,
+       0
+      ],
+      "frame": 1,
+      "progress_speed_m_s": 0.349999999999976,
+      "remaining_m": 1.6822586112049993,
+      "last_s": 1.0,
+      "expires_s": 12.9,
+      "through_s": 10.60978650820509,
+      "issue_before_s": 6.943546825128244
+     }
+    ]
+   }
+  }
+ ],
+ "common_pair": [
+  {
+   "seq": 22,
+   "t": 4.633333333333334,
+   "now": 4.653333333333333,
+   "status": "未知",
+   "reason": "停步空间或复查不足",
+   "proposal": "停下，通路还没看清。",
+   "depth": {
+    "surfaces": {
+     "end": [
+      0.008417564590764925,
+      0.00969789873421334
+     ],
+     "left": [
+      -0.00033814329454351366,
+      0.00026771642450196254
+     ],
+     "right": [
+      -0.00026811142109606223,
+      0.0003377982250594158
+     ]
+    },
+    "x": [
+     -0.00026811142109606223,
+     0.00026771642450196254
+    ],
+    "z": [
+     0.008417564590764925,
+     0.00969789873421334
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.633333333333334,
+    "dt": 0.033333333333333215,
+    "pose_delta": [
+     -3.019729904110057e-09,
+     0.009166666666666323
+    ],
+    "lower_speed": 0.25252693772294865,
+    "directions": [
+     -0.0318406595908317,
+     0.031793781796714354
+    ],
+    "gap": false,
+    "progress_check": {
+     "rest_confirmed": false,
+     "restart": false,
+     "period_s": 0.033333333333333215,
+     "gap": false,
+     "allowed_speed": 0.1878564647322299,
+     "basis": "近期深度、前段进度和位置共同限制",
+     "end_support": true,
+     "seq_gap": false,
+     "clock_gap": false,
+     "elapsed_s": 0.033333333333333215,
+     "arrival_age_s": 0.019999999999999574,
+     "rest_since_s": null,
+     "last_depth_m_s": 0.25252693772294865,
+     "prior_depth_m_s": 0.1878564647322299,
+     "prior_span_s": 0.40000000000000036,
+     "pose_floor_m_s": 0.3276041666666442,
+     "prior_until_s": 4.6000000000000005
+    }
+   },
+   "at_rest": false,
+   "speed_basis": "近期深度、前段进度和位置共同限制",
+   "still": false,
+   "progress_speed_m_s": 0.1878564647322299,
+   "depth_sha": "390c5c7a623a7e70f18b09c812d6fb600bc065a67b9b894ef8ce055320c6fc5b",
+   "pose_sha": "14d42725c868a40f787499d5cdf749ff300990c56815f8b37d82ef2820dab3ef",
+   "events": [
+    {
+     "type": "guidance.event",
+     "ms": 4653,
+     "id": "event-s1-c13-1",
+     "text": "停下，通路还没看清。",
+     "until": 5133
+    }
+   ],
+   "current": "event-s1-c13-1",
+   "permission": false,
+   "stop": {
+    "start": [
+     -7.27754906890513e-07,
+     2.2091666666665475
+    ],
+    "end": [
+     -0.6346290636176013,
+     2.843795003033706
+    ],
+    "status": "未知",
+    "reason": "身体扫掠经过未知网格",
+    "cells": 204,
+    "weakest": [
+     32,
+     18,
+     11
+    ],
+    "frame": -1
+   },
+   "straight": [
+    {
+     "start": [
+      -7.27754906890513e-07,
+      2.2091666666665475
+     ],
+     "end": [
+      -7.27754906890513e-07,
+      3.4866666666665473
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 210,
+     "weakest": [
+      32,
+      18,
+      11
+     ],
+     "frame": -1
+    }
+   ],
+   "speed": 0.2,
+   "physical_z": 0.006666666666666667,
+   "pose_error": 0.0024999999999999996,
+   "max_wall_shift_mm": 3,
+   "actual_end": 14.214626389358331
+  },
+  {
+   "seq": 22,
+   "t": 4.633333333333334,
+   "now": 4.653333333333333,
+   "status": "未知",
+   "reason": "停步空间或复查不足",
+   "proposal": "停下，通路还没看清。",
+   "depth": {
+    "surfaces": {
+     "end": [
+      0.008417564590764925,
+      0.00969789873421334
+     ],
+     "left": [
+      -0.00033814329454351366,
+      0.00026771642450196254
+     ],
+     "right": [
+      -0.00026811142109606223,
+      0.0003377982250594158
+     ]
+    },
+    "x": [
+     -0.00026811142109606223,
+     0.00026771642450196254
+    ],
+    "z": [
+     0.008417564590764925,
+     0.00969789873421334
+    ],
+    "complete": true,
+    "conflict": false,
+    "from_s": 4.6000000000000005,
+    "to_s": 4.633333333333334,
+    "dt": 0.033333333333333215,
+    "pose_delta": [
+     -3.019729904110057e-09,
+     0.009166666666666323
+    ],
+    "lower_speed": 0.25252693772294865,
+    "directions": [
+     -0.0318406595908317,
+     0.031793781796714354
+    ],
+    "gap": false,
+    "progress_check": {
+     "rest_confirmed": false,
+     "restart": false,
+     "period_s": 0.033333333333333215,
+     "gap": false,
+     "allowed_speed": 0.1878564647322299,
+     "basis": "近期深度、前段进度和位置共同限制",
+     "end_support": true,
+     "seq_gap": false,
+     "clock_gap": false,
+     "elapsed_s": 0.033333333333333215,
+     "arrival_age_s": 0.019999999999999574,
+     "rest_since_s": null,
+     "last_depth_m_s": 0.25252693772294865,
+     "prior_depth_m_s": 0.1878564647322299,
+     "prior_span_s": 0.40000000000000036,
+     "pose_floor_m_s": 0.3276041666666442,
+     "prior_until_s": 4.6000000000000005
+    }
+   },
+   "at_rest": false,
+   "speed_basis": "近期深度、前段进度和位置共同限制",
+   "still": false,
+   "progress_speed_m_s": 0.1878564647322299,
+   "depth_sha": "390c5c7a623a7e70f18b09c812d6fb600bc065a67b9b894ef8ce055320c6fc5b",
+   "pose_sha": "14d42725c868a40f787499d5cdf749ff300990c56815f8b37d82ef2820dab3ef",
+   "events": [
+    {
+     "type": "guidance.event",
+     "ms": 4653,
+     "id": "event-s1-c13-1",
+     "text": "停下，通路还没看清。",
+     "until": 5133
+    }
+   ],
+   "current": "event-s1-c13-1",
+   "permission": false,
+   "stop": {
+    "start": [
+     -7.27754906890513e-07,
+     2.2091666666665475
+    ],
+    "end": [
+     -0.6346290636176013,
+     2.843795003033706
+    ],
+    "status": "未知",
+    "reason": "身体扫掠经过未知网格",
+    "cells": 204,
+    "weakest": [
+     32,
+     18,
+     11
+    ],
+    "frame": -1
+   },
+   "straight": [
+    {
+     "start": [
+      -7.27754906890513e-07,
+      2.2091666666665475
+     ],
+     "end": [
+      -7.27754906890513e-07,
+      3.4866666666665473
+     ],
+     "status": "未知",
+     "reason": "身体扫掠经过未知网格",
+     "cells": 210,
+     "weakest": [
+      32,
+      18,
+      11
+     ],
+     "frame": -1
+    }
+   ],
+   "speed": 0.35,
+   "physical_z": 0.011666666666666665,
+   "pose_error": -0.0024999999999999988,
+   "max_wall_shift_mm": 3,
+   "actual_end": 10.609786508204762
+  }
+ ]
+}

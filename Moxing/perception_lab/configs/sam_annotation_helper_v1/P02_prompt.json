@@ -1,0 +1,15 @@
+{
+  "image": "data/person_distance_annotation_v1/working_images/P02.png",
+  "objects": [
+    {
+      "id": "visible_person",
+      "class_id": 6,
+      "bbox": [
+        550,
+        235,
+        623,
+        442
+      ]
+    }
+  ]
+}

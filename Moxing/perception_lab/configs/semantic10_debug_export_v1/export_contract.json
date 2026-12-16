@@ -1,0 +1,117 @@
+{
+  "checkpoint_sha256": "d12451c1b3bc1acf393ea8d12ee112b768abfb823bb4a0bde32d793fe8444b52",
+  "onnx_sha256": "bc215e09c6272cd7033e013edd9451cdeda7b09bb7b4b1850c9c9c707e62cdbf",
+  "schema": {
+    "version": "pilot-v0.2",
+    "ignore_id": 255,
+    "allowed_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      255
+    ],
+    "classes": [
+      {
+        "id": 0,
+        "name": "步行硬质表面候选",
+        "rgb": [
+          244,
+          190,
+          70
+        ]
+      },
+      {
+        "id": 1,
+        "name": "车行道路",
+        "rgb": [
+          128,
+          100,
+          160
+        ]
+      },
+      {
+        "id": 2,
+        "name": "自然地面",
+        "rgb": [
+          155,
+          120,
+          70
+        ]
+      },
+      {
+        "id": 3,
+        "name": "台阶结构",
+        "rgb": [
+          240,
+          100,
+          50
+        ]
+      },
+      {
+        "id": 4,
+        "name": "路沿或地面突变边缘候选",
+        "rgb": [
+          250,
+          220,
+          20
+        ]
+      },
+      {
+        "id": 5,
+        "name": "静态实体",
+        "rgb": [
+          50,
+          155,
+          215
+        ]
+      },
+      {
+        "id": 6,
+        "name": "人",
+        "rgb": [
+          225,
+          65,
+          90
+        ]
+      },
+      {
+        "id": 7,
+        "name": "车辆",
+        "rgb": [
+          70,
+          80,
+          190
+        ]
+      },
+      {
+        "id": 8,
+        "name": "植被物体",
+        "rgb": [
+          70,
+          155,
+          80
+        ]
+      },
+      {
+        "id": 9,
+        "name": "其他明确背景",
+        "rgb": [
+          145,
+          195,
+          220
+        ]
+      }
+    ]
+  },
+  "training_contract_sha256": "c72fdf3b50154a062c956b2c0ac09fb2efe2e6aefb4787239e86f73e00228fb5",
+  "bundle_config_sha256": "3b70f89fa2a0798031eaff44f14e81e4ea14d8ccbb1ef208a8e71ed14bb060a7",
+  "portable_config_base": "results/semantic10_debug_export_v1/offline_bundle",
+  "new_training_steps": 0
+}

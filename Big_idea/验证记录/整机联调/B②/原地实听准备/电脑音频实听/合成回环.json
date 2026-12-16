@@ -1,0 +1,1 @@
+{"status": "passed", "fixture": true, "actual_audio": false, "backend_open_count": 2, "unique_play_ids": 1, "bytes": 48480, "simulated_browser_ack": true, "cancel_delivered": true, "refresh_does_not_receive_pcm": true}

@@ -1,0 +1,1 @@
+{"simulated":true,"protocol":"1.0","device_lag_assumed_ms":15,"real_device":false,"real_audio":false,"version_sha256":"7675e30206490611c4781193f0abacefa9c63581b1ff137e9ebfd870ce742ed8","cases":25,"synthetic_results":{"no_reply":8,"packet_or_queue":5,"incomplete":3,"expired":9}}

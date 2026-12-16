@@ -1,0 +1,17 @@
+{
+  "routes": [
+    "local_obstruction",
+    "local_obstruction",
+    "explain_obstruction"
+  ],
+  "source_turn": 2,
+  "depth_seq": 152,
+  "answer": "刚才近处没测到遮挡，但有些区域没看全。",
+  "rendered_bytes": 186720,
+  "cloud_calls": 0,
+  "physical_devices_opened": false,
+  "input_source": "live_20261122_121904_02f748",
+  "input_mode": "saved final transcripts and depth results",
+  "output": "GStreamer timed fakesink",
+  "existing_route_cases": 40
+}

@@ -1,0 +1,20 @@
+{
+  "deleted_verified_files": 215,
+  "deleted_bytes": 122872733,
+  "new_dump_path": "/home/mylin/Desktop/Eyes/camera-imx708-validation/.cache/nito_dump",
+  "system_service_environment": "Environment=NVCAMERA_NITO_PATH=CONFIG NVCAMERA_NITO_DUMP_PATH=/home/mylin/Desktop/Eyes/camera-imx708-validation/.cache/nito_dump",
+  "retained_config": [
+    "backup",
+    "focus-capture.json",
+    "imx708-black-test.isp",
+    "imx708-color-trial.isp",
+    "imx708-color.isp",
+    "imx708-tuning.conf"
+  ],
+  "system_active_files_untouched": [
+    "/var/nvidia/nvcam/settings/camera_overrides.isp",
+    "/var/nvidia/nvcam/settings/imx708_IMX708.nito",
+    "/boot/extlinux/extlinux.conf",
+    "/boot/dtb/c1201-imx708-cam0.dtb"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "local_start": "2026-12-15T22:49:52.071+08:00",
+  "local_end": "2026-12-15T22:49:52.454+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "generated": true,
+    "finished": false,
+    "config": {
+      "source": {
+        "serial": "045322072127",
+        "factory_intrinsics_extrinsics": true,
+        "time_offset_initial_s": 0.0075,
+        "online_time_offset_calibration": false,
+        "time_offset_source": "D435i wearable A; stereo rotations compared with integrated gyroscope",
+        "imu_noise": {
+          "accelerometer_noise_density": 0.04,
+          "gyroscope_noise_density": 0.002,
+          "accelerometer_random_walk": 0.002,
+          "gyroscope_random_walk": 0.0002
+        },
+        "imu_noise_source": "development filter weights, not an Allan measurement"
+      },
+      "settings": {
+        "use_stereo": "true",
+        "max_cameras": "2",
+        "calib_cam_timeoffset": "false",
+        "wearer_metric_bootstrap": "1",
+        "wearer_verified_restart": "1",
+        "num_opencv_threads": "2"
+      },
+      "clock_offsets_s": [
+        0.0075,
+        0.0075
+      ],
+      "files": {
+        "estimator_config.yaml": "51be5b26ca6f1faa3afb348a13983077ca5361908a9905fc999d261dd6579359",
+        "kalibr_imu_chain.yaml": "ca654c01f97d64bcee5992ab9c70b2b4793ba4f8932c5de04e2953424614a918",
+        "kalibr_imucam_chain.yaml": "0a01185bb92bf3151ff5efac41cb5ab7238cd461c652a24ce1acc36c0ff7b482",
+        "source.json": "cfe68ae77d8b2c3bfffe9f4e2344e3362c09a46ac11b1cbf82afa39bfb14e7b3"
+      }
+    }
+  },
+  "stderr": ""
+}

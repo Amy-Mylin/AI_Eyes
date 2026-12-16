@@ -1,0 +1,80 @@
+{
+  "schema": "glasses-design-readiness.v1",
+  "tool_version": "1.1.0",
+  "check_design_sha256": "2fe5b6ecd839f03734ca5abd1e4cc3620d2771c3d44b8a13caba2a45e3b968ca",
+  "run_id": "8482534d-eca5-4e2e-99c6-86d55433b9e0",
+  "generated_at_utc": "2026-11-09T16:29:40.698571+00:00",
+  "input_path": "E:\\AI_Eyes\\Mo_eyes\\integration_readiness_v1\\results\\regression_evidence\\live_input.json",
+  "evidence_kind": "synthetic_fixture",
+  "run_type": "synthetic_fixture",
+  "input_version": "synthetic-test-1",
+  "input_sha256": "184a139657283782f8b9b13cb2d6b4f780c9d6b41b2ea61b9893375f7e028bd1",
+  "source_hashes": [
+    {
+      "id": "r1_front",
+      "path": "front.svg",
+      "declared_sha256": "90c2de54d776a5175bca1b88bac4e74e91fee7e0242a6789820fe3f169bbe9cd",
+      "actual_sha256": "90c2de54d776a5175bca1b88bac4e74e91fee7e0242a6789820fe3f169bbe9cd",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "front"
+    },
+    {
+      "id": "r1_top",
+      "path": "top.svg",
+      "declared_sha256": "8bb705aadf83ee8333cff4d02bde711c85df633498fc93d613aa43e3a0340eb2",
+      "actual_sha256": "8bb705aadf83ee8333cff4d02bde711c85df633498fc93d613aa43e3a0340eb2",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "top"
+    },
+    {
+      "id": "r1_left",
+      "path": "left.svg",
+      "declared_sha256": "ec1828258f725dd7e0c6d76f7c15e3a68ee7eccb3d759aaaa9d3c93bc19cec20",
+      "actual_sha256": "ec1828258f725dd7e0c6d76f7c15e3a68ee7eccb3d759aaaa9d3c93bc19cec20",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "left"
+    },
+    {
+      "id": "r1_right",
+      "path": "right.svg",
+      "declared_sha256": "1d5abbdd9562fbd91be9049cec9a1a703d9e807895346eb64df526df0a135729",
+      "actual_sha256": "1d5abbdd9562fbd91be9049cec9a1a703d9e807895346eb64df526df0a135729",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "right"
+    },
+    {
+      "id": "r1_rear",
+      "path": "rear.svg",
+      "declared_sha256": "ab41c1f6d95d58b6a8e51b54df27b37cea0adb5e052615cb1d49385f0e2beecc",
+      "actual_sha256": "ab41c1f6d95d58b6a8e51b54df27b37cea0adb5e052615cb1d49385f0e2beecc",
+      "match": true,
+      "evidence_type": "r1_view",
+      "scope": "rear"
+    }
+  ],
+  "executed_checks": [
+    "json_parse",
+    "input_validation_started"
+  ],
+  "software_status": "failed",
+  "design_status": "invalid_input",
+  "physical_status": "not_tested",
+  "manufacturing_release": false,
+  "balance_verified": false,
+  "wearing_verified": false,
+  "failure_reasons": [
+    "parts[0]: 必须为对象"
+  ],
+  "missing_items": [
+    "修正本轮输入或来源文件后重新运行"
+  ],
+  "mass": null,
+  "support": null,
+  "analysis_probes": [],
+  "approvals": null,
+  "pending_approvals": []
+}

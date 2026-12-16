@@ -1,0 +1,548 @@
+{
+  "offline": true,
+  "real_four_streams_tested": false,
+  "criteria": {
+    "visual_evidence": true,
+    "ProgressTracker.process": true,
+    "MemoryRouteObserver.process_pair": true
+  },
+  "synthetic": {
+    "sources": {
+      "normal": {
+        "starts": 1,
+        "stops": 1,
+        "reason": "limit",
+        "restored": true,
+        "error": null,
+        "stereo": {
+          "counts": {
+            "valid_pairs": 15,
+            "four_valid": 15,
+            "sample_skips": 13
+          },
+          "joined": true
+        }
+      },
+      "ir_missing": {
+        "starts": 1,
+        "stops": 1,
+        "reason": "limit",
+        "restored": true,
+        "error": null,
+        "stereo": {
+          "counts": {
+            "reject/missing_ir": 15
+          },
+          "joined": true
+        }
+      },
+      "abort": {
+        "starts": 1,
+        "stops": 1,
+        "reason": "aborted",
+        "restored": true,
+        "error": null,
+        "stereo": {
+          "counts": {
+            "valid_pairs": 7,
+            "four_valid": 7,
+            "sample_skips": 6
+          },
+          "joined": true
+        }
+      },
+      "early_stop": {
+        "starts": 0,
+        "stops": 0,
+        "reason": "aborted",
+        "restored": true,
+        "error": null,
+        "stereo": null
+      },
+      "clock_step": {
+        "starts": 1,
+        "stops": 1,
+        "reason": "failed",
+        "restored": true,
+        "error": "observe/host_clock_step",
+        "stereo": {
+          "counts": {
+            "valid_pairs": 8,
+            "four_valid": 8,
+            "sample_skips": 7
+          },
+          "joined": true
+        }
+      },
+      "stop_failed": {
+        "starts": 1,
+        "stops": 1,
+        "reason": "limit",
+        "restored": false,
+        "error": null,
+        "stereo": {
+          "counts": {
+            "valid_pairs": 15,
+            "four_valid": 15,
+            "sample_skips": 13
+          },
+          "joined": true
+        }
+      },
+      "occupied": {
+        "starts": 0,
+        "stops": 0,
+        "reason": "failed",
+        "restored": false,
+        "error": "discovery/active_sensor",
+        "stereo": null
+      }
+    },
+    "boundaries": {
+      "wrong_ir_number": {
+        "near": "blocked",
+        "route": "ir_pair",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/ir_pair": 1
+        }
+      },
+      "mixed_clock": {
+        "near": "blocked",
+        "route": "ir_domain",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/ir_domain": 1
+        }
+      },
+      "left_old": {
+        "near": "blocked",
+        "route": "depth_ir_mismatch",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/depth_ir_mismatch": 1
+        }
+      },
+      "wrong_index": {
+        "near": "blocked",
+        "route": "ir_profile",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/ir_profile": 1
+        }
+      },
+      "depth_mismatch": {
+        "near": "blocked",
+        "route": "depth_ir_mismatch",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/depth_ir_mismatch": 1
+        }
+      },
+      "bad_image": {
+        "near": "blocked",
+        "route": "invalid_y8",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/invalid_y8": 1
+        }
+      },
+      "ir_skew": {
+        "near": "blocked",
+        "route": "ir_pair",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/ir_pair": 1
+        }
+      },
+      "missing_ir": {
+        "near": "blocked",
+        "route": "missing_ir",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/missing_ir": 1
+        }
+      },
+      "invalid_depth": {
+        "near": "unknown",
+        "route": "no_task",
+        "counts": {
+          "valid_pairs": 7,
+          "four_valid": 6,
+          "sample_skips": 6,
+          "ir_without_rgbd": 1
+        }
+      },
+      "bad_rgb": {
+        "near": "unknown",
+        "route": "no_task",
+        "counts": {
+          "valid_pairs": 7,
+          "four_valid": 6,
+          "sample_skips": 6,
+          "ir_without_rgbd": 1
+        }
+      },
+      "pause": {
+        "near": "unknown",
+        "route": "pause_discard",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/pause_discard": 1
+        }
+      },
+      "duplicate": {
+        "near": "unknown",
+        "route": "stereo_regression",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/stereo_regression": 1
+        }
+      },
+      "ir_future": {
+        "near": "unknown",
+        "route": "ir_future",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/ir_future": 1
+        }
+      },
+      "reversed": {
+        "near": "unknown",
+        "route": "stereo_regression",
+        "counts": {
+          "valid_pairs": 6,
+          "four_valid": 6,
+          "sample_skips": 5,
+          "reject/stereo_regression": 1
+        }
+      },
+      "bad_identity": "source_changed",
+      "mixed_origin": "source_changed",
+      "late": "delivery_time_or_sequence",
+      "repeated": "delivery_time_or_sequence"
+    },
+    "slow": {
+      "synthetic": true,
+      "submitted": 4,
+      "pending_drops": 2,
+      "measured_before_release": 25,
+      "near_fresh": 23,
+      "processed_ir_frames": [
+        101,
+        125
+      ],
+      "published_seq": [
+        25
+      ],
+      "expired_not_delivered": true,
+      "stop_pending_discarded": true,
+      "late_callback_after_stop": false
+    },
+    "processes": {
+      "normal": {
+        "simulated": true,
+        "reason": "limit",
+        "forced": false,
+        "exited": true,
+        "diagnostic_complete": true,
+        "errors": [],
+        "observations": 15,
+        "available": 2
+      },
+      "cancel": {
+        "simulated": true,
+        "reason": "aborted",
+        "forced": false,
+        "exited": true,
+        "diagnostic_complete": false,
+        "errors": [],
+        "observations": 7,
+        "available": 1
+      },
+      "missing": {
+        "simulated": true,
+        "reason": "limit",
+        "forced": false,
+        "exited": true,
+        "diagnostic_complete": false,
+        "errors": [],
+        "observations": 15,
+        "available": 0
+      },
+      "hung": {
+        "simulated": true,
+        "reason": "limit",
+        "forced": true,
+        "exited": true,
+        "diagnostic_complete": false,
+        "errors": [
+          "cleanup_unverified"
+        ],
+        "observations": 0,
+        "available": 0
+      }
+    }
+  },
+  "stereo_only": {
+    "origin": "recorded_stereo_offline",
+    "stereo_only": true,
+    "schedule": "replay_original_host_deltas",
+    "original": [
+      {
+        "original_frame": 240,
+        "original_sensor_ns": 1795835854548748288,
+        "original_host_ns": 1454774235778,
+        "original_age_ns": 63112054
+      },
+      {
+        "original_frame": 248,
+        "original_sensor_ns": 1795835855081886464,
+        "original_host_ns": 1455306973203,
+        "original_age_ns": 62711335
+      },
+      {
+        "original_frame": 263,
+        "original_sensor_ns": 1795835856081390080,
+        "original_host_ns": 1456305884771,
+        "original_age_ns": 62119159
+      }
+    ],
+    "results": [
+      {
+        "kind": "route",
+        "origin": "recorded_stereo_offline",
+        "session": "B2-developer-replay",
+        "boot_id": null,
+        "epoch": 1,
+        "profile_sha256": "8a154cba92634a202e4c30f3534eb8200c2c2d53e2f8cdca20a4ed56a8981e09",
+        "source_capture": "B_7be29ec9",
+        "run_id": "archived-window",
+        "session_id": "B2-developer-replay",
+        "stream_id": "B2-pgm",
+        "clock": "Global Time",
+        "calibration_id": "7cf160dd72a3776f648d41e7cd314a1d1987ad7eacd6b749c41d3d71e475ccab",
+        "task_selected": true,
+        "output_authorized": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "arrival_confirmed": false,
+        "seq": 240,
+        "frame_id": "240",
+        "left_frame": 240,
+        "right_frame": 240,
+        "left_sensor_ns": 1795835854548748288,
+        "right_sensor_ns": 1795835854548748288,
+        "observed_ns": 383619404887946,
+        "deadline_ns": 383620304887946,
+        "received_ns": 383619468000000,
+        "group": null,
+        "status": "seen",
+        "reason": "near_geometry_waiting_for_stability",
+        "revoke_previous": false,
+        "route_revision": "cfcdb78e18bf15cbce4fd594169aa5def656c9656f87d8dd59876f0f471384ce",
+        "produced_ns": 383619656000000,
+        "delivered_ns": 383619656000000
+      },
+      {
+        "kind": "route",
+        "origin": "recorded_stereo_offline",
+        "session": "B2-developer-replay",
+        "boot_id": null,
+        "epoch": 1,
+        "profile_sha256": "8a154cba92634a202e4c30f3534eb8200c2c2d53e2f8cdca20a4ed56a8981e09",
+        "source_capture": "B_7be29ec9",
+        "run_id": "archived-window",
+        "session_id": "B2-developer-replay",
+        "stream_id": "B2-pgm",
+        "clock": "Global Time",
+        "calibration_id": "7cf160dd72a3776f648d41e7cd314a1d1987ad7eacd6b749c41d3d71e475ccab",
+        "task_selected": true,
+        "output_authorized": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "arrival_confirmed": false,
+        "seq": 248,
+        "frame_id": "248",
+        "left_frame": 248,
+        "right_frame": 248,
+        "left_sensor_ns": 1795835855081886464,
+        "right_sensor_ns": 1795835855081886464,
+        "observed_ns": 383619938026090,
+        "deadline_ns": 383620838026090,
+        "received_ns": 383620015000000,
+        "group": null,
+        "status": "seen",
+        "reason": "near_geometry_waiting_for_stability",
+        "revoke_previous": false,
+        "route_revision": "cfcdb78e18bf15cbce4fd594169aa5def656c9656f87d8dd59876f0f471384ce",
+        "produced_ns": 383620171000000,
+        "delivered_ns": 383620171000000
+      },
+      {
+        "kind": "route",
+        "origin": "recorded_stereo_offline",
+        "session": "B2-developer-replay",
+        "boot_id": null,
+        "status": "withdraw",
+        "reason": "expired",
+        "seq": 248,
+        "at_ns": 383620838026090,
+        "delivered_ns": 383620843000000,
+        "task_selected": true,
+        "revoke_previous": true,
+        "output_authorized": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "arrival_confirmed": false
+      },
+      {
+        "kind": "route",
+        "origin": "recorded_stereo_offline",
+        "session": "B2-developer-replay",
+        "boot_id": null,
+        "epoch": 1,
+        "profile_sha256": "8a154cba92634a202e4c30f3534eb8200c2c2d53e2f8cdca20a4ed56a8981e09",
+        "source_capture": "B_7be29ec9",
+        "run_id": "archived-window",
+        "session_id": "B2-developer-replay",
+        "stream_id": "B2-pgm",
+        "clock": "Global Time",
+        "calibration_id": "7cf160dd72a3776f648d41e7cd314a1d1987ad7eacd6b749c41d3d71e475ccab",
+        "task_selected": true,
+        "output_authorized": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "arrival_confirmed": false,
+        "seq": 263,
+        "frame_id": "263",
+        "left_frame": 263,
+        "right_frame": 263,
+        "left_sensor_ns": 1795835856081390080,
+        "right_sensor_ns": 1795835856081390080,
+        "observed_ns": 383620937529834,
+        "deadline_ns": 383621837529834,
+        "received_ns": 383621000000000,
+        "group": null,
+        "status": "confirmed",
+        "reason": "independent_stereo_geometry_and_order",
+        "revoke_previous": false,
+        "route_revision": "cfcdb78e18bf15cbce4fd594169aa5def656c9656f87d8dd59876f0f471384ce",
+        "route_step_index": 0,
+        "produced_ns": 383621140000000,
+        "delivered_ns": 383621140000000
+      },
+      {
+        "kind": "route",
+        "origin": "recorded_stereo_offline",
+        "session": "B2-developer-replay",
+        "boot_id": null,
+        "status": "withdraw",
+        "reason": "expired",
+        "seq": 263,
+        "at_ns": 383621837529834,
+        "delivered_ns": 383621843000000,
+        "task_selected": true,
+        "revoke_previous": true,
+        "output_authorized": false,
+        "live_actionable": false,
+        "movement_permission": false,
+        "arrival_confirmed": false
+      }
+    ],
+    "diagnostic_comparison_equal": true,
+    "input_files": {
+      "A_Eyes_Online/联网链路测试/短路线导航/首次记路/route_package.npz": "a07060e3af17bd75e02265215160606b8d36db8d9008152660c3855fdf40b40f",
+      "A_Eyes_Online/联网链路测试/短路线导航/首次记路/route_catalog.json": "3caf39011f6da2315bca206b3c1a8ba1fee67d68ac337e7dc5646c67c2cba80e",
+      "A_Eyes_Online/联网链路测试/短路线导航/首次记路/query_request_B2.json": "8727ad95c6ecbc32fbc8c68d47f13d74861a9214aac603192158407970ccd6ca",
+      "A_Eyes_Online/联网链路测试/短路线导航/首次记路/route_package.json": "a11c0ed3e753a1ff923455ba7526c0410b004abb44f951a0762e8f44797885c6",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/B_7be29ec9/raw_sha256.json": "66fa04f33b1b414f7a236068771ceaaec8de306093b334d8253a16aa95adfb2f",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/B_7be29ec9/raw/calibration.json": "8e36882150720059385335b30e780b9ad6daa1cae2a74539da3b6d905c3c766e",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/B_7be29ec9/raw/cam0.csv": "d462fbc4609422c50bee822d71cb9e8e6fac45a19d6e7e01ecc02d957546552c",
+      "联网链路测试/数据/20261128_111411_029fbccc_运动复验/B_7be29ec9/raw/cam1.csv": "bc257f7f4acc59ab42ea4ccfb7a4cea3163e54fa63c5c0c62405bc433f451332"
+    }
+  },
+  "rgbd_only": {
+    "d00d_叠箱": {
+      "origin": "recorded_rgbd",
+      "frames": 75,
+      "status": {
+        "unknown": 2,
+        "blocked": 73
+      },
+      "opens": [
+        3159
+      ],
+      "refresh_count": 70,
+      "withdrawals": 1,
+      "stereo_attached": false
+    },
+    "d00d_变化": {
+      "origin": "recorded_rgbd",
+      "frames": 151,
+      "status": {
+        "unknown": 111,
+        "blocked": 40
+      },
+      "opens": [
+        3524,
+        3561
+      ],
+      "refresh_count": 34,
+      "withdrawals": 2,
+      "stereo_attached": false
+    },
+    "d00d_空地": {
+      "origin": "recorded_rgbd",
+      "frames": 75,
+      "status": {
+        "unknown": 75
+      },
+      "opens": [],
+      "refresh_count": 0,
+      "withdrawals": 0,
+      "stereo_attached": false
+    },
+    "62d5": {
+      "origin": "recorded_rgbd",
+      "frames": 26,
+      "status": {
+        "unknown": 10,
+        "blocked": 16
+      },
+      "opens": [
+        3441,
+        3451
+      ],
+      "refresh_count": 10,
+      "withdrawals": 2,
+      "stereo_attached": false
+    }
+  },
+  "output_authorized": false,
+  "live_actionable": false,
+  "movement_permission": false,
+  "arrival_confirmed": false
+}

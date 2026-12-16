@@ -1,0 +1,492 @@
+{
+  "initialization_checkpoint": {
+    "path": "models/e13_initialization_probe_v1/E_expanded13_initial.pt",
+    "sha256": "80b60ed295b6194eb9518045586b7a49a5e4152bc65e765cb0cea30bc3647528",
+    "gate_path": "results/e13_initialization_probe_v1/result.json",
+    "gate_sha256": "9f7df8acea7e5185b15117efc867a062002c7dd58ee8623d7c97fc8cdac3f2aa"
+  },
+  "names": {
+    "0": "步行硬质表面候选",
+    "1": "车行道路",
+    "2": "自然地面",
+    "3": "台阶结构",
+    "4": "路沿或地面突变边缘候选",
+    "5": "其他静态实体",
+    "6": "人",
+    "7": "车辆",
+    "8": "其他植被物体",
+    "9": "其他明确背景",
+    "10": "椅子",
+    "11": "纸箱",
+    "12": "树木"
+  },
+  "schema_version": "pilot-v0.3-draft1",
+  "software": {
+    "torch": "2.9.1+cu128",
+    "ultralytics": "8.4.194",
+    "opencv-python": "4.12.0.88",
+    "numpy": "2.2.6",
+    "Pillow": "12.0.0"
+  },
+  "loss_source": {
+    "path": "E:\\AI_Eyes\\Moxing\\perception_lab\\.venv\\Lib\\site-packages\\ultralytics\\utils\\loss.py",
+    "sha256": "81ed31723046120aa8c471ad0494d5bd7c33a0a547c9af6fc75e0a65fccac4dd"
+  },
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    3.459800815803219,
+    4.0,
+    2.3111305894326137
+  ],
+  "class_weight_origin": "原36训练输入计数；不使用五图重算或seen2选择",
+  "class_weight_derivation": [
+    {
+      "class_id": 10,
+      "family": [
+        5,
+        10,
+        11
+      ],
+      "numerator": 5922339,
+      "denominator": 494756,
+      "weight": 3.459800815803219
+    },
+    {
+      "class_id": 11,
+      "family": [
+        5,
+        10,
+        11
+      ],
+      "numerator": 5922339,
+      "denominator": 55919,
+      "weight": 4.0
+    },
+    {
+      "class_id": 12,
+      "family": [
+        8,
+        12
+      ],
+      "numerator": 137021,
+      "denominator": 25653,
+      "weight": 2.3111305894326137
+    }
+  ],
+  "items": [
+    {
+      "id": "N04A01",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A01.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A01.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A01.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V03",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "ff9ff4384440db1ff61703b41996bf719b47e8f3b8d7074f1052abd965e83b9b",
+        "mask": "c5cc057012b0d242a46e60ef0009376c53287eb887e375a5ee4d5c4c2f05ac4a",
+        "annotation": "e360ed64b7995cffff4f3a57acef77e2c98198daba1b7121b6cbf22e2d67711e",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04A02",
+      "split": "train",
+      "group": "new_train4",
+      "image": "data/phone_annotation_pilot_20261104/working_images/N04A02.png",
+      "mask": "data/phone_annotation_pilot_20261104/masks/N04A02.png",
+      "annotation": "data/phone_annotation_pilot_20261104/annotations/N04A02.json",
+      "approval": "results/phone_annotation_pilot_20261104/human_review_first_four_20261104.json",
+      "source_video_id": "N04V05",
+      "capture_round": "user_confirmed_same_round_20261104",
+      "supervision": "partial_valid_pixels_only",
+      "binding": {
+        "image": "971d0e34bb515bac733c6f3fd456a27746cd66e961eea09909eb6fdaf6619b3d",
+        "mask": "0b1e8288dc9c990e2f809ae0973e13214c8d3f81dd9f55913d2747b29769bcf4",
+        "annotation": "ddcb39515b564b059391d04bf3767950bc1b94283fac55f0ab018557aab1c652",
+        "approval": "14342acebfc2f32f2a406f334864af67b05c4eaf1ecc5436ef48533d57f875d9"
+      }
+    },
+    {
+      "id": "N04B01",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B01.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B01.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B01.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "0709753aa15aa6f0a47d86849ddc495db6dca0de50c940f0b87ec81f22f8d6e7",
+        "mask": "9c8e11d67140a5f0913ba53c437b6e82f79860a1e9fdd8f45040ece276d1c54d",
+        "annotation": "cb15606044797ef751db3e310a2085e5ae7b1a5725aeb343c02a300ffe028c77",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B02",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B02.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B02.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B02.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "d9ecddd15f3c821a25e6272724f8785c36f8c7d921bf6cea0038ac7f648b26a8",
+        "mask": "c6c58f6c798278497be7fae1efbce545d2a627981f1016e6c536bc861d0cb2e6",
+        "annotation": "ac3dad4af260ee649fa07515d1fb26430d33f198a009cbb395bafe046b170b7d",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    },
+    {
+      "id": "N04B05",
+      "split": "train",
+      "group": "new_train6",
+      "image": "data/phone_annotation_batch2_20261104/working_images/N04B05.png",
+      "mask": "data/phone_annotation_batch2_20261104/masks/N04B05.png",
+      "annotation": "data/phone_annotation_batch2_20261104/annotations/N04B05.json",
+      "approval": "results/phone_annotation_batch2_20261104/human_review_batch6_20261104.json",
+      "binding": {
+        "image": "b5768051de048b20875623e04dd8e40d45800d9876cfdb3f041e882332788f14",
+        "mask": "92553c76549225cabc2ed5875dc38926fb8f5c2ef220a9da67c22c99bd3b7589",
+        "annotation": "a7e2cbf15ccf8d60cc0c03c491a3a0997594f6166a47d283d5fe040cc4c49659",
+        "approval": "889be6c712acc1c4046256545b0e5d26009358f69b28df54144cea86f48053f6"
+      }
+    }
+  ],
+  "train_ids": [
+    "N04A01",
+    "N04A02",
+    "N04B01",
+    "N04B02",
+    "N04B05"
+  ],
+  "seed": 20261101,
+  "lr": 0.0001,
+  "optimizer": "AdamW",
+  "optimizer_weight_decay": 0,
+  "allowed_rows_decoupled_decay": 0.01,
+  "batch": 1,
+  "precision": "FP32",
+  "long_side": 960,
+  "stride": 32,
+  "augmentation": "none",
+  "loss": "同一SemanticSegmentationLoss主CE+Dice+aux0.4，ignore255，CE按有效目标权重和归一",
+  "cache": {
+    "old10_raw": "results/e13_newrows_development_v1/initial_old10_raw_logits.npz",
+    "old10_raw_archive_sha256": "5f70b1542d55dee3fc0939d0031d1e5493a82e120d2c4d4a3fc43a5cffa57bba",
+    "references": [
+      {
+        "id": "N04A01",
+        "mask": "results/e13_newrows_development_v1/initial13/N04A01.png",
+        "mask_sha256": "ccc0f34e7901ae44dbb27216edd2bdec634ca9ed584852ff107de7add29e2e16",
+        "old10_raw_sha256": "46740405c364436e65e1abe9a0f690423253ee4a45fd54f705201ca103c1178a"
+      },
+      {
+        "id": "N04A02",
+        "mask": "results/e13_newrows_development_v1/initial13/N04A02.png",
+        "mask_sha256": "0851b9b0c46945440ef5df8a50156bcd2d23e70eec76954291b626a0e1224d31",
+        "old10_raw_sha256": "360db334d95f9a5a5a52250390c26eee79e8c12c38408f2c7f3bce137e2482f7"
+      },
+      {
+        "id": "N04B01",
+        "mask": "results/e13_newrows_development_v1/initial13/N04B01.png",
+        "mask_sha256": "fbf05a4074c272c925a6f57195e2a383718c97b4eb1af2899b09b126f111d6c6",
+        "old10_raw_sha256": "f848dd9ea2784f0e18fa8cc65a0191fddea1e0593c2dd1c572a6a35a7e0aacd5"
+      },
+      {
+        "id": "N04B02",
+        "mask": "results/e13_newrows_development_v1/initial13/N04B02.png",
+        "mask_sha256": "2c4a38bdcde400d00df495a7d6dd439ab65b4a12f7c8de6cce33e123e2db38b6",
+        "old10_raw_sha256": "72a293f630c3a5d97dcce8f2873bc4de3795c90fa8c51a2bcb2eb2c9e7c721f4"
+      },
+      {
+        "id": "N04B05",
+        "mask": "results/e13_newrows_development_v1/initial13/N04B05.png",
+        "mask_sha256": "874adc8175cbca92c25b3019556dbd1d99d5a18417304e42aecbbad8bbd63176",
+        "old10_raw_sha256": "9116b7934d1cb8380e5bff390a44d24cf2a14d8edb3f13af5d9c457adb14d8e4"
+      }
+    ],
+    "baseline_reconstruction": "initial13完整raw=[旧10,旧5,旧5,旧8]；核原图argmax与已存initial13 mask完全相同"
+  },
+  "input_rows": [
+    {
+      "id": "N04A01",
+      "GT_paper": 27722,
+      "GT5_10_negative": 79101,
+      "valid_input_pixels": 64932,
+      "training_mask_sha256": "ed9357ca926087b22cb5054f046ce8b0a52aeaa4ccb262b1bfbe7704f152024c",
+      "transform": {
+        "reference_hw": [
+          1080,
+          1920
+        ],
+        "tensor_hw": [
+          544,
+          960
+        ],
+        "valid_hw": [
+          540,
+          960
+        ],
+        "pad_top_left": [
+          2,
+          0
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "N04A02",
+      "GT_paper": 43084,
+      "GT5_10_negative": 14480,
+      "valid_input_pixels": 59149,
+      "training_mask_sha256": "37ffb57df39a5fa71ef5263b10cebc86907bc74e3bedf4d8a986a4aab01bf2cd",
+      "transform": {
+        "reference_hw": [
+          1080,
+          1920
+        ],
+        "tensor_hw": [
+          544,
+          960
+        ],
+        "valid_hw": [
+          540,
+          960
+        ],
+        "pad_top_left": [
+          2,
+          0
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "N04B01",
+      "GT_paper": 10980,
+      "GT5_10_negative": 313156,
+      "valid_input_pixels": 139909,
+      "training_mask_sha256": "3810f8719a4c649b3aa1c2bf14661b8ddc6dc332529a617d71ab775417a3e5c6",
+      "transform": {
+        "reference_hw": [
+          1080,
+          1920
+        ],
+        "tensor_hw": [
+          544,
+          960
+        ],
+        "valid_hw": [
+          540,
+          960
+        ],
+        "pad_top_left": [
+          2,
+          0
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "N04B02",
+      "GT_paper": 141878,
+      "GT5_10_negative": 158703,
+      "valid_input_pixels": 281149,
+      "training_mask_sha256": "dac1810c234cd338866d490b85f5b0a6488f5426520d741d90d44a731b82a362",
+      "transform": {
+        "reference_hw": [
+          1080,
+          1920
+        ],
+        "tensor_hw": [
+          544,
+          960
+        ],
+        "valid_hw": [
+          540,
+          960
+        ],
+        "pad_top_left": [
+          2,
+          0
+        ],
+        "crop": false
+      }
+    },
+    {
+      "id": "N04B05",
+      "GT_paper": 0,
+      "GT5_10_negative": 267799,
+      "valid_input_pixels": 81673,
+      "training_mask_sha256": "876bf4dfaa2fcc86292375f8b27775708210beee5e9b078dc5c8117d688dddab",
+      "transform": {
+        "reference_hw": [
+          1080,
+          1920
+        ],
+        "tensor_hw": [
+          544,
+          960
+        ],
+        "valid_hw": [
+          540,
+          960
+        ],
+        "pad_top_left": [
+          2,
+          0
+        ],
+        "crop": false
+      }
+    }
+  ],
+  "original_GT_paper_pixels": 223664,
+  "original_valid_GT5_10_pixels": 833239,
+  "protected_sources": {
+    "path": "data/xiamen_capture_incoming/phone_originals_20261104/scene_groups.json",
+    "sha256": "edb48a4212901552086241bf22db0d63d6495fe2303699a1951418f47d955bd0",
+    "ids": [
+      "N04V08",
+      "N04V09",
+      "N04V10",
+      "N04V11",
+      "N04V12",
+      "N04V13"
+    ],
+    "used_for_training_or_selection": false
+  },
+  "purpose": "single_local_feature_adaptation_C_vs_cached_B_fitting_diagnostic",
+  "allowed_output_rows": [
+    5,
+    10,
+    11,
+    12
+  ],
+  "extra_trainable_parameter": "model.17.classifier.0.conv.weight",
+  "extra_lr": 1e-05,
+  "extra_AdamW_weight_decay": 0.01,
+  "output_parameter_keys": [
+    "model.17.aux_head.1.bias",
+    "model.17.aux_head.1.weight",
+    "model.17.classifier.1.bias",
+    "model.17.classifier.1.weight"
+  ],
+  "epochs": 20,
+  "max_optimizer_steps": 100,
+  "max_real_image_forwards": 106,
+  "wall_time_limit_seconds": 600,
+  "no_best_or_extension": true,
+  "new_E_forwards": 0,
+  "new_B_forwards": 0,
+  "new_baseline_forwards": 0,
+  "inherited_history_note": "旧B来源合同的E_baseline.new_E_forwards=6只指更早720步实验；本轮E/B/初态新增前向均0",
+  "E_baseline": {
+    "checkpoint": "models/head_warmup_development_v1/stage_E/last_epoch20.pt",
+    "sha256": "202c739f050442052dee588ee700e433df4203f09e77cc7439c55672686d4cdc"
+  },
+  "frozen": "backbone0～16、aux_head.0、其他语义投影、全部BN仿射/运行统计和buffers；输出禁止行逐值保留",
+  "changed_condition_only": "比旧B仅额外允许主classifier.0.conv.weight以lr1e-5、AdamW wd.01适配；不释放其他层",
+  "old_B_bindings": [
+    {
+      "path": "configs/parent5_fit_probe_v1/contract.json",
+      "sha256": "5047b213eacc98c5abaa94746cb0a938aad455e2a5e90664f4c9ba00793f19f7"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/result.json",
+      "sha256": "110448561ffc94feab036c525ac836f1b111e19bbbb9ca8aefaf34b84765c1c0"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/result.json",
+      "sha256": "946e61b74804b7e41a72beadcdf7d436771eff3b06f4ce62af27b7ce55ec304f"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/metrics.json",
+      "sha256": "e47c6a419ad616d0db7dd6adbacb2b45a88bdfb1989d66a8076a4b160d9afeed"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/steps.jsonl",
+      "sha256": "0d932a383a1d52a63719b4d3edef7becbda8f357b24d3a4f7fdf40ab5401cc3c"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/final_allowed_rows_delta.pt",
+      "sha256": "aa0e10a560d5961bab426d3bc29c6afdbf2a8ec4fb9706c6bf55e9eb1327f48a"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/initial_cache_metrics.json",
+      "sha256": "9bea3932087ddfbef4e628f9e18222dcf3d517a7640e96888f2a1557037117b9"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04A01.png",
+      "sha256": "222c98ab317f0cd925d8d5a49f64b7637eb70e85d78222f56a800734b23bb875"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04A01_raw13.npz",
+      "sha256": "efb0ab05a6fef350a6fe57456448586ca7181b9c1b711279538248fe78d482d9"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04A02.png",
+      "sha256": "2433ee8e8c1d5cd5a81ba2a4a6de5c2880b81705e3075915ce45ee086bd90d4d"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04A02_raw13.npz",
+      "sha256": "f528635c77d3752651273f7e3d9b78a79d666f0465c8e7a38bbc61edb6095561"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B01.png",
+      "sha256": "88bcdd70c2bc5ab27d3ce5cd16df98a4a4e4b95e23cdb7fa1eee5a6a756bcd6e"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B01_raw13.npz",
+      "sha256": "b0991cf4a4734b1e7935c988cf9e9a955b11c841bd1de939452d16573b58ea74"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B02.png",
+      "sha256": "b52d1cdca67ab3cea11c2b32b5580a97367f212c72e3c15fbea089ac4bb7e0f6"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B02_raw13.npz",
+      "sha256": "08f6823788bb9d4a21463f2dff5d74f05981692a23128f8849f2281ffe8b49af"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B05.png",
+      "sha256": "25e1b7005076ed5f2f1d042a5638b7be57f5b591b6a38e3e0d2dcc631d99b70e"
+    },
+    {
+      "path": "results/parent5_fit_probe_v1/B/N04B05_raw13.npz",
+      "sha256": "1c768eb66161a1ac9ae4b2a73e50744ed1de9b2e0c11e0724b688bdfbb1719e6"
+    }
+  ],
+  "source_dependencies": [
+    {
+      "path": "app/parent5_fit_probe_v1.py",
+      "sha256": "e2975f987c9fd53dd0c038f85ef85eda72d92f8a15b54179303b7931af5513f0"
+    },
+    {
+      "path": "app/diagnose_e13_newrows_logits_v1.py",
+      "sha256": "dabf00d45bb93cda5eaacee2a4d642e0957d241871a78af5f79655e340f8c70d"
+    },
+    {
+      "path": "app/semantic13_smoke_v1.py",
+      "sha256": "356e8577548a29dcbdc7cfa548729440745c0632b9418f79b50b888cd1a27db2"
+    },
+    {
+      "path": "app/e13_preserved_development_v1.py",
+      "sha256": "2f1f82c7570735de23fa5b973c3d06de1a5586eac7217d28c5390ff82245caae"
+    }
+  ],
+  "runner_sha256": "db8fb50c7b9f7094d99c0b16e3bfa84733cac0985d76acf9f8a1b401cde29c36",
+  "independent_test": 0,
+  "deployment_candidate": false
+}

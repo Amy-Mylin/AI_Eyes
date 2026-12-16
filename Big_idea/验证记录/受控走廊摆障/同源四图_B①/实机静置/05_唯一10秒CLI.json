@@ -1,0 +1,313 @@
+{
+  "local_start": "2026-12-15T20:26:06.549+08:00",
+  "local_end": "2026-12-15T20:26:19.791+08:00",
+  "ssh_exitcode": 0,
+  "output": {
+    "boot": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+    "checks": true,
+    "package_sha256": "e39dbe4de6d80a921639ba2e65afae99724ea9b580c33b55c82028c3a3baaa1d",
+    "argv": [
+      "/usr/bin/python3",
+      "-I",
+      "-B",
+      "observe_four.py",
+      "run",
+      "--seconds",
+      "10",
+      "--marking-files",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/route_package.npz",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/route_catalog.json",
+      "/home/mylin/Desktop/Eyes/corridor/b3_route_20261215/query_request_B2.json"
+    ],
+    "load_only": true,
+    "actual_user_task": false,
+    "started_ns": 14968606563491,
+    "exit_checked_ns": 14981203468341,
+    "returncode": 1,
+    "timed_out": false,
+    "outer_kill": false,
+    "stderr_bytes": 0,
+    "stderr_labels": [],
+    "records": [
+      {
+        "session": "13ef0fa12e114745999c1c83a8d91a34",
+        "background_ready": false
+      },
+      {
+        "seq": 1,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 17,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 23,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 26,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 27,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 30,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 33,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 36,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 39,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 42,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 55,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 58,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 63,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 66,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 69,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 72,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 78,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 81,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 83,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 86,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 105,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 108,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 110,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 113,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 115,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 119,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": 123,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "seq": 131,
+        "status": "clear",
+        "background_ready": true
+      },
+      {
+        "seq": null,
+        "status": "unknown",
+        "background_ready": false
+      },
+      {
+        "session": "13ef0fa12e114745999c1c83a8d91a34",
+        "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+        "origin": "device_rgbd",
+        "seconds": 10,
+        "output_authorized": false,
+        "movement_permission": false,
+        "live_actionable": false,
+        "errors": [],
+        "forced": false,
+        "start_ns": 14970028996531,
+        "limit_ns": 14980028996531,
+        "source": {
+          "schema": "b1.stationary.rgbd.v1",
+          "origin": "device_rgbd",
+          "session": "13ef0fa12e114745999c1c83a8d91a34",
+          "epoch": 1,
+          "boot_id": "02e1f2bd-f3e2-48b1-b238-25533b7de04d",
+          "serial": "045322072127",
+          "profile_sha256": "b50b8148af3b390e507da16d3a95194fa5a23485bf71f30d40e5b99641f8b837",
+          "domain": "timestamp_domain.global_time",
+          "clock_id": "monotonic/02e1f2bd-f3e2-48b1-b238-25533b7de04d/13ef0fa12e114745999c1c83a8d91a34",
+          "output_authorized": false,
+          "movement_permission": false,
+          "live_actionable": false
+        },
+        "requested_ns": 14980030174660,
+        "reason": "limit",
+        "cleanup": {
+          "kind": "cleanup",
+          "attempted": true,
+          "started": true,
+          "stopped": true,
+          "before": {
+            "Stereo Module": {
+              "global_time": 1.0,
+              "active": 0,
+              "emitter": 1.0
+            },
+            "RGB Camera": {
+              "global_time": 1.0,
+              "active": 0
+            }
+          },
+          "after": {
+            "Stereo Module": {
+              "global_time": 1.0,
+              "active": 0,
+              "emitter": 1.0
+            },
+            "RGB Camera": {
+              "global_time": 1.0,
+              "active": 0
+            }
+          },
+          "restored": true,
+          "error": null,
+          "stop_error": null,
+          "check_error": null,
+          "reason": "limit",
+          "start_ns": 14970028996531,
+          "opened_ns": 14970085331532,
+          "stop_request_ns": 14980030024452,
+          "stop_return_ns": 14980825345986,
+          "checked_ns": 14980826414857,
+          "stereo": {
+            "counts": {
+              "reject/exposure_time_mismatch": 14,
+              "valid_pairs": 119,
+              "four_valid": 119,
+              "submitted": 15,
+              "sample_skips": 104,
+              "dropped_pending": 7,
+              "reject/processing_timeout": 6,
+              "reject/counter_or_time_reversed": 1
+            },
+            "joined": true
+          }
+        },
+        "exit_checked_ns": 14981123406947,
+        "exitcode": 0,
+        "exited": true,
+        "stop_return_minus_limit_ns": 796349455,
+        "stop_request_minus_limit_ns": 1027921,
+        "counts": {
+          "reject": 15,
+          "reject/pair_skew": 15,
+          "observation": 119,
+          "unknown": 46,
+          "clear": 73,
+          "withdraw": 14,
+          "withdraw/lost_evidence": 12,
+          "withdraw/pair_skew": 1,
+          "withdraw/limit": 1
+        },
+        "first_background_ready_seq": 17,
+        "max_age_ns": 81491674,
+        "max_processing_ns": 12808980,
+        "subscriber_failed": false,
+        "diagnostic_complete": false,
+        "task_selected": true,
+        "rgbd_complete": true,
+        "pairing": {
+          "groups": 134,
+          "received_four": 134,
+          "matched_four": 119,
+          "paired_observations": 119,
+          "longest_continuous": 95,
+          "paired_fraction": 0.8880597014925373,
+          "last_paired": true,
+          "reasons": {
+            "exposure_time_mismatch": 14,
+            "counter_or_time_reversed": 1
+          },
+          "route_selected": true,
+          "route_verification": "tested",
+          "joint_ratio": 0.0,
+          "same_group_delivered": 6,
+          "visual_results": 0,
+          "visual_only": 0,
+          "four_without_joint": 134,
+          "joint_computed": 0,
+          "joint_usable": 0,
+          "joint_confirmed": 0
+        },
+        "source_diagnostic_complete": true,
+        "joint_compute_complete": false,
+        "joint_usable_verified": false
+      }
+    ]
+  },
+  "stderr": ""
+}

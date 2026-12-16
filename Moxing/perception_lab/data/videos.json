@@ -1,0 +1,229 @@
+[
+  {
+    "path": "data\\videos\\dev_-5OCPnbrwJdu3jH70ieU7pUiFsOJQoeG.mp4",
+    "session": "-5OCPnbrwJdu3jH70ieU7pUiFsOJQoeG",
+    "split": "dev",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_MODERATE",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_HEAVY",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_MEDIUM",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN",
+        "ENVIRONMENT_TYPE_ROAD_JUNCTION"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\dev_-PqSDmiEe2pXjmYHgxh4YEBsj0T5LU10.mp4",
+    "session": "-PqSDmiEe2pXjmYHgxh4YEBsj0T5LU10",
+    "split": "dev",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_MODERATE",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_LOW",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_HIGH",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN",
+        "ENVIRONMENT_TYPE_PARK",
+        "ENVIRONMENT_TYPE_ROAD_JUNCTION"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\dev_0xCqEk5hjEvrygxu26MZkieSv45D_gaJ.mp4",
+    "session": "0xCqEk5hjEvrygxu26MZkieSv45D_gaJ",
+    "split": "dev",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_LOW",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_LOW",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_LOW",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY",
+        "GROUND_APPEARANCE_PAVERS"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\dev_1rL8RTbI4jPqRkavZxrQbbM26iRfSLAH.mp4",
+    "session": "1rL8RTbI4jPqRkavZxrQbbM26iRfSLAH",
+    "split": "dev",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_LOW",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_LOW",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_MEDIUM",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN",
+        "ENVIRONMENT_TYPE_ROAD_JUNCTION"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY",
+        "WEATHER_CONDITION_SNOWY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\holdout_5LlqRK-hWoDLSW5MmoLjKj6uQtZMKjb9.mp4",
+    "session": "5LlqRK-hWoDLSW5MmoLjKj6uQtZMKjb9",
+    "split": "holdout",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_LOW",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_MODERATE",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_MEDIUM",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN",
+        "ENVIRONMENT_TYPE_ROAD_JUNCTION"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY",
+        "WEATHER_CONDITION_SNOWY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY",
+        "GROUND_APPEARANCE_PAVERS"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\holdout_972O8sd5HpUbGeEE_UAb1g0z1OZUtfHl.mp4",
+    "session": "972O8sd5HpUbGeEE_UAb1g0z1OZUtfHl",
+    "split": "holdout",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_HEAVY",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_LOW",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_LOW",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN",
+        "ENVIRONMENT_TYPE_OPEN_TERRAIN"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  },
+  {
+    "path": "data\\videos\\holdout_EKbeaLhZkRlcXuugCGn-Qu9NE15COkF3.mp4",
+    "session": "EKbeaLhZkRlcXuugCGn-Qu9NE15COkF3",
+    "split": "holdout",
+    "frames": 60,
+    "fps": 15.0,
+    "duration_seconds": 4.0,
+    "codec": "mp4v lossy derivative; original PNGs retained",
+    "nominal_pts": "frame_index/source_fps; not measured exposure time",
+    "metadata": {
+      "human_traffic": "HUMAN_TRAFFIC_LOW",
+      "vehicular_traffic": "VEHICULAR_TRAFFIC_MODERATE",
+      "animal_traffic": "ANIMAL_TRAFFIC_LOW",
+      "num_obstacles": "NUM_OBSTACLES_HIGH",
+      "environment_types": [
+        "ENVIRONMENT_TYPE_URBAN"
+      ],
+      "weather_conditions": [
+        "WEATHER_CONDITION_SUNNY"
+      ],
+      "visibility": "VISIBILITY_HIGH",
+      "ego_motion": "EGO_MOTION_WALKING",
+      "elevation_changes": [
+        "ELEVATION_CHANGE_FLAT"
+      ],
+      "ground_appearances": [
+        "GROUND_APPEARANCE_LIGHT_GRAY"
+      ],
+      "motion_blur": "MOTION_BLUR_LOW"
+    }
+  }
+]

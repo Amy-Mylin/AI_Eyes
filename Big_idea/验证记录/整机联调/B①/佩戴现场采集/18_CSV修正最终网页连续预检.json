@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "checked": [
+    {
+      "preflight_seq": 9,
+      "observed": "2026-12-16T08:44:57.7840486+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      },
+      "elapsed_s": 0
+    },
+    {
+      "preflight_seq": 10,
+      "observed": "2026-12-16T08:45:05.8423974+08:00",
+      "phase": "ready",
+      "ready": true,
+      "counts": {
+        "left": 0,
+        "right": 0,
+        "gyro": 0,
+        "accel": 0
+      },
+      "elapsed_s": 0
+    }
+  ],
+  "latest": "ready",
+  "ready": true,
+  "pc_ticket": false,
+  "pid": 76380
+}

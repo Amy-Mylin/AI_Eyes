@@ -1,0 +1,94 @@
+{
+  "planning_only": true,
+  "device_opened": false,
+  "guidance": false,
+  "minimum_runs": 1,
+  "mount_delta_label_deg": 0,
+  "seconds_after_ready": 25,
+  "startup_timeout_s": 5,
+  "approximate_phases": [
+    [
+      0,
+      4,
+      "固定足位，持杖平视"
+    ],
+    [
+      4,
+      9,
+      "舒适范围内低头补看，再回正"
+    ],
+    [
+      9,
+      14,
+      "左侧补看并回正"
+    ],
+    [
+      14,
+      19,
+      "右侧补看并回正"
+    ],
+    [
+      19,
+      25,
+      "稍抬视角再回正，保持静止"
+    ]
+  ],
+  "raw_image_bytes": 806400000,
+  "required_free_bytes": 1569062912,
+  "optional_extra_degrees": [
+    5,
+    10
+  ],
+  "source_check": 13,
+  "evidence_check": 10,
+  "repeat": {
+    "coverage.json": true,
+    "coverage.jsonl": true,
+    "timing/review.json": true,
+    "timing/timeline.jsonl": true,
+    "timing/stereo.input": true,
+    "cells": true,
+    "start": true,
+    "forward": true,
+    "diagonal": true,
+    "history": true,
+    "sensor_ns": true,
+    "visibility": true,
+    "heights_m": true
+  },
+  "first_gap": {
+    "seq": 1,
+    "frame": 10000,
+    "region": "start",
+    "layer": "地面",
+    "cell": [
+      1,
+      15
+    ],
+    "xz_m": [
+      -0.44999999999999996,
+      -0.44999999999999996
+    ]
+  },
+  "unregistered_refused": true,
+  "last_missing": {
+    "start": [
+      60,
+      60,
+      74,
+      80
+    ],
+    "forward": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "diagonal": [
+      32,
+      50,
+      48,
+      48
+    ]
+  }
+}

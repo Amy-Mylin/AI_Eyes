@@ -1,0 +1,527 @@
+{
+  "real_control": {
+    "real": [
+      {
+        "sample": {
+          "id": "f00069",
+          "elapsed_s": 37.34399999980815,
+          "depth_frame": 554,
+          "rgb_frame": 553,
+          "depth_timestamp_ms": 1794214485933.3823,
+          "rgb_timestamp_ms": 1794214485922.994,
+          "depth_clock": "timestamp_domain.system_time",
+          "rgb_clock": "timestamp_domain.system_time",
+          "valid_depth_fraction": 0.9255533854166667
+        },
+        "sha": {
+          "rgb": "47f681fee929f4ad948a298200396a039e751c699d1ff3908d8b9f28e5917a83",
+          "depth": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323"
+        },
+        "skew_ms": 10.388427734375,
+        "checked_at": 1794214485933.3823,
+        "median": 2.2570001072017476,
+        "task": {
+          "status": "active",
+          "phase": "awaiting_start",
+          "reason": "body_direction_unverified",
+          "destination": "开发路线终点",
+          "valid_until_ms": null,
+          "actionable": false,
+          "live_actionable": false,
+          "revoke_previous": true
+        },
+        "location": "localized",
+        "epoch": 3,
+        "revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "local_tracking": "initializing",
+        "goal": [
+          -0.7155025985596952,
+          0.2280343522928848,
+          0.6603456410310348
+        ],
+        "camera": [
+          -0.3837819,
+          -0.0258981,
+          0.9230605
+        ],
+        "body": null,
+        "provider": [
+          {
+            "upstream": {
+              "body_reason": "no_independent_body_direction_evidence",
+              "spatial_reason": "no_verified_passage_and_stop_evidence",
+              "movement_permission": false,
+              "live_actionable": false,
+              "walk_direction": null,
+              "body_missing": [
+                "无同帧独立身体朝向、安装轴标定和有效期",
+                "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+              ],
+              "spatial_missing": [
+                "无已核地面和人体占用、无全段分层通路",
+                "无真实停步预算及其空间覆盖、无有效截止"
+              ],
+              "local_depth": {
+                "source_capture": "20261109_165408",
+                "frame_id": "f00069",
+                "depth_frame_id": 554,
+                "rgb_frame_id": 553,
+                "depth_timestamp_ms": 1794214485933.3823,
+                "rgb_timestamp_ms": 1794214485922.994,
+                "depth_clock": "timestamp_domain.system_time",
+                "depth_sha256": "663333218190746caef69910f26d35e2ca648f4e05231e95818e4f825469c323",
+                "center_median_depth_m": 2.2570001072017476,
+                "center_valid_pixels": 961,
+                "spatial_status": "未知",
+                "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+                "original_permission": false,
+                "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+                "valid_until_ms": null
+              }
+            },
+            "location": "retained",
+            "request": null,
+            "body": "missing_receipt",
+            "spatial": "missing_receipt",
+            "actionable": false,
+            "live_actionable": false
+          }
+        ]
+      },
+      {
+        "sample": {
+          "id": "f00070",
+          "elapsed_s": 37.875,
+          "depth_frame": 562,
+          "rgb_frame": 561,
+          "depth_timestamp_ms": 1794214486466.771,
+          "rgb_timestamp_ms": 1794214486456.658,
+          "depth_clock": "timestamp_domain.system_time",
+          "rgb_clock": "timestamp_domain.system_time",
+          "valid_depth_fraction": 0.92734375
+        },
+        "sha": {
+          "rgb": "ad04a4a446becde1ee6875881accd5e1ef9a03a057b9736114c0b2604e3d1d28",
+          "depth": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0"
+        },
+        "skew_ms": 10.113037109375,
+        "checked_at": 1794214486466.771,
+        "median": 2.2480001067742705,
+        "task": {
+          "status": "active",
+          "phase": "awaiting_start",
+          "reason": "body_direction_unverified",
+          "destination": "开发路线终点",
+          "valid_until_ms": null,
+          "actionable": false,
+          "live_actionable": false,
+          "revoke_previous": true
+        },
+        "location": "localized",
+        "epoch": 3,
+        "revision": "e4727c6dcaf94ebae77afbdb9bb6a6ada059eb5633f19d9fa69db4909767ed38",
+        "local_tracking": "tracking",
+        "goal": [
+          -0.7155025985596952,
+          0.2280343522928848,
+          0.6603456410310348
+        ],
+        "camera": [
+          -0.5020595,
+          -0.0342112,
+          0.8641561
+        ],
+        "body": null,
+        "provider": [
+          {
+            "upstream": {
+              "body_reason": "no_independent_body_direction_evidence",
+              "spatial_reason": "no_verified_passage_and_stop_evidence",
+              "movement_permission": false,
+              "live_actionable": false,
+              "walk_direction": null,
+              "body_missing": [
+                "无同帧独立身体朝向、安装轴标定和有效期",
+                "镜头朝向、行进方向和目标方向均不能替代身体朝向"
+              ],
+              "spatial_missing": [
+                "无已核地面和人体占用、无全段分层通路",
+                "无真实停步预算及其空间覆盖、无有效截止"
+              ],
+              "local_depth": {
+                "source_capture": "20261109_165408",
+                "frame_id": "f00070",
+                "depth_frame_id": 562,
+                "rgb_frame_id": 561,
+                "depth_timestamp_ms": 1794214486466.771,
+                "rgb_timestamp_ms": 1794214486456.658,
+                "depth_clock": "timestamp_domain.system_time",
+                "depth_sha256": "e3ba84754fada6b386a9a5257f8c1dc9df086c1ba39dae4b2f3f4e9628fb7fa0",
+                "center_median_depth_m": 2.2480001067742705,
+                "center_valid_pixels": 961,
+                "spatial_status": "未知",
+                "spatial_reason": "缺少已核地面安装变换、人体占用及余量、身体及任务方向/起终点",
+                "original_permission": false,
+                "source_ref": "Main_Control/spatial_check/results/resume-20261110/round5-final/real_112_audit.json",
+                "valid_until_ms": null
+              }
+            },
+            "location": "retained",
+            "request": null,
+            "body": "missing_receipt",
+            "spatial": "missing_receipt",
+            "actionable": false,
+            "live_actionable": false
+          }
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "body_direction_unverified",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "paused",
+        "phase": "paused",
+        "reason": "user_paused",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "paused",
+        "phase": "paused",
+        "reason": "user_paused",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "active",
+        "phase": "awaiting_evidence",
+        "reason": "resume_requires_new_frame",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "active",
+        "phase": "awaiting_evidence",
+        "reason": "stale_or_pre_resume_frame",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "body_direction_unverified",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "completed",
+        "phase": "completed",
+        "reason": "user_ended",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      {
+        "status": "completed",
+        "phase": "completed",
+        "reason": "user_ended",
+        "destination": "保持目的地",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      }
+    ],
+    "archived_b2_queues": 0
+  },
+  "synthetic": {
+    "齐全": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "on_route",
+        "reason": "route_and_passage_confirmed",
+        "destination": "合成终点",
+        "valid_until_ms": 1080,
+        "actionable": true,
+        "live_actionable": false,
+        "revoke_previous": false
+      },
+      "body": "retained",
+      "spatial": "retained",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": true,
+      "connected": true
+    },
+    "错帧": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "current_connected_passage_unverified",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "retained",
+      "spatial": "source_mismatch:frame_id",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": true,
+      "connected": true
+    },
+    "已过期": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "body_direction_unverified",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "receipt_expired_or_extended",
+      "spatial": "receipt_expired_or_extended",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": true,
+      "connected": true
+    },
+    "缺身体": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "body_direction_unverified",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "missing_receipt",
+      "spatial": "retained",
+      "body_vector": null,
+      "bound_vector": null,
+      "stop": true,
+      "connected": true
+    },
+    "缺空间": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "current_connected_passage_unverified",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "retained",
+      "spatial": "missing_receipt",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": null,
+      "connected": null
+    },
+    "输入停步否决": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_start",
+        "reason": "current_connected_passage_unverified",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "retained",
+      "spatial": "passage_denied",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": false,
+      "connected": false
+    },
+    "检查前停步否决": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "on_route",
+        "reason": "route_and_passage_confirmed",
+        "destination": "合成终点",
+        "valid_until_ms": 1080,
+        "actionable": true,
+        "live_actionable": false,
+        "revoke_previous": false
+      },
+      "body": "retained",
+      "spatial": "retained",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": false,
+      "connected": true
+    },
+    "检查前缺停步": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "on_route",
+        "reason": "route_and_passage_confirmed",
+        "destination": "合成终点",
+        "valid_until_ms": 1080,
+        "actionable": true,
+        "live_actionable": false,
+        "revoke_previous": false
+      },
+      "body": "retained",
+      "spatial": "retained",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": null,
+      "connected": true
+    },
+    "方向证据冲突": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "on_route",
+        "reason": "route_and_passage_confirmed",
+        "destination": "合成终点",
+        "valid_until_ms": 1080,
+        "actionable": true,
+        "live_actionable": false,
+        "revoke_previous": false
+      },
+      "body": "retained",
+      "spatial": "retained",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "stop": true,
+      "connected": true
+    },
+    "恢复前旧帧": {
+      "label": "synthetic_only",
+      "task": {
+        "status": "active",
+        "phase": "awaiting_evidence",
+        "reason": "stale_or_pre_resume_frame",
+        "destination": "合成终点",
+        "valid_until_ms": null,
+        "actionable": false,
+        "live_actionable": false,
+        "revoke_previous": true
+      },
+      "body": "retained",
+      "spatial": "retained",
+      "body_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bound_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "stop": true,
+      "connected": true
+    }
+  }
+}
